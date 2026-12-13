@@ -1,0 +1,287 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>GLOBAL SITREP</title>
+<meta name="claude:search" content="Open-source situation report dashboard tracking breaking news, conflict, terrorism, cyber incidents, politics and regional weather alerts, with category tabs and region and country filters.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: one column of alert cards under a category tab bar and filter row.
+   Palette: near-black ground, warm off-white text, one hue per category. */
+:root {
+  --bg: #0c0e10;
+  --panel: #14171a;
+  --line: #262b30;
+  --fg: #e8e6e1;
+  --muted: #8b9199;
+  --surge: #f2b233;
+  --conflict: #e25d4a;
+  --terror: #d64c8a;
+  --regional: #5fb3a1;
+  --cyber: #5b9cf0;
+  --politics: #b8a2e8;
+  --display: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 14px/1.5 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 16px 40px;
+}
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+h1 { font: 600 20px/1.2 var(--display); letter-spacing: 0.08em; margin: 0; }
+.status { font: 400 12px var(--display); color: var(--muted); }
+.status b { color: var(--surge); font-weight: 600; }
+nav.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 10px; }
+.tab {
+  font: 600 12px var(--display); letter-spacing: 0.06em;
+  background: transparent; color: var(--muted);
+  border: 1px solid var(--line); border-radius: 3px; padding: 7px 10px; cursor: pointer;
+}
+.tab[aria-selected="true"] { color: var(--bg); border-color: transparent; background: var(--c); }
+.tab:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+.filters[hidden] { display: none; }
+.filters label { font: 400 12px var(--display); color: var(--muted); }
+select, .country-input {
+  font: 400 13px var(--body); color: var(--fg); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 3px; padding: 6px 8px; max-width: 100%;
+}
+.country-input { width: 220px; }
+.count { font: 400 12px var(--display); color: var(--muted); margin-left: auto; }
+.feed-notice { font: 400 12px/1.5 var(--display); color: var(--muted); margin: 0 0 12px; }
+.list { display: grid; gap: 8px; }
+.card {
+  display: grid; grid-template-columns: 4px minmax(0, 1fr); gap: 0 12px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 12px 14px 12px 0;
+}
+.stripe { background: var(--c); border-radius: 4px 0 0 4px; }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 10px; font: 400 11px/1.4 var(--display); color: var(--muted); margin-bottom: 4px; }
+.meta .cat { color: var(--c); font-weight: 600; letter-spacing: 0.06em; }
+.badge { color: var(--bg); background: var(--surge); font-weight: 600; padding: 0 5px; border-radius: 2px; }
+.card h2 { font: 600 15px/1.35 var(--body); margin: 0 0 6px; text-wrap: balance; min-width: 0; overflow-wrap: anywhere; }
+.card a { color: var(--fg); text-decoration: none; }
+.card a:hover, .card a:focus-visible { text-decoration: underline; text-decoration-color: var(--c); }
+.card .src { font: 400 12px var(--display); color: var(--muted); }
+.empty { color: var(--muted); border: 1px dashed var(--line); border-radius: 4px; padding: 24px; text-align: center; }
+footer { margin-top: 24px; font: 400 11px/1.6 var(--display); color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { .card { animation: in .3s ease both; } @keyframes in { from { opacity: 0; transform: translateY(4px); } } }
+</style>
+
+<header>
+  <h1>GLOBAL SITREP</h1>
+  <div class="status" id="status">Loading…</div>
+</header>
+
+<nav class="tabs" id="tabs" role="tablist" aria-label="Categories"></nav>
+
+<div class="filters" id="filters" hidden>
+  <label for="region">Region</label>
+  <select id="region"></select>
+  <label for="country">Country</label>
+  <input id="country" class="country-input" list="country-list" autocomplete="off" placeholder="All countries (type to search)">
+  <datalist id="country-list"></datalist>
+  <span class="count" id="count"></span>
+</div>
+
+<p class="feed-notice" id="notice"></p>
+<main class="list" id="list" aria-live="polite"></main>
+
+<footer>
+  Open-source aggregation only. Every item links to its original publisher. Items are unverified until confirmed by the source. Times are shown relative to the time this page loaded.
+</footer>
+
+<script>
+// ---- FEED CONFIG -----------------------------------------------------------
+// Each feed: id, name, url (RSS/Atom), tags (categories it feeds).
+// Empty url = placeholder (e.g. Google Alerts feeds, which are per-user).
+// Verify each URL before going live.
+const FEEDS = [
+  { id: "bbc-world",   name: "BBC World",          url: "https://feeds.bbci.co.uk/news/world/rss.xml", tags: ["SURGE", "REGIONAL", "POLITICS"] },
+  { id: "aj-all",      name: "Al Jazeera",         url: "https://www.aljazeera.com/xml/rss/all.xml",   tags: ["SURGE", "CONFLICT", "REGIONAL"] },
+  { id: "reliefweb",   name: "ReliefWeb",          url: "https://reliefweb.int/updates/rss.xml",       tags: ["CONFLICT", "REGIONAL"] },
+  { id: "gdacs",       name: "GDACS Disasters",    url: "https://www.gdacs.org/xml/rss.xml",           tags: ["SURGE", "REGIONAL"] },
+  { id: "nws-us",      name: "NWS Alerts (US)",    url: "https://alerts.weather.gov/cap/us.php?x=0",   tags: ["SURGE", "REGIONAL"] },
+  { id: "cisa",        name: "CISA Advisories",    url: "https://www.cisa.gov/cybersecurity-advisories/all.xml", tags: ["SURGE", "CYBER"] },
+  { id: "thn",         name: "The Hacker News",    url: "https://feeds.feedburner.com/TheHackersNews", tags: ["CYBER"] },
+  { id: "bleeping",    name: "BleepingComputer",   url: "https://www.bleepingcomputer.com/feed/",     tags: ["CYBER"] },
+  { id: "ga-terror",   name: "Google Alerts: terrorism", url: "",                                     tags: ["TERRORISM"] },
+  { id: "ga-politics", name: "Google Alerts: politics",  url: "",                                     tags: ["POLITICS"] }
+];
+
+// Categories. SURGE has no filters; every other tab has region and country filters.
+const TABS = [
+  { key: "SURGE",     color: "var(--surge)",    filters: false },
+  { key: "CONFLICT",  color: "var(--conflict)", filters: true },
+  { key: "TERRORISM", color: "var(--terror)",   filters: true },
+  { key: "REGIONAL",  color: "var(--regional)", filters: true },
+  { key: "CYBER",     color: "var(--cyber)",    filters: true },
+  { key: "POLITICS",  color: "var(--politics)", filters: true }
+];
+
+// ---- GEOGRAPHY -------------------------------------------------------------
+// Region -> countries. Every country appears once.
+const COUNTRIES = {
+  "North America": ["Canada", "Mexico", "United States"],
+  "Central America & Caribbean": ["Antigua and Barbuda", "Bahamas", "Barbados", "Belize", "Costa Rica", "Cuba", "Dominica", "Dominican Republic", "El Salvador", "Grenada", "Guatemala", "Haiti", "Honduras", "Jamaica", "Nicaragua", "Panama", "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "Trinidad and Tobago"],
+  "South America": ["Argentina", "Bolivia", "Brazil", "Chile", "Colombia", "Ecuador", "Guyana", "Paraguay", "Peru", "Suriname", "Uruguay", "Venezuela"],
+  "Europe": ["Albania", "Andorra", "Austria", "Belarus", "Belgium", "Bosnia and Herzegovina", "Bulgaria", "Croatia", "Cyprus", "Czechia", "Denmark", "Estonia", "Finland", "France", "Germany", "Greece", "Hungary", "Iceland", "Ireland", "Italy", "Kosovo", "Latvia", "Liechtenstein", "Lithuania", "Luxembourg", "Malta", "Moldova", "Monaco", "Montenegro", "Netherlands", "North Macedonia", "Norway", "Poland", "Portugal", "Romania", "Russia", "San Marino", "Serbia", "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland", "Ukraine", "United Kingdom", "Vatican City"],
+  "Africa": ["Algeria", "Angola", "Benin", "Botswana", "Burkina Faso", "Burundi", "Cabo Verde", "Cameroon", "Central African Republic", "Chad", "Comoros", "Democratic Republic of the Congo", "Republic of the Congo", "Côte d'Ivoire", "Djibouti", "Egypt", "Equatorial Guinea", "Eritrea", "Eswatini", "Ethiopia", "Gabon", "Gambia", "Ghana", "Guinea", "Guinea-Bissau", "Kenya", "Lesotho", "Liberia", "Libya", "Madagascar", "Malawi", "Mali", "Mauritania", "Mauritius", "Morocco", "Mozambique", "Namibia", "Niger", "Nigeria", "Rwanda", "São Tomé and Príncipe", "Senegal", "Seychelles", "Sierra Leone", "Somalia", "South Africa", "South Sudan", "Sudan", "Tanzania", "Togo", "Tunisia", "Uganda", "Zambia", "Zimbabwe"],
+  "Middle East": ["Bahrain", "Iran", "Iraq", "Israel", "Jordan", "Kuwait", "Lebanon", "Oman", "Palestine", "Qatar", "Saudi Arabia", "Syria", "Turkey", "United Arab Emirates", "Yemen"],
+  "Asia": ["Afghanistan", "Armenia", "Azerbaijan", "Bangladesh", "Bhutan", "Brunei", "Cambodia", "China", "Georgia", "India", "Indonesia", "Japan", "Kazakhstan", "Kyrgyzstan", "Laos", "Malaysia", "Maldives", "Mongolia", "Myanmar", "Nepal", "North Korea", "Pakistan", "Philippines", "Singapore", "South Korea", "Sri Lanka", "Taiwan", "Tajikistan", "Thailand", "Timor-Leste", "Turkmenistan", "Uzbekistan", "Vietnam"],
+  "Oceania": ["Australia", "Fiji", "Kiribati", "Marshall Islands", "Micronesia", "Nauru", "New Zealand", "Palau", "Papua New Guinea", "Samoa", "Solomon Islands", "Tonga", "Tuvalu", "Vanuatu"]
+};
+const REGIONS = Object.keys(COUNTRIES);
+const COUNTRY_REGION = {};
+REGIONS.forEach(r => COUNTRIES[r].forEach(c => { COUNTRY_REGION[c] = r; }));
+const ALL_COUNTRIES = REGIONS.flatMap(r => COUNTRIES[r]).sort((a, b) => a.localeCompare(b));
+
+// ---- DATA ------------------------------------------------------------------
+// Live path: a scheduled fetcher writes alerts.json next to this page.
+// Until that exists, the page shows the SAMPLE items below, clearly marked.
+const SAMPLE = [
+  { feed: "gdacs",       title: "[SAMPLE] Tropical storm warning issued for a coastal district", minsAgo: 35,   tags: ["SURGE", "REGIONAL"], country: "Philippines", url: "#" },
+  { feed: "aj-all",      title: "[SAMPLE] Clashes reported near a border crossing, casualties unconfirmed", minsAgo: 90, tags: ["SURGE", "CONFLICT"], country: "Jordan", url: "#" },
+  { feed: "cisa",        title: "[SAMPLE] Advisory: remote access appliance vulnerability under active exploitation", minsAgo: 150, tags: ["SURGE", "CYBER"], country: "United States", url: "#" },
+  { feed: "nws-us",      title: "[SAMPLE] Flash flood watch issued for several counties", minsAgo: 240, tags: ["SURGE", "REGIONAL"], country: "United States", url: "#" },
+  { feed: "ga-terror",   title: "[SAMPLE] Police arrest suspects linked to a planned attack, per local reports", minsAgo: 400, tags: ["TERRORISM", "SURGE"], country: "France", url: "#" },
+  { feed: "reliefweb",   title: "[SAMPLE] Humanitarian update on displacement after recent fighting", minsAgo: 620, tags: ["CONFLICT", "REGIONAL"], country: "Sudan", url: "#" },
+  { feed: "thn",         title: "[SAMPLE] Ransomware group claims an attack on a regional hospital network", minsAgo: 300, tags: ["CYBER"], country: "Germany", url: "#" },
+  { feed: "bleeping",    title: "[SAMPLE] Malware campaign targets a popular password manager browser extension", minsAgo: 780, tags: ["CYBER"], region: "Global", url: "#" },
+  { feed: "ga-politics", title: "[SAMPLE] Parliament schedules a no-confidence vote for next week", minsAgo: 500, tags: ["POLITICS"], country: "United Kingdom", url: "#" },
+  { feed: "bbc-world",   title: "[SAMPLE] Summit ends with a joint statement on trade and sanctions", minsAgo: 1100, tags: ["POLITICS", "SURGE"], country: "Japan", url: "#" },
+  { feed: "aj-all",      title: "[SAMPLE] Heavy monsoon rains close highways across a southern province", minsAgo: 60, tags: ["REGIONAL", "SURGE"], country: "India", url: "#" }
+];
+
+// ---- STATE & HELPERS -------------------------------------------------------
+const state = { tab: "SURGE", region: "All", country: "All" };
+let items = SAMPLE.map(i => ({ ...i, time: Date.now() - i.minsAgo * 60000 }));
+let isSample = true;
+const feedById = Object.fromEntries(FEEDS.map(f => [f.id, f]));
+const $ = id => document.getElementById(id);
+
+// An item's region comes from its country when it has one.
+function regionOf(i) { return COUNTRY_REGION[i.country] || i.region || "Global"; }
+function ago(t) {
+  const m = Math.round((Date.now() - t) / 60000);
+  if (m < 60) return m + "m ago";
+  if (m < 1440) return Math.round(m / 60) + "h ago";
+  return Math.round(m / 1440) + "d ago";
+}
+function tabOf(key) { return TABS.find(t => t.key === key); }
+function inTab(i) { return i.tags.includes(state.tab); }
+function filtered() {
+  return items
+    .filter(inTab)
+    .filter(i => state.tab === "SURGE" || (
+      (state.region === "All" || regionOf(i) === state.region) &&
+      (state.country === "All" || i.country === state.country)))
+    .sort((a, b) => b.time - a.time);
+}
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+// ---- RENDER ----------------------------------------------------------------
+function renderTabs() {
+  $("tabs").innerHTML = TABS.map(t =>
+    `<button class="tab" role="tab" style="--c:${t.color}" aria-selected="${t.key === state.tab}" data-tab="${t.key}">${t.key}</button>`
+  ).join("");
+}
+function renderFilters() {
+  const tab = tabOf(state.tab);
+  $("filters").hidden = !tab.filters;
+  if (!tab.filters) return;
+  $("region").innerHTML = ["All", ...REGIONS].map(r => `<option>${escapeHtml(r)}</option>`).join("");
+  $("region").value = state.region;
+  // Country list: every country, narrowed to the chosen region.
+  const countries = state.region === "All" ? ALL_COUNTRIES : COUNTRIES[state.region];
+  $("country-list").innerHTML = countries.map(c => `<option value="${escapeHtml(c)}"></option>`).join("");
+  if (document.activeElement !== $("country")) {
+    $("country").value = state.country === "All" ? "" : state.country;
+  }
+}
+function renderList() {
+  const list = filtered();
+  const color = tabOf(state.tab).color;
+  $("count").textContent = list.length + " item" + (list.length === 1 ? "" : "s");
+  if (!list.length) {
+    $("list").innerHTML = `<div class="empty">No items for this filter yet.</div>`;
+    return;
+  }
+  $("list").innerHTML = list.map(i => {
+    const feed = feedById[i.feed] || { name: i.feed };
+    const breaking = Date.now() - i.time < 120 * 60000 && state.tab === "SURGE";
+    const place = [i.country, regionOf(i)].filter(Boolean).join(" · ");
+    return `<article class="card" style="--c:${color}">
+      <div class="stripe"></div>
+      <div>
+        <div class="meta">
+          <span class="cat">${state.tab}</span>
+          ${breaking ? '<span class="badge">BREAKING</span>' : ""}
+          <span>${ago(i.time)}</span>
+          <span>${escapeHtml(place)}</span>
+        </div>
+        <h2><a href="${escapeHtml(i.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.title)}</a></h2>
+        <div class="src">Source: ${escapeHtml(feed.name)}</div>
+      </div>
+    </article>`;
+  }).join("");
+}
+function renderStatus() {
+  $("status").innerHTML = isSample
+    ? `<b>SAMPLE DATA</b> · live feeds not connected`
+    : `Updated ${ago(Math.max(...items.map(i => i.time)))} · ${items.length} items`;
+  $("notice").textContent = isSample
+    ? "Showing sample items so the layout can be reviewed. Live items will replace these once the fetcher runs."
+    : "";
+}
+function render() { renderTabs(); renderFilters(); renderList(); renderStatus(); }
+
+// ---- EVENTS ----------------------------------------------------------------
+$("tabs").addEventListener("click", e => {
+  const b = e.target.closest("[data-tab]");
+  if (!b) return;
+  state.tab = b.dataset.tab;
+  state.region = "All"; state.country = "All";
+  render();
+});
+$("region").addEventListener("change", e => {
+  state.region = e.target.value;
+  if (state.country !== "All" && COUNTRY_REGION[state.country] !== state.region && state.region !== "All") {
+    state.country = "All";
+  }
+  render();
+});
+// Country box: a pick from the list or an exact typed name sets the filter; clearing it returns to All.
+function applyCountryText(v) {
+  const t = v.trim();
+  if (!t) { state.country = "All"; renderList(); return; }
+  const match = ALL_COUNTRIES.find(c => c.toLowerCase() === t.toLowerCase());
+  if (match) { state.country = match; renderList(); }
+}
+$("country").addEventListener("input", e => applyCountryText(e.target.value));
+$("country").addEventListener("change", e => applyCountryText(e.target.value));
+$("country").addEventListener("blur", () => { $("country").value = state.country === "All" ? "" : state.country; });
+
+// ---- LIVE DATA -------------------------------------------------------------
+// Fetcher output: alerts.json, an array of { feed, title, url, time (ms), tags, country, region }.
+// Browsers cannot read most RSS feeds directly (CORS), so a server-side job builds this file.
+(async () => {
+  try {
+    const res = await fetch("alerts.json", { cache: "no-store" });
+    if (res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data) && data.length) {
+        items = data.map(i => ({ ...i, time: new Date(i.time).getTime() }));
+        isSample = false;
+      }
+    }
+  } catch (_) { /* no live file yet: keep sample data */ }
+  render();
+})();
+render();
+</script>
