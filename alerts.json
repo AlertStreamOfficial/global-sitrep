@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "France’s Greens vote to back Melenchon for president",
+  "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+  "time": "2026-12-13T16:47:06+00:00",
+  "brief": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "TV actor Lee Majors dies aged 87",
   "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
@@ -14,11 +28,40 @@
  },
  {
   "feed": "aj-all",
+  "title": "Iran’s FM makes historic Libya visit in push for African ties",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+  "time": "2026-12-13T16:41:14+00:00",
+  "brief": "Iran’s Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets amid a US naval blockade.",
+  "ai_summary": "Iran's Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets, according to the report. The visit comes amid a US naval blockade, and the headline describes it as a historic push for African ties.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+  "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+  "time": "2026-12-13T16:39:22+00:00",
+  "brief": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
   "title": "Jerusalem Daily: Israelis protest new government",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
   "time": "2026-12-13T16:32:36+00:00",
   "brief": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
-  "ai_summary": "",
+  "ai_summary": "Israelis protested a new government led by",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -477,7 +520,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.yahoo.com/news/us/articles/federal-prosecutors-compare-mangiones-murder-162037876.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2iWtkSvHVqN_ZgJ0OB0l7l",
   "time": "2026-12-13T14:16:39+00:00",
   "brief": "Federal prosecutors compared Luigi Mangione's murder of UnitedHealthcare CEO Brian Thompson to terrorism , citing copycat murders, and are seeking ...",
-  "ai_summary": "",
+  "ai_summary": "Federal prosecutors compared Luigi Mangione's murder of UnitedHealthcare CEO Brian Thompson to terrorism,",
   "tags": [
    "TERRORISM"
   ],
@@ -801,32 +844,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Serbia mourns as factory explosions death toll rises to 13",
-  "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-  "time": "2026-12-13T12:25:50+00:00",
-  "brief": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.",
-  "ai_summary": "Serbia has begun three days of mourning as the death toll from factory explosions has risen to 13. The blasts near Belgrade also injured more",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
-  "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
-  "time": "2026-12-13T12:25:07+00:00",
-  "brief": "Scenes of destruction for kilometres around the blast site, as shaken communities wonder when they can return home.",
-  "ai_summary": "Survivors of a blast in Serbia say they were lucky to be alive and describe their shock and hor",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Mapping Terrorism | The Express Tribune",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://tribune.com.pk/story/2645349/mapping-terrorism&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw31D4_n6I8TzzxWIFq00zux",
@@ -864,20 +881,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Nigerian presidential candidate survives assassination attempt, party says",
-  "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
-  "time": "2026-12-13T12:12:04+00:00",
-  "brief": "Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January's election.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
