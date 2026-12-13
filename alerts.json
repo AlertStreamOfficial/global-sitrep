@@ -53,6 +53,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "bbc-world",
+  "title": "Television actor Lee Majors dies aged 87",
+  "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-13T16:07:33+00:00",
+  "brief": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034442",
@@ -673,7 +686,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://gulfnews.com/world/gulf/saudi/saudi-arabia-executes-citizen-convicted-of-terrorism-and-involvement-in-two-killings-1.500782190&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1B4FEMuUtZrWfqqUe56VrT",
   "time": "2026-12-13T13:00:04+00:00",
   "brief": "Supplied. Dubai: Saudi Arabia on Sunday executed a Saudi national convicted of terrorism -related offences, including joining a foreign terrorist ...",
-  "ai_summary": "",
+  "ai_summary": "Saudi Arabia executed a Saudi national on Sunday after he was convicted of terrorism-related offences, including joining a foreign terrorist organization. The headline also states that he was convicted of involvement in two killings.",
   "tags": [
    "TERRORISM"
   ],
@@ -1381,7 +1394,7 @@
   "title": "Green forest fire notification in Nigeria",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427",
   "time": "2026-12-13T00:04:36+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Nigeria, until 12/12/2026.",
+  "brief": "On 09/12/2026, a forest fire started in Nigeria, until 13/12/2026.",
   "ai_summary": "A forest fire started in Nigeria on 09/12/2026 and continued until 12/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
@@ -1786,20 +1799,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Senate passes funding bill to avert US government shutdown",
-  "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T18:35:31+00:00",
-  "brief": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-  "ai_summary": "The Senate has passed a funding bill",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bleeping",
   "title": "EVE Online data breach exposes players' real-world identities",
   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -1951,20 +1950,6 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-  "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T11:14:55+00:00",
-  "brief": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-  "ai_summary": "Ryanair and Jet2 were both hit by a data breach affecting a combined total of about 575,000 passengers. Ryanair said about 500,000 passengers were affected, and",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "thn",
   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
@@ -2043,20 +2028,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-  "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T06:02:14+00:00",
-  "brief": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-  "ai_summary": "Ukraine and Russia have signaled support for Trump-backed ceasefires over the Christmas and New Year holidays. According to the excerpt, Putin and Zelensky each held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
