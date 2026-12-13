@@ -77,6 +77,8 @@ select, .country-input {
 .card a { color: var(--fg); text-decoration: none; }
 .card a:hover, .card a:focus-visible { text-decoration: underline; text-decoration-color: var(--c); }
 .card .src { font: 400 12px var(--display); color: var(--muted); }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.chip { font: 600 10px var(--display); letter-spacing: 0.06em; color: var(--c); border: 1px solid var(--c); border-radius: 2px; padding: 1px 5px; }
 .brief { margin-top: 8px; }
 .brief summary { font: 400 12px var(--display); color: var(--c); cursor: pointer; letter-spacing: 0.04em; }
 .brief p { font: 400 14px/1.55 var(--body); color: var(--fg); margin: 6px 0 0; text-wrap: pretty; overflow-wrap: anywhere; }
@@ -113,6 +115,10 @@ footer .updated { font: 400 11px var(--display); padding: 10px 0 0; border-botto
   .pager { flex-wrap: wrap; }
   .pager button { min-height: 44px; min-width: 96px; }
   footer p { font-size: 13px; }
+  header { align-items: center; }
+  .discord { display: flex; width: 100%; min-height: 44px; justify-content: center; font-size: 13px; }
+  .discord img { width: 24px; }
+  .status { width: 100%; }
 }
 @media (prefers-reduced-motion: no-preference) { .card { animation: in .3s ease both; } @keyframes in { from { opacity: 0; transform: translateY(4px); } } }
 </style>
@@ -298,6 +304,7 @@ function renderList() {
         </div>
         <h2><a href="${escapeHtml(i.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.title)}</a></h2>
         <div class="src">Source: ${escapeHtml(feed.name)}</div>
+        <div class="tags">${(i.tags || []).map(t => `<span class="chip" style="--c:${tabOf(t) ? tabOf(t).color : "var(--muted)"}">${t}</span>`).join("")}</div>
         ${hasBrief ? `<details class="brief"><summary>Show brief</summary>${i.ai_summary ? `<p class="ai"><span class="ai-label">AI summary</span> ${escapeHtml(i.ai_summary)}</p>` : ""}${i.brief ? `<p class="excerpt">${escapeHtml(i.brief)}</p>` : ""}</details>` : ""}
       </div>
     </article>`;

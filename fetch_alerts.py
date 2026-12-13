@@ -110,6 +110,24 @@ COUNTRY_PATTERN = re.compile(
 )
 
 
+# Broad news feeds publish everything, so their stories are tagged by content, not by feed.
+# Specialized feeds (cyber, weather, terrorism) keep the tags set in FEEDS.
+KEYWORD_FEEDS = {"bbc-world", "aj-all"}
+KEYWORD_TAGS = {
+    "CONFLICT": r"war|warfare|airstrike|air strike|shelling|troops|military|clashes|ceasefire|offensive|missile|drone strike|invasion|casualties|killed",
+    "POLITICS": r"election|parliament|minister|government|president|prime minister|sanctions|treaty|summit|vote|lawmakers|congress|cabinet|coalition|referendum|diplomat",
+    "REGIONAL": r"flood|flooding|earthquake|typhoon|hurricane|cyclone|tsunami|wildfire|storm|drought|eruption|landslide|humanitarian|displacement|evacuat\w*",
+    "CYBER": r"hack\w*|cyber\w*|ransomware|malware|data breach|phishing|vulnerabilit\w*|zero-day|botnet|ddos",
+    "TERRORISM": r"terror\w*|bombing|bomb|explosive\w*|extremist\w*|hostage\w*|suicide attack|plot",
+}
+KEYWORD_PATTERNS = {tag: re.compile(rf"\b(?:{pattern})\b", re.I) for tag, pattern in KEYWORD_TAGS.items()}
+
+
+def keyword_tags(text):
+    """Return the categories whose keywords appear in the text."""
+    return [tag for tag, pattern in KEYWORD_PATTERNS.items() if pattern.search(text or "")]
+
+
 def find_country(text):
     """Return the country the text mentions first, or None."""
     match = COUNTRY_PATTERN.search(text or "")
@@ -349,6 +367,7 @@ def main():
             summary = strip_html(e.get("description") or e.get("summary") or e.get("content"))
             country = find_country(title) or find_country(summary) or default_country
             brief = make_brief(summary)
+            item_tags = ["SURGE"] + keyword_tags(f"{title} {summary}") if feed_id in KEYWORD_FEEDS else tags
             when = parse_time(e.get("pubDate") or e.get("updated") or e.get("published"))
             when = when or datetime.now(timezone.utc)
             alerts.append({
@@ -358,7 +377,7 @@ def main():
                 "time": when.isoformat(),
                 "brief": brief,
                 "ai_summary": summarize(link, title, brief),
-                "tags": tags,
+                "tags": item_tags,
                 "country": country,
                 "region": COUNTRY_REGION.get(country, "Global"),
             })
