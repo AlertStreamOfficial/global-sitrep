@@ -1,45 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
-  "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
-  "time": "2026-12-13T15:12:09+00:00",
-  "brief": "Fuad Hussein says balancing relationships with Tehran and Washington is key to regional stability.",
-  "ai_summary": "Iraqi Foreign Minister Fuad Hussein says that decision-making is returning to Iraqi hands. He states that balancing relationships with Tehran and Washington is key to regional stability.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Anti-Semitic banners and shouts of ‘Mussolini’ mar Lazio vs Roma derby",
-  "url": "https://www.aljazeera.com/sports/2026/12/13/anti-semitic-banners-and-shouts-of-mussolini-mar-lazio-vs-roma-derby?traffic_source=rss",
-  "time": "2026-12-13T15:06:06+00:00",
-  "brief": "Far-right fans make presence felt at the derby, which Serie A leaders Lazio won 2-1 to go six points clear.",
-  "ai_summary": "Far-right fans displayed anti-Semitic banners and chanted \"Mussolini\" during the Lazio vs Roma derby. Lazio, the Serie A leaders, won the match 2-1 to go six points clear.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Man City’s appeal over breaches of financial rules to begin on Monday",
-  "url": "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss",
-  "time": "2026-12-13T15:05:12+00:00",
-  "brief": "If held under 'standard directions', hearing can last no more than five days with a decision coming within 30 days.",
-  "ai_summary": "Manchester City's appeal against breaches of financial rules is set to begin on Monday. If held under \"standard directions,\" the hearing can last no more than five days, with a decision expected within 30 days.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Israeli fire kills 4 Palestinians, injures 7 across Gaza despite ceasefire - Anadolu Ajansı",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://aa.com.tr/en/middle-east/israeli-fire-kills-4-palestinians-injures-7-across-gaza-despite-ceasefire/4157491&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw240jEO1yjM1KWCP9MkYq7j",
@@ -58,7 +18,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://aa.com.tr/en/middle-east/syrian-special-forces-member-killed-in-isis-suicide-blast-in-aleppo/4157490&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2t-B-Br9cjlkwc1B0uAjvg",
   "time": "2026-12-13T14:45:05+00:00",
   "brief": "Syrian special forces member killed in ISIS suicide blast in Aleppo ... Gunmen attack Nigerian opposition presidential candidate Atiku's convoy ...",
-  "ai_summary": "",
+  "ai_summary": "A member of Syria's special forces was killed in an",
   "tags": [
    "TERRORISM"
   ],
@@ -85,7 +45,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
   "time": "2026-12-13T14:13:37+00:00",
   "brief": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
-  "ai_summary": "",
+  "ai_summary": "Israel's new prime minister, Eis",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -572,6 +532,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Trump sets a ‘back to basics’ approach for G20 summit",
+  "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
+  "time": "2026-12-13T10:23:45+00:00",
+  "brief": "Some experts say the summit will be inconsequential because of the 'splintering of the world' by Trump's policies.",
+  "ai_summary": "Trump has set a \"back to basics\" approach for the G20 summit, according to the headline. Some experts quoted in the excerpt say the summit will be inconsequential because Trump's policies are \"splintering of the world.\"",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 | Reuters",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0wrxHXivPWGpGRsgmaf0al",
@@ -583,6 +557,19 @@
   ],
   "country": "Kosovo",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Escaped tiger captured after eight-day hunt in India",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
+  "time": "2026-12-13T10:15:02+00:00",
+  "brief": "Escaped tiger captured after eight-day hunt in India",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -609,6 +596,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+  "url": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
+  "time": "2026-12-13T09:33:25+00:00",
+  "brief": "Australia were on ⁠307 for 6 when the draw was called in the final session, with Carey on 60 and Cummins on 151-ball 16.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -2344,7 +2344,7 @@
   "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-18-november-2026-meeting-minutes-enuk",
   "time": "2026-12-11T12:14:00+00:00",
   "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Ukraine Cash Working Group published meeting minutes dated 18 November 2026, available in English and Ukr",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2579,7 +2579,7 @@
   "url": "https://reliefweb.int/report/mozambique/mozambique-humanitarian-snapshot-november-2026-enpt",
   "time": "2026-12-11T09:19:52+00:00",
   "brief": "Country: Mozambique Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached files. The convergence of conflict, climate and public health shocks is compounding humanitarian needs across Mozambique, with renewed displacement in Cabo Delgado…",
-  "ai_summary": "",
+  "ai_summary": "This humanitarian snapshot on M",
   "tags": [
    "CONFLICT",
    "REGIONAL"
