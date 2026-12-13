@@ -211,7 +211,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss",
   "time": "2026-12-13T05:32:43+00:00",
   "brief": "Protesters in Italy are demanding PM Giorgia Meloni’s government resign over high cost of living and stagnant wages.",
-  "ai_summary": "",
+  "ai_summary": "Protesters in Italy are calling for Prime Minister Giorgia Meloni's government to resign, citing the high cost of living and stagnant wages. The headline and excerpt do not provide details about the size, organizers, or specific demands of the protests.",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -241,7 +241,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
   "time": "2026-12-13T04:37:08+00:00",
   "brief": "Authorities say the 16-year-old skipped the check-in and boarding processes for the flight from Johannesburg.",
-  "ai_summary": "",
+  "ai_summary": "South African authorities are investigating how a 16-year-old traveled on a flight from Johannesburg to Hong K",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -271,7 +271,7 @@
   "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-13T04:13:21+00:00",
   "brief": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-  "ai_summary": "",
+  "ai_summary": "A Cuban migr",
   "tags": [
    "SURGE",
    "REGIONAL",
@@ -301,7 +301,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss",
   "time": "2026-12-13T03:25:13+00:00",
   "brief": "US Vice President Vance warned business leaders that failing to share prosperity with workers could fuel socialism in US",
-  "ai_summary": "",
+  "ai_summary": "US Vice President Vance warned business leaders that failing to share prosperity with workers could fuel the rise of socialism in the United States. The excerpt does not provide further details on his remarks, the context of the warning, or any specific policies or responses.",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -550,6 +550,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "South Sudan: From Antalya to Addis Ababa, Advancing Climate Priorities and the Politics of Who Pays",
+  "url": "https://reliefweb.int/report/south-sudan/antalya-addis-ababa-advancing-climate-priorities-and-politics-who-pays",
+  "time": "2026-12-12T22:18:42+00:00",
+  "brief": "Country: South Sudan Source: United Nations Population Fund Please refer to the attached file. Disclaimer This article was written in the author’s personal capacity. The views expressed are those of the author and do not necessarily reflect the views or official positions of the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034419",
@@ -594,12 +608,26 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "Yemen Humanitarian Fund First Standard and Reserve Allocations and CERF Rapid Response in 2026 (December 2026)",
+  "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-fund-first-standard-and-reserve-allocations-and-cerf-rapid-response-2026-december-2026",
+  "time": "2026-12-12T18:41:43+00:00",
+  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Senate passes funding bill to avert US government shutdown",
   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-12T18:35:31+00:00",
   "brief": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-  "ai_summary": "",
+  "ai_summary": "The Senate has passed a funding bill",
   "tags": [
    "SURGE",
    "REGIONAL",
@@ -607,21 +635,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-  "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T17:59:21+00:00",
-  "brief": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
-  "ai_summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, according to Serbia's prime minister. A BBC reporter described \"almost apocalyptic scenes\" at the scene.",
-  "tags": [
-   "SURGE",
-   "REGIONAL",
-   "POLITICS"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
  },
  {
   "feed": "bleeping",
@@ -778,11 +791,26 @@
  },
  {
   "feed": "bbc-world",
+  "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+  "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-12T11:33:13+00:00",
+  "brief": "A number of people are dead and hundreds injured, local officials say.",
+  "ai_summary": "A blast tore through an explosives factory in Serbia, with a witness describing the event as a \"cat",
+  "tags": [
+   "SURGE",
+   "REGIONAL",
+   "POLITICS"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-12T11:14:55+00:00",
   "brief": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-  "ai_summary": "",
+  "ai_summary": "Ryanair and Jet2 were both hit by a data breach affecting a combined total of about 575,000 passengers. Ryanair said about 500,000 passengers were affected, and",
   "tags": [
    "SURGE",
    "REGIONAL",
@@ -922,7 +950,7 @@
   "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-11T23:09:01+00:00",
   "brief": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
-  "ai_summary": "",
+  "ai_summary": "Stray Kids, an eight-member K-pop group,",
   "tags": [
    "SURGE",
    "REGIONAL",
@@ -985,6 +1013,34 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: Latinoamérica y El Caribe Resumen de Situación Semanal al 11 de diciembre 2026",
+  "url": "https://reliefweb.int/report/haiti/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-11-de-diciembre-2026",
+  "time": "2026-12-11T18:44:23+00:00",
+  "brief": "Countries: Haiti, Ecuador, Guatemala, Mexico, Paraguay, Peru Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. CIFRAS CLAVE 2,5K personas desplazadas en Carrefour y Puerto Príncipe, Haití, desde el 30 de noviembre 136K casos…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: Latin America & The Caribbean Weekly Situation Update as of 11 December 2026",
+  "url": "https://reliefweb.int/report/haiti/latin-america-caribbean-weekly-situation-update-11-december-2026",
+  "time": "2026-12-11T18:40:14+00:00",
+  "brief": "Countries: Haiti, Ecuador, Guatemala, Mexico, Paraguay, Peru Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. KEY FIGURES 2.5K people displaced in Carrefour and Port-au-Prince, Haiti since 30 November 136K reported cases of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "bleeping",
@@ -1223,6 +1279,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Haiti: HAЇTI : Département de l’Artibonite Aperçu de la situation humanitaire",
+  "url": "https://reliefweb.int/report/haiti/haiti-departement-de-lartibonite-apercu-de-la-situation-humanitaire",
+  "time": "2026-12-11T14:18:03+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "thn",
   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
@@ -1231,6 +1301,20 @@
   "ai_summary": "",
   "tags": [
    "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Sao Tome and Principe Country Brief, November 2026",
+  "url": "https://reliefweb.int/report/sao-tome-and-principe/wfp-sao-tome-and-principe-country-brief-november-2026",
+  "time": "2026-12-11T12:59:47+00:00",
+  "brief": "Country: Sao Tome and Principe Source: World Food Programme Please refer to the attached files.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
   ],
   "country": null,
   "region": "Global"
@@ -1262,6 +1346,20 @@
   ],
   "country": "Japan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine Cash Working Group, 18 November 2026 [Meeting Minutes] [EN/UK]",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-18-november-2026-meeting-minutes-enuk",
+  "time": "2026-12-11T12:14:00+00:00",
+  "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -1305,6 +1403,76 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "Protection Alert: Life on the Line: Escalating Protection Risks Amid Renewed Violence and Displacement in South Kivu, Democratic Republic of the Congo - 11 December 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/protection-alert-life-line-escalating-protection-risks-amid-renewed-violence-and-displacement-south-kivu-democratic-republic-congo-11-december-2026",
+  "time": "2026-12-11T11:33:16+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: Protection Cluster Please refer to the attached file. The Global Protection Cluster (GPC) and the DRC Protection Cluster are deeply concerned by the continued deterioration of the protection environment and civilians’ safety…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country",
+  "url": "https://reliefweb.int/report/somalia/somalia-protection-analysis-update-december-2026-climate-and-conflict-shocks-drive-protection-risks-across-country",
+  "time": "2026-12-11T11:33:07+00:00",
+  "brief": "Country: Somalia Source: Protection Cluster Please refer to the attached file. Somalia’s protection environment deteriorated in 2026 as armed conflict, renewed political and clan tensions, electoral disputes, drought and localized flooding drove repeated displacement, while…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Somalia",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Bonn Technical Forum concludes with call to turn policy coherence into measurable resilience outcomes",
+  "url": "https://reliefweb.int/report/world/bonn-technical-forum-concludes-call-turn-policy-coherence-measurable-resilience-outcomes",
+  "time": "2026-12-11T11:33:05+00:00",
+  "brief": "Country: World Source: UN Office for Disaster Risk Reduction Bonn, Germany, 10 December 2026 Nearly 100 participants from 13 national government departments responsible for climate change and disaster risk management, 18 intergovernmental organizations, and around 30 United…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine: UNHCR: Millions face freezing winter in damaged homes and makeshift shelters as funding shortages deepen",
+  "url": "https://reliefweb.int/report/ukraine/unhcr-millions-face-freezing-winter-damaged-homes-and-makeshift-shelters-funding-shortages-deepen",
+  "time": "2026-12-11T11:03:04+00:00",
+  "brief": "Countries: Ukraine, Afghanistan, Lebanon, Syrian Arab Republic Source: UN High Commissioner for Refugees GENEVA – UNHCR, the UN Refugee Agency, is concerned that millions of refugees and internally displaced people across Ukraine, Syria, Afghanistan and Lebanon, including many…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: West and Central Africa: 2026 Humanitarian Needs & Requirements (as of 9 December 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-humanitarian-needs-requirements-9-december-2026",
+  "time": "2026-12-11T11:00:57+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Niger, Nigeria Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "bleeping",
   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
@@ -1316,6 +1484,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Pakistan Market Monitor Report - November 2026",
+  "url": "https://reliefweb.int/report/pakistan/wfp-pakistan-market-monitor-report-november-2026",
+  "time": "2026-12-11T10:30:14+00:00",
+  "brief": "Country: Pakistan Source: World Food Programme Please refer to the attached files. OCTOBER HIGHLIGHTS • The Consumer Price Index (CPI)1 increased by 1.08 percent in October compared to the previous month, driven mainly by transport, higher energy, communication, and food costs.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Lao PDR: WFP Lao People's Democratic Republic Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/lao-peoples-democratic-republic/wfp-lao-peoples-democratic-republic-country-brief-december-2026",
+  "time": "2026-12-11T10:07:08+00:00",
+  "brief": "Country: Lao People's Democratic Republic (the) Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: UNICEF conmemora 80 años dedicados a transformar la vida de la infancia, pero millones de niños y niñas siguen estando expuestos a los conflictos, la pobreza, los peligros climáticos y la desigualdad",
+  "url": "https://reliefweb.int/report/world/unicef-conmemora-80-anos-dedicados-transformar-la-vida-de-la-infancia-pero-millones-de-ninos-y-ninas-siguen-estando-expuestos-los-conflictos-la-pobreza-los-peligros-climaticos-y-la-desigualdad",
+  "time": "2026-12-11T10:03:05+00:00",
+  "brief": "Country: World Source: UN Children's Fund NUEVA YORK, 11 de diciembre de 2026 – Desde su fundación después de la Segunda Guerra Mundial para ayudar a los niños y niñas que sufrían hambre, enfermedades y desplazamientos, UNICEF lleva 80 años trabajando junto a gobiernos,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burkina Faso",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -1374,6 +1584,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Mozambique: Humanitarian Snapshot, as of November 2026 [EN/PT]",
+  "url": "https://reliefweb.int/report/mozambique/mozambique-humanitarian-snapshot-november-2026-enpt",
+  "time": "2026-12-11T09:19:52+00:00",
+  "brief": "Country: Mozambique Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached files. The convergence of conflict, climate and public health shocks is compounding humanitarian needs across Mozambique, with renewed displacement in Cabo Delgado…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mozambique",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
@@ -1402,6 +1626,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Papua New Guinea: Joint Sector Drought Response Plan Summary (November 2026 - April 2027)",
+  "url": "https://reliefweb.int/report/papua-new-guinea/papua-new-guinea-joint-sector-drought-response-plan-summary-november-2026-april-2027",
+  "time": "2026-12-11T08:49:04+00:00",
+  "brief": "Country: Papua New Guinea Sources: Government of Papua New Guinea, UN Disaster Management Team Please refer to the attached file. An El Niño-driven drought, made worse by frost in the Highlands and more frequent wildfires, is affecting millions of people across Papua New Guinea…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Papua New Guinea",
+  "region": "Oceania"
+ },
+ {
   "feed": "bleeping",
   "title": "Microsoft confirms Windows Hello issues after December updates",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
@@ -1426,6 +1664,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Pakistan: UNHCR-IOM Joint Border Monitoring Report # 28 on Inflows From The Islamic Republic of Iran 1 Mar - 3 Dec 2026",
+  "url": "https://reliefweb.int/report/pakistan/unhcr-iom-joint-border-monitoring-report-28-inflows-islamic-republic-iran-1-mar-3-dec-2026",
+  "time": "2026-12-11T08:03:13+00:00",
+  "brief": "Countries: Pakistan, Iran (Islamic Republic of) Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -1465,6 +1717,34 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Iran-Afghanistan - Returns Emergency Response #36 (as of 5 December 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/iran-afghanistan-returns-emergency-response-36-5-december-2026",
+  "time": "2026-12-11T07:03:24+00:00",
+  "brief": "Countries: Afghanistan, Iran (Islamic Republic of) Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Pakistan-Afghanistan - Returns Emergency Response #58 (as of 5 December 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/pakistan-afghanistan-returns-emergency-response-58-5-december-2026",
+  "time": "2026-12-11T07:03:12+00:00",
+  "brief": "Countries: Afghanistan, Pakistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "thn",
