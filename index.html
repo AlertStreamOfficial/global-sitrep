@@ -227,6 +227,247 @@ function renderFilters() {
   }
 }
 function renderList() {
+  const list = filtered<meta name="claude:viewport-fit-sides" content="cover">
+<title>GLOBAL SITREP</title>
+<meta name="claude:search" content="Open-source situation report dashboard tracking breaking news, conflict, terrorism, cyber incidents, politics and regional weather alerts, with category pages, region and country filters, and AI summaries.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: one column of alert cards under a category tab bar and filter row.
+   Palette: near-black ground, warm off-white text, one hue per category. */
+:root {
+  --bg: #0c0e10;
+  --panel: #14171a;
+  --line: #262b30;
+  --fg: #e8e6e1;
+  --muted: #8b9199;
+  --surge: #f2b233;
+  --conflict: #e25d4a;
+  --terror: #d64c8a;
+  --regional: #5fb3a1;
+  --cyber: #5b9cf0;
+  --politics: #b8a2e8;
+  --display: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 14px/1.5 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 16px 40px;
+}
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.brand { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: 0.08em; margin: 0; }
+.signal { align-self: center; width: 12px; height: 12px; border-radius: 50%; background: var(--conflict); animation: blink 1.2s ease-in-out infinite; }
+@keyframes blink {
+  0%, 100% { opacity: 1; box-shadow: 0 0 10px 3px rgba(226, 93, 74, 0.7); }
+  50% { opacity: 0.2; box-shadow: 0 0 0 0 rgba(226, 93, 74, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .signal { animation: none; box-shadow: 0 0 8px 2px rgba(226, 93, 74, 0.6); } }
+.motto { margin: 0; font: 400 12px var(--display); letter-spacing: 0.06em; color: var(--muted); }
+.status { font: 400 12px var(--display); color: var(--muted); }
+.status b { color: var(--surge); font-weight: 600; }
+nav.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 10px; }
+.tab {
+  font: 600 12px var(--display); letter-spacing: 0.06em; text-decoration: none;
+  background: transparent; color: var(--muted);
+  border: 1px solid var(--line); border-radius: 3px; padding: 7px 10px;
+}
+.tab[aria-current="page"] { color: var(--bg); border-color: transparent; background: var(--c); }
+.tab:focus-visible, select:focus-visible, input:focus-visible, .pager button:focus-visible, .brief summary:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+.filters[hidden] { display: none; }
+.filters label { font: 400 12px var(--display); color: var(--muted); }
+select, .country-input {
+  font: 400 13px var(--body); color: var(--fg); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 3px; padding: 6px 8px; max-width: 100%;
+}
+.country-input { width: 220px; }
+.count-line { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; font: 400 12px var(--display); color: var(--muted); margin: 0 0 10px; }
+.feed-notice { font: 400 12px/1.5 var(--display); color: var(--muted); margin: 0 0 12px; }
+.list { display: grid; gap: 8px; }
+.card {
+  display: grid; grid-template-columns: 4px minmax(0, 1fr); gap: 0 12px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 12px 14px 12px 0;
+}
+.stripe { background: var(--c); border-radius: 4px 0 0 4px; }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 10px; font: 400 11px/1.4 var(--display); color: var(--muted); margin-bottom: 4px; }
+.meta .cat { color: var(--c); font-weight: 600; letter-spacing: 0.06em; }
+.badge { color: var(--bg); background: var(--surge); font-weight: 600; padding: 0 5px; border-radius: 2px; }
+.card h2 { font: 600 15px/1.35 var(--body); margin: 0 0 6px; text-wrap: balance; min-width: 0; overflow-wrap: anywhere; }
+.card a { color: var(--fg); text-decoration: none; }
+.card a:hover, .card a:focus-visible { text-decoration: underline; text-decoration-color: var(--c); }
+.card .src { font: 400 12px var(--display); color: var(--muted); }
+.brief { margin-top: 8px; }
+.brief summary { font: 400 12px var(--display); color: var(--c); cursor: pointer; letter-spacing: 0.04em; }
+.brief p { font: 400 14px/1.55 var(--body); color: var(--fg); margin: 6px 0 0; text-wrap: pretty; overflow-wrap: anywhere; }
+.brief .excerpt { color: var(--muted); font-size: 13px; }
+.ai-label { display: inline-block; font: 600 10px var(--display); letter-spacing: 0.08em; color: var(--bg); background: var(--c); border-radius: 2px; padding: 1px 5px; margin-right: 4px; vertical-align: 1px; }
+.empty { color: var(--muted); border: 1px dashed var(--line); border-radius: 4px; padding: 24px; text-align: center; }
+.pager { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 16px 0 0; font: 400 12px var(--display); color: var(--muted); }
+.pager[hidden] { display: none; }
+.pager button {
+  font: 600 12px var(--display); color: var(--fg); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 3px; padding: 6px 12px; cursor: pointer;
+}
+.pager button:disabled { opacity: 0.4; cursor: default; }
+footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font: 400 13px/1.6 var(--body); color: var(--muted); width: 100%; }
+footer h2 { font: 600 12px var(--display); letter-spacing: 0.08em; color: var(--fg); margin: 0 0 4px; text-transform: uppercase; }
+footer p { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line); }
+footer .updated { font: 400 11px var(--display); padding: 10px 0 0; border-bottom: 0; }
+.top-note { margin: 10px 0 0; font: 600 12px var(--display); letter-spacing: 0.04em; color: var(--surge); }
+@media (prefers-reduced-motion: no-preference) { .card { animation: in .3s ease both; } @keyframes in { from { opacity: 0; transform: translateY(4px); } } }
+</style>
+
+<header>
+  <div class="brand">
+    <span class="signal" aria-hidden="true"></span>
+    <h1>GLOBAL SITREP</h1>
+    <p class="motto">Signal over noise.</p>
+  </div>
+  <div class="status" id="status">Loading…</div>
+</header>
+<p class="top-note">Unverified feeds. Not official alerts.</p>
+
+<nav class="tabs" id="tabs" aria-label="Categories"></nav>
+
+<div class="filters" id="filters" hidden>
+  <label for="region">Region</label>
+  <select id="region"></select>
+  <label for="country">Country</label>
+  <input id="country" class="country-input" list="country-list" autocomplete="off" placeholder="All countries (type to search)">
+  <datalist id="country-list"></datalist>
+</div>
+
+<div class="count-line"><span id="count"></span><span id="range"></span></div>
+<p class="feed-notice" id="notice"></p>
+<main class="list" id="list" aria-live="polite"></main>
+<nav class="pager" id="pager" aria-label="Pages" hidden></nav>
+
+<footer class="disclaimer">
+  <h2>Disclaimer</h2>
+  <p>GLOBAL SITREP republishes headlines, short excerpts, and links from publicly available news feeds, government advisories, weather alerts, and other open sources. We do not verify, investigate, or independently confirm any item.</p>
+  <p>Headlines, excerpts, and AI-generated summaries may be incomplete, outdated, inaccurate, or misleading. AI summaries are created automatically and are not reviewed by a person. Times are shown relative to when this page loaded.</p>
+  <p>Nothing on this site is an official alert, emergency notice, or safety instruction. For emergencies, contact local emergency services. For official warnings, use your government's alert system. Do not rely on this site for decisions about personal safety, travel, business, finances, or legal matters.</p>
+  <p>Each item links to its original publisher, which is responsible for its own content. Views in linked sources are not those of GLOBAL SITREP.</p>
+  <p>Use of this site is at your own risk. To the fullest extent permitted by law, GLOBAL SITREP and its operator disclaim liability for any loss or harm arising from use of or reliance on this site.</p>
+  <p class="updated">Last updated: December 2026</p>
+</footer>
+
+<script>
+// ---- FEED CONFIG -----------------------------------------------------------
+// Feed names for the source line. The fetcher holds the actual feed URLs.
+const FEEDS = [
+  { id: "bbc-world",   name: "BBC World",          tags: ["SURGE", "REGIONAL", "POLITICS"] },
+  { id: "aj-all",      name: "Al Jazeera",         tags: ["SURGE", "CONFLICT", "REGIONAL"] },
+  { id: "reliefweb",   name: "ReliefWeb",          tags: ["CONFLICT", "REGIONAL"] },
+  { id: "gdacs",       name: "GDACS Disasters",    tags: ["SURGE", "REGIONAL"] },
+  { id: "nws-us",      name: "NWS Alerts (US)",    tags: ["SURGE", "REGIONAL"] },
+  { id: "cisa",        name: "CISA Advisories",    tags: ["SURGE", "CYBER"] },
+  { id: "thn",         name: "The Hacker News",    tags: ["CYBER"] },
+  { id: "bleeping",    name: "BleepingComputer",   tags: ["CYBER"] },
+  { id: "ga-terror",   name: "Google Alerts: terrorism", tags: ["TERRORISM"] },
+  { id: "ga-politics", name: "Google Alerts: politics",  tags: ["POLITICS"] }
+];
+
+// Category pages. Each lives at #<key in lowercase>, e.g. #conflict.
+const TABS = [
+  { key: "SURGE",     color: "var(--surge)",    filters: false },
+  { key: "CONFLICT",  color: "var(--conflict)", filters: true },
+  { key: "TERRORISM", color: "var(--terror)",   filters: true },
+  { key: "REGIONAL",  color: "var(--regional)", filters: true },
+  { key: "CYBER",     color: "var(--cyber)",    filters: true },
+  { key: "POLITICS",  color: "var(--politics)", filters: true }
+];
+const PAGE_SIZE = 10;
+
+// ---- GEOGRAPHY -------------------------------------------------------------
+// Region -> countries. Every country appears once.
+const COUNTRIES = {
+  "North America": ["Canada", "Mexico", "United States"],
+  "Central America & Caribbean": ["Antigua and Barbuda", "Bahamas", "Barbados", "Belize", "Costa Rica", "Cuba", "Dominica", "Dominican Republic", "El Salvador", "Grenada", "Guatemala", "Haiti", "Honduras", "Jamaica", "Nicaragua", "Panama", "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "Trinidad and Tobago"],
+  "South America": ["Argentina", "Bolivia", "Brazil", "Chile", "Colombia", "Ecuador", "Guyana", "Paraguay", "Peru", "Suriname", "Uruguay", "Venezuela"],
+  "Europe": ["Albania", "Andorra", "Austria", "Belarus", "Belgium", "Bosnia and Herzegovina", "Bulgaria", "Croatia", "Cyprus", "Czechia", "Denmark", "Estonia", "Finland", "France", "Germany", "Greece", "Hungary", "Iceland", "Ireland", "Italy", "Kosovo", "Latvia", "Liechtenstein", "Lithuania", "Luxembourg", "Malta", "Moldova", "Monaco", "Montenegro", "Netherlands", "North Macedonia", "Norway", "Poland", "Portugal", "Romania", "Russia", "San Marino", "Serbia", "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland", "Ukraine", "United Kingdom", "Vatican City"],
+  "Africa": ["Algeria", "Angola", "Benin", "Botswana", "Burkina Faso", "Burundi", "Cabo Verde", "Cameroon", "Central African Republic", "Chad", "Comoros", "Democratic Republic of the Congo", "Republic of the Congo", "Côte d'Ivoire", "Djibouti", "Egypt", "Equatorial Guinea", "Eritrea", "Eswatini", "Ethiopia", "Gabon", "Gambia", "Ghana", "Guinea", "Guinea-Bissau", "Kenya", "Lesotho", "Liberia", "Libya", "Madagascar", "Malawi", "Mali", "Mauritania", "Mauritius", "Morocco", "Mozambique", "Namibia", "Niger", "Nigeria", "Rwanda", "São Tomé and Príncipe", "Senegal", "Seychelles", "Sierra Leone", "Somalia", "South Africa", "South Sudan", "Sudan", "Tanzania", "Togo", "Tunisia", "Uganda", "Zambia", "Zimbabwe"],
+  "Middle East": ["Bahrain", "Iran", "Iraq", "Israel", "Jordan", "Kuwait", "Lebanon", "Oman", "Palestine", "Qatar", "Saudi Arabia", "Syria", "Turkey", "United Arab Emirates", "Yemen"],
+  "Asia": ["Afghanistan", "Armenia", "Azerbaijan", "Bangladesh", "Bhutan", "Brunei", "Cambodia", "China", "Georgia", "India", "Indonesia", "Japan", "Kazakhstan", "Kyrgyzstan", "Laos", "Malaysia", "Maldives", "Mongolia", "Myanmar", "Nepal", "North Korea", "Pakistan", "Philippines", "Singapore", "South Korea", "Sri Lanka", "Taiwan", "Tajikistan", "Thailand", "Timor-Leste", "Turkmenistan", "Uzbekistan", "Vietnam"],
+  "Oceania": ["Australia", "Fiji", "Kiribati", "Marshall Islands", "Micronesia", "Nauru", "New Zealand", "Palau", "Papua New Guinea", "Samoa", "Solomon Islands", "Tonga", "Tuvalu", "Vanuatu"]
+};
+const REGIONS = Object.keys(COUNTRIES);
+const COUNTRY_REGION = {};
+REGIONS.forEach(r => COUNTRIES[r].forEach(c => { COUNTRY_REGION[c] = r; }));
+const ALL_COUNTRIES = REGIONS.flatMap(r => COUNTRIES[r]).sort((a, b) => a.localeCompare(b));
+
+// ---- DATA ------------------------------------------------------------------
+// Live path: the fetcher writes alerts.json next to this page.
+// Until that exists, the page shows the SAMPLE items below, clearly marked.
+const SAMPLE = [
+  { feed: "gdacs",       title: "[SAMPLE] Tropical storm warning issued for a coastal district", minsAgo: 35,   tags: ["SURGE", "REGIONAL"], country: "Philippines", url: "#", brief: "Sample excerpt for layout review only." },
+  { feed: "aj-all",      title: "[SAMPLE] Clashes reported near a border crossing, casualties unconfirmed", minsAgo: 90, tags: ["SURGE", "CONFLICT"], country: "Jordan", url: "#" },
+  { feed: "cisa",        title: "[SAMPLE] Advisory: remote access appliance vulnerability under active exploitation", minsAgo: 150, tags: ["SURGE", "CYBER"], country: "United States", url: "#" },
+  { feed: "nws-us",      title: "[SAMPLE] Flash flood watch issued for several counties", minsAgo: 240, tags: ["SURGE", "REGIONAL"], country: "United States", url: "#" },
+  { feed: "ga-terror",   title: "[SAMPLE] Police arrest suspects linked to a planned attack, per local reports", minsAgo: 400, tags: ["TERRORISM", "SURGE"], country: "France", url: "#" },
+  { feed: "reliefweb",   title: "[SAMPLE] Humanitarian update on displacement after recent fighting", minsAgo: 620, tags: ["CONFLICT", "REGIONAL"], country: "Sudan", url: "#" },
+  { feed: "thn",         title: "[SAMPLE] Ransomware group claims an attack on a regional hospital network", minsAgo: 300, tags: ["CYBER"], country: "Germany", url: "#" },
+  { feed: "bleeping",    title: "[SAMPLE] Malware campaign targets a popular password manager browser extension", minsAgo: 780, tags: ["CYBER"], region: "Global", url: "#" },
+  { feed: "ga-politics", title: "[SAMPLE] Parliament schedules a no-confidence vote for next week", minsAgo: 500, tags: ["POLITICS"], country: "United Kingdom", url: "#" },
+  { feed: "bbc-world",   title: "[SAMPLE] Summit ends with a joint statement on trade and sanctions", minsAgo: 1100, tags: ["POLITICS", "SURGE"], country: "Japan", url: "#" },
+  { feed: "aj-all",      title: "[SAMPLE] Heavy monsoon rains close highways across a southern province", minsAgo: 60, tags: ["REGIONAL", "SURGE"], country: "India", url: "#" }
+];
+
+// ---- STATE & HELPERS -------------------------------------------------------
+const state = { tab: "SURGE", region: "All", country: "All", page: 1 };
+let items = SAMPLE.map(i => ({ ...i, time: Date.now() - i.minsAgo * 60000 }));
+let isSample = true;
+const feedById = Object.fromEntries(FEEDS.map(f => [f.id, f]));
+const $ = id => document.getElementById(id);
+
+// An item's region comes from its country when it has one.
+function regionOf(i) { return COUNTRY_REGION[i.country] || i.region || "Global"; }
+function ago(t) {
+  const m = Math.round((Date.now() - t) / 60000);
+  if (m < 60) return m + "m ago";
+  if (m < 1440) return Math.round(m / 60) + "h ago";
+  return Math.round(m / 1440) + "d ago";
+}
+function tabOf(key) { return TABS.find(t => t.key === key); }
+function inTab(i) { return i.tags.includes(state.tab); }
+function filtered() {
+  return items
+    .filter(inTab)
+    .filter(i => state.tab === "SURGE" || (
+      (state.region === "All" || regionOf(i) === state.region) &&
+      (state.country === "All" || i.country === state.country)))
+    .sort((a, b) => b.time - a.time);
+}
+function escapeHtml(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+// ---- RENDER ----------------------------------------------------------------
+function renderTabs() {
+  $("tabs").innerHTML = TABS.map(t =>
+    `<a class="tab" href="#${t.key.toLowerCase()}" style="--c:${t.color}" ${t.key === state.tab ? 'aria-current="page"' : ""}>${t.key}</a>`
+  ).join("");
+}
+function renderFilters() {
+  const tab = tabOf(state.tab);
+  $("filters").hidden = !tab.filters;
+  if (!tab.filters) return;
+  $("region").innerHTML = ["All", ...REGIONS].map(r => `<option>${escapeHtml(r)}</option>`).join("");
+  $("region").value = state.region;
+  const countries = state.region === "All" ? ALL_COUNTRIES : COUNTRIES[state.region];
+  $("country-list").innerHTML = countries.map(c => `<option value="${escapeHtml(c)}"></option>`).join("");
+  if (document.activeElement !== $("country")) {
+    $("country").value = state.country === "All" ? "" : state.country;
+  }
+}
+function renderList() {
   const list = filtered();
   const color = tabOf(state.tab).color;
   const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
