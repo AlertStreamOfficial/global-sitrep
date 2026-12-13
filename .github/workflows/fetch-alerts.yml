@@ -20,6 +20,10 @@ jobs:
         run: python fetch_alerts.py
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GA_SUICIDEATTACK_URL: ${{ secrets.GA_SUICIDEATTACK_URL }}
+          GA_BOMBING_URL: ${{ secrets.GA_BOMBING_URL }}
+          GA_TERRORISM_URL: ${{ secrets.GA_TERRORISM_URL }}
+          GA_TERRORISTATTACK_URL: ${{ secrets.GA_TERRORISTATTACK_URL }}
       - name: Commit alerts.json if it changed
         run: |
           git config user.name "sitrep-bot"
