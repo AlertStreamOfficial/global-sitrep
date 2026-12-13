@@ -227,7 +227,15 @@ def parse_time(text):
 # Posts new items to a Discord channel through a webhook (stored in the DISCORD_WEBHOOK_URL secret).
 # posted.json records every URL already sent, so nothing is posted twice.
 DISCORD_WEBHOOK = os.environ.get("DISCORD_WEBHOOK_URL", "")
-DISCORD_TAGS = {"SURGE"}      # categories that get posted to Discord; add more here if you want them
+# Discord gets conflict, terrorism, and cyber stories, plus weather and disaster alerts.
+DISCORD_TAGS = {"CONFLICT", "TERRORISM", "CYBER"}
+DISCORD_FEEDS = {"gdacs", "nws-us"}   # weather and disaster feeds always go to Discord
+# Anything matching these words is kept off Discord, even if it's in a wanted category.
+DISCORD_BLOCK = re.compile(
+    r"\b(UFC|MMA|boxing|NBA|NFL|NHL|MLB|soccer|football|cricket|tennis|golf|Formula 1|F1|"
+    r"Premier League|World Cup|Oscars?|Grammy|celebrity|box office|movie|album|concert)\b",
+    re.I,
+)
 MAX_POSTS_PER_RUN = 10        # keeps a busy run from flooding the channel
 MAX_AGE_HOURS = 6             # older items are skipped, not posted late
 POSTED_FILE = "posted.json"
@@ -283,6 +291,13 @@ def post_to_discord(alert):
         return False
 
 
+def discord_wanted(a):
+    """True for conflict, terrorism, cyber, and weather stories, unless they match a blocked word."""
+    if DISCORD_BLOCK.search(a["title"]) or DISCORD_BLOCK.search(a.get("brief") or ""):
+        return False
+    return bool(set(a["tags"]) & DISCORD_TAGS) or a["feed"] in DISCORD_FEEDS
+
+
 def post_new_to_discord(alerts):
     if not DISCORD_WEBHOOK:
         return
@@ -296,7 +311,7 @@ def post_new_to_discord(alerts):
     now = datetime.now(timezone.utc)
     sent = 0
     for a in sorted(alerts, key=lambda x: x["time"]):  # oldest first
-        if a["url"] in posted_set or not (set(a["tags"]) & DISCORD_TAGS):
+        if a["url"] in posted_set or not discord_wanted(a):
             continue
         if now - datetime.fromisoformat(a["time"]) > timedelta(hours=MAX_AGE_HOURS):
             posted.append(a["url"])
