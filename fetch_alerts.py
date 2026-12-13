@@ -1,15 +1,21 @@
 """GLOBAL SITREP fetcher.
 
 Reads each RSS/Atom feed in FEEDS, works out which country each item is about,
-and writes alerts.json next to index.html. Uses only the Python standard library.
+adds a short brief from the feed's own summary, and optionally adds an AI summary.
+Writes alerts.json next to index.html. Uses only the Python standard library.
 Feeds with an empty url are skipped (for example, Google Alerts feeds until you add their URLs).
+
+AI summaries need an Anthropic API key in the environment variable ANTHROPIC_API_KEY.
+Without it, the script still runs and just leaves the AI summary empty.
 """
 import json
+import os
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+from html import unescape
 
 # (feed id, feed URL, categories it feeds, default country or None)
 FEEDS = [
@@ -26,6 +32,13 @@ FEEDS = [
 ]
 
 MAX_ITEMS = 300
+
+# AI summaries: model and a cap on how many new summaries one run may create (controls cost).
+API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+MODEL = "claude-haiku-5-5"
+MAX_NEW_SUMMARIES = 40
+CACHE = {}          # link -> AI summary from the previous alerts.json, so old items are not re-summarized
+new_summaries = 0
 
 # Region -> countries. Keep in step with the COUNTRIES list in index.html.
 COUNTRIES = {
@@ -130,6 +143,58 @@ def strip_html(text):
     return re.sub(r"<[^>]+>", " ", text or "")
 
 
+def make_brief(text, limit=280):
+    """A short excerpt of the feed's own summary, cut at a word boundary."""
+    text = re.sub(r"\s+", " ", unescape(text or "")).strip()
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0] + "…"
+
+
+def ai_summary(title, brief):
+    """Ask Claude for a two-sentence summary based only on the headline and excerpt."""
+    prompt = (
+        f"Headline: {title}\n"
+        f"Excerpt: {brief}\n\n"
+        "Write a two-sentence factual summary using only the headline and excerpt. "
+        "If the excerpt is too thin to summarize, say so in one sentence. Do not speculate."
+    )
+    body = {"model": MODEL, "max_tokens": 150, "messages": [{"role": "user", "content": prompt}]}
+    req = urllib.request.Request(
+        "https://api.anthropic.com/v1/messages",
+        data=json.dumps(body).encode("utf-8"),
+        headers={"x-api-key": API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            data = json.loads(resp.read())
+        return "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text").strip()
+    except Exception as err:  # a failed summary should not stop the run
+        print(f"AI summary failed: {err}")
+        return ""
+
+
+def summarize(link, title, brief):
+    """Reuse a cached summary, or create one if the key is set and the per-run cap allows."""
+    global new_summaries
+    if link in CACHE:
+        return CACHE[link]
+    if not API_KEY or not brief or new_summaries >= MAX_NEW_SUMMARIES:
+        return ""
+    new_summaries += 1
+    return ai_summary(title, brief)
+
+
+def load_cache():
+    """Read the previous alerts.json so existing summaries are kept, not regenerated."""
+    try:
+        with open("alerts.json", encoding="utf-8") as f:
+            return {a["url"]: a["ai_summary"] for a in json.load(f) if a.get("ai_summary")}
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
 def parse_time(text):
     if not text:
         return None
@@ -146,6 +211,8 @@ def parse_time(text):
 
 
 def main():
+    global CACHE
+    CACHE = load_cache()
     alerts, seen = [], set()
     for feed_id, url, tags, default_country in FEEDS:
         if not url:
@@ -163,6 +230,7 @@ def main():
             # Look in the headline first, then the summary text.
             summary = strip_html(e.get("description") or e.get("summary") or e.get("content"))
             country = find_country(title) or find_country(summary) or default_country
+            brief = make_brief(summary)
             when = parse_time(e.get("pubDate") or e.get("updated") or e.get("published"))
             when = when or datetime.now(timezone.utc)
             alerts.append({
@@ -170,6 +238,8 @@ def main():
                 "title": title,
                 "url": link,
                 "time": when.isoformat(),
+                "brief": brief,
+                "ai_summary": summarize(link, title, brief),
                 "tags": tags,
                 "country": country,
                 "region": COUNTRY_REGION.get(country, "Global"),
@@ -180,7 +250,8 @@ def main():
     with open("alerts.json", "w", encoding="utf-8") as f:
         json.dump(alerts, f, indent=1, ensure_ascii=False)
     with_country = sum(1 for a in alerts if a["country"])
-    print(f"wrote {len(alerts)} items, {with_country} with a country")
+    with_ai = sum(1 for a in alerts if a["ai_summary"])
+    print(f"wrote {len(alerts)} items, {with_country} with a country, {with_ai} with an AI summary, {new_summaries} new AI summaries")
 
 
 if __name__ == "__main__":
