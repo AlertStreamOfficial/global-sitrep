@@ -245,8 +245,8 @@ def parse_time(text):
 # Posts new items to a Discord channel through a webhook (stored in the DISCORD_WEBHOOK_URL secret).
 # posted.json records every URL already sent, so nothing is posted twice.
 DISCORD_WEBHOOK = os.environ.get("DISCORD_WEBHOOK_URL", "")
-# Discord gets conflict, terrorism, and cyber stories, plus weather and disaster alerts.
-DISCORD_TAGS = {"CONFLICT", "TERRORISM", "CYBER"}
+# Discord gets stories from every category. The blocked-word list below still keeps out sports and entertainment.
+DISCORD_TAGS = {"SURGE", "CONFLICT", "TERRORISM", "REGIONAL", "CYBER", "POLITICS"}
 DISCORD_FEEDS = {"gdacs", "nws-us"}   # weather and disaster feeds always go to Discord
 # Anything matching these words is kept off Discord, even if it's in a wanted category.
 DISCORD_BLOCK = re.compile(
