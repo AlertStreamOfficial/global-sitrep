@@ -56,20 +56,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Should Israel be suspended from international basketball?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/should-israel-be-suspended-from-international-basketball?traffic_source=rss",
-  "time": "2026-12-13T16:02:18+00:00",
-  "brief": "Palestinian basketball player Musa Khaled Musa has become the 1,023rd athlete killed by Israel since October 2023.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
@@ -138,34 +124,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Six Colombian soldiers killed in attack near Venezuelan border",
-  "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
-  "time": "2026-12-13T16:00:03+00:00",
-  "brief": "President Abelardo de la Espriella vows to pursue those responsible as violence by armed groups escalates.",
-  "ai_summary": "Six Colombian soldiers were killed in an attack near the Venezuelan border. President Abelardo de la Espriella has vowed to pursue those responsible amid escalating violence by armed groups.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
-  "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
-  "time": "2026-12-13T15:41:55+00:00",
-  "brief": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -658,6 +616,19 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+  "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+  "time": "2026-12-13T10:53:09+00:00",
+  "brief": "Tehran seeks new markets and closer ties with African nations that have distanced themselves from the West, experts say.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Libya",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "At least four people dead in Kiev city center attack - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/-Ta9Zc4CgwU&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2jeN9Rj6K15JMLxXYnpo69",
@@ -682,6 +653,32 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+  "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+  "time": "2026-12-13T10:42:33+00:00",
+  "brief": "Oil producers from the Gulf region to Latin America have relied on Chinese demand for two decades. What happens now?",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
+  "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
+  "time": "2026-12-13T10:39:11+00:00",
+  "brief": "Lopes says he is 'in a good position' in the lightweight division after moving up from featherweight.",
+  "ai_summary": "Diego Lopes won the BMF title at UFC 335 with a 58-second knockout of Charles Oliveira. Lopes said he is \"in a good position\" in the lightweight division after moving up from featherweight.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -2472,7 +2469,7 @@
   "url": "https://reliefweb.int/report/ukraine/unhcr-millions-face-freezing-winter-damaged-homes-and-makeshift-shelters-funding-shortages-deepen",
   "time": "2026-12-11T11:03:04+00:00",
   "brief": "Countries: Ukraine, Afghanistan, Lebanon, Syrian Arab Republic Source: UN High Commissioner for Refugees GENEVA – UNHCR, the UN Refugee Agency, is concerned that millions of refugees and internally displaced people across Ukraine, Syria, Afghanistan and Lebanon, including many…",
-  "ai_summary": "",
+  "ai_summary": "Millions of refugees and internally displaced people in Ukraine, Syria, Afghanistan, and Lebanon face a freezing winter in damaged homes and makeshift shelters, according to the UN Refugee Agency (UNHCR). The agency is concerned that funding shortages are deepening these hardships.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
