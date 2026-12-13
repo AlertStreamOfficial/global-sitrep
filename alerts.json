@@ -9,7 +9,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -21,7 +22,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Serbia",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -33,7 +35,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -45,7 +48,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -57,7 +61,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Lebanon",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -69,7 +74,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -79,7 +85,8 @@
   "tags": [
    "CYBER"
   ],
-  "region": "Global"
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -91,7 +98,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -103,7 +111,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Africa",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -115,7 +124,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Italy",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -127,7 +137,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -139,7 +150,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Africa",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -151,7 +163,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -163,7 +176,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -175,6 +189,7 @@
    "CONFLICT",
    "REGIONAL"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -187,7 +202,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -199,7 +215,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -211,7 +228,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -223,7 +241,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -235,6 +254,7 @@
    "CONFLICT",
    "REGIONAL"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -247,6 +267,7 @@
    "CONFLICT",
    "REGIONAL"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -259,7 +280,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -271,6 +293,7 @@
    "REGIONAL",
    "POLITICS"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -283,7 +306,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -295,7 +319,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Malaysia",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -307,7 +332,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -318,7 +344,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Nigeria",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -330,6 +357,7 @@
    "REGIONAL",
    "POLITICS"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -341,7 +369,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -353,7 +382,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -365,7 +395,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -377,7 +408,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -389,7 +421,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -401,7 +434,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -412,7 +446,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -424,6 +459,7 @@
    "CONFLICT",
    "REGIONAL"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -436,6 +472,7 @@
    "CONFLICT",
    "REGIONAL"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -447,7 +484,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -459,7 +497,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Serbia",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -471,7 +510,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Belgium",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -482,7 +522,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -494,7 +535,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -506,7 +548,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Serbia",
+  "region": "Europe"
  },
  {
   "feed": "bleeping",
@@ -516,6 +559,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -527,7 +571,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -537,6 +582,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -549,6 +595,7 @@
    "REGIONAL",
    "POLITICS"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -559,6 +606,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -571,7 +619,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Spain",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -583,7 +632,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -594,7 +644,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -605,7 +656,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Africa",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -616,7 +668,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -626,6 +679,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -638,6 +692,7 @@
    "REGIONAL",
    "POLITICS"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -648,6 +703,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -658,6 +714,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -668,7 +725,8 @@
   "tags": [
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -679,7 +737,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -690,7 +749,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "bbc-world",
@@ -702,6 +762,7 @@
    "REGIONAL",
    "POLITICS"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -714,7 +775,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -725,7 +787,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -736,7 +799,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -748,6 +812,7 @@
    "REGIONAL",
    "POLITICS"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -759,6 +824,7 @@
    "SURGE",
    "REGIONAL"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -769,6 +835,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -781,7 +848,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Eritrea",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -791,6 +859,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -802,7 +871,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "reliefweb",
@@ -813,7 +883,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "bleeping",
@@ -823,7 +894,8 @@
   "tags": [
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Czechia",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -835,7 +907,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "bleeping",
@@ -845,6 +918,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -855,6 +929,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -865,6 +940,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -877,7 +953,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Maldives",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -889,7 +966,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -899,6 +977,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -910,7 +989,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -921,7 +1001,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -932,7 +1013,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Benin",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -943,7 +1025,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -954,7 +1037,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Nigeria",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -965,7 +1049,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -976,7 +1061,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -987,7 +1073,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Botswana",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -999,7 +1086,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "bleeping",
@@ -1009,6 +1097,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1020,7 +1109,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "thn",
@@ -1030,6 +1120,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1041,6 +1132,7 @@
    "CONFLICT",
    "REGIONAL"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1051,6 +1143,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1063,7 +1156,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Japan",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -1074,7 +1168,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -1085,7 +1180,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -1095,6 +1191,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1106,7 +1203,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -1117,7 +1215,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -1128,7 +1227,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Somalia",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -1139,7 +1239,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -1150,7 +1251,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -1161,7 +1263,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -1171,6 +1274,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1182,7 +1286,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -1193,6 +1298,7 @@
    "CONFLICT",
    "REGIONAL"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1204,7 +1310,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Burkina Faso",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -1216,6 +1323,7 @@
    "REGIONAL",
    "POLITICS"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1227,7 +1335,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -1238,7 +1347,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "bleeping",
@@ -1248,6 +1358,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1259,7 +1370,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Mozambique",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -1269,7 +1381,8 @@
   "tags": [
    "CYBER"
   ],
-  "region": "Global"
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -1281,6 +1394,7 @@
    "REGIONAL",
    "POLITICS"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1292,7 +1406,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Papua New Guinea",
+  "region": "Oceania"
  },
  {
   "feed": "bleeping",
@@ -1302,6 +1417,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1312,6 +1428,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1323,7 +1440,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -1333,6 +1451,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1343,6 +1462,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1353,7 +1473,8 @@
   "tags": [
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -1364,7 +1485,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -1375,7 +1497,8 @@
    "CONFLICT",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -1385,6 +1508,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1395,6 +1519,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1407,6 +1532,7 @@
    "REGIONAL",
    "POLITICS"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1419,7 +1545,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "bleeping",
@@ -1429,6 +1556,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1441,7 +1569,8 @@
    "REGIONAL",
    "POLITICS"
   ],
-  "region": "Global"
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -1451,6 +1580,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1461,6 +1591,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1471,6 +1602,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1481,6 +1613,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1491,6 +1624,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1501,6 +1635,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1512,7 +1647,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1523,7 +1659,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -1534,7 +1671,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1545,7 +1683,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1556,7 +1695,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1567,7 +1707,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "cisa",
@@ -1578,7 +1719,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1589,7 +1731,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "cisa",
@@ -1600,7 +1743,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Canada",
+  "region": "North America"
  },
  {
   "feed": "thn",
@@ -1610,6 +1754,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1620,6 +1765,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1630,6 +1776,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1640,6 +1787,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1650,6 +1798,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1660,6 +1809,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1670,7 +1820,8 @@
   "tags": [
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -1681,7 +1832,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -1691,6 +1843,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1701,6 +1854,7 @@
   "tags": [
    "CYBER"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1712,7 +1866,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1723,7 +1878,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -1734,7 +1890,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -1745,7 +1902,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "cisa",
@@ -1756,7 +1914,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -1767,7 +1926,8 @@
    "SURGE",
    "REGIONAL"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "cisa",
@@ -1778,7 +1938,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -1789,7 +1950,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1800,7 +1962,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -1811,7 +1974,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Switzerland",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -1822,7 +1986,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -1833,7 +1998,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "cisa",
@@ -1844,7 +2010,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -1855,7 +2022,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -1866,7 +2034,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -1877,6 +2046,7 @@
    "SURGE",
    "REGIONAL"
   ],
+  "country": null,
   "region": "Global"
  },
  {
@@ -1888,7 +2058,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1899,7 +2070,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1910,7 +2082,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1921,7 +2094,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1932,7 +2106,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -1943,7 +2118,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1954,7 +2130,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -1965,7 +2142,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1976,7 +2154,8 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -1987,6 +2166,7 @@
    "SURGE",
    "CYBER"
   ],
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  }
 ]
