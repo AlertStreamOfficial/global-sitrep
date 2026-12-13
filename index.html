@@ -67,6 +67,12 @@ select, .country-input {
 .card a:hover, .card a:focus-visible { text-decoration: underline; text-decoration-color: var(--c); }
 .card .src { font: 400 12px var(--display); color: var(--muted); }
 .empty { color: var(--muted); border: 1px dashed var(--line); border-radius: 4px; padding: 24px; text-align: center; }
+.brief { margin-top: 8px; }
+.brief summary { font: 400 12px var(--display); color: var(--c); cursor: pointer; letter-spacing: 0.04em; }
+.brief summary:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.brief p { font: 400 14px/1.55 var(--body); color: var(--fg); margin: 6px 0 0; text-wrap: pretty; overflow-wrap: anywhere; }
+.brief .excerpt { color: var(--muted); font-size: 13px; }
+.ai-label { display: inline-block; font: 600 10px var(--display); letter-spacing: 0.08em; color: var(--bg); background: var(--c); border-radius: 2px; padding: 1px 5px; margin-right: 4px; vertical-align: 1px; }
 footer { margin-top: 24px; font: 400 11px/1.6 var(--display); color: var(--muted); }
 @media (prefers-reduced-motion: no-preference) { .card { animation: in .3s ease both; } @keyframes in { from { opacity: 0; transform: translateY(4px); } } }
 </style>
@@ -227,6 +233,7 @@ function renderList() {
         </div>
         <h2><a href="${escapeHtml(i.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.title)}</a></h2>
         <div class="src">Source: ${escapeHtml(feed.name)}</div>
+        ${i.brief || i.ai_summary ? `<details class="brief"><summary>Show brief</summary>${i.ai_summary ? `<p class="ai"><span class="ai-label">AI summary</span> ${escapeHtml(i.ai_summary)}</p>` : ""}${i.brief ? `<p class="excerpt">${escapeHtml(i.brief)}</p>` : ""}</details>` : ""}
       </div>
     </article>`;
   }).join("");
