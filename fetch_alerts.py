@@ -11,9 +11,10 @@ Without it, the script still runs and just leaves the AI summary empty.
 import json
 import os
 import re
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 
@@ -222,6 +223,96 @@ def parse_time(text):
     return when.astimezone(timezone.utc)
 
 
+# ---- DISCORD -----------------------------------------------------------------
+# Posts new items to a Discord channel through a webhook (stored in the DISCORD_WEBHOOK_URL secret).
+# posted.json records every URL already sent, so nothing is posted twice.
+DISCORD_WEBHOOK = os.environ.get("DISCORD_WEBHOOK_URL", "")
+DISCORD_TAGS = {"SURGE"}      # categories that get posted to Discord; add more here if you want them
+MAX_POSTS_PER_RUN = 10        # keeps a busy run from flooding the channel
+MAX_AGE_HOURS = 6             # older items are skipped, not posted late
+POSTED_FILE = "posted.json"
+FEED_NAMES = {
+    "bbc-world": "BBC World", "aj-all": "Al Jazeera", "reliefweb": "ReliefWeb",
+    "gdacs": "GDACS Disasters", "nws-us": "NWS Alerts (US)", "cisa": "CISA Advisories",
+    "thn": "The Hacker News", "bleeping": "BleepingComputer", "ga-terror": "Google",
+}
+
+
+def load_posted():
+    """Return (list of posted URLs, whether the record file already existed)."""
+    try:
+        with open(POSTED_FILE, encoding="utf-8") as f:
+            return json.load(f), True
+    except (OSError, ValueError):
+        return [], False
+
+
+def save_posted(urls):
+    with open(POSTED_FILE, "w", encoding="utf-8") as f:
+        json.dump(urls[-2000:], f, indent=1)
+
+
+def discord_embed(a):
+    summary = a.get("ai_summary") or a.get("brief") or "No summary available."
+    feed = FEED_NAMES.get(a["feed"], a["feed"])
+    place = a.get("country") or ""
+    footer = f"Source: {feed}" + (f" · {place}" if place else "")
+    return {
+        "title": a["title"][:256],
+        "url": a["url"],
+        "description": summary[:1000],
+        "color": 0xE25D4A,
+        "footer": {"text": footer},
+        "timestamp": a["time"],
+    }
+
+
+def post_to_discord(alert):
+    body = json.dumps({"embeds": [discord_embed(alert)]}).encode("utf-8")
+    req = urllib.request.Request(
+        DISCORD_WEBHOOK,
+        data=body,
+        headers={"Content-Type": "application/json", "User-Agent": "GLOBAL-SITREP/1.0"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20):
+            return True
+    except Exception as err:  # a failed post is retried on the next run
+        print(f"Discord post failed: {err}")
+        return False
+
+
+def post_new_to_discord(alerts):
+    if not DISCORD_WEBHOOK:
+        return
+    posted, existed = load_posted()
+    if not existed:
+        # First run: record what is already published without posting it, so the channel isn't flooded.
+        save_posted([a["url"] for a in alerts])
+        print("Discord: first run, recorded current items without posting")
+        return
+    posted_set = set(posted)
+    now = datetime.now(timezone.utc)
+    sent = 0
+    for a in sorted(alerts, key=lambda x: x["time"]):  # oldest first
+        if a["url"] in posted_set or not (set(a["tags"]) & DISCORD_TAGS):
+            continue
+        if now - datetime.fromisoformat(a["time"]) > timedelta(hours=MAX_AGE_HOURS):
+            posted.append(a["url"])
+            posted_set.add(a["url"])
+            continue
+        if sent >= MAX_POSTS_PER_RUN:
+            break
+        if post_to_discord(a):
+            posted.append(a["url"])
+            posted_set.add(a["url"])
+            sent += 1
+            time.sleep(2)  # stay well under Discord's rate limit
+    save_posted(posted)
+    print(f"Discord: posted {sent} new items")
+
+
 def main():
     global CACHE
     CACHE = load_cache()
@@ -261,6 +352,7 @@ def main():
     alerts = alerts[:MAX_ITEMS]
     with open("alerts.json", "w", encoding="utf-8") as f:
         json.dump(alerts, f, indent=1, ensure_ascii=False)
+    post_new_to_discord(alerts)
     with_country = sum(1 for a in alerts if a["country"])
     with_ai = sum(1 for a in alerts if a["ai_summary"])
     print(f"wrote {len(alerts)} items, {with_country} with a country, {with_ai} with an AI summary, {new_summaries} new AI summaries")
