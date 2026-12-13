@@ -79,10 +79,11 @@ select, .country-input {
   border: 1px solid var(--line); border-radius: 3px; padding: 6px 12px; cursor: pointer;
 }
 .pager button:disabled { opacity: 0.4; cursor: default; }
-footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font: 400 12px/1.6 var(--body); color: var(--muted); }
-footer h2 { font: 600 12px var(--display); letter-spacing: 0.08em; color: var(--fg); margin: 0 0 8px; text-transform: uppercase; }
-footer p { margin: 0 0 8px; max-width: 70ch; }
-footer .updated { font: 400 11px var(--display); margin-top: 12px; }
+footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font: 400 12px/1.6 var(--body); color: var(--muted); display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 24px; }
+footer h2 { grid-column: 1 / -1; font: 600 12px var(--display); letter-spacing: 0.08em; color: var(--fg); margin: 0 0 8px; text-transform: uppercase; }
+footer p { margin: 0 0 8px; }
+footer .updated { grid-column: 1 / -1; font: 400 11px var(--display); margin-top: 4px; }
+.top-note { margin: 10px 0 0; font: 600 12px var(--display); letter-spacing: 0.04em; color: var(--surge); }
 @media (prefers-reduced-motion: no-preference) { .card { animation: in .3s ease both; } @keyframes in { from { opacity: 0; transform: translateY(4px); } } }
 </style>
 
@@ -90,6 +91,7 @@ footer .updated { font: 400 11px var(--display); margin-top: 12px; }
   <h1>GLOBAL SITREP</h1>
   <div class="status" id="status">Loading…</div>
 </header>
+<p class="top-note">Unverified feeds. Not official alerts.</p>
 
 <nav class="tabs" id="tabs" aria-label="Categories"></nav>
 
