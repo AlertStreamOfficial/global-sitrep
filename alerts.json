@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+  "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+  "time": "2026-12-13T15:35:31+00:00",
+  "brief": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "bleeping",
   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -31,7 +45,7 @@
   "title": "Anti-Semitic banners and shouts of ‘Mussolini’ mar Lazio vs Roma derby",
   "url": "https://www.aljazeera.com/sports/2026/12/13/anti-semitic-banners-and-shouts-of-mussolini-mar-lazio-vs-roma-derby?traffic_source=rss",
   "time": "2026-12-13T15:06:06+00:00",
-  "brief": "Far-right fans make presence felt at the derby, which Serie A leaders Lazio won 2-1 to go six points clear.",
+  "brief": "Far-right fans make presence felt at the football derby, which Serie A leaders Lazio won 2-1 to go six points clear.",
   "ai_summary": "Anti-Semitic banners and shouts of \"Mussolini\" were displayed by far-right fans at the Lazio vs Roma derby. Lazio, the Serie A leaders, won the match 2-1 to go six points clear.",
   "tags": [
    "SURGE"
@@ -570,19 +584,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-  "url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
-  "time": "2026-12-13T10:33:18+00:00",
-  "brief": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
-  "ai_summary": "Google Maps directs drivers to Israeli settlements but leaves out most of the checkpoints Palestinians encounter in the occupied West Bank. The headline indicates that the app's routing can lead Palestinian users to the separation wall and checkpoints.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2495,7 +2496,7 @@
   "url": "https://reliefweb.int/report/pakistan/wfp-pakistan-market-monitor-report-november-2026",
   "time": "2026-12-11T10:30:14+00:00",
   "brief": "Country: Pakistan Source: World Food Programme Please refer to the attached files. OCTOBER HIGHLIGHTS • The Consumer Price Index (CPI)1 increased by 1.08 percent in October compared to the previous month, driven mainly by transport, higher energy, communication, and food costs.…",
-  "ai_summary": "",
+  "ai_summary": "The WFP Pakistan Market Monitor Report for November 2026 states that Pakistan's Consumer Price Index rose 1.08 percent in October compared with the previous month. The increase was driven mainly by higher transport, energy, communication, and food costs.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
