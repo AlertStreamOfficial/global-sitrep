@@ -1,3 +1,4 @@
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>GLOBAL SITREP</title>
 <meta name="claude:search" content="Open-source situation report dashboard tracking breaking news, conflict, terrorism, cyber incidents, politics and regional weather alerts, with category pages, region and country filters, and AI summaries.">
@@ -92,6 +93,22 @@ footer h2 { font: 600 12px var(--display); letter-spacing: 0.08em; color: var(--
 footer p { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line); }
 footer .updated { font: 400 11px var(--display); padding: 10px 0 0; border-bottom: 0; }
 .top-note { margin: 10px 0 0; font: 600 12px var(--display); letter-spacing: 0.04em; color: var(--surge); }
+/* Phone layout: bigger tap targets, a scrollable category bar, and stacked filters. */
+@media (max-width: 640px) {
+  h1 { font-size: 24px; }
+  nav.tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+  nav.tabs::-webkit-scrollbar { display: none; }
+  .tab { flex: 0 0 auto; min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; }
+  .filters { display: grid; grid-template-columns: 1fr; gap: 6px; }
+  .filters label { margin-top: 4px; }
+  select, .country-input { width: 100%; min-height: 44px; font-size: 16px; }
+  .card { padding: 12px 12px 12px 0; }
+  .card h2 { font-size: 16px; }
+  .brief summary { display: inline-block; min-height: 44px; line-height: 44px; }
+  .pager { flex-wrap: wrap; }
+  .pager button { min-height: 44px; min-width: 96px; }
+  footer p { font-size: 13px; }
+}
 @media (prefers-reduced-motion: no-preference) { .card { animation: in .3s ease both; } @keyframes in { from { opacity: 0; transform: translateY(4px); } } }
 </style>
 
