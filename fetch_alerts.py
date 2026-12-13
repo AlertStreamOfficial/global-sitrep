@@ -40,7 +40,7 @@ MAX_ITEMS = 300
 # AI summaries: model and a cap on how many new summaries one run may create (controls cost).
 API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 MODEL = "claude-haiku-5-5"
-MAX_NEW_SUMMARIES = 40
+MAX_NEW_SUMMARIES = 100
 CACHE = {}          # link -> AI summary from the previous alerts.json, so old items are not re-summarized
 new_summaries = 0
 
@@ -164,9 +164,9 @@ def ai_summary(title, brief):
     """Ask Claude for a two-sentence summary based only on the headline and excerpt."""
     prompt = (
         f"Headline: {title}\n"
-        f"Excerpt: {brief}\n\n"
+        f"Excerpt: {brief or '(none provided)'}\n\n"
         "Write a two-sentence factual summary using only the headline and excerpt. "
-        "If the excerpt is too thin to summarize, say so in one sentence. Do not speculate."
+        "If there is no excerpt, summarize only what the headline states, in one sentence. Do not speculate."
     )
     body = {"model": MODEL, "max_tokens": 150, "messages": [{"role": "user", "content": prompt}]}
     req = urllib.request.Request(
@@ -178,7 +178,10 @@ def ai_summary(title, brief):
     try:
         with urllib.request.urlopen(req, timeout=60) as resp:
             data = json.loads(resp.read())
-        return "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text").strip()
+        text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text").strip()
+        if not text:
+            print(f"empty AI response for: {title}")
+        return text
     except Exception as err:  # a failed summary should not stop the run
         print(f"AI summary failed: {err}")
         return ""
@@ -189,7 +192,7 @@ def summarize(link, title, brief):
     global new_summaries
     if link in CACHE:
         return CACHE[link]
-    if not API_KEY or not brief or new_summaries >= MAX_NEW_SUMMARIES:
+    if not API_KEY or new_summaries >= MAX_NEW_SUMMARIES:
         return ""
     new_summaries += 1
     return ai_summary(title, brief)
