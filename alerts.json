@@ -1,6 +1,21 @@
 [
  {
   "feed": "aj-all",
+  "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+  "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+  "time": "2026-12-13T10:42:33+00:00",
+  "brief": "Oil producers from the Gulf region to Latin America have relied on Chinese demand for two decades. What happens now?",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
   "title": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
   "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
   "time": "2026-12-13T10:39:11+00:00",
@@ -20,7 +35,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
   "time": "2026-12-13T10:33:18+00:00",
   "brief": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
-  "ai_summary": "",
+  "ai_summary": "Google Maps directs drivers to Israeli settlements but leaves out most of the checkpoints Palestinians encounter in the occupied West Bank. The headline indicates that the app's routing can lead Palestinian users to the separation wall and checkpoints.",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -770,21 +785,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
-  "time": "2026-12-13T02:51:10+00:00",
-  "brief": "Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Escaped tiger recaptured alive in India after a week on loose",
   "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
@@ -1142,7 +1142,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://sis.gov.eg/en/media-center/news/al-azhar-condemns-terrorist-attack-on-worshippers-at-milwaukee-islamic-center/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1p-f9oYmM8npSXzsLrZ3PR",
   "time": "2026-12-12T21:22:01+00:00",
   "brief": "Al-Azhar Al-Sharif strongly condemned the heinous terrorist attack that targeted worshippers at the Islamic Center in Milwaukee, Wisconsin, ...",
-  "ai_summary": "",
+  "ai_summary": "Al-Azhar Al-Sharif strongly condemned a terrorist attack that targeted worshippers at the Islamic Center in Milwaukee, Wisconsin. The excerpt describes the attack as heinous but is cut off, so no further details about the incident are available.",
   "tags": [
    "TERRORISM"
   ],
@@ -1403,7 +1403,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.zeebiz.com/technology/news-ai-chatbot-dangers-death-lawsuits-bomb-making-instructions-safety-concerns-406927&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0cvPNHXs1WPsszwU5fAOmj",
   "time": "2026-12-12T19:45:06+00:00",
   "brief": "From lawsuits alleging chatbot involvement in teenage deaths to AI-generated bomb -making instructions, cybercrime and sexually explicit deepfakes, ...",
-  "ai_summary": "",
+  "ai_summary": "The article examines whether AI is bec",
   "tags": [
    "TERRORISM"
   ],
@@ -2713,7 +2713,7 @@
   "url": "https://reliefweb.int/report/afghanistan/iran-afghanistan-returns-emergency-response-36-5-december-2026",
   "time": "2026-12-11T07:03:24+00:00",
   "brief": "Countries: Afghanistan, Iran (Islamic Republic of) Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3134,7 +3134,7 @@
   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
   "time": "2026-12-09T14:54:01+00:00",
   "brief": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already…",
-  "ai_summary": "",
+  "ai_summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could let local attackers gain elevated privileges through setuid programs, according to the library's maintainers. glibc ships with major Linux distributions, and fixed packages are already available.",
   "tags": [
    "CYBER"
   ],
