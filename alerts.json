@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "TV actor Lee Majors dies aged 87",
+  "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-13T16:43:12+00:00",
+  "brief": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Jerusalem Daily: Israelis protest new government",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
+  "time": "2026-12-13T16:32:36+00:00",
+  "brief": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "How can a full stop decide if you're a terrorist ? | The Independent",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.the-independent.com/voices/palestine-action-free-speech-terrorism-act-police-crackdown-full-stop-b3098152.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw34EyF2H7vC3buG7kBdUdpR",
@@ -51,19 +78,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Television actor Lee Majors dies aged 87",
-  "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T16:07:33+00:00",
-  "brief": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -864,19 +878,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "How AI deepfakes are being used against Arab women",
-  "url": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
-  "time": "2026-12-13T12:04:01+00:00",
-  "brief": "Arab women say they have few legal protections when deepfakes are used against them.",
-  "ai_summary": "Arab women report that AI deepfakes are being used against them and that they have few legal protections when this happens. The headline and excerpt do not provide further details, such as specific cases, countries, or legal measures.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
