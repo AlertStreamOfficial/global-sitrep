@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-13T20:59:41+00:00",
+  "brief": "The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.",
+  "ai_summary": "A explosion in Barič, Serbia, has killed 14 people, according to the reported death toll, and thousands remain displaced. The blast injured more than 1,700 people, and its cause is",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
   "url": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss",
@@ -53,19 +66,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-  "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T20:14:46+00:00",
-  "brief": "The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.",
-  "ai_summary": "A explosion in Barič, Serbia, has killed 14 people, according to the reported death toll, and thousands remain displaced. The blast injured more than 1,700 people, and its cause is",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2177,7 +2177,7 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
+  "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 371 .",
   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
   "time": "2026-12-11T20:21:00+00:00",
   "brief": "From 11/12/2026 to 13/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 148 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is…",
@@ -2507,7 +2507,7 @@
   "url": "https://reliefweb.int/report/world/bonn-technical-forum-concludes-call-turn-policy-coherence-measurable-resilience-outcomes",
   "time": "2026-12-11T11:33:05+00:00",
   "brief": "Country: World Source: UN Office for Disaster Risk Reduction Bonn, Germany, 10 December 2026 Nearly 100 participants from 13 national government departments responsible for climate change and disaster risk management, 18 intergovernmental organizations, and around 30 United…",
-  "ai_summary": "",
+  "ai_summary": "Nearly 100 participants from 13 national government departments, 18 intergovernmental organizations, and around 30 United Nations and other entities gathered in Bonn, Germany, for a technical forum on policy coherence between climate change and disaster risk management. The forum concluded with a call to turn that coherence into measurable resilience outcomes, according to the UN Office for Disaster Risk Reduction.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
