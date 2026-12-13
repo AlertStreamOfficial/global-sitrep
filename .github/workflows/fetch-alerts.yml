@@ -2,7 +2,7 @@ name: fetch-alerts
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes (GitHub may run it a few minutes late)
+    - cron: "*/5 * * * *"   # every 15 minutes (GitHub may run it a few minutes late)
   workflow_dispatch:          # lets you run it by hand from the Actions tab
 
 permissions:
