@@ -1,19 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-  "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
-  "time": "2026-12-13T13:54:56+00:00",
-  "brief": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
-  "ai_summary": "Yemen's armed forces claim to have carried out 68",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Saudi Arabia",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
   "title": "Residents remain in shock after Serbia’s Baric explosion",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
   "time": "2026-12-13T13:52:09+00:00",
@@ -742,6 +729,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Escaped tiger captured in India after eight-day search",
+  "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
+  "time": "2026-12-13T06:59:45+00:00",
+  "brief": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
+  "ai_summary": "An escaped tiger was captured in India after an eight-day search. Rescuers tranquilised it with a dart gun after using drones, elephants and live bait to track it down.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1805,7 +1805,7 @@
   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
   "time": "2026-12-12T11:48:35+00:00",
   "brief": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other…",
-  "ai_summary": "",
+  "ai_summary": "Ledger says a flaw in its devices could let an attacker derive a private key after it has signed enough transactions, affecting Taproot bitcoin accounts that used a Ledger Bitcoin app older than version 2.6.0 and seven other crypto apps. The company urged affected users to move their funds.",
   "tags": [
    "CYBER"
   ],
@@ -2210,7 +2210,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034352",
   "time": "2026-12-11T16:03:16+00:00",
   "brief": "On 08/12/2026, a forest fire started in South Sudan, until 12/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in South Sudan was reported in a notification with the headline \"Green forest fire notification,\" and the excerpt states that it started on 08/12/2026. The excerpt indicates the fire was active until 12/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
