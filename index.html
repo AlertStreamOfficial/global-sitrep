@@ -94,6 +94,9 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line);
 footer h2 { font: 600 12px var(--display); letter-spacing: 0.08em; color: var(--fg); margin: 0 0 4px; text-transform: uppercase; }
 footer p { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line); }
 footer .updated { font: 400 11px var(--display); padding: 10px 0 0; border-bottom: 0; }
+.discord { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--fg); font: 600 12px var(--display); letter-spacing: 0.04em; border: 1px solid var(--line); border-radius: 3px; padding: 7px 12px; }
+.discord img { display: block; width: 28px; height: auto; }
+.discord:hover, .discord:focus-visible { border-color: var(--fg); }
 .top-note { margin: 10px 0 0; font: 600 12px var(--display); letter-spacing: 0.04em; color: var(--surge); }
 /* Phone layout: bigger tap targets, a scrollable category bar, and stacked filters. */
 @media (max-width: 640px) {
@@ -121,6 +124,10 @@ footer .updated { font: 400 11px var(--display); padding: 10px 0 0; border-botto
     <p class="motto">Signal over noise.</p>
   </div>
   <div class="status" id="status">Loading…</div>
+  <a class="discord" href="https://discord.gg/SdEsrHrCZ" target="_blank" rel="noopener noreferrer">
+    <img src="discord-logo.png" alt="" width="28" height="20">
+    <span>Join Discord</span>
+  </a>
 </header>
 <p class="top-note">Unverified feeds. Not official alerts.</p>
 
