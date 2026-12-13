@@ -1,6 +1,33 @@
 [
  {
   "feed": "aj-all",
+  "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+  "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+  "time": "2026-12-13T14:13:37+00:00",
+  "brief": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why Japan’s male-only royal succession rules are sparking protests",
+  "url": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss",
+  "time": "2026-12-13T14:12:06+00:00",
+  "brief": "A new law keeps Japan's throne male-only and rules out the emperor's only child.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
   "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
   "url": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto?traffic_source=rss",
   "time": "2026-12-13T14:10:35+00:00",
@@ -557,21 +584,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "aj-all",
-  "title": "Photos: Drought and war leave Darfur struggling for survival",
-  "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-  "time": "2026-12-13T09:22:37+00:00",
-  "brief": "In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence.",
-  "ai_summary": "Millions of people in western Sudan's Darfur region have been forced into camps to escape hunger and relentless violence. The situation there is shaped by drought and war, which have left the region struggling for survival.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Serbian factory explosions kill at least 11 people, injure over 1,700 | CNN",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnn.com/2026/12/12/world/live-news/serbia-explosions-factory-baric-intl&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3eGLgV1eP72TgxAmxgvLgN",
@@ -583,19 +595,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Teen female driver targeting Formula 1 history",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
-  "time": "2026-12-13T09:14:02+00:00",
-  "brief": "The road to F1 starts in junior racing series, that’s where a new generation of women racers look to breakthrough.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1977,7 +1976,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-12T00:32:35+00:00",
   "brief": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
-  "ai_summary": "",
+  "ai_summary": "Jessica Lancini, who was serving a 30-year sentence for murdering her husband, escaped jail by impersonating her daughter. She has been on the run",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -2181,7 +2180,7 @@
   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
   "time": "2026-12-11T16:41:37+00:00",
   "brief": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in…",
-  "ai_summary": "",
+  "ai_summary": "Threat actors have reportedly",
   "tags": [
    "CYBER"
   ],
@@ -3199,7 +3198,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
   "time": "2026-12-08T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm…",
-  "ai_summary": "",
+  "ai_summary": "A vulnerability in CISA Malcolm is reported",
   "tags": [
    "SURGE",
    "CYBER"
