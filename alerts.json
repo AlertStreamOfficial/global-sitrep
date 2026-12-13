@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-  "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-  "time": "2026-12-13T15:35:31+00:00",
-  "brief": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -584,6 +570,19 @@
   ],
   "country": "Serbia",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
+  "url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
+  "time": "2026-12-13T10:33:18+00:00",
+  "brief": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2358,7 +2357,7 @@
   "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-18-november-2026-meeting-minutes-enuk",
   "time": "2026-12-11T12:14:00+00:00",
   "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Ukraine Cash Working Group has published meeting minutes dated 18 November 2026, available in English and",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3076,7 +3075,7 @@
   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
   "time": "2026-12-09T17:28:54+00:00",
   "brief": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed…",
-  "ai_summary": "",
+  "ai_summary": "C",
   "tags": [
    "CYBER"
   ],
