@@ -27,8 +27,12 @@ FEEDS = [
     ("cisa",        "https://www.cisa.gov/cybersecurity-advisories/all.xml", ["SURGE", "CYBER"], "United States"),
     ("thn",         "https://feeds.feedburner.com/TheHackersNews", ["CYBER"], None),
     ("bleeping",    "https://www.bleepingcomputer.com/feed/", ["CYBER"], None),
-    ("ga-terror",   "", ["TERRORISM"], None),    # paste your Google Alerts RSS URL here
-    ("ga-politics", "", ["POLITICS"], None),     # paste your Google Alerts RSS URL here
+    # Google Alerts RSS links are read from GitHub secrets, so they stay out of the public code.
+    # Four Google Alerts feeds, all filed under TERRORISM. Same feed id so the source name stays "Google Alerts: terrorism".
+    ("ga-terror",   os.environ.get("GA_SUICIDEATTACK_URL", ""),    ["TERRORISM"], None),
+    ("ga-terror",   os.environ.get("GA_BOMBING_URL", ""),          ["TERRORISM"], None),
+    ("ga-terror",   os.environ.get("GA_TERRORISM_URL", ""),        ["TERRORISM"], None),
+    ("ga-terror",   os.environ.get("GA_TERRORISTATTACK_URL", ""),  ["TERRORISM"], None),
 ]
 
 MAX_ITEMS = 300
