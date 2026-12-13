@@ -1,21 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "Photos: Drought and war leave Darfur struggling for survival",
-  "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-  "time": "2026-12-13T09:22:37+00:00",
-  "brief": "In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence.",
-  "ai_summary": "Drought and war have left Darfur, a region in western Sudan, struggling for survival. Millions of people have been for",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
   "title": "Teen female driver targeting Formula 1 history",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
   "time": "2026-12-13T09:14:02+00:00",
@@ -936,6 +921,21 @@
    "REGIONAL"
   ],
   "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+  "time": "2026-12-12T23:54:21+00:00",
+  "brief": "Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -2454,7 +2454,7 @@
   "url": "https://reliefweb.int/report/lao-peoples-democratic-republic/wfp-lao-peoples-democratic-republic-country-brief-december-2026",
   "time": "2026-12-11T10:07:08+00:00",
   "brief": "Country: Lao People's Democratic Republic (the) Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The excerpt is too thin to summarize: it only names the country (Lao PDR) and the source (World Food",
   "tags": [
    "CONFLICT",
    "REGIONAL"
