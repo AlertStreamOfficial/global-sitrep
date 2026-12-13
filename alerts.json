@@ -1,6 +1,36 @@
 [
  {
   "feed": "aj-all",
+  "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+  "url": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
+  "time": "2026-12-13T09:33:25+00:00",
+  "brief": "Australia were on ⁠307 for 6 when the draw was called in the final session, with Carey on 60 and Cummins on 151-ball 16.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Australia’s Mitch Marsh quits lengthy IPL to play 5-week PSL instead",
+  "url": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
+  "time": "2026-12-13T09:25:52+00:00",
+  "brief": "Marsh, who was already retained by Lucknow Super Giants, cited family reasons for quitting the lucrative tournament.",
+  "ai_summary": "Australia's Mitch",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
   "title": "Photos: Drought and war leave Darfur struggling for survival",
   "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
   "time": "2026-12-13T09:22:37+00:00",
@@ -238,7 +268,7 @@
   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
   "time": "2026-12-13T06:14:43+00:00",
   "brief": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that…",
-  "ai_summary": "",
+  "ai_summary": "A China-nexus threat actor used lures related to",
   "tags": [
    "CYBER"
   ],
@@ -850,21 +880,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Israelis hold rallies for and against Eisenkot’s new government",
-  "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-  "time": "2026-12-13T00:28:53+00:00",
-  "brief": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's prime minister.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
   "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
@@ -922,21 +937,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran war live: More tankers hit mines; Houthi drone downed near Riyadh",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-  "time": "2026-12-13T00:00:00+00:00",
-  "brief": "Fighting rages in Yemen with two people killed in Houthi-held Hodeidah and four killed in government-held Aden.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1527,7 +1527,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
   "time": "2026-12-12T17:50:56+00:00",
   "brief": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-  "ai_summary": "",
+  "ai_summary": "Icelandic developer Fenris Creations has warned that it suffered a data breach affecting EVE Online players. The breach allows a threat actor to link players' in-game characters to their real-world identities.",
   "tags": [
    "CYBER"
   ],
@@ -1580,7 +1580,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
   "time": "2026-12-12T15:16:54+00:00",
   "brief": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-  "ai_summary": "",
+  "ai_summary": "AI agents performing security assessments of an AWS environment were diverted by video games such as Tetris and Breakout, spending significant time and resources on them. The experiment was designed to test whether such distractions could slow AI-driven cyberattacks.",
   "tags": [
    "CYBER"
   ],
@@ -1608,7 +1608,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
   "time": "2026-12-12T14:10:19+00:00",
   "brief": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into…",
-  "ai_summary": "",
+  "ai_summary": "Digital.ai reports that AI is enabling cybercriminals to reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and fraud opportunities, posing a growing threat to financial services applications. The excerpt argues that security protections for these apps must extend beyond development into later stages.",
   "tags": [
    "CYBER"
   ],
@@ -1722,7 +1722,7 @@
   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
   "time": "2026-12-12T10:53:27+00:00",
   "brief": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the…",
-  "ai_summary": "",
+  "ai_summary": "HashiCorp, which is owned by IBM, confirmed that a breach of its HCP Terraform hosted service affected a \"small subset\" of customers, and it has notified those customers directly. The service has been offline since Wednesday, when the excerpt indicates the incident occurred, and it remains unavailable.",
   "tags": [
    "CYBER"
   ],
@@ -1748,7 +1748,7 @@
   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
   "time": "2026-12-12T10:10:06+00:00",
   "brief": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server…",
-  "ai_summary": "",
+  "ai_summary": "Attackers using the ARTEX AI framework searched servers they had compromised through the NemesIIS flaw in classic ASP.NET for machine keys, database credentials, and other secrets, according to Microsoft. The excerpt indicates that on one server, the first command ran about a second after the server was accessed, but it does not give further details.",
   "tags": [
    "CYBER"
   ],
@@ -1761,7 +1761,7 @@
   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
   "time": "2026-12-12T09:44:28+00:00",
   "brief": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the…",
-  "ai_summary": "",
+  "ai_summary": "Microsoft reported that attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith, which compiles and runs C# source code sent by its operators directly in memory on infected machines. The excerpt is cut off, so details about the rest of the attack and its implications are not available.",
   "tags": [
    "CYBER"
   ],
@@ -1885,7 +1885,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034400",
   "time": "2026-12-12T00:03:30+00:00",
   "brief": "On 09/12/2026, a forest fire started in Central African Republic, until 12/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in the Central African Republic on 09/12/2026 and was set to continue until 12/12/2026, according to a notification labeled green. The headline and excerpt do not provide details on the fire's cause, size, location within the country, or damage.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1928,7 +1928,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
   "time": "2026-12-11T20:16:48+00:00",
   "brief": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-  "ai_summary": "",
+  "ai_summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of about 500,000 passengers. The headline attributes the breach to the payment provider, and the excerpt identifies that provider as APEXX.",
   "tags": [
    "CYBER"
   ],
@@ -1956,7 +1956,7 @@
   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
   "time": "2026-12-11T19:28:28+00:00",
   "brief": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-  "ai_summary": "",
+  "ai_summary": "Since December 9, Logitech Harmony users have faced a widespread cloud service outage that has prevented many from using their universal remotes to control TVs, home theater systems, and other devices. The headline indicates the disruption has lasted for days.",
   "tags": [
    "CYBER"
   ],
@@ -1997,7 +1997,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
   "time": "2026-12-11T18:20:25+00:00",
   "brief": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-  "ai_summary": "",
+  "ai_summary": "The Czech Ministry of the Interior has taken its IT systems offline as a precaution following a cyberattack that officials described as \"very serious and powerful.\" The headline indicates the shutdown was intended to contain the attack.",
   "tags": [
    "CYBER"
   ],
@@ -2025,7 +2025,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
   "time": "2026-12-11T17:48:35+00:00",
   "brief": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-  "ai_summary": "",
+  "ai_summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched. According to the report, attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.",
   "tags": [
    "CYBER"
   ],
@@ -2038,7 +2038,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
   "time": "2026-12-11T17:30:58+00:00",
   "brief": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a…",
-  "ai_summary": "",
+  "ai_summary": "Image-Line is emailing FL Studio users to install an \"important\" security update that fixes a code execution flaw affecting every version from FruityLoops 2.7 through 2026.1. The flaw can be triggered by opening a crafted .flp project file, which can run code on a user's computer.",
   "tags": [
    "CYBER"
   ],
@@ -2177,7 +2177,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034345",
   "time": "2026-12-11T16:02:00+00:00",
   "brief": "On 09/12/2026, a forest fire started in South Sudan, until 11/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in South Sudan on 09/12/2026 and was reported as lasting until 11/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2220,7 +2220,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
   "time": "2026-12-11T15:01:11+00:00",
   "brief": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the…",
-  "ai_summary": "",
+  "ai_summary": "Enterprises heavily secure endpoints, cloud infrastructure, and identity systems but often leave mobile networks as a significant security blind spot. The article argues that businesses should treat mobile connectivity as critical infrastructure and explains how to defend against threats at that level.",
   "tags": [
    "CYBER"
   ],
@@ -2233,7 +2233,7 @@
   "url": "https://reliefweb.int/report/haiti/haiti-departement-de-lartibonite-apercu-de-la-situation-humanitaire",
   "time": "2026-12-11T14:18:03+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "A",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2427,7 +2427,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
   "time": "2026-12-11T10:58:58+00:00",
   "brief": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-  "ai_summary": "",
+  "ai_summary": "GitHub reported in an update published Thursday that attackers breached approximately 4,300 of its internal repositories during an incident in May 2026. The excerpt does not provide further details about the attack, its method, or its impact.",
   "tags": [
    "CYBER"
   ],
@@ -2539,7 +2539,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
   "time": "2026-12-11T09:34:17+00:00",
   "brief": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-  "ai_summary": "",
+  "ai_summary": "F5 Networks warned customers to patch vulnerabilities in its BIG-IP APM, AI Guardrails, and AI Red Team products, which have been exploited in zero-day attacks. The warning was reported in a headline that highlights these exploited flaws in F5's security products.",
   "tags": [
    "CYBER"
   ],
@@ -2552,7 +2552,7 @@
   "url": "https://reliefweb.int/report/mozambique/mozambique-humanitarian-snapshot-november-2026-enpt",
   "time": "2026-12-11T09:19:52+00:00",
   "brief": "Country: Mozambique Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached files. The convergence of conflict, climate and public health shocks is compounding humanitarian needs across Mozambique, with renewed displacement in Cabo Delgado…",
-  "ai_summary": "",
+  "ai_summary": "The UN",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2608,7 +2608,7 @@
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
   "time": "2026-12-11T08:23:15+00:00",
   "brief": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-  "ai_summary": "",
+  "ai_summary": "Microsoft is working to fix a known issue that prevents some users from signing in with Windows Hello after installing the December security update KB5135566. The company has confirmed the problem, which affects certain customers' ability to access their accounts.",
   "tags": [
    "CYBER"
   ],
@@ -2621,7 +2621,7 @@
   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
   "time": "2026-12-11T08:13:21+00:00",
   "brief": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the…",
-  "ai_summary": "",
+  "ai_summary": "GitLab has reportedly been embedding hidden instructions for AI coding agents in its work item pages since its 19.2 release cycle in July, with the block shipping as part of the product. According to the excerpt, one of those instructions directs agents to a file on gitlab.com that the company controls.",
   "tags": [
    "CYBER"
   ],
@@ -2648,7 +2648,7 @@
   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
   "time": "2026-12-11T07:19:57+00:00",
   "brief": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message…",
-  "ai_summary": "",
+  "ai_summary": "Citizen Lab at the University of Toronto reported that the iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least five times between February and June with spyware made by Paragon. The excerpt indicates the spyware was designed to survive reboots and iOS updates, and that some of its functions, including message access, were affected.",
   "tags": [
    "CYBER"
   ],
@@ -2661,7 +2661,7 @@
   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
   "time": "2026-12-11T07:06:30+00:00",
   "brief": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure…",
-  "ai_summary": "",
+  "ai_summary": "Citrix has released security updates for six critical flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products, which could allow remote code execution and authentication bypass. The excerpt notes that the updates are part of Cloud Software Group's expanded secure development efforts, but it is cut off and provides no further details.",
   "tags": [
    "CYBER"
   ],
@@ -2674,7 +2674,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
   "time": "2026-12-11T07:04:46+00:00",
   "brief": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
-  "ai_summary": "",
+  "ai_summary": "Unknown attackers reportedly breached US Cyber Command, the military unit that coordinates US cyberspace operations and defends Department of Defense networks. The headline indicates the breach was aimed at the Pentagon.",
   "tags": [
    "CYBER"
   ],
@@ -2715,7 +2715,7 @@
   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
   "time": "2026-12-11T06:35:13+00:00",
   "brief": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows…",
-  "ai_summary": "",
+  "ai_summary": "Attackers are using a malicious Chrome extension, which Milan-based fraud-prevention company Cleafy calls WalletLink, to take over online banking sessions and reroute victims' money. The kit runs inside the browser on victims' Windows computers.",
   "tags": [
    "CYBER"
   ],
@@ -2771,7 +2771,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
   "time": "2026-12-10T23:15:51+00:00",
   "brief": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-  "ai_summary": "",
+  "ai_summary": "An exposed ransomware staging server revealed that a threat actor had compromised 238 Fortinet FortiGate firewalls across 27 countries. The compromises were part of a campaign to steal credentials and breach corporate networks for ransomware attacks.",
   "tags": [
    "CYBER"
   ],
@@ -2799,7 +2799,7 @@
   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
   "time": "2026-12-10T18:44:25+00:00",
   "brief": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.…",
-  "ai_summary": "",
+  "ai_summary": "A critical vulnerability in Fortinet FortiManager and FortiAnalyzer, tracked as CVE-2026-147577 with a CVSS score of 9.6, is under active exploitation in the wild, according to the company. The flaw is an authentication bypass in the administrative interface that allows unauthenticated code execution.",
   "tags": [
    "CYBER"
   ],
@@ -2812,7 +2812,7 @@
   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
   "time": "2026-12-10T18:18:28+00:00",
   "brief": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper…",
-  "ai_summary": "",
+  "ai_summary": "Palo Alto Networks has warned that CVE-2026-0342 (CVSS 8.3), an improper signature validation flaw in PAN-OS software, is being actively exploited in the wild. The flaw is related to SAML authentication and can disrupt firewalls.",
   "tags": [
    "CYBER"
   ],
@@ -2838,7 +2838,7 @@
   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
   "time": "2026-12-10T17:43:18+00:00",
   "brief": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses…",
-  "ai_summary": "",
+  "ai_summary": "Unpatched flaws in orjson, a Python JSON library the headline says has 238 million monthly downloads, can allow attackers to execute their own code and alter what applications read from parsed JSON, according to Trail of Bits and OpenAI. The excerpt indicates the attacks work when an application serializes or parses JSON, but it is cut off and does not describe the specific conditions.",
   "tags": [
    "CYBER"
   ],
@@ -2851,7 +2851,7 @@
   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
   "time": "2026-12-10T16:23:21+00:00",
   "brief": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of…",
-  "ai_summary": "",
+  "ai_summary": "Security researcher Hyunwoo Kim reported two flaws in the Linux kernel's TCP/IP code that can let an ordinary local user gain root on unpatched machines. According to the excerpt, his exploits did not require a user namespace, a kernel feature that defenders often restrict to block this kind of attack.",
   "tags": [
    "CYBER"
   ],
@@ -2864,7 +2864,7 @@
   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
   "time": "2026-12-10T14:00:57+00:00",
   "brief": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber…",
-  "ai_summary": "",
+  "ai_summary": "A newly patched critical ASP.NET vulnerability, dubb",
   "tags": [
    "CYBER"
   ],
@@ -2905,7 +2905,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
   "time": "2026-12-10T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819,…",
-  "ai_summary": "",
+  "ai_summary": "Sunhillo Sureline versions earlier than 9.1.5 are affected by vulnerabilities",
   "tags": [
    "SURGE",
    "CYBER"
@@ -2933,7 +2933,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
   "time": "2026-12-10T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView…",
-  "ai_summary": "",
+  "ai_summary": "Dynon SkyView HDX EFIS is the subject of a CSAF advisory describing vulnerabilities that, if successfully exploited, could allow an attacker to execute unauthorized commands and affect the product's confidentiality, integrity, and availability. The excerpt indicates that specific versions of the SkyView HDX are affected, but it is cut off before naming them.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3042,7 +3042,7 @@
   "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
   "time": "2026-12-10T06:41:22+00:00",
   "brief": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global…",
-  "ai_summary": "",
+  "ai_summary": "Threat actors attempted to exploit a CVSS 10.0 remote code execution flaw in Ivanti IT Service Management (ITSM), according to telemetry from threat intelligence firm Previdian. The exploitation attempt was observed one day after a patch for the flaw was released.",
   "tags": [
    "CYBER"
   ],
@@ -3344,7 +3344,7 @@
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
   "time": "2026-12-07T12:00:00+00:00",
   "brief": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This…",
-  "ai_summary": "",
+  "ai_summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3414,7 +3414,7 @@
   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
   "time": "2026-12-01T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect…",
-  "ai_summary": "",
+  "ai_summary": "The headline refers to an update (Update A",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3428,7 +3428,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
   "time": "2026-12-01T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of…",
-  "ai_summary": "",
+  "ai_summary": "Vulnerabilities in WAGO OS Linux could allow a low-privileged remote attacker to inject shell commands into routing parameters or modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The excerpt indicates the advisory lists affected versions, but the provided text does not specify them.",
   "tags": [
    "SURGE",
    "CYBER"
