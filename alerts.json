@@ -1,5 +1,32 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+  "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+  "time": "2026-12-13T15:41:55+00:00",
+  "brief": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+  "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+  "time": "2026-12-13T15:35:31+00:00",
+  "brief": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "bleeping",
   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -584,19 +611,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
-  "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
-  "time": "2026-12-13T10:39:11+00:00",
-  "brief": "Lopes says he is 'in a good position' in the lightweight division after moving up from featherweight.",
-  "ai_summary": "Diego Lopes won the \"BMF\" title at UFC 335 with a 58-second knockout of Charles Oliveira. Lopes, who moved up from featherweight, says he is \"in a good position\" in the lightweight division.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Smoke rises from site of Serbia blast as cause remains unclear",
   "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
@@ -609,19 +623,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-  "url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
-  "time": "2026-12-13T10:33:18+00:00",
-  "brief": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2592,7 +2593,7 @@
   "url": "https://reliefweb.int/report/mozambique/mozambique-humanitarian-snapshot-november-2026-enpt",
   "time": "2026-12-11T09:19:52+00:00",
   "brief": "Country: Mozambique Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached files. The convergence of conflict, climate and public health shocks is compounding humanitarian needs across Mozambique, with renewed displacement in Cabo Delgado…",
-  "ai_summary": "",
+  "ai_summary": "A UN Office for the Coord",
   "tags": [
    "CONFLICT",
    "REGIONAL"
