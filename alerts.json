@@ -1,5 +1,61 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034440",
+  "time": "2026-12-14T16:13:16+00:00",
+  "brief": "On 09/12/2026, a forest fire started in Ethiopia, South Sudan, until 13/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: Statement on Gaza by Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, 13 December 2026",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/statement-gaza-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-13-december-2026",
+  "time": "2026-12-14T16:08:22+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs I am concluding another week of practical discussions in the Middle East. Regrettably I did not receive clearance from the previous Israeli government to enter Israel and the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Africa",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
+  "time": "2026-12-14T16:06:44+00:00",
+  "brief": "On 11/12/2026, a forest fire started in South Africa, until 13/12/2026.",
+  "ai_summary": "A forest fire started in South Africa on 11/12/2026 and continued until 13/12/2026, according to the excerpt. The headline identifies it as a green forest fire notification, but the provided text does not give further details about its size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034461",
+  "time": "2026-12-14T16:05:58+00:00",
+  "brief": "On 11/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
@@ -55,6 +111,33 @@
   ],
   "country": "Colombia",
   "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Mr. Mohamed Yahya, ASG for Humanitarian Affairs, on behalf of Mr. Tom Fletcher, USG for Humanitarian Affairs and Emergency Relief Coordinator – Briefing to the Security Council on the humanitarian situation in Syria, 11 December 2026",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/mr-mohamed-yahya-asg-humanitarian-affairs-behalf-mr-tom-fletcher-usg-humanitarian-affairs-and-emergency-relief-coordinator-briefing-security-council-humanitarian-situation-syria-11-december-2026",
+  "time": "2026-12-14T15:52:00+00:00",
+  "brief": "Country: Syrian Arab Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. As delivered Mr. President, Two years into Syria’s political transition, Syrians have witnessed developments that would have seemed unimaginable only…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Café Europa newsletter: A bomb outside my window - The Economist",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.economist.com/europe/2026/12/14/cafe-europa-newsletter-a-bomb-outside-my-window&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2XeY8NMm5bOxsXWfN5qCE-",
+  "time": "2026-12-14T15:51:57+00:00",
+  "brief": "\"A car bomb in Kyiv killed Brigadier General Serhii Sirchenko and three others, in what appears to be a Russian sabotage operation targeting ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -256,6 +339,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "reliefweb",
+  "title": "Bulletin Protection de l'enfance haiti Trimestre 3_2026",
+  "url": "https://reliefweb.int/report/haiti/bulletin-protection-de-lenfance-haiti-trimestre-32026",
+  "time": "2026-12-14T14:39:16+00:00",
+  "brief": "Country: Haiti Source: Protection Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "ga-terror",
   "title": "Australia marks one year since Bondi Beach terror attack which killed 16 people | ITV News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.itv.com/news/2026-12-14/australia-marks-one-year-since-bondi-beach-shooting-which-killed-16-people&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3DGMJ313CePGVPxdRiiVpG",
@@ -269,6 +366,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Afghanistan Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/afghanistan/wfp-afghanistan-country-brief-december-2026",
+  "time": "2026-12-14T14:28:21+00:00",
+  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack - Fox News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3QbSb-5JDdNP7MJ3pd0ltc",
@@ -280,6 +391,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: HAÏTI : Réponse à l’échelle nationale Situation Report No.4 Au 31 octobre 2026",
+  "url": "https://reliefweb.int/report/haiti/haiti-reponse-lechelle-nationale-situation-report-no4-au-31-octobre-2026",
+  "time": "2026-12-14T14:23:00+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Faits saillants •Les inondations dans le Grand Sud ont causé plus de 9,2 millions de dollars américains (environ 1,2 milliard de gourdes) de dommages agricoles dans…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -362,6 +487,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "World: UNHCR Regional Bureau for Europe: Mixed Movements Arrival Trends - 2026 Q3",
+  "url": "https://reliefweb.int/report/world/unhcr-regional-bureau-europe-mixed-movements-arrival-trends-2026-q3",
+  "time": "2026-12-14T14:03:09+00:00",
+  "brief": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. This report presents the latest trends and patterns in mixed movements towards Europe, based on UNHCR’s monitoring across key routes. Behind the figures are people driven to move by…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Drone attack on Sudan’s capital Khartoum kills one",
   "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
@@ -415,6 +554,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "Cluster santé Tchad: rapport réunion mensuelle_Nov2026",
+  "url": "https://reliefweb.int/report/chad/cluster-sante-tchad-rapport-reunion-mensuellenov2026",
+  "time": "2026-12-14T13:53:30+00:00",
+  "brief": "Country: Chad Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
@@ -440,6 +593,20 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Attacks on Health Care in Myanmar: 16-30 November 2026",
+  "url": "https://reliefweb.int/report/myanmar/attacks-health-care-myanmar-16-30-november-2026",
+  "time": "2026-12-14T13:39:18+00:00",
+  "brief": "Country: Myanmar Source: Insecurity Insight Please refer to the attached file. Health care workers in Myanmar face an urgent and growing threat—armed drones targeting hospitals, mobile clinics, and aid operations. These attacks endanger lives and access to critical care. This…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Myanmar",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -481,6 +648,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "UNICEF Yemen Humanitarian Situation Update No.3 (Escalation of Conflict in Yemen), 3 December 2026",
+  "url": "https://reliefweb.int/report/yemen/unicef-yemen-humanitarian-situation-update-no3-escalation-conflict-yemen-3-december-2026",
+  "time": "2026-12-14T13:20:30+00:00",
+  "brief": "Country: Yemen Source: UN Children's Fund Please refer to the attached file. Highlights 378,000 people (63,000 households) were displaced between 3 September and 29 November. Ta'iz, Lahj and Aden host 87 per cent of the displaced population, while continued fighting in Lahj has…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
   "feed": "thn",
   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
@@ -507,6 +688,34 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "UNICEF South Sudan Humanitarian Situation Report No. 9, 1-31 October 2026",
+  "url": "https://reliefweb.int/report/south-sudan/unicef-south-sudan-humanitarian-situation-report-no-9-1-31-october-2026",
+  "time": "2026-12-14T13:13:47+00:00",
+  "brief": "Countries: South Sudan, Sudan Source: UN Children's Fund Please refer to the attached file. Highlights Humanitarian conditions deteriorated as conflict, displacement and drought intensified food insecurity and disrupted essential services. By end-October, 484,198 people had been…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: UNICEF State of Palestine Humanitarian Winter Situation Update (Gaza Strip and West Bank) - 12 December 2026",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-winter-situation-update-gaza-strip-and-west-bank-12-december-2026",
+  "time": "2026-12-14T13:11:23+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Children's Fund Please refer to the attached file. Highlights The update highlights the continuing winter emergency in Gaza, where heavy rain has flooded displacement sites. At least six children have reportedly died from…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Bondi survivors recall trauma of Australia's deadliest terrorist attack one year on",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/diaspora/antisemitism/article-918083&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3_WW63Nbk56BCzEhtGOaMd",
@@ -518,6 +727,62 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan: Durable solutions roadmap for Central Equatoria State",
+  "url": "https://reliefweb.int/report/south-sudan/durable-solutions-roadmap-central-equatoria-state",
+  "time": "2026-12-14T13:08:04+00:00",
+  "brief": "Country: South Sudan Source: International Organization for Migration Please refer to the attached file. The roadmap was developed by the county governments of Yei River, Lainya, Morobo, Kajo-Keji, Juba and Terekeka, with support from the Relief and Rehabilitation Commission…",
+  "ai_summary": "The International Organization for",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Poland: Shelter, Housing and Accommodation Sector - minutes notes (09 December 2026) [EN/PL]",
+  "url": "https://reliefweb.int/report/poland/poland-shelter-housing-and-accommodation-sector-minutes-notes-09-december-2026-enpl",
+  "time": "2026-12-14T13:03:22+00:00",
+  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Poland",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Poland: Shelter, Housing and Accommodation Sector - presentation (09 December 2026) [EN/PL]",
+  "url": "https://reliefweb.int/report/poland/poland-shelter-housing-and-accommodation-sector-presentation-09-december-2026-enpl",
+  "time": "2026-12-14T13:03:14+00:00",
+  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Poland",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
+  "url": "https://reliefweb.int/report/world/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children-across-africa-and-asia",
+  "time": "2026-12-14T13:03:07+00:00",
+  "brief": "Countries: World, Afghanistan, Angola, Benin, Chad, Democratic Republic of the Congo, Lao People's Democratic Republic (the), Niger, Nigeria, Pakistan, Papua New Guinea, Somalia, Sudan, Togo, Zambia Source: Global Polio Eradication Initiative 14 December 2026 – Support from the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -652,18 +917,18 @@
   "region": "Europe"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034440",
-  "time": "2026-12-14T12:14:48+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Ethiopia, South Sudan, until 13/12/2026.",
+  "feed": "reliefweb",
+  "title": "Ukraine: Protection Case Management Standard Operating Procedures (SOPs)",
+  "url": "https://reliefweb.int/report/ukraine/protection-case-management-standard-operating-procedures-sops",
+  "time": "2026-12-14T12:18:39+00:00",
+  "brief": "Country: Ukraine Source: Protection Cluster Please refer to the attached file.",
   "ai_summary": "",
   "tags": [
-   "SURGE",
+   "CONFLICT",
    "REGIONAL"
   ],
-  "country": "Ethiopia",
-  "region": "Africa"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -708,20 +973,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Africa",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
-  "time": "2026-12-14T12:05:14+00:00",
-  "brief": "On 11/12/2026, a forest fire started in South Africa, until 13/12/2026.",
-  "ai_summary": "A forest fire started in South Africa on 11/12/2026 and continued until 13/12/2026, according to the excerpt. The headline identifies it as a green forest fire notification, but the provided text does not give further details about its size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Africa",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic, Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459",
   "time": "2026-12-14T12:03:36+00:00",
@@ -745,6 +996,62 @@
    "TERRORISM"
   ],
   "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: West and Central Africa: 2026 Monitoring of the Flooding Situation - As of 30 November 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-monitoring-flooding-situation-30-november-2026",
+  "time": "2026-12-14T12:01:51+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, Benin, Burkina Faso, Cabo Verde, Cameroon, Central African Republic, Congo, Equatorial Guinea, Gambia, Ghana, Guinea, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone Source: UN Office for the Coordination of Humanitarian…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "10. October 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/10-october-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T12:00:17+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "08. August 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/08-august-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:59:26+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "06. June 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/06-june-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:58:41+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
   "region": "Middle East"
  },
  {
@@ -972,6 +1279,32 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Driver 'unaware' viable device attached to van windscreen - BBC",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/c65y1mr4y0xmo&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0rry1h9L4Us3FgUtvpvZZ3",
+  "time": "2026-12-14T10:58:35+00:00",
+  "brief": "The device was taken off the vehicle and placed into a nearby field where Army bomb experts examined it and declared it to be viable. The Police ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Iran To Bomb G20 Miami Venue? Trump Deploys Fighter Jets, 13 Km Fences & Shuts Down ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D95D9JmY7hZY&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0PyNluqsc_a1boE5OjG_e5",
+  "time": "2026-12-14T10:56:21+00:00",
+  "brief": "Miami is under extraordinary security as world leaders gather for US President Donald Trump's G20 summit. Fighter jets, nearly 13 kilometres of ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -1404,6 +1737,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "AfD Leader Alice Weidel Called the Bombing of Germany a Crime. Sikorski Reminded of ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://nashaniva.com/amp/en/411553&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0SbIOgmu4bLzhDlCp_zGsx",
+  "time": "2026-12-14T06:57:26+00:00",
+  "brief": "Alice Weidel called the Allied bombing of German cities a \"crime against humanity.\" In response, the Polish Foreign Minister reminded how the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Belgrade residents say they thought nuclear bomb had detonated after munitions explosion",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D9i0j0Ql4xnI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1FzNUWeUpkTP8XvTBw8A6J",
   "time": "2026-12-14T06:31:52+00:00",
@@ -1484,19 +1830,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "As if an atomic bomb had hit: What we know about the blasts that destroyed a Serbian ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.msn.com/en-us/news/other/ar-AA2jq4XG&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2j00na5_-y9Anp6GW7QAix",
-  "time": "2026-12-14T04:17:20+00:00",
-  "brief": "At least 11 people have been killed including a firefighter and over 1,770 injured after a wave of blasts at an explosives factory near the Serbian ...",
-  "ai_summary": "At least 11 people, including a firefighter, have been killed and more than 1,770",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Haqqani: My Mother Refused to Halt Suicide Attacks to Save Anas - Afghanistan",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://thekabultribune.com/en/0012230&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2T4xYCxDmXTxkTiO02EJGh",
   "time": "2026-12-14T04:01:39+00:00",
@@ -1510,32 +1843,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Man arrested for fake bomb threat in Hialeah, police say - CBS News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/miami/news/man-arrested-fake-bomb-threat-hialeah-dec-13-26/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1FJJ_Cu8qz6Ds-YUUo2Jlc",
-  "time": "2026-12-14T03:16:22+00:00",
-  "brief": "The Hialeah officers subsequently took Allendes into custody. At the request of Hialeah police, the Miami-Dade Sheriff's Office Bomb Squad went out to ...",
-  "ai_summary": "Police in Hialeah arrested a man for a fake bomb thre",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Today in History: December 21, Pan Am Flight 103 bombing over Lockerbie - Greenwich Time",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.greenwichtime.com/news/article/today-in-history-december-21-pan-am-flight-103-22579632.php&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2EQL_shvlvi-9ottrgpKFh",
-  "time": "2026-12-14T02:59:20+00:00",
-  "brief": "There are 10 days left in the year. Today in history: On Dec. 21, 1988, a terrorist bomb exploded aboard New ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Drone attack kills 6 Colombian soldiers in northeast - Anadolu Ajansı",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aa.com.tr/en/americas/drone-attack-kills-6-colombian-soldiers-in-northeast/4157496&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1rzicVMFXAP6-HZU67ZL-B",
   "time": "2026-12-14T02:50:47+00:00",
@@ -1546,19 +1853,6 @@
   ],
   "country": "Syria",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Today in History: December 21, Pan Am Flight 103 bombing over Lockerbie - La Nación",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lanacion.com.ar/usa/today-in-history-december-21-pan-am-flight-103-bombing-over-lockerbie-nid13122026/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw13XkAxnWONnjkcReo5zJd1",
-  "time": "2026-12-14T02:37:43+00:00",
-  "brief": "A terrorist bomb downed a jet over Scotland in 1988; the explosion killed all passengers and eleven people on the ground - LA NACION.",
-  "ai_summary": "A terrorist bomb brought down a jet over Scotland in 1988, with the explosion killing all passengers and eleven people on the ground. The event, Pan Am Flight 103 over Lockerbie, is marked in this \"Today in History\" entry for December 21.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2327,20 +2621,6 @@
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
   "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt indicates the fire continued until 11/12/2026, and the headline describes it as a \"green\" forest fire notification, though neither source explains what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
-  "time": "2026-12-12T00:04:03+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire began in Australia on 09/12/2026 and was set to last until 13/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
