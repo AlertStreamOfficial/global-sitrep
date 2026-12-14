@@ -1,6 +1,19 @@
 [
  {
   "feed": "aj-all",
+  "title": "US Measles outbreak hits Amish community",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community?traffic_source=rss",
+  "time": "2026-12-14T08:48:35+00:00",
+  "brief": "US Measles outbreak hits Amish community",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
   "title": "Can you guess how oil, gold and the dollar moved in 2026?",
   "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
   "time": "2026-12-14T08:44:45+00:00",
@@ -153,20 +166,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "Lebanon: Inter-Sector Coordination Group Meeting - 11 December 2026",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-inter-sector-coordination-group-meeting-11-december-2026",
-  "time": "2026-12-14T08:03:11+00:00",
-  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "'Mass casualty attack': Brisbane teen accused of terror act plan | Nine.com.au",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nine.com.au/australia-news/qld/mass-casualty-attack-brisbane-teen-accused-of-terror-act-plan-20261214-p61mcq.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2h7yfCJeZ4OwUcIVBGL-TT",
@@ -204,20 +203,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Fiji: Pacific Region Update 3: El Niño Monitoring - Regional Summary (As of 04 December 2026)",
-  "url": "https://reliefweb.int/report/fiji/pacific-region-update-3-el-nino-monitoring-regional-summary-04-december-2026",
-  "time": "2026-12-14T07:53:06+00:00",
-  "brief": "Countries: Fiji, Cook Islands, Kiribati, Marshall Islands, Micronesia (Federated States of), Niue (New Zealand), Palau, Republic of Naoero, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, Vanuatu Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the…",
-  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs (OCH",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Fiji",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -337,62 +322,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: Ten Countries Announce New Compacts to Strengthen Health Systems",
-  "url": "https://reliefweb.int/report/world/ten-countries-announce-new-compacts-strengthen-health-systems",
-  "time": "2026-12-14T07:03:58+00:00",
-  "brief": "Countries: World, Armenia, Cameroon, Central African Republic, Côte d'Ivoire, Egypt, Ethiopia, Ghana, Indonesia, Kenya, Nigeria, Pakistan, Senegal, Sierra Leone, Tunisia, United Republic of Tanzania Source: World Bank World Bank Group health programs reach 742 million, nearly…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Armenia",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR-IOM Pakistan Flash update # 123 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 5 Dec 2026",
-  "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-123-arrest-and-detentionflow-monitoring-15-sep-2023-5-dec-2026",
-  "time": "2026-12-14T07:03:12+00:00",
-  "brief": "Countries: Pakistan, Afghanistan Sources: International Organization for Migration, UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners'…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Caribbean disaster management leaders advance data-driven approaches to address disaster displacement",
-  "url": "https://reliefweb.int/report/world/caribbean-disaster-management-leaders-advance-data-driven-approaches-address-disaster-displacement",
-  "time": "2026-12-14T07:02:32+00:00",
-  "brief": "Country: World Sources: Caribbean Disaster Emergency Management Agency, Internal Displacement Monitoring Centre, International Organization for Migration As Caribbean countries face increasing risks from hurricanes, floods and other climate-related hazards, senior disaster…",
-  "ai_summary": "Caribbean disaster management leaders are advancing data-driven approaches to address",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Guyana",
-  "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: A Peace Dividend for Whom? Transactional Peace Mediation in Africa - Insights from an Expert Workshop Conducted in Berlin in September 2026",
-  "url": "https://reliefweb.int/report/world/peace-dividend-whom-transactional-peace-mediation-africa-insights-expert-workshop-conducted-berlin-september-2026",
-  "time": "2026-12-14T06:59:53+00:00",
-  "brief": "Countries: World, Democratic Republic of the Congo, Libya, Sudan Source: Berghof Foundation Please refer to the attached file. Karoline Eickhoff, Narine Karapetyan and Alischa Kugel Peace mediation practices have become more transactional, elite-oriented and interest-driven in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Queensland terror plot accused charged with almost 300 child abuse offences - ABC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-14/qld-man-charged-with-298-more-offences/107496486&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0Zdaap1oMiXPJ4RJimZZ80",
@@ -430,20 +359,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 13.12.2026 midnight)",
-  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-13122026-midnight",
-  "time": "2026-12-14T06:49:31+00:00",
-  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sri Lanka",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -486,20 +401,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: The enduring toll of improvised explosive devices: a decade of civilian harm",
-  "url": "https://reliefweb.int/report/world/enduring-toll-improvised-explosive-devices-decade-civilian-harm",
-  "time": "2026-12-14T06:33:53+00:00",
-  "brief": "Countries: World, Afghanistan, India, Iraq, Lebanon, Myanmar, Nigeria, Pakistan, Somalia, Sri Lanka, Syrian Arab Republic, Thailand, Türkiye, Yemen Source: Action on Armed Violence Please refer to the attached file. By Niamh Gillen on 11 Dec 2026 On the evening of the 22nd June…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Belgrade residents say they thought nuclear bomb had detonated after munitions explosion",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D9i0j0Ql4xnI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1FzNUWeUpkTP8XvTBw8A6J",
@@ -511,90 +412,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "USGS Earthquake Shaking Yellow Alert: M 5.4, 73 km ENE of Dingxi, China - Origin Time: 2026-12-13 21:13:20 UTC (Mon 05:13:20 local)",
-  "url": "https://reliefweb.int/report/china/usgs-earthquake-shaking-yellow-alert-m-54-73-km-ene-dingxi-china-origin-time-2026-12-13-211320-utc-mon-051320-local",
-  "time": "2026-12-14T06:31:02+00:00",
-  "brief": "Country: China Source: US Geological Survey Please refer to the attached Infographic.",
-  "ai_summary": "A magnitude 5.4 earthquake struck 73",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Record El Niño puts children in Burundi at greater risk as UNICEF urges action before the rains peak",
-  "url": "https://reliefweb.int/report/burundi/record-el-nino-puts-children-burundi-greater-risk-unicef-urges-action-rains-peak",
-  "time": "2026-12-14T06:29:22+00:00",
-  "brief": "Country: Burundi Source: UN Children's Fund More than 2 million children in Burundi are estimated to be exposed to El Niño-related risks in a country already facing multiple humanitarian crises. BUJUMBURA (Burundi), 14th December 2026 – UNICEF is calling for urgent action and…",
-  "ai_summary": "UNICEF reports that more than 2 million children",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Burundi",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Macroseismic Intensity Map USGS ShakeMap: 79 km ENE of Dingxi, China - Dec 13, 2026 21:13:20 UTC M5.4 N35.84 E105.37 Depth: 10.0km ID:us7000u61",
-  "url": "https://reliefweb.int/map/china/macroseismic-intensity-map-usgs-shakemap-79-km-ene-dingxi-china-dec-13-2026-211320-utc-m54-n3584-e10537-depth-100km-idus7000u61",
-  "time": "2026-12-14T06:28:59+00:00",
-  "brief": "Country: China Source: US Geological Survey Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo : Clap de fin pour les 16 jours d’activisme, mais le combat contre les violences sexuelles continue en Ituri",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-clap-de-fin-pour-les-16-jours-dactivisme-mais-le-combat-contre-les-violences-sexuelles-continue-en-ituri",
-  "time": "2026-12-14T06:27:03+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo Pendant seize jours, l’Ituri s’est mobilisé aux côtés du reste de la République démocratique du Congo dans le cadre de la campagne mondiale des 16…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Democratic Republic of the Congo: Closing the 16 days of activism, but the fight against sexual violence continues in Ituri",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-closing-16-days-activism-fight-against-sexual-violence-continues-ituri",
-  "time": "2026-12-14T06:25:35+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo For sixteen days, Ituri joined the rest of the Democratic Republic of the Congo (DRC) in mobilizing as part of the global 16 Days of Activism Against…",
-  "ai_summary": "The UN Organization Stabilization Mission in the Democrat",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Authorities Curb Information During Conflict [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/yemen-authorities-curb-information-during-conflict-enar",
-  "time": "2026-12-14T06:19:13+00:00",
-  "brief": "Country: Yemen Source: Human Rights Watch Please refer to the attached file. Abuses Against Journalists, Fear of Retaliation Limit Free Expression (Beirut) – Restrictions on information during Yemen’s current conflict, especially by the Houthis, violate people’s right to freedom…",
-  "ai_summary": "Human Rights Watch reports that authorities in Yemen",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -623,34 +440,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "CAR: République centrafricaine - Bouar : le partenariat PBF-BAD redonne de l’espoir aux déplacés et retournés",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-bouar-le-partenariat-pbf-bad-redonne-de-lespoir-aux-deplaces-et-retournes",
-  "time": "2026-12-14T06:14:09+00:00",
-  "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic Une délégation du Fonds des Nations Unies pour la consolidation de la paix (PBF), conduite par Gillian Sheehan, a effectué une visite de terrain à Bouar…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Central African Republic - Bouar: PBF-AfDB Partnership Brings Renewed Hope to Displaced Persons and Returnees",
-  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-bouar-pbf-afdb-partnership-brings-renewed-hope-displaced-persons-and-returnees",
-  "time": "2026-12-14T06:12:09+00:00",
-  "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic A delegation from the United Nations Peacebuilding Fund (PBF), led by Gillian Sheehan, conducted a field visit to Bouar (Nana-Mambéré) on 10 December…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity | Reuters",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/asia-pacific/australia-marks-anniversary-deadly-bondi-shooting-with-tributes-calls-unity-2026-12-14/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2HRBBCzOTdpxjY57o8Yuv9",
@@ -662,20 +451,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Qatar Charity Begins Delivering 25,000 Tents to Gaza",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/qatar-charity-begins-delivering-25000-tents-gaza",
-  "time": "2026-12-14T06:04:30+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Qatar Charity Please refer to the attached files. Qatar Charity Begins Delivering 25,000 Tents to Gaza Doha, December 7, 2026 Qatar Charity (QC) has brought its first shipment of winter shelter aid into Gaza with support from…",
-  "ai_summary": "Qatar Charity has",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Qatar",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -715,20 +490,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: When every space has to do everything: How shelter plot arrangements shape daily life in displacement sites - Khan Younis Governorate, Gaza Strip | December 2026",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/when-every-space-has-do-everything-how-shelter-plot-arrangements-shape-daily-life-displacement-sites-khan-younis-governorate-gaza-strip-december-2026",
-  "time": "2026-12-14T05:58:27+00:00",
-  "brief": "Country: occupied Palestinian territory Sources: CCCM Cluster, International Federation of Red Cross and Red Crescent Societies, International Organization for Migration, Norwegian Refugee Council, Shelter Cluster, Shelter, Land and Site Coordination Cluster Please refer to the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -795,20 +556,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République Démocratique du Congo : Réunion Nationale - Cluster Abri, Terre et Coordination des Sites (ATCS/SLSC) - 10 décembre 2026 [Présentation]",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-reunion-nationale-cluster-abri-terre-et-coordination-des-sites-atcsslsc-10-decembre-2026-presentation",
-  "time": "2026-12-14T05:32:07+00:00",
-  "brief": "Country: Democratic Republic of the Congo Sources: International Federation of Red Cross and Red Crescent Societies, International Organization for Migration, Shelter, Land and Site Coordination Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -878,20 +625,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "CORE Emergency situation in Chad: Update on arrivals from Sudan (14 Dec. 2026)",
-  "url": "https://reliefweb.int/report/chad/core-emergency-situation-chad-update-arrivals-sudan-14-dec-2026",
-  "time": "2026-12-14T05:03:23+00:00",
-  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1288,19 +1021,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "Australia remembers Bondi Beach mass shooting a year after tragedy",
-  "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
-  "time": "2026-12-14T00:38:55+00:00",
-  "brief": "Australians fly flags at half-mast, will hold a minute's silence nationwide and memorial service at Sydney Opera House.",
-  "ai_summary": "Australia is marking one year since a mass shooting at Bondi Beach, with flags flown at half-mast and a nationwide minute's silence planned. A memorial service at the Sydney Opera House is also set to be held.",
-  "tags": [
-   "SURGE"
   ],
   "country": "Australia",
   "region": "Oceania"
