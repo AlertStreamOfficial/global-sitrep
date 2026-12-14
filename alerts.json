@@ -1,6 +1,33 @@
 [
  {
   "feed": "bbc-world",
+  "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+  "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T15:03:43+00:00",
+  "brief": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+  "ai_summary": "A earthquake in China's Gansu province has killed 61 people, and rescuers are searching for survivors in freezing weather. Dozens are believed to be trapped after the quake collapsed buildings and homes.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "bleeping",
+  "title": "Backup is now a security control: Building the 2027 MSP stack",
+  "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+  "time": "2026-12-14T15:01:11+00:00",
+  "brief": "[...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
   "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-14T14:56:59+00:00",
@@ -11,47 +38,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
-  "url": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss",
-  "time": "2026-12-14T14:50:52+00:00",
-  "brief": "The Greens' decision to back Mélenchon is not going to be a game-changer, analysts say.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Afghanistan Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/afghanistan/wfp-afghanistan-country-brief-december-2026",
-  "time": "2026-12-14T14:28:21+00:00",
-  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: HAÏTI : Réponse à l’échelle nationale Situation Report No.4 Au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/haiti/haiti-reponse-lechelle-nationale-situation-report-no4-au-31-octobre-2026",
-  "time": "2026-12-14T14:23:00+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Faits saillants •Les inondations dans le Grand Sud ont causé plus de 9,2 millions de dollars américains (environ 1,2 milliard de gourdes) de dommages agricoles dans…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -135,20 +121,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: UNHCR Regional Bureau for Europe: Mixed Movements Arrival Trends - 2026 Q3",
-  "url": "https://reliefweb.int/report/world/unhcr-regional-bureau-europe-mixed-movements-arrival-trends-2026-q3",
-  "time": "2026-12-14T14:03:09+00:00",
-  "brief": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. This report presents the latest trends and patterns in mixed movements towards Europe, based on UNHCR’s monitoring across key routes. Behind the figures are people driven to move by…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "aj-all",
   "title": "Drone attack on Sudan’s capital Khartoum kills one",
   "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
@@ -189,20 +161,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Cluster santé Tchad: rapport réunion mensuelle_Nov2026",
-  "url": "https://reliefweb.int/report/chad/cluster-sante-tchad-rapport-reunion-mensuellenov2026",
-  "time": "2026-12-14T13:53:30+00:00",
-  "brief": "Country: Chad Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "This document is",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
@@ -230,20 +188,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Attacks on Health Care in Myanmar: 16-30 November 2026",
-  "url": "https://reliefweb.int/report/myanmar/attacks-health-care-myanmar-16-30-november-2026",
-  "time": "2026-12-14T13:39:18+00:00",
-  "brief": "Country: Myanmar Source: Insecurity Insight Please refer to the attached file. Health care workers in Myanmar face an urgent and growing threat—armed drones targeting hospitals, mobile clinics, and aid operations. These attacks endanger lives and access to critical care. This…",
-  "ai_summary": "Insecurity Insight reports attacks on health care in Myanmar for 16-30 November 2",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Myanmar",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Security forces kill three terrorists in Khyber Pakhtunkhwa - RADIO PAKISTAN",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.radio.gov.pk/14-12-2026/security-forces-kill-three-terrorists-in-khyber-pakhtunkhwa&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3s33pC-yBPrrB8xqwCSyWP",
@@ -255,20 +199,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Yemen Humanitarian Situation Update No.3 (Escalation of Conflict in Yemen), 3 December 2026",
-  "url": "https://reliefweb.int/report/yemen/unicef-yemen-humanitarian-situation-update-no3-escalation-conflict-yemen-3-december-2026",
-  "time": "2026-12-14T13:20:30+00:00",
-  "brief": "Country: Yemen Source: UN Children's Fund Please refer to the attached file. Highlights 378,000 people (63,000 households) were displaced between 3 September and 29 November. Ta'iz, Lahj and Aden host 87 per cent of the displaced population, while continued fighting in Lahj has…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -295,90 +225,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF South Sudan Humanitarian Situation Report No. 9, 1-31 October 2026",
-  "url": "https://reliefweb.int/report/south-sudan/unicef-south-sudan-humanitarian-situation-report-no-9-1-31-october-2026",
-  "time": "2026-12-14T13:13:47+00:00",
-  "brief": "Countries: South Sudan, Sudan Source: UN Children's Fund Please refer to the attached file. Highlights Humanitarian conditions deteriorated as conflict, displacement and drought intensified food insecurity and disrupted essential services. By end-October, 484,198 people had been…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: UNICEF State of Palestine Humanitarian Winter Situation Update (Gaza Strip and West Bank) - 12 December 2026",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-winter-situation-update-gaza-strip-and-west-bank-12-december-2026",
-  "time": "2026-12-14T13:11:23+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Children's Fund Please refer to the attached file. Highlights The update highlights the continuing winter emergency in Gaza, where heavy rain has flooded displacement sites. At least six children have reportedly died from…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "South Sudan: Durable solutions roadmap for Central Equatoria State",
-  "url": "https://reliefweb.int/report/south-sudan/durable-solutions-roadmap-central-equatoria-state",
-  "time": "2026-12-14T13:08:04+00:00",
-  "brief": "Country: South Sudan Source: International Organization for Migration Please refer to the attached file. The roadmap was developed by the county governments of Yei River, Lainya, Morobo, Kajo-Keji, Juba and Terekeka, with support from the Relief and Rehabilitation Commission…",
-  "ai_summary": "The International Organization for Migration published a durable solutions roadm",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Poland: Shelter, Housing and Accommodation Sector - minutes notes (09 December 2026) [EN/PL]",
-  "url": "https://reliefweb.int/report/poland/poland-shelter-housing-and-accommodation-sector-minutes-notes-09-december-2026-enpl",
-  "time": "2026-12-14T13:03:22+00:00",
-  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "The UN High Commissio",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Poland",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Poland: Shelter, Housing and Accommodation Sector - presentation (09 December 2026) [EN/PL]",
-  "url": "https://reliefweb.int/report/poland/poland-shelter-housing-and-accommodation-sector-presentation-09-december-2026-enpl",
-  "time": "2026-12-14T13:03:14+00:00",
-  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "The UN High Commissioner for Refugees (UNHCR) published a presentation on shelter, housing, and accommodation in Poland, dated 09 December 2026, in",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Poland",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
-  "url": "https://reliefweb.int/report/world/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children-across-africa-and-asia",
-  "time": "2026-12-14T13:03:07+00:00",
-  "brief": "Countries: World, Afghanistan, Angola, Benin, Chad, Democratic Republic of the Congo, Lao People's Democratic Republic (the), Niger, Nigeria, Pakistan, Papua New Guinea, Somalia, Sudan, Togo, Zambia Source: Global Polio Eradication Initiative 14 December 2026 – Support from the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -474,20 +320,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine: Protection Case Management Standard Operating Procedures (SOPs)",
-  "url": "https://reliefweb.int/report/ukraine/protection-case-management-standard-operating-procedures-sops",
-  "time": "2026-12-14T12:18:39+00:00",
-  "brief": "Country: Ukraine Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "The document is a set",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -601,62 +433,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: West and Central Africa: 2026 Monitoring of the Flooding Situation - As of 30 November 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-monitoring-flooding-situation-30-november-2026",
-  "time": "2026-12-14T12:01:51+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Benin, Burkina Faso, Cabo Verde, Cameroon, Central African Republic, Congo, Equatorial Guinea, Gambia, Ghana, Guinea, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone Source: UN Office for the Coordination of Humanitarian…",
-  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) published a 2026 monitoring report on flooding in the Democratic",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "10. October 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/10-october-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T12:00:17+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "A 10 October 2026 \"At A Glance\" report covers the health sector in Lebanon. The excerpt cites the Health Cluster and the World Health Organ",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "08. August 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/08-august-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T11:59:26+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "The \"At a Glance\" report on the Lebanon health sector is dated 08 August 2026. It draws on sources from the Health Clu",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "06. June 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/06-june-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T11:58:41+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "This \"At a Glance\" report, dated 06 June 2026, covers the health sector in Lebanon. It is attributed to the Health Cluster and the World Health Organization, and",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
@@ -666,48 +442,6 @@
   "tags": [
    "SURGE",
    "POLITICS"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "07. July 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/07-july-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T11:56:38+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached files.",
-  "ai_summary": "This \"At a Glance\" report on the Lebanon health sector is dated 07 July 2026 and draws on sources including the Health Cluster and the World Health Organization. The excerpt contains no",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "05. May 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/05-may-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T11:54:57+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "04. April 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/04-april-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T11:54:14+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "An \"At a Glance\" report on the Lebanon health sector is dated 4 April 2026. According to the excerpt, its sources are the Health Cluster and the World Health Organization, and its details are in",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
   ],
   "country": "Lebanon",
   "region": "Middle East"
@@ -1038,20 +772,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-  "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T09:43:56+00:00",
-  "brief": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-  "ai_summary": "A earthquake in China's Gansu province has killed 61 people, and rescuers are searching for survivors in freezing weather. Dozens are believed to be trapped after the quake collapsed buildings and homes.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "China, Japan and South Korea bring competing interests to G20",
   "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
@@ -1186,6 +906,20 @@
   ],
   "country": "Kuwait",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Serbia bolsters security at military facilities following deadly blast",
+  "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+  "time": "2026-12-14T09:02:28+00:00",
+  "brief": "Officials are investigating what caused the explosion at an arms factory and have not ruled out sabotage.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2687,19 +2421,6 @@
   "time": "2026-12-11T17:30:58+00:00",
   "brief": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a…",
   "ai_summary": "Image-Line is emailing FL Studio users to install an \"important\" security update that fixes a code execution flaw affecting every version from FruityLoops 2.7 through 2026.1. The flaw can be triggered by opening a crafted .flp project file, which can run code on a user's computer.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-  "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-  "time": "2026-12-11T17:09:20+00:00",
-  "brief": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-  "ai_summary": "Following a July 2025 takedown of BlackSuit, German authorities announced on December 8 that investigators at the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office had continued monitoring the group and have now seized Chaos ransomware sites and confirmed a link between the two gangs. The excerpt is cut off, so details about the seizure's scope and the nature of the link are not available.",
   "tags": [
    "CYBER"
   ],
