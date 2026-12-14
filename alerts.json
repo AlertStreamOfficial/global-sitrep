@@ -1,5 +1,117 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439",
+  "time": "2026-12-14T00:04:32+00:00",
+  "brief": "On 10/12/2026, a forest fire started in Central African Republic, Sudan, until 13/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034449",
+  "time": "2026-12-14T00:04:26+00:00",
+  "brief": "On 10/12/2026, a forest fire started in Côte d'Ivoire, until 13/12/2026.",
+  "ai_summary": "A forest fire began in Côte d'Ivoire on 10/12/2026, according to a notification headlined \"Green forest fire notification in Côte d'Ivoire.\" The excerpt indicates the fire lasted until 13/12/2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Cameroon, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034448",
+  "time": "2026-12-14T00:04:23+00:00",
+  "brief": "On 10/12/2026, a forest fire started in Cameroon, Chad, until 13/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Cameroon",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034447",
+  "time": "2026-12-14T00:04:07+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Côte d'Ivoire, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Côte d'Ivoire on 11/12/2026 and continued until 13/12/2026. The headline describes it as a green forest fire notification, but the provided information does not specify the fire's cause, size, location, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Africa",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
+  "time": "2026-12-14T00:04:03+00:00",
+  "brief": "On 11/12/2026, a forest fire started in South Africa, until 13/12/2026.",
+  "ai_summary": "A forest fire began in South Africa on 11/12/2026 and continued until 13/12/2026, according to the notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "IOM Yemen Dispatch November 2026",
+  "url": "https://reliefweb.int/report/yemen/iom-yemen-dispatch-november-2026",
+  "time": "2026-12-14T00:02:34+00:00",
+  "brief": "Countries: Yemen, Djibouti, Somalia Source: International Organization for Migration Please refer to the attached file. SITUATION OVERVIEW Yemen’s security and humanitarian situation continued to deteriorate in November as Ansar Allah (AA) forces consolidated territorial gains…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034455",
+  "time": "2026-12-14T00:02:17+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and continued until 13/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
+  "time": "2026-12-14T00:01:36+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and was active until 13/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "reliefweb",
   "title": "Greece: More than half of people arrested for \"smuggling\" after arriving in Crete are children",
   "url": "https://reliefweb.int/report/greece/more-half-people-arrested-smuggling-after-arriving-crete-are-children",
@@ -12,19 +124,6 @@
   ],
   "country": "Greece",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "7 year old boy recounts 73 days in ICE detention",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss",
-  "time": "2026-12-13T23:50:10+00:00",
-  "brief": "A seven-year-old has recounted what it was like locked up in an ICE detention facility for 73 days.",
-  "ai_summary": "A seven-year-old boy has recounted his experience of being held in an ICE detention facility for 73 days. The provided text does not include further details about the circumstances of his detention or his account.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -646,20 +745,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034388",
-  "time": "2026-12-13T20:07:25+00:00",
-  "brief": "On 08/12/2026, a forest fire started in Australia, until 11/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 08/12/2026 and was expected to last until 11/12/2026, according to the excerpt. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "ga-terror",
   "title": "Inside Jenin today: Shuttered shops, cafes, and the IDF's new security system | The Jerusalem Post",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/middle-east/article-917960&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw21r22b16PasXCTzmdH47vN",
@@ -751,90 +836,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Côte d'Ivoire",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034449",
-  "time": "2026-12-13T20:02:47+00:00",
-  "brief": "On 10/12/2026, a forest fire started in Côte d'Ivoire, until 13/12/2026.",
-  "ai_summary": "A forest fire began in Côte d'Ivoire on 10/12/2026, according to a notification headlined \"Green forest fire notification in Côte d'Ivoire.\" The excerpt indicates the fire lasted until 13/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Côte d'Ivoire",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439",
-  "time": "2026-12-13T20:02:42+00:00",
-  "brief": "On 10/12/2026, a forest fire started in Central African Republic, Sudan, until 13/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Cameroon, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034448",
-  "time": "2026-12-13T20:02:23+00:00",
-  "brief": "On 10/12/2026, a forest fire started in Cameroon, Chad, until 13/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Cameroon",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Côte d'Ivoire",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034447",
-  "time": "2026-12-13T20:01:42+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Côte d'Ivoire, until 13/12/2026.",
-  "ai_summary": "A forest fire started in Côte d'Ivoire on 11/12/2026 and continued until 13/12/2026. The headline describes it as a green forest fire notification, but the provided information does not specify the fire's cause, size, location, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Côte d'Ivoire",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Africa",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
-  "time": "2026-12-13T20:01:34+00:00",
-  "brief": "On 11/12/2026, a forest fire started in South Africa, until 13/12/2026.",
-  "ai_summary": "A forest fire began in South Africa on 11/12/2026 and continued until 13/12/2026, according to the notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Africa",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
-  "time": "2026-12-13T20:00:47+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 12/12/2026 and was active until 13/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -1159,7 +1160,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/world/asia/india-stands-steadfast-in-its-commitment-to-combat-terrorism-jaishankar-remembers-parliament-attack-victims20261213142010/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw01YRh5LdqZeekx3GhGqQLi",
   "time": "2026-12-13T18:24:50+00:00",
   "brief": "... terrorist attack 25 years ago, reiterating India's commitment to combating terrorism in all its forms and manifestations.",
-  "ai_summary": "",
+  "ai_summary": "External Affairs Minister S. Jaishankar marked the anniversary of a terrorist attack that occurred",
   "tags": [
    "TERRORISM"
   ],
@@ -1571,6 +1572,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+  "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+  "time": "2026-12-13T15:41:55+00:00",
+  "brief": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
+  "ai_summary": "Iran's authorities have responded defiantly as US measures squeeze Chinese purchases of Iranian oil. According to the report, China has cut its consumption and bought from other suppliers, but it is expected to resume importing Iranian crude.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "'Will you apologize?': Sikorski blasts German far-right leader's WWII remarks - TVP World",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://tvpworld.com/97022739/polands-fm-slams-afd-leader-for-calling-allied-wwii-raids-crime-against-humanity&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0v3Jmc_okRfKGcd4ks9zNW",
@@ -1786,7 +1800,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034413",
   "time": "2026-12-13T08:01:15+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 12/12/2026.",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
   "ai_summary": "A forest fire in Australia was reported starting on 11/12/2026, according to the excerpt. The excerpt indicates the fire was active until 12/12/2026, and the headline describes it as a \"green\" forest fire notification.",
   "tags": [
    "SURGE",
@@ -2001,7 +2015,7 @@
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034415",
   "time": "2026-12-12T16:08:46+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 12/12/2026.",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 13/12/2026.",
   "ai_summary": "A forest fire in South",
   "tags": [
    "SURGE",
@@ -2084,7 +2098,7 @@
   "title": "Green forest fire notification in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034411",
   "time": "2026-12-12T12:08:15+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Africa, until 12/12/2026.",
+  "brief": "On 09/12/2026, a forest fire started in South Africa, until 13/12/2026.",
   "ai_summary": "A forest fire in South Africa started on 9 December 2026 and was reported as lasting until 12 December 2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, location, size, or impact.",
   "tags": [
    "SURGE",
@@ -2098,7 +2112,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034414",
   "time": "2026-12-12T12:03:06+00:00",
-  "brief": "On 10/12/2026, a forest fire started in Australia, until 12/12/2026.",
+  "brief": "On 10/12/2026, a forest fire started in Australia, until 13/12/2026.",
   "ai_summary": "A forest fire in Australia started on 10/12/2026 and was active until 12/12/2026. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
@@ -2178,7 +2192,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034410",
   "time": "2026-12-12T08:03:08+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 12/12/2026.",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
   "ai_summary": "A forest fire started in Australia on 11/12/2026 and was expected to continue until 12/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its size, cause, or impact.",
   "tags": [
    "SURGE",
@@ -2233,7 +2247,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
   "time": "2026-12-12T00:04:03+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Australia, until 12/12/2026.",
+  "brief": "On 09/12/2026, a forest fire started in Australia, until 13/12/2026.",
   "ai_summary": "A forest fire started in Australia on 09/12/2026 and was expected to last until 12/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about the fire's cause, size, or location within Australia.",
   "tags": [
    "SURGE",
@@ -2247,7 +2261,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034400",
   "time": "2026-12-12T00:03:30+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Central African Republic, until 12/12/2026.",
+  "brief": "On 09/12/2026, a forest fire started in Central African Republic, until 13/12/2026.",
   "ai_summary": "A forest fire began in the Central African Republic on 09/12/2026 and was set to run until 12/12/2026, according to a notification labeled green. The headline and excerpt do not provide further details about the fire's size, cause, location within the country, or impact.",
   "tags": [
    "SURGE",
@@ -2652,20 +2666,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Pakistan Market Monitor Report - November 2026",
-  "url": "https://reliefweb.int/report/pakistan/wfp-pakistan-market-monitor-report-november-2026",
-  "time": "2026-12-11T10:30:14+00:00",
-  "brief": "Country: Pakistan Source: World Food Programme Please refer to the attached files. OCTOBER HIGHLIGHTS • The Consumer Price Index (CPI)1 increased by 1.08 percent in October compared to the previous month, driven mainly by transport, higher energy, communication, and food costs.…",
-  "ai_summary": "The World Food Programme's Pakistan Market Monitor Report for November 2026 states that the Consumer Price Index rose 1.08",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
   "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
@@ -2684,7 +2684,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034344",
   "time": "2026-12-11T09:40:37+00:00",
-  "brief": "On 10/12/2026, a forest fire started in Australia, until 11/12/2026.",
+  "brief": "On 10/12/2026, a forest fire started in Australia, until 13/12/2026.",
   "ai_summary": "A forest fire started in Australia on 10/12/2026 and was set to continue until 11/12/2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about the fire's cause, size, location, or status.",
   "tags": [
    "SURGE",
