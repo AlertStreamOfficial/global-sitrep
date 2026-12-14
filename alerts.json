@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Satellite images show devastation of Serbia blast",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
+  "time": "2026-12-14T00:23:46+00:00",
+  "brief": "Satellite images show the devastation around a Serbian explosives factory before and after deadly blasts rocked Baric.",
+  "ai_summary": "Satellite images show the devastation around an explosives factory in Baric, Serbia, before and after deadly blasts struck the site. The images compare the area's condition before and after the explosions, though the excerpt provides no further details on the cause or casualties.",
+  "tags": [
+   "SURGE",
+   "TERRORISM"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
@@ -651,7 +665,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-ad-dale-governorate-humanitarian-presence-4ws-october-2026",
   "time": "2026-12-13T20:43:16+00:00",
   "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "This document is a 4Ws (Who, What, Where, When) humanitarian presence overview for",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1500,19 +1514,6 @@
   "tags": [
    "SURGE",
    "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Arsenal end winless run to take charge at the top of Premier League",
-  "url": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league?traffic_source=rss",
-  "time": "2026-12-13T16:17:44+00:00",
-  "brief": "Premier League champions end six-match winless streak in all competitions with 4-1 home football win over Bournemouth.",
-  "ai_summary": "Arsenal",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
