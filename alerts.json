@@ -1,5 +1,20 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "At least 13 killed in armed attack in Colombia, president says",
+  "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T15:59:13+00:00",
+  "brief": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+  "ai_summary": "Six soldiers were killed and nine were injured in drone attacks in Colombia, according",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Colombia",
+  "region": "South America"
+ },
+ {
   "feed": "reliefweb",
   "title": "Mr. Mohamed Yahya, ASG for Humanitarian Affairs, on behalf of Mr. Tom Fletcher, USG for Humanitarian Affairs and Emergency Relief Coordinator – Briefing to the Security Council on the humanitarian situation in Syria, 11 December 2026",
   "url": "https://reliefweb.int/report/syrian-arab-republic/mr-mohamed-yahya-asg-humanitarian-affairs-behalf-mr-tom-fletcher-usg-humanitarian-affairs-and-emergency-relief-coordinator-briefing-security-council-humanitarian-situation-syria-11-december-2026",
@@ -28,6 +43,19 @@
   "region": "Europe"
  },
  {
+  "feed": "ga-terror",
+  "title": "Syrian forces carry out wide-ranging assault on ISIS across north - The National News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenationalnews.com/news/mena/2026/12/14/syria-isis-aleppo/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw27QgOHriIw1_pZBDCIEz36",
+  "time": "2026-12-14T15:25:40+00:00",
+  "brief": "Member of counter-terrorism force killed in suicide bombing during raid near Aleppo ... Elite Syrian forces attacked ISIS cells across the country's ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Galliani elected president of crisis-hit Italian Football Federation",
   "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
@@ -53,6 +81,19 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Police shoot dead 2 attackers in KP's Bajaur after assault on polio vaccination team - Dawn",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2051172&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2rZ6EliYZeC40QEh1L6NqF",
+  "time": "2026-12-14T15:10:33+00:00",
+  "brief": "He was among the facilitators of a suicide attack at an imambargah on the outskirts of Islamabad in February, it added. The statement said ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -407,7 +448,7 @@
   "url": "https://reliefweb.int/report/chad/cluster-sante-tchad-rapport-reunion-mensuellenov2026",
   "time": "2026-12-14T13:53:30+00:00",
   "brief": "Country: Chad Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "This document is a mon",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -670,21 +711,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-  "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T12:38:03+00:00",
-  "brief": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-  "ai_summary": "Six soldiers were killed and nine were injured in drone attacks in Colombia, according",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Colombia",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -2014,32 +2040,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Islamic State Member Blows Himself Up During Aleppo Operation, Killing Syrian Security Officer",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://newscord.org/article/islamic-state-member-blows-himself-up-during-aleppo-operation-killing-syrian-sec--Story_20261213_73aecced&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw36HyJlZr2_M-UncqinySSV",
-  "time": "2026-12-13T21:58:08+00:00",
-  "brief": "Other angles in this collection. Attack framed as suicide blast during raid. 6 outlets · 6 headlines. A smaller set of headlines stresses that an ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Syrian special forces member killed, security officer injured in separate anti-ISIS raids in Aleppo",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aa.com.tr/en/middle-east/syrian-special-forces-member-killed-security-officer-injured-in-separate-anti-isis-raids-in-aleppo/4157490&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1vbtgq5AYlG6Zbl6EiaSPN",
-  "time": "2026-12-13T21:53:42+00:00",
-  "brief": "Suicide blast kills special forces member in Aleppo city, while clashes ... Wisconsin mosque attack suspect reportedly cited report published by British ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
