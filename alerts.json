@@ -1,5 +1,18 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+  "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+  "time": "2026-12-14T09:20:39+00:00",
+  "brief": "The Iran-backed group has organised nearly two weeks of rallies to keep up pressure on authorities over a weapons case.",
+  "ai_summary": "Pro-Hezbollah protesters have blocked roads near Lebanon's central bank, according to the headline. The Iran-backed group has organized nearly two weeks of rallies to pressure authorities over a weapons case.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Burnham will call out Putin if he joins G20 via video",
   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
@@ -20,7 +33,7 @@
   "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
   "time": "2026-12-14T09:07:40+00:00",
   "brief": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
-  "ai_summary": "",
+  "ai_summary": "Aston Martin has ended its Formula 1 sponsorship deal with Ondas, a US drone maker with links to Israel. Several Aston Martin staff members reportedly quit in protest after being asked to promote the company.",
   "tags": [
    "SURGE"
   ],
@@ -287,6 +300,19 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+  "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T07:54:07+00:00",
+  "brief": "IndiGo said its systems had been restored and operations were returning to normal.",
+  "ai_summary": "IndiGo, India's largest airline, cancelled more than 200 flights following a Microsoft outage. The airline said its systems had been restored and operations were returning to normal.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "Fiji: Pacific Region Update 3: El Niño Monitoring - Regional Summary (As of 04 December 2026)",
   "url": "https://reliefweb.int/report/fiji/pacific-region-update-3-el-nino-monitoring-regional-summary-04-december-2026",
@@ -485,6 +511,19 @@
   ],
   "country": "Germany",
   "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Race to find survivors as dozens feared trapped in India coal mine",
+  "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T06:57:45+00:00",
+  "brief": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+  "ai_summary": "An explosion at a coal mine in West Bengal, India, has left at least 40 workers feared trapped underground. Rescue teams are racing to find survivors.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -763,7 +802,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/qatar-charity-begins-delivering-25000-tents-gaza",
   "time": "2026-12-14T06:04:30+00:00",
   "brief": "Country: occupied Palestinian territory Source: Qatar Charity Please refer to the attached files. Qatar Charity Begins Delivering 25,000 Tents to Gaza Doha, December 7, 2026 Qatar Charity (QC) has brought its first shipment of winter shelter aid into Gaza with support from…",
-  "ai_summary": "",
+  "ai_summary": "Qatar Charity (QC) announced from Doha on December 7, 2026, that it has brought",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1211,19 +1250,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss",
-  "time": "2026-12-14T02:10:26+00:00",
-  "brief": "France’s far-right leader Marine Le Pen lashed out at undocumented migrants during a visit to the island of Mayotte.",
-  "ai_summary": "Far-right French leader Marine Le Pen criticized undocumented migrants during a visit to the island of Mayotte, according to the excerpt. The headline describes her campaign there as curious, but the excerpt provides no further details about the campaign itself.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2097,20 +2123,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-  "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T11:33:40+00:00",
-  "brief": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-  "ai_summary": "Republicans won the last two U.S. House seats of the midterm elections in Louisiana's runoffs on Saturday. The vote was needed because no candidate won a majority in the November midterms.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "Smoke rises from site of Serbia blast as cause remains unclear",
   "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-13T10:38:08+00:00",
@@ -2149,32 +2161,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-  "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T04:13:21+00:00",
-  "brief": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-  "ai_summary": "A Cuban migr",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-  "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T00:33:20+00:00",
-  "brief": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-  "ai_summary": "The BBC interviewed filmmaker Karan Johar as his",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
