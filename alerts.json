@@ -1,5 +1,33 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+  "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T10:30:41+00:00",
+  "brief": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+  "ai_summary": "Israel's cabinet has approved an inquiry into the 7 October 2023 attack, the first time the country will investigate the authorities' failures that enabled the deadly Hamas-led assault. The move marks the first official examination of those failures.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Russia 14/12/2026 10:08 UTC, 3 thousand in MMI>=IV.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
+  "time": "2026-12-14T10:24:59+00:00",
+  "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Pakistan: Capacity Building Workshops for District and Provincial Coordinators",
   "url": "https://reliefweb.int/report/pakistan/capacity-building-workshops-district-and-provincial-coordinators",
@@ -125,7 +153,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "China earthquake kills at least 61 : Why Gansu region is so vulnerable",
+  "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
   "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
   "time": "2026-12-14T09:53:22+00:00",
   "brief": "Dozens of people are trapped in the rubble in freezing temperatures, with thousands of homes damaged.",
@@ -136,20 +164,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-  "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T09:52:37+00:00",
-  "brief": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-  "ai_summary": "Israel's cabinet has approved an inquiry into the 7 October 2023 attack, the first time the country will investigate the authorities' failures that enabled the deadly Hamas-led assault. The move marks the first official examination of those failures.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -2368,20 +2382,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Africa",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034411",
-  "time": "2026-12-12T12:08:15+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Africa, until 13/12/2026.",
-  "ai_summary": "A forest fire began in South Africa on 09/12/2026 and was reported as lasting until 13/12/2026. The headline describes it as a green forest fire notification, but the source provides no further details about its cause, size, location, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Africa",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
