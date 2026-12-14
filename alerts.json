@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+  "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+  "time": "2026-12-14T14:04:56+00:00",
+  "brief": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+  "ai_summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands by exploiting a flaw in Microsoft 365 dubbed SoftSeal. The emails passed Microsoft 365's email authentication checks, allowing the spoofed brands to appear legitimate.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Cluster santé Tchad: rapport réunion mensuelle_Nov2026",
   "url": "https://reliefweb.int/report/chad/cluster-sante-tchad-rapport-reunion-mensuellenov2026",
@@ -121,6 +134,20 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Poland: Shelter, Housing and Accommodation Sector - minutes notes (09 December 2026) [EN/PL]",
+  "url": "https://reliefweb.int/report/poland/poland-shelter-housing-and-accommodation-sector-minutes-notes-09-december-2026-enpl",
+  "time": "2026-12-14T13:03:22+00:00",
+  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Poland",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -629,20 +656,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Türkiye Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/turkiye/wfp-turkiye-country-brief-november-2026",
-  "time": "2026-12-14T11:05:25+00:00",
-  "brief": "Country: Türkiye Source: World Food Programme Please refer to the attached file. IN NUMBERS 28,108 people assisted in September 25,349 people assisted in October USD 0.57 M cash transferred between September-October 2026 USD 0.64 M required in the next six months (December 2026…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Turkey",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -1244,7 +1257,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
   "time": "2026-12-14T07:45:38+00:00",
   "brief": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
-  "ai_summary": "",
+  "ai_summary": "Two teenagers were reportedly killed in a farm in Bihar state, a death the headline describes as a \"killing\" of students. The excerpt says the deaths come amid a rise in anti-Muslim hate crimes and speech since Narendra Modi became prime minister.",
   "tags": [
    "SURGE"
   ],
@@ -2718,19 +2731,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "bleeping",
-  "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-  "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-  "time": "2026-12-11T15:01:11+00:00",
-  "brief": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the…",
-  "ai_summary": "Enterprises heavily secure endpoints, cloud infrastructure, and identity systems but often leave mobile networks as a significant security blind spot. The article argues that businesses should treat mobile connectivity as critical infrastructure and explains how to defend against threats at that level.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
