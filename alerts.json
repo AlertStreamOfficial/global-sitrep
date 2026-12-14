@@ -1,6 +1,20 @@
 [
  {
   "feed": "aj-all",
+  "title": "Earthquake in northwest China kills at least 39",
+  "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+  "time": "2026-12-14T03:02:15+00:00",
+  "brief": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
+  "ai_summary": "An earthquake in northwest China has killed at least 39 people, according to the headline. State media report that the quake struck Gansu province at 5:13 a.m. local time, collapsing several homes and buildings.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
   "title": "New dawn for Italian football after under-17 World Cup win",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
   "time": "2026-12-14T02:52:21+00:00",
@@ -1372,20 +1386,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
-  "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss",
-  "time": "2026-12-13T19:30:00+00:00",
-  "brief": "Incoming Prime Minister Gadi Eisenkot is being cast as Israel's redemption.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
   "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
@@ -1850,10 +1850,10 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Somalia: Access Severity Map 2026 Cover note and regional access overview",
-  "url": "https://reliefweb.int/report/somalia/somalia-access-severity-map-2026-cover-note-and-regional-access-overview",
+  "title": "Somalia: Access Severity Map 2026 - Cover note and regional access overview (As of 25 November 2026)",
+  "url": "https://reliefweb.int/report/somalia/somalia-access-severity-map-2026-cover-note-and-regional-access-overview-25-november-2026",
   "time": "2026-12-13T12:51:10+00:00",
-  "brief": "Country: Somalia Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
+  "brief": "Country: Somalia Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Summary The 2026 Access Severity Map covers 90 districts and 18 regions. The overall access picture in 2026 remains mixed. The analysis points to access…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -2054,10 +2054,10 @@
  },
  {
   "feed": "reliefweb",
-  "title": "South Sudan: From Antalya to Addis Ababa, Advancing Climate Priorities and the Politics of Who Pays",
-  "url": "https://reliefweb.int/report/south-sudan/antalya-addis-ababa-advancing-climate-priorities-and-politics-who-pays",
+  "title": "World: From Antalya to Addis Ababa, Advancing Climate Priorities and the Politics of Who Pays",
+  "url": "https://reliefweb.int/report/world/antalya-addis-ababa-advancing-climate-priorities-and-politics-who-pays",
   "time": "2026-12-12T22:18:42+00:00",
-  "brief": "Country: South Sudan Source: United Nations Population Fund Please refer to the attached file. Disclaimer This article was written in the author’s personal capacity. The views expressed are those of the author and do not necessarily reflect the views or official positions of the…",
+  "brief": "Country: World Source: United Nations Population Fund Please refer to the attached file. Disclaimer This article was written in the author’s personal capacity. The views expressed are those of the author and do not necessarily reflect the views or official positions of the…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -2086,7 +2086,7 @@
   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-12T19:36:43+00:00",
   "brief": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-  "ai_summary": "",
+  "ai_summary": "An overnight explosion occurred in Barič, near Belgrade, Serb",
   "tags": [
    "SURGE"
   ],
@@ -2109,8 +2109,8 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Yemen Humanitarian Fund 2026 First Standard and Reserve Allocations and CERF Rapid Response (December 2026)",
-  "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-fund-2026-first-standard-and-reserve-allocations-and-cerf-rapid-response-december-2026",
+  "title": "Yemen Humanitarian Fund: First Standard and Reserve Allocations and CERF Rapid Response (December 2026)",
+  "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-fund-first-standard-and-reserve-allocations-and-cerf-rapid-response-december-2026",
   "time": "2026-12-12T18:41:43+00:00",
   "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. In August, the Yemen Humanitarian Fund (YHF) and the Central Emergency Response Fund (CERF) jointly allocated US$40 million to Yemen’s districts with the…",
   "ai_summary": "",
