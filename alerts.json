@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "World: Ten Countries Announce New Compacts to Strengthen Health Systems",
+  "url": "https://reliefweb.int/report/world/ten-countries-announce-new-compacts-strengthen-health-systems",
+  "time": "2026-12-14T07:03:58+00:00",
+  "brief": "Countries: World, Armenia, Cameroon, Central African Republic, Côte d'Ivoire, Egypt, Ethiopia, Ghana, Indonesia, Kenya, Nigeria, Pakistan, Senegal, Sierra Leone, Tunisia, United Republic of Tanzania Source: World Bank World Bank Group health programs reach 742 million, nearly…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Armenia",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
   "title": "World: Caribbean disaster management leaders advance data-driven approaches to address disaster displacement",
   "url": "https://reliefweb.int/report/world/caribbean-disaster-management-leaders-advance-data-driven-approaches-address-disaster-displacement",
   "time": "2026-12-14T07:02:32+00:00",
@@ -28,6 +42,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Nithya Raman sworn in as Los Angeles mayor",
+  "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
+  "time": "2026-12-14T06:50:00+00:00",
+  "brief": "Raman says the US city is suffering from a 'crisis of spirit' and urges residents to 'raise your expectations'.",
+  "ai_summary": "Nithya Raman was sworn in as mayor of Los Angeles. In her remarks, she said the",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "reliefweb",
   "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 13.12.2026 midnight)",
   "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-13122026-midnight",
@@ -39,6 +66,19 @@
    "REGIONAL"
   ],
   "country": "Sri Lanka",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Search underway for dozens trapped by India mine blast",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
+  "time": "2026-12-14T06:48:23+00:00",
+  "brief": "At least two workers have died and dozens remain trapped after a coal mine explosion in India's West Bengal state.",
+  "ai_summary": "A coal mine explosion in India's West Bengal state has killed at least two workers and left dozens more trapped. Search efforts are underway to reach those still missing.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
   "region": "Asia"
  },
  {
@@ -414,20 +454,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "CORE Situation d'urgence au Tchad : Mise à jour des arrivées du Soudan (14 Dec. 2026)",
-  "url": "https://reliefweb.int/report/chad/core-situation-durgence-au-tchad-mise-jour-des-arrivees-du-soudan-14-dec-2026",
-  "time": "2026-12-14T04:03:25+00:00",
-  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Haqqani: My Mother Refused to Halt Suicide Attacks to Save Anas - Afghanistan",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://thekabultribune.com/en/0012230&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2T4xYCxDmXTxkTiO02EJGh",
@@ -563,13 +589,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Forty Indian coal miners feared trapped after mine explosion",
+  "title": "Two killed, dozens trapped after Indian coal mine explosion",
   "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
   "time": "2026-12-14T02:15:28+00:00",
-  "brief": "Officials say rescue operations under way after Sunday evening blast in West Bengal; local media report two deaths",
+  "brief": "Official in India's West Bengal state says 48 workers are feared trapped underground after the blast.",
   "ai_summary": "Forty Indian coal miners are feared trapped after a mine explosion on Sunday evening in West Bengal, and officials say rescue operations are under way. Local media report two deaths.",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "CONFLICT"
   ],
   "country": "India",
   "region": "Asia"
@@ -619,7 +646,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/gmanews/posts/watch-eyewitness-video-captured-a-large-mushroom-cloud-over-an-industrial-area-i/1830248562480126/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3YYsBsRoWfQIf1ttzTLSvw",
   "time": "2026-12-14T01:59:12+00:00",
   "brief": "WATCH: Eyewitness video captured a large mushroom cloud over an industrial area in Belgrade following a series of deadly blasts on Saturday, Dec.",
-  "ai_summary": "",
+  "ai_summary": "Eyewitness video captured a large mushroom cloud over an industrial area in Belgrade. The cloud appeared after a series",
   "tags": [
    "TERRORISM"
   ],
@@ -1233,19 +1260,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Somalia relaunches its national airline after a 35-year hiatus",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
-  "time": "2026-12-13T21:59:16+00:00",
-  "brief": "Three Somali aircraft have landed at Mogadishu’s international airport to mark the relaunch of the national airline.",
-  "ai_summary": "Somalia has relaunched its national airline after a 35-year hiatus, according to the headline. Three Somali aircraft landed at Mogadishu's international airport to mark the relaunch.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Islamic State Member Blows Himself Up During Aleppo Operation, Killing Syrian Security Officer",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://newscord.org/article/islamic-state-member-blows-himself-up-during-aleppo-operation-killing-syrian-sec--Story_20261213_73aecced&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw36HyJlZr2_M-UncqinySSV",
@@ -1257,20 +1271,6 @@
   ],
   "country": "Syria",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-  "time": "2026-12-13T21:55:19+00:00",
-  "brief": "David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.",
-  "ai_summary": "Milwaukee is mourning David Alston, a mosque volunteer who was shot and killed in an attack on a mosque in the city. He is being remembered as a hero for his actions.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
