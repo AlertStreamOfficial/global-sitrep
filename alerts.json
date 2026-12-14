@@ -2282,20 +2282,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-  "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T00:32:35+00:00",
-  "brief": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
-  "ai_summary": "Jessica Lancini, who was serving a 30-year sentence for murdering her husband, escaped jail by impersonating her daughter. She has been on the run",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
@@ -2336,6 +2322,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Remarks by Deputy Special Envoy for Syria to the Security Council [as delivered] (11 December 2026)",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/remarks-deputy-special-envoy-syria-security-council-delivered-11-december-2026",
+  "time": "2026-12-11T23:03:15+00:00",
+  "brief": "Country: Syrian Arab Republic Source: UN Department of Political and Peacebuilding Affairs New York, UN Claudio Cordone, Deputy Special Envoy of the Secretary-General for Syria Mr. President, It has been two years since the fall of the Assad regime, and Syria is already a…",
+  "ai_summary": "On 11",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -2512,20 +2512,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 30 (30 November - 6 December 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-30-30-november-6-december-2026",
-  "time": "2026-12-11T17:03:22+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Burundi, Ethiopia, Kenya, South Sudan, Uganda Source: International Organization for Migration Please refer to the attached file. REGIONAL RESPONSE AT A GLANCE Across affected and priority preparedness countries, IOM has supported 313…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
