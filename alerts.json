@@ -1,5 +1,33 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Mr. Mohamed Yahya, ASG for Humanitarian Affairs, on behalf of Mr. Tom Fletcher, USG for Humanitarian Affairs and Emergency Relief Coordinator – Briefing to the Security Council on the humanitarian situation in Syria, 11 December 2026",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/mr-mohamed-yahya-asg-humanitarian-affairs-behalf-mr-tom-fletcher-usg-humanitarian-affairs-and-emergency-relief-coordinator-briefing-security-council-humanitarian-situation-syria-11-december-2026",
+  "time": "2026-12-14T15:52:00+00:00",
+  "brief": "Country: Syrian Arab Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. As delivered Mr. President, Two years into Syria’s political transition, Syrians have witnessed developments that would have seemed unimaginable only…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+  "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+  "time": "2026-12-14T15:31:27+00:00",
+  "brief": "Moscow adds third holiday 'ceasefire' as US-backed pauses continue, but peace efforts remain stalled.",
+  "ai_summary": "Russia has agreed to an additional holiday pause in hostilities against Ukraine, its third such holiday \"ceasefire,\" according to the headline and excerpt. The excerpt adds that these pauses come as US-backed efforts continue, but that broader peace efforts remain stalled.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Galliani elected president of crisis-hit Italian Football Federation",
   "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
@@ -84,7 +112,7 @@
   "title": "Backup is now a security control: Building the 2027 MSP stack",
   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
   "time": "2026-12-14T15:01:11+00:00",
-  "brief": "[...]",
+  "brief": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027.…",
   "ai_summary": "The headline states that backup is now a",
   "tags": [
    "CYBER"
@@ -340,7 +368,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.syr.edu/2026/12/14/university-will-mark-38th-anniversary-of-pan-am-103-bombing-dec-21/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3fMqleNX1TFSFv4w7pWsLr",
   "time": "2026-12-14T13:59:27+00:00",
   "brief": "The 1988 bombing over Lockerbie, Scotland, claimed the lives of 270 people, including 35 Syracuse University study abroad students. Kelly Homan ...",
-  "ai_summary": "",
+  "ai_summary": "Syracuse University will mark the 38th anniversary of the Pan Am",
   "tags": [
    "TERRORISM"
   ],
@@ -965,21 +993,7 @@
   "url": "https://reliefweb.int/report/lebanon/07-july-2026-glance-report-lebanon-health-sector",
   "time": "2026-12-14T11:56:38+00:00",
   "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached files.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "05. May 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/05-may-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T11:54:57+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "This \"At a Glance\" report on the Lebanon health sector is dated 07 July 2026. It cites the Health Cluster and the World Health Organization as",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1047,7 +1061,7 @@
   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
   "time": "2026-12-14T11:40:03+00:00",
   "brief": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might…",
-  "ai_summary": "",
+  "ai_summary": "CI/CD pipeline security depends on controlling who can modify workflows, which production systems jobs can access, and how deployment credentials are used. The excerpt states that CI/CD workflows with production access should be governed like any other privileged identity.",
   "tags": [
    "CYBER"
   ],
@@ -1442,19 +1456,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Hezbollah warns of expanding Lebanon protests if demands ignored",
-  "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-  "time": "2026-12-14T09:20:39+00:00",
-  "brief": "The Iran-backed group has organised nearly two weeks of rallies to keep up pressure on authorities over a weapons case.",
-  "ai_summary": "Pro-Hezbollah protesters have blocked roads near Lebanon's central bank, according to the headline. The Iran-backed group has organized nearly two weeks of rallies to pressure authorities over a weapons case.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
