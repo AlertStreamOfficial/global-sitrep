@@ -1,5 +1,32 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Ukraine: Humanitarian Access Snapshot (September - October 2026)",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-access-snapshot-september-october-2026",
+  "time": "2026-12-14T16:27:46+00:00",
+  "brief": "Country: Ukraine Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Humanitarian access across Ukraine remained challenging in September-October 2026. While the overall number of reported humanitarian access incidents…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+  "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T16:23:19+00:00",
+  "brief": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034463",
@@ -173,7 +200,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
   "time": "2026-12-14T15:42:48+00:00",
   "brief": "Over a dozen people have reportedly been killed after a five-storey building collapsed in Bukavu, eastern DR Congo.",
-  "ai_summary": "",
+  "ai_summary": "A five-storey building collapsed in Bukavu, in eastern DR Congo. The",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -372,7 +399,7 @@
   "url": "https://reliefweb.int/report/haiti/bulletin-protection-de-lenfance-haiti-trimestre-32026",
   "time": "2026-12-14T14:39:16+00:00",
   "brief": "Country: Haiti Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Protection Cluster",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -893,6 +920,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Southwest Atlanta meeting to address mosque attacks - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dg36nHVPPPGw&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1aq3Cv2QJJk34I-z-_0oMe",
+  "time": "2026-12-14T12:29:06+00:00",
+  "brief": "... attack, announce heightened worship security precautions, and call ... Details emerge after terror attack on a Milwaukee mosque. WFAA. New. 343 ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Defense ministry planning NT$32.2bn drone procurement - Taipei Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869455&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2tackaFcDaFQ5jo6kFSEku",
   "time": "2026-12-14T12:23:59+00:00",
@@ -1055,20 +1095,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "06. June 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/06-june-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T11:58:41+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
@@ -1094,6 +1120,19 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Troops Foil Terrorist Attacks , Rescue 8 Hostages in Sokoto, Zamfara - PRNigeria News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://prnigeria.com/2026/12/14/troops-foil-terrorist-attacks-3/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3EtDupVvByYt-6B0lRlfuS",
+  "time": "2026-12-14T11:51:56+00:00",
+  "brief": "Similarly, in Zamfara State, troops foiled a terrorist attack along the Anka–Gada Mayya Road, rescuing two abducted commuters and recovering a ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1644,32 +1683,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "'Mass casualty attack': Brisbane teen accused of terror act plan | Nine.com.au",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nine.com.au/australia-news/qld/mass-casualty-attack-brisbane-teen-accused-of-terror-act-plan-20261214-p61mcq.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2h7yfCJeZ4OwUcIVBGL-TT",
-  "time": "2026-12-14T08:01:55+00:00",
-  "brief": "The 18-year-old, while allegedly planning a terrorist act , researched how to access firearms and drafted a manifesto. Man charged with hundreds of ...",
-  "ai_summary": "An 18-year-old from Brisbane has been accused of planning a terrorist act, allegedly researching how to access firearms and drafting a manifesto. The headline describes the case as a \"mass casualty attack\" plot, but the excerpt provides no further details about the charges or the outcome.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Israel FM Lapid says violent West Bank settlers are ' terrorists ' - Al Jazeera",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3OoHjcUorieYNWjURp8nDY",
-  "time": "2026-12-14T08:00:31+00:00",
-  "brief": "... attacks Palestinians in the West Bank or “burns homes, and desecrates mosques and churches is a criminal and a terrorist ”. Recommended Stories.",
-  "ai_summary": "Israeli Foreign Minister Yair Lapid has described violent settlers in the West Bank as \"terrorists,\" according to an Al Jazeera report. The excerpt quotes him saying that settlers who attack Palestinians, burn homes, and desecrate mosques and churches are \"criminals and terrorists.\"",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
@@ -1772,19 +1785,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Somalia's national airline takes off again after 35 years on the ground",
-  "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T05:18:43+00:00",
-  "brief": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-  "ai_summary": "Somalia's national airline has resumed operations after 35 years grounded. Its return is part of broader efforts to rebuild the country's transport infrastructure and reconnect Somalia with the world.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -2184,19 +2184,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Journey drummer Deen Castronovo dies aged 62",
-  "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T20:10:42+00:00",
-  "brief": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-  "ai_summary": "Journey drummer Deen Castronovo has died at the age of 62. Days after announcing that he was stepping away from the US rock band, he experienced a medical emerg",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
