@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "WFP Jordan Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/jordan/wfp-jordan-country-brief-december-2026",
+  "time": "2026-12-14T10:08:01+00:00",
+  "brief": "Country: Jordan Source: World Food Programme Please refer to the attached file. IN NUMBERS 640,000 people assisted in November 2026 (50% female) - estimate USD 3M cash transferred in November 2026 USD 32.9M required in the next six months (December 2026 – May 2027) 240,000…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Jordan",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
   "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
@@ -22,21 +36,6 @@
   "ai_summary": "Israel's cabinet has approved an inquiry into the 7 October 2023 attack, the first time the country will investigate the authorities' failures that enabled the deadly Hamas-led assault. The move marks the first official examination of those failures.",
   "tags": [
    "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
-  "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
-  "time": "2026-12-14T09:46:51+00:00",
-  "brief": "Al Jazeera maps 54 foreign arrangements in 18 countries signed since the 2023 start of the genocidal war on Gaza.",
-  "ai_summary": "Israeli arms companies are expanding overseas manufacturing to avoid boycotts and sanctions, according to a report. Al Jazeera's mapping identifies 54 foreign arrangements across 18 countries signed since the war on Gaza began in 2023.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
    "POLITICS"
   ],
   "country": "Israel",
@@ -69,20 +68,6 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "China, Japan and South Korea bring competing interests to G20",
-  "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
-  "time": "2026-12-14T09:41:33+00:00",
-  "brief": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -858,20 +843,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen: Authorities Curb Information During Conflict [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/yemen-authorities-curb-information-during-conflict-enar",
-  "time": "2026-12-14T06:19:13+00:00",
-  "brief": "Country: Yemen Source: Human Rights Watch Please refer to the attached file. Abuses Against Journalists, Fear of Retaliation Limit Free Expression (Beirut) – Restrictions on information during Yemen’s current conflict, especially by the Houthis, violate people’s right to freedom…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "New South Wales remembers Bondi one year on | NSW Government",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nsw.gov.au/ministerial-releases/new-south-wales-remembers-bondi-one-year-on&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0vreClyz41Zhm5Zw9M7JZq",
@@ -1270,6 +1241,20 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Two killed, dozens trapped after Indian coal mine explosion",
+  "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+  "time": "2026-12-14T02:15:28+00:00",
+  "brief": "Officials in India's West Bengal state say 48 workers are feared trapped underground.",
+  "ai_summary": "Two people have been killed and dozens trapped following a coal mine explosion in India. Officials in West Bengal state say 48 workers are feared trapped underground.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Today in History: December 21, Pan Am Flight 103 bombing over Lockerbie",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.myplainview.com/news/article/today-in-history-december-21-pan-am-flight-103-22579632.php&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0TqgiCZFBj6plYXIR6vBmd",
@@ -1281,6 +1266,19 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli teens confronted after spitting at Armenian monastery",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss",
+  "time": "2026-12-14T02:12:27+00:00",
+  "brief": "Video shows two Israeli teenagers spitting at St. James Monastery in Jerusalem.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2066,7 +2064,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
   "time": "2026-12-13T16:01:24+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 13/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, as st",
   "tags": [
    "SURGE",
    "REGIONAL"
