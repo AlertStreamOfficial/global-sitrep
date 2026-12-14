@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+  "time": "2026-12-14T21:56:54+00:00",
+  "brief": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+  "ai_summary": "Hackers abused the official notification feed of the Popup Maker WordPress plugin in a supply-chain attack. The attack was used to distribute malicious JavaScript that backdoors WordPress websites.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US and India announce trade deal at G20 summit",
+  "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+  "time": "2026-12-14T21:47:25+00:00",
+  "brief": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
@@ -1773,20 +1800,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
-  "time": "2026-12-14T14:11:49+00:00",
-  "brief": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
@@ -1833,7 +1846,7 @@
   "url": "https://reliefweb.int/report/myanmar/attacks-health-care-myanmar-16-30-november-2026",
   "time": "2026-12-14T13:39:18+00:00",
   "brief": "Country: Myanmar Source: Insecurity Insight Please refer to the attached file. Health care workers in Myanmar face an urgent and growing threat—armed drones targeting hospitals, mobile clinics, and aid operations. These attacks endanger lives and access to critical care. This…",
-  "ai_summary": "",
+  "ai_summary": "Insecurity Insight reports attacks on health care in Myanmar for 16-",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2808,19 +2821,6 @@
   "time": "2026-12-11T20:16:48+00:00",
   "brief": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
   "ai_summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of about 500,000 passengers. The headline attributes the breach to the payment provider, and the excerpt identifies that provider as APEXX.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-  "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-  "time": "2026-12-11T19:28:28+00:00",
-  "brief": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-  "ai_summary": "Since December 9, Logitech Harmony users have faced a widespread cloud service outage that has prevented many from using their universal remotes to control TVs, home theater systems, and other devices. The headline indicates the disruption has lasted for days.",
   "tags": [
    "CYBER"
   ],
