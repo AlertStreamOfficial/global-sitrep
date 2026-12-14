@@ -1,6 +1,19 @@
 [
  {
   "feed": "aj-all",
+  "title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
+  "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
+  "time": "2026-12-14T01:38:28+00:00",
+  "brief": "Expanding farms and settlements threaten migration routes across the Amboseli ecosystem.",
+  "ai_summary": "Elephant deaths have raised concern about shrinking wildlife habitats in Kenya. According to the excerpt, expanding farms and settlements are threatening migration routes across the Amboseli ecosystem.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Kenya",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
   "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
   "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
   "time": "2026-12-14T01:27:34+00:00",
@@ -59,7 +72,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
   "time": "2026-12-14T00:38:55+00:00",
   "brief": "Australians fly flags at half-mast, will hold a minute's silence nationwide and memorial service at Sydney Opera House.",
-  "ai_summary": "",
+  "ai_summary": "Australia is marking one year since a mass shooting at Bondi Beach, with flags flown at half-mast and a nationwide minute's silence planned. A memorial service at the Sydney Opera House is also set to be held.",
   "tags": [
    "SURGE"
   ],
@@ -457,6 +470,19 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eurasiareview.com/14122026-internationalization-of-terrorism-reko-diq-as-a-case-study-oped/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3rqYNOMGh6GUJkh4NEoTH8",
   "time": "2026-12-13T23:27:31+00:00",
   "brief": "The article calls for a coordinated diplomatic, legal and financial strategy that focuses on victim protection, consistent international terrorist ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Newlywed man dies by suicide after marital dispute in UP's Jhansi - Samaja",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://thesamaja.com/en/news/newlywed-man-dies-by-suicide-after-marital-dispute-in-ups-jhansi&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3OYWVlrnT99Dsp9YdSNiP-",
+  "time": "2026-12-13T23:15:37+00:00",
+  "brief": "... attack on officials in Assam's Nellie•Explosion in Bengal coal mine ... Jhansi (UP), Dec 13 (PTI) A 30-year-old man allegedly died by suicide ...",
   "ai_summary": "",
   "tags": [
    "TERRORISM"
@@ -1363,7 +1389,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-agrometeorological-update-food-security-and-early-warning-information-system-01-30-november-2026-enar",
   "time": "2026-12-13T18:37:48+00:00",
   "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached files. HIGHLIGHTS Precipitation: November 2026 rainfall peaked at about 37 mm in the western highlands and Socotra Island, while eastern and coastal areas stayed dry.…",
-  "ai_summary": "",
+  "ai_summary": "The FAO",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1501,20 +1527,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "France’s Greens vote to back Melenchon for president",
-  "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
-  "time": "2026-12-13T16:47:06+00:00",
-  "brief": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
-  "ai_summary": "France's Greens have voted to back Jean-Luc Mélen",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -1768,19 +1780,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Decoding the design and manufacturing of unmanned suicide submarines by Vietnamese engineers.",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.vietnam.vn/en/giai-ma-phuong-tien-ngam-khong-nguoi-lai-cam-tu-do-nguoi-viet-nghien-cuu-thiet-ke-che-tao&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0KxpYAphSpRitokbLHmnmO",
-  "time": "2026-12-13T13:17:57+00:00",
-  "brief": "The YK-15C is designed to perform suicide attack missions against fixed targets. This underwater vehicle utilizes an inertial navigation system ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "Somalia: Access Severity Map 2026 Cover note and regional access overview",
   "url": "https://reliefweb.int/report/somalia/somalia-access-severity-map-2026-cover-note-and-regional-access-overview",
@@ -1821,6 +1820,20 @@
   ],
   "country": "Serbia",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Egypt: New Arrivals from Sudan as of 10 December 2026",
+  "url": "https://reliefweb.int/report/egypt/egypt-new-arrivals-sudan-10-december-2026",
+  "time": "2026-12-13T10:03:25+00:00",
+  "brief": "Countries: Egypt, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Egypt",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2570,20 +2583,6 @@
   ],
   "country": "Syria",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "South Sudan - Physical Access Constraints Map, 11 December 2026",
-  "url": "https://reliefweb.int/map/south-sudan/south-sudan-physical-access-constraints-map-11-december-2026",
-  "time": "2026-12-11T15:10:07+00:00",
-  "brief": "Country: South Sudan Sources: Logistics Cluster, World Food Programme Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
