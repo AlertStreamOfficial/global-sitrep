@@ -262,6 +262,21 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "Trump to host new Israeli PM in Florida next week",
+  "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T05:17:58+00:00",
+  "brief": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Death tolls rises after earthquake hits northwest China",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
@@ -2051,7 +2066,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034413",
   "time": "2026-12-13T08:01:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11 December 2026, and the excerpt indicates it lasted until 13 December 2026. The headline describes it as a \"green\" forest fire notification, but the material provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2110,6 +2125,19 @@
   ],
   "country": "India",
   "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+  "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-13T00:33:20+00:00",
+  "brief": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+  "ai_summary": "The BBC interviewed filmmaker Karan Johar as his",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -2181,6 +2209,19 @@
  },
  {
   "feed": "bbc-world",
+  "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+  "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-12T19:36:43+00:00",
+  "brief": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+  "ai_summary": "A overnight explosion in Barič, near Belgrade, has prompted Serbia to declare three days of national mourning. Survivors describe waking to screams and blasts that",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Belgium's prime minister resigns after failed budget negotiations",
   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-12T19:03:04+00:00",
@@ -2234,20 +2275,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-  "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T14:21:38+00:00",
-  "brief": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bleeping",
   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
@@ -2273,21 +2300,6 @@
   ],
   "country": "Spain",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-  "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T12:44:39+00:00",
-  "brief": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -2410,19 +2422,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-  "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T07:42:08+00:00",
-  "brief": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-  "ai_summary": "Singer Gotye has filed a lawsuit against rapper Doechii over a sample of his song \"Someb",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
