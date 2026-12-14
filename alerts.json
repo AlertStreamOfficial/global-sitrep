@@ -131,12 +131,25 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
   "time": "2026-12-14T07:58:46+00:00",
   "brief": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
-  "ai_summary": "",
+  "ai_summary": "Javokhir Sindarov received a grand welcome in Tashkent, Uzbekistan, after winning the world chess championship. The headline describes the reception as a welcome",
   "tags": [
    "SURGE"
   ],
   "country": "Uzbekistan",
   "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+  "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+  "time": "2026-12-14T07:57:25+00:00",
+  "brief": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The…",
+  "ai_summary": "Threat actors are exploiting a recently patched critical flaw in Vite to deliver a new implant that steals credentials and tokens associated with AI coding tools, including Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The excerpt indicates the campaign targets these AI coding tools specifically.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -151,6 +164,19 @@
   ],
   "country": "Fiji",
   "region": "Oceania"
+ },
+ {
+  "feed": "thn",
+  "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+  "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+  "time": "2026-12-14T07:48:35+00:00",
+  "brief": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and…",
+  "ai_summary": "Mitel has released an updated hardening script to help customers reduce their exposure to security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that the company says are being actively exploited. The script is being provided ahead of patches for these flaws.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -290,7 +316,7 @@
   "url": "https://reliefweb.int/report/world/caribbean-disaster-management-leaders-advance-data-driven-approaches-address-disaster-displacement",
   "time": "2026-12-14T07:02:32+00:00",
   "brief": "Country: World Sources: Caribbean Disaster Emergency Management Agency, Internal Displacement Monitoring Centre, International Organization for Migration As Caribbean countries face increasing risks from hurricanes, floods and other climate-related hazards, senior disaster…",
-  "ai_summary": "",
+  "ai_summary": "Caribbean disaster management leaders are advancing data-driven approaches to address",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -377,6 +403,20 @@
   ],
   "country": "India",
   "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+  "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T06:38:01+00:00",
+  "brief": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+  "ai_summary": "Nigeria has been ranked the world's second-deadliest conflict nation, behind Ukraine. The excerpt adds that the violence has raised concerns ahead of the January 2027 presidential election.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -575,7 +615,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/qatar-charity-begins-delivering-25000-tents-gaza",
   "time": "2026-12-14T06:04:30+00:00",
   "brief": "Country: occupied Palestinian territory Source: Qatar Charity Please refer to the attached files. Qatar Charity Begins Delivering 25,000 Tents to Gaza Doha, December 7, 2026 Qatar Charity (QC) has brought its first shipment of winter shelter aid into Gaza with support from…",
-  "ai_summary": "",
+  "ai_summary": "Qatar Charity has",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -589,7 +629,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/post/UgkxgKiFx2K0ydxggtfeKTLriEFHG7G0bapa&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3-tC3MIB6honL-Zkti5a4G",
   "time": "2026-12-14T06:04:26+00:00",
   "brief": "... terrorist act . Federal Police allege he discussed online how to carry out an attack and how to get a gun, and drafted a manifesto. The 18-year-old ...",
-  "ai_summary": "",
+  "ai_summary": "A Queensland teenager was arrested in May over alleged violent extremist material, and the headline ind",
   "tags": [
    "TERRORISM"
   ],
@@ -729,6 +769,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Somalia's national airline takes off again after 35 years on the ground",
+  "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T05:18:43+00:00",
+  "brief": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+  "ai_summary": "Somalia's national airline has resumed operations after 35 years grounded. Its return is part of broader efforts to rebuild the country's transport infrastructure and reconnect Somalia with the world.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Somalia",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -1067,7 +1120,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+  "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
   "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-14T01:45:17+00:00",
   "brief": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
@@ -1283,7 +1336,7 @@
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
   "time": "2026-12-14T00:09:07+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 13/12/2026.",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 14/12/2026.",
   "ai_summary": "A forest fire in South Sudan was reported as starting on 9 December 2026 and lasting until 13 December 2026. The notification is labeled \"Green,\" but the provided text does not explain what this classification means.",
   "tags": [
    "SURGE",
@@ -1550,7 +1603,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582524",
   "time": "2026-12-13T21:29:15+00:00",
   "brief": "On 12/13/2026 9:13:20 PM, an earthquake occurred in China potentially affecting 40 thousand in MMI VI. The earthquake had Magnitude 5.4M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.4 and depth 10 km struck China on December 13, 2026, at 21:13 UTC, according to the headline. The excerpt states that it potentially affected about 40,000 people at Modified Mercalli Intensity VI.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1729,20 +1782,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-  "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T19:22:18+00:00",
-  "brief": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
-  "ai_summary": "The family of Liang Jie Cai, a chef who was slain, called for un",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
   "title": "A year on from Bondi shooting, a divided Australia looks for hope",
   "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-13T19:02:42+00:00",
@@ -1858,19 +1897,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "TV actor Lee Majors dies aged 87",
-  "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T16:43:12+00:00",
-  "brief": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-  "ai_summary": "Lee Majors, a television actor, has died at age 87, according to the headline. He rose to fame from the 1960s through the 1980s, with TV roles in *The Fall Guy* and *The Six Million Dollar Man*.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2128,32 +2154,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-  "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T03:36:30+00:00",
-  "brief": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-  "ai_summary": "Canada and India have announced that they will cut or eliminate most bilateral tariffs, according to Prime Minister Mark Carney. Leaders of the two countries say they have successfully concluded negotiations on a trade deal.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Escaped tiger recaptured alive in India after a week on loose",
-  "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T02:25:54+00:00",
-  "brief": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-  "ai_summary": "An escaped tiger was recaptured alive in India after roaming free for a week. The search for it involved elephants, armed commandos, thermal",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
   "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
   "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-13T00:33:20+00:00",
@@ -2183,7 +2183,7 @@
   "title": "Green forest fire notification in Nigeria",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427",
   "time": "2026-12-13T00:04:36+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Nigeria, until 13/12/2026.",
+  "brief": "On 09/12/2026, a forest fire started in Nigeria, until 14/12/2026.",
   "ai_summary": "A forest fire started in Nigeria on 09/12/2026 and lasted until 13/12/2026, according to a notification with the headline \"Green forest fire notification in Nigeria.\" The excerpt does not provide details about the fire's cause, location within Nigeria, size, or impact.",
   "tags": [
    "SURGE",
@@ -2247,20 +2247,6 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "Belgium's prime minister resigns after failed budget negotiations",
-  "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T19:03:04+00:00",
-  "brief": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-  "ai_summary": "Belgian Prime Minister Bart De Wever has resigned following months of failed negotiations over the country's budget. The headline attributes the resignation to failed budget negotiations, and the excerpt describes those negotiations as having lasted for months.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Belgium",
-  "region": "Europe"
- },
- {
   "feed": "bleeping",
   "title": "EVE Online data breach exposes players' real-world identities",
   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -2312,20 +2298,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-  "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T13:56:31+00:00",
-  "brief": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-  "ai_summary": "Former Catalan president Carles Puigdemont has returned to Spain from ex",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Spain",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -2464,20 +2436,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "bbc-world",
-  "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-  "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-11T23:09:01+00:00",
-  "brief": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
-  "ai_summary": "Stray Kids, an eight-member K-pop group,",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 371 .",
   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
@@ -2568,21 +2526,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-  "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-11T16:43:48+00:00",
-  "brief": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-  "ai_summary": "A car bomb attack in",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -2705,20 +2648,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-  "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-11T09:45:23+00:00",
-  "brief": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
-  "ai_summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme about security flaws he says he uncovered in immigration systems. He explained his reasons for wanting to expose these flaws.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034344",
@@ -2757,19 +2686,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-  "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-11T08:58:59+00:00",
-  "brief": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
-  "ai_summary": "Joke is in the process of removing around 250 tattoos, which",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bleeping",
@@ -2861,21 +2777,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-  "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-10T22:12:55+00:00",
-  "brief": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-  "ai_summary": "According to the headline and excerpt, former Israeli military chief Gadi Eisen",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -3171,32 +3072,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "thn",
-  "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-  "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-  "time": "2026-12-09T14:54:01+00:00",
-  "brief": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already…",
-  "ai_summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could let local attackers gain elevated privileges through setuid programs, according to the library's maintainers. glibc ships with major Linux distributions, and fixed packages are already available.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-  "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-  "time": "2026-12-09T14:27:04+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at…",
-  "ai_summary": "Cybersecurity researchers have disclosed TUR",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
