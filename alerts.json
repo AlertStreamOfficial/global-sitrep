@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Official Windows Mailbird installer compromised to push malware",
+  "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+  "time": "2026-12-14T20:59:49+00:00",
+  "brief": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+  "ai_summary": "The official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware. The malware gave attackers access to Windows systems.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "CAIR-NY Calls for Stepped-Up Security After Bomb Threat Targeting Long Island Mosque",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cair.com/press_releases/cair-ny-calls-for-stepped-up-security-after-bomb-threat-targeting-long-island-mosque/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw22iiSIpDcCqs0omS3caoC-",
+  "time": "2026-12-14T20:33:58+00:00",
+  "brief": "The New York chapter of the Council on American-Islamic Relations (CAIR-NY), the nation's largest Muslim civil rights and advocacy organization, ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
   "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
@@ -586,7 +612,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DKsNzursaEY8&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1yVQw5abXnFHimldvXABcr",
   "time": "2026-12-14T17:47:41+00:00",
   "brief": "... #BBCNews #ai # terrorism . Could AI make terrorism harder to stop? | The Global Story. @BBCNews No likes 1 view 2 min ago. The Global Story. more.",
-  "ai_summary": "",
+  "ai_summary": "The video, titled \"",
   "tags": [
    "TERRORISM"
   ],
@@ -1480,19 +1506,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "Ukraine Faces Up to 8,000 Russian Guided Aerial Bombs Monthly as It Awaits Swedish ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://united24media.com/war-in-ukraine/ukraine-faces-up-to-8000-russian-guided-aerial-bombs-monthly-as-it-awaits-swedish-gripen-fighter-jets-25211&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0vbT7Q3xI3PXM0b-Rmz6wf",
-  "time": "2026-12-14T15:01:31+00:00",
-  "brief": "Ukraine's air defense faces intense Russian aerial bombardment, intercepting threats as it anticipates Swedish Gripen fighter jets' arrival in ...",
-  "ai_summary": "Ukraine reportedly faces up to 8,000 Russian guided aerial bombs per month, according to the headline. The excerpt adds that Uk",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "bleeping",
   "title": "Backup is now a security control: Building the 2027 MSP stack",
   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
@@ -1550,7 +1563,7 @@
   "url": "https://reliefweb.int/report/haiti/bulletin-protection-de-lenfance-haiti-trimestre-32026",
   "time": "2026-12-14T14:39:16+00:00",
   "brief": "Country: Haiti Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "A",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2811,19 +2824,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Czech government shuts down IT systems to contain cyberattack",
-  "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-  "time": "2026-12-11T18:20:25+00:00",
-  "brief": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-  "ai_summary": "The Czech Ministry of the Interior has taken its IT systems offline as a precaution following a cyberattack that officials described as \"very serious and powerful.\" The headline indicates the shutdown was intended to contain the attack.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Czechia",
-  "region": "Europe"
  },
  {
   "feed": "thn",
