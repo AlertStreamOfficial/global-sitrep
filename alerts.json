@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "WFP Armenia Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/armenia/wfp-armenia-country-brief-december-2026",
+  "time": "2026-12-14T11:22:05+00:00",
+  "brief": "Country: Armenia Source: World Food Programme Please refer to the attached file. IN NUMBERS USD 0.2 M required in the next six months (December 2026 – May 2027) KEY HIGHLIGHTS Preparing for school meals in Yerevan: WFP helped the Government of Armenia strengthen national and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Armenia",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
   "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
@@ -27,20 +41,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-  "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-  "time": "2026-12-14T11:05:12+00:00",
-  "brief": "The inquiry is expected to focus on decision-making in the years before the 2023 attack.",
-  "ai_summary": "The Israeli cabinet has approved a state inquiry into the failures surrounding the October 7 attack. The inquiry is expected to focus on decision-making in the years before the 2023 attack.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
@@ -53,20 +53,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Six killed in military helicopter crash in Indonesia",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
-  "time": "2026-12-14T11:00:20+00:00",
-  "brief": "Six killed in military helicopter crash in Indonesia",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1126,20 +1112,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: The enduring toll of improvised explosive devices: a decade of civilian harm",
-  "url": "https://reliefweb.int/report/world/enduring-toll-improvised-explosive-devices-decade-civilian-harm",
-  "time": "2026-12-14T06:33:53+00:00",
-  "brief": "Countries: World, Afghanistan, India, Iraq, Lebanon, Myanmar, Nigeria, Pakistan, Somalia, Sri Lanka, Syrian Arab Republic, Thailand, Türkiye, Yemen Source: Action on Armed Violence Please refer to the attached file. By Niamh Gillen on 11 Dec 2026 On the evening of the 22nd June…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Belgrade residents say they thought nuclear bomb had detonated after munitions explosion",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D9i0j0Ql4xnI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1FzNUWeUpkTP8XvTBw8A6J",
@@ -1242,6 +1214,33 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "How anti-Muslim hatred was made respectable in the US",
+  "url": "https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss",
+  "time": "2026-12-14T05:32:24+00:00",
+  "brief": "The violence directed against American Muslims cannot be divorced from the normalisation of anti-Muslim hate.",
+  "ai_summary": "The article examines how anti-Muslim hatred came to be considered respectable in the United States. It argues that violence against American Muslims is inseparable from the normalisation of anti-Mu",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+  "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
+  "time": "2026-12-14T05:31:51+00:00",
+  "brief": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
