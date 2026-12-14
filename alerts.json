@@ -13,20 +13,6 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "39 dead in earthquake in north-west China - state media",
-  "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T02:39:43+00:00",
-  "brief": "Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.",
-  "ai_summary": "A 5.8 magnitude earthquake struck Gansu province in north-west China, injuring dozens of people. State media reported that 16 people have died.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Forty Indian coal miners feared trapped after mine explosion",
   "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
@@ -64,6 +50,20 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+  "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T01:45:17+00:00",
+  "brief": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -2082,6 +2082,19 @@
  },
  {
   "feed": "bbc-world",
+  "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+  "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-12T19:36:43+00:00",
+  "brief": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Belgium's prime minister resigns after failed budget negotiations",
   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-12T19:03:04+00:00",
@@ -2846,19 +2859,6 @@
   "ai_summary": "Microsoft has released an out-of-band security update for CVE-2026-105519 (CVSS score 8.1), a critical remote code execution vulnerability in Internet Information Services (IIS) that has been exploited in the wild. The excerpt",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-  "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-11T00:57:03+00:00",
-  "brief": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-  "ai_summary": "Thomas Mark",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
