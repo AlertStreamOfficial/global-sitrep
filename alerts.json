@@ -1,17 +1,16 @@
 [
  {
-  "feed": "reliefweb",
-  "title": "WFP Jordan Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/jordan/wfp-jordan-country-brief-december-2026",
-  "time": "2026-12-14T10:08:01+00:00",
-  "brief": "Country: Jordan Source: World Food Programme Please refer to the attached file. IN NUMBERS 640,000 people assisted in November 2026 (50% female) - estimate USD 3M cash transferred in November 2026 USD 32.9M required in the next six months (December 2026 – May 2027) 240,000…",
-  "ai_summary": "",
+  "feed": "thn",
+  "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+  "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+  "time": "2026-12-14T10:03:00+00:00",
+  "brief": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.…",
+  "ai_summary": "Etherscan, the Ethereum blockchain explorer, disclosed that some of its servers were breached by attackers exploiting two recently disclosed Microsoft flaws, known as NemesIIS in ASP.NET and IIS2Bleed in Internet Information Services (IIS). The disclosure was made on Monday.",
   "tags": [
-   "CONFLICT",
-   "REGIONAL"
+   "CYBER"
   ],
-  "country": "Jordan",
-  "region": "Middle East"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -28,6 +27,35 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "UK accuses Russia of cyberattack on energy sector",
+  "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+  "time": "2026-12-14T09:54:45+00:00",
+  "brief": "London sanctions a unit of Russia's intelligence service that is dedicated to cyber-operations in response.",
+  "ai_summary": "The UK has accused Russia of carrying out a cyberattack on its energy sector. In response, London has sanctioned a unit of Russia's intelligence service dedicated to cyber-operations.",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "CYBER"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "China earthquake kills at least 61 : Why Gansu region is so vulnerable",
+  "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+  "time": "2026-12-14T09:53:22+00:00",
+  "brief": "Dozens of people are trapped in the rubble in freezing temperatures, with thousands of homes damaged.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
@@ -36,6 +64,21 @@
   "ai_summary": "Israel's cabinet has approved an inquiry into the 7 October 2023 attack, the first time the country will investigate the authorities' failures that enabled the deadly Hamas-led assault. The move marks the first official examination of those failures.",
   "tags": [
    "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+  "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+  "time": "2026-12-14T09:46:51+00:00",
+  "brief": "Al Jazeera maps 54 foreign arrangements in 18 countries signed since the 2023 start of the genocidal war on Gaza.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
    "POLITICS"
   ],
   "country": "Israel",
@@ -56,32 +99,31 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Cluster Protection RDC : Aperçu des violations et abus des droits humains dans la province du Nord-Kivu, novembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/cluster-protection-rdc-apercu-des-violations-et-abus-des-droits-humains-dans-la-province-du-nord-kivu-novembre-2026",
-  "time": "2026-12-14T09:43:28+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Protection Cluster Please refer to the attached file. En novembre 2026, l'environnement de protection au Nord-Kivu demeure critique. La reprise des attaques contre les civils à Cantine-Aloya et Kamanghu (Beni) aurait fait…",
+  "feed": "aj-all",
+  "title": "China, Japan and South Korea bring competing interests to G20",
+  "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+  "time": "2026-12-14T09:41:33+00:00",
+  "brief": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
   "ai_summary": "",
   "tags": [
-   "CONFLICT",
-   "REGIONAL"
+   "SURGE",
+   "POLITICS"
   ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
+  "country": "China",
+  "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Somalia Monthly Humanitarian Update for November 2026",
-  "url": "https://reliefweb.int/report/somalia/somalia-monthly-humanitarian-update-november-2026",
-  "time": "2026-12-14T09:28:32+00:00",
-  "brief": "Country: Somalia Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Humanitarian needs in Somalia are rising but the resources needs to respond are dwindling, forcing humanitarian agencies to scale back assistance. Somalia is among…",
-  "ai_summary": "",
+  "feed": "thn",
+  "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+  "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+  "time": "2026-12-14T09:28:23+00:00",
+  "brief": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with…",
+  "ai_summary": "The Indian government has ordered messaging apps such as WhatsApp, Telegram, and Signal to create new user accounts only with SIM binding, effective January 1, 2027. The excerpt is cut off mid-quotation, so no further details of the directive are available.",
   "tags": [
-   "CONFLICT",
-   "REGIONAL"
+   "CYBER"
   ],
-  "country": "Somalia",
-  "region": "Africa"
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -154,20 +196,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine: Humanitarian Needs and Response Review (January - September 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-needs-and-response-review-january-september-2026",
-  "time": "2026-12-14T09:03:02+00:00",
-  "brief": "Country: Ukraine Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. In the third quarter of 2026, intensified attacks in densely populated areas, the widening geographical scope of strikes and damage to a broader range of civilian…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Serbia bolsters security at military facilities following deadly blast",
   "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
@@ -180,20 +208,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Tajikistan Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/tajikistan/wfp-tajikistan-country-brief-december-2026",
-  "time": "2026-12-14T09:00:06+00:00",
-  "brief": "Country: Tajikistan Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Tajikistan",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -360,20 +374,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "Lebanon: Inter-Sector Coordination Group Meeting - 11 December 2026",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-inter-sector-coordination-group-meeting-11-december-2026",
-  "time": "2026-12-14T08:03:11+00:00",
-  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "'Mass casualty attack': Brisbane teen accused of terror act plan | Nine.com.au",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nine.com.au/australia-news/qld/mass-casualty-attack-brisbane-teen-accused-of-terror-act-plan-20261214-p61mcq.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2h7yfCJeZ4OwUcIVBGL-TT",
@@ -404,7 +404,7 @@
   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
   "time": "2026-12-14T07:57:25+00:00",
-  "brief": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The…",
+  "brief": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.…",
   "ai_summary": "Threat actors are exploiting a recently patched critical flaw in Vite to deliver a new implant that steals credentials and tokens associated with AI coding tools, including Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The excerpt indicates the campaign targets these AI coding tools specifically.",
   "tags": [
    "CYBER"
@@ -424,20 +424,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Fiji: Pacific Region Update 3: El Niño Monitoring - Regional Summary (As of 04 December 2026)",
-  "url": "https://reliefweb.int/report/fiji/pacific-region-update-3-el-nino-monitoring-regional-summary-04-december-2026",
-  "time": "2026-12-14T07:53:06+00:00",
-  "brief": "Countries: Fiji, Cook Islands, Kiribati, Marshall Islands, Micronesia (Federated States of), Niue (New Zealand), Palau, Republic of Naoero, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, Vanuatu Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Fiji",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -479,20 +465,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 10 Dec 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-10-dec-2026",
-  "time": "2026-12-14T07:33:08+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Uganda Source: Africa Centres for Disease Control and Prevention Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Is the Trump administration abandoning Lebanon?",
   "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
@@ -504,20 +476,6 @@
   ],
   "country": "Lebanon",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 8 Dec 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-8-dec-2026",
-  "time": "2026-12-14T07:29:37+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Uganda Source: Africa Centres for Disease Control and Prevention Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -598,62 +556,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: Ten Countries Announce New Compacts to Strengthen Health Systems",
-  "url": "https://reliefweb.int/report/world/ten-countries-announce-new-compacts-strengthen-health-systems",
-  "time": "2026-12-14T07:03:58+00:00",
-  "brief": "Countries: World, Armenia, Cameroon, Central African Republic, Côte d'Ivoire, Egypt, Ethiopia, Ghana, Indonesia, Kenya, Nigeria, Pakistan, Senegal, Sierra Leone, Tunisia, United Republic of Tanzania Source: World Bank World Bank Group health programs reach 742 million, nearly…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Armenia",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR-IOM Pakistan Flash update # 123 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 5 Dec 2026",
-  "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-123-arrest-and-detentionflow-monitoring-15-sep-2023-5-dec-2026",
-  "time": "2026-12-14T07:03:12+00:00",
-  "brief": "Countries: Pakistan, Afghanistan Sources: International Organization for Migration, UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners'…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Caribbean disaster management leaders advance data-driven approaches to address disaster displacement",
-  "url": "https://reliefweb.int/report/world/caribbean-disaster-management-leaders-advance-data-driven-approaches-address-disaster-displacement",
-  "time": "2026-12-14T07:02:32+00:00",
-  "brief": "Country: World Sources: Caribbean Disaster Emergency Management Agency, Internal Displacement Monitoring Centre, International Organization for Migration As Caribbean countries face increasing risks from hurricanes, floods and other climate-related hazards, senior disaster…",
-  "ai_summary": "Caribb",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Guyana",
-  "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: A Peace Dividend for Whom? Transactional Peace Mediation in Africa - Insights from an Expert Workshop Conducted in Berlin in September 2026",
-  "url": "https://reliefweb.int/report/world/peace-dividend-whom-transactional-peace-mediation-africa-insights-expert-workshop-conducted-berlin-september-2026",
-  "time": "2026-12-14T06:59:53+00:00",
-  "brief": "Countries: World, Democratic Republic of the Congo, Libya, Sudan Source: Berghof Foundation Please refer to the attached file. Karoline Eickhoff, Narine Karapetyan and Alischa Kugel Peace mediation practices have become more transactional, elite-oriented and interest-driven in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "Race to find survivors as dozens feared trapped in India coal mine",
   "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
@@ -706,20 +608,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 13.12.2026 midnight)",
-  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-13122026-midnight",
-  "time": "2026-12-14T06:49:31+00:00",
-  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sri Lanka",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Search underway for dozens trapped by India mine blast",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
@@ -746,20 +634,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: The enduring toll of improvised explosive devices: a decade of civilian harm",
-  "url": "https://reliefweb.int/report/world/enduring-toll-improvised-explosive-devices-decade-civilian-harm",
-  "time": "2026-12-14T06:33:53+00:00",
-  "brief": "Countries: World, Afghanistan, India, Iraq, Lebanon, Myanmar, Nigeria, Pakistan, Somalia, Sri Lanka, Syrian Arab Republic, Thailand, Türkiye, Yemen Source: Action on Armed Violence Please refer to the attached file. By Niamh Gillen on 11 Dec 2026 On the evening of the 22nd June…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Belgrade residents say they thought nuclear bomb had detonated after munitions explosion",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D9i0j0Ql4xnI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1FzNUWeUpkTP8XvTBw8A6J",
@@ -771,76 +645,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "USGS Earthquake Shaking Yellow Alert: M 5.4, 73 km ENE of Dingxi, China - Origin Time: 2026-12-13 21:13:20 UTC (Mon 05:13:20 local)",
-  "url": "https://reliefweb.int/report/china/usgs-earthquake-shaking-yellow-alert-m-54-73-km-ene-dingxi-china-origin-time-2026-12-13-211320-utc-mon-051320-local",
-  "time": "2026-12-14T06:31:02+00:00",
-  "brief": "Country: China Source: US Geological Survey Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Record El Niño puts children in Burundi at greater risk as UNICEF urges action before the rains peak",
-  "url": "https://reliefweb.int/report/burundi/record-el-nino-puts-children-burundi-greater-risk-unicef-urges-action-rains-peak",
-  "time": "2026-12-14T06:29:22+00:00",
-  "brief": "Country: Burundi Source: UN Children's Fund More than 2 million children in Burundi are estimated to be exposed to El Niño-related risks in a country already facing multiple humanitarian crises. BUJUMBURA (Burundi), 14th December 2026 – UNICEF is calling for urgent action and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Burundi",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Macroseismic Intensity Map USGS ShakeMap: 79 km ENE of Dingxi, China - Dec 13, 2026 21:13:20 UTC M5.4 N35.84 E105.37 Depth: 10.0km ID:us7000u61",
-  "url": "https://reliefweb.int/map/china/macroseismic-intensity-map-usgs-shakemap-79-km-ene-dingxi-china-dec-13-2026-211320-utc-m54-n3584-e10537-depth-100km-idus7000u61",
-  "time": "2026-12-14T06:28:59+00:00",
-  "brief": "Country: China Source: US Geological Survey Please refer to the attached Map.",
-  "ai_summary": "A magnitude",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo : Clap de fin pour les 16 jours d’activisme, mais le combat contre les violences sexuelles continue en Ituri",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-clap-de-fin-pour-les-16-jours-dactivisme-mais-le-combat-contre-les-violences-sexuelles-continue-en-ituri",
-  "time": "2026-12-14T06:27:03+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo Pendant seize jours, l’Ituri s’est mobilisé aux côtés du reste de la République démocratique du Congo dans le cadre de la campagne mondiale des 16…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Democratic Republic of the Congo: Closing the 16 days of activism, but the fight against sexual violence continues in Ituri",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-closing-16-days-activism-fight-against-sexual-violence-continues-ituri",
-  "time": "2026-12-14T06:25:35+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo For sixteen days, Ituri joined the rest of the Democratic Republic of the Congo (DRC) in mobilizing as part of the global 16 Days of Activism Against…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1149,20 +953,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Earthquake in northwest China kills at least 61 people",
-  "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-  "time": "2026-12-14T03:02:15+00:00",
-  "brief": "Quake in Gansu kills at least 59 in the province and two more in the neighbouring region of Ningxia, state media report.",
-  "ai_summary": "An earthquake in northwest China has killed at least 39 people, according to the headline. State media report that the quake struck Gansu province at 5:13 a.m. local time, collapsing several homes and buildings.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Statement on the first anniversary of the Bondi terror attack",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://humanrights.gov.au/about-us/media-centre/media-releases/statement-on-the-first-anniversary-of-the-bondi-terror-attack2&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3sfyx6X7P4ahkIuRL65fng",
@@ -1187,19 +977,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "New dawn for Italian football after under-17 World Cup win",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
-  "time": "2026-12-14T02:52:21+00:00",
-  "brief": "Italy have won the FIFA under-17 world cup for the very first time beating Spain in the final 3-1.",
-  "ai_summary": "Italy won the FIFA under-17 World Cup for the first time, beating Spain 3-1 in the final. The headline frames the victory as a \"new dawn\" for Italian football, though the excerpt itself does not elaborate on what that means.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1241,20 +1018,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Two killed, dozens trapped after Indian coal mine explosion",
-  "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-  "time": "2026-12-14T02:15:28+00:00",
-  "brief": "Officials in India's West Bengal state say 48 workers are feared trapped underground.",
-  "ai_summary": "Two people have been killed and dozens trapped following a coal mine explosion in India. Officials in West Bengal state say 48 workers are feared trapped underground.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Today in History: December 21, Pan Am Flight 103 bombing over Lockerbie",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.myplainview.com/news/article/today-in-history-december-21-pan-am-flight-103-22579632.php&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0TqgiCZFBj6plYXIR6vBmd",
@@ -1266,19 +1029,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli teens confronted after spitting at Armenian monastery",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss",
-  "time": "2026-12-14T02:12:27+00:00",
-  "brief": "Video shows two Israeli teenagers spitting at St. James Monastery in Jerusalem.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -3059,32 +2809,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-  "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-  "time": "2026-12-10T06:20:08+00:00",
-  "brief": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-  "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-  "time": "2026-12-09T17:28:54+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed…",
-  "ai_summary": "C",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
