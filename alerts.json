@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Deloitte discloses data breach affecting employee payroll info",
+  "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+  "time": "2026-12-14T10:40:07+00:00",
+  "brief": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+  "ai_summary": "Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. The excerpt describes Deloitte as an accounting and consulting firm but provides no further details about the breach.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
@@ -19,7 +32,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake with a magnitude of 5.7 and a depth of 10 km struck Russia on December 14, 2026, at 10:08 UTC, according to the alert headline. It potentially affected about 3,000 people at Modified Mercalli Intensity (MMI) IV or greater.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -75,7 +88,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.news.cn/20261214/4f82fa2cecf943c39028a3296f9e2d2a/c.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw284tTyNxZJH24kr22mo2Z4",
   "time": "2026-12-14T10:07:38+00:00",
   "brief": "... terror attack at Sydney's Bondi Beach. Monday marked one year since two ... terrorist act . Authorities have said that the attack was ...",
-  "ai_summary": "",
+  "ai_summary": "Australia marked the first anniversary of a terror attack at Sydney's Bondi",
   "tags": [
    "TERRORISM"
   ],
@@ -889,7 +902,7 @@
   "url": "https://reliefweb.int/report/world/caribbean-disaster-management-leaders-advance-data-driven-approaches-address-disaster-displacement",
   "time": "2026-12-14T07:02:32+00:00",
   "brief": "Country: World Sources: Caribbean Disaster Emergency Management Agency, Internal Displacement Monitoring Centre, International Organization for Migration As Caribbean countries face increasing risks from hurricanes, floods and other climate-related hazards, senior disaster…",
-  "ai_summary": "",
+  "ai_summary": "Caribbean disaster management leaders are advancing data-driven approa",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2742,19 +2755,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "bleeping",
-  "title": "Microsoft confirms Windows Hello issues after December updates",
-  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-  "time": "2026-12-11T08:23:15+00:00",
-  "brief": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-  "ai_summary": "Microsoft is working to fix a known issue that prevents some users from signing in with Windows Hello after installing the December security update KB5135566. The company has confirmed the problem, which affects certain customers' ability to access their accounts.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
