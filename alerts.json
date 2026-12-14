@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Attacks on Health Care in Myanmar: 16-30 November 2026",
+  "url": "https://reliefweb.int/report/myanmar/attacks-health-care-myanmar-16-30-november-2026",
+  "time": "2026-12-14T13:39:18+00:00",
+  "brief": "Country: Myanmar Source: Insecurity Insight Please refer to the attached file. Health care workers in Myanmar face an urgent and growing threat—armed drones targeting hospitals, mobile clinics, and aid operations. These attacks endanger lives and access to critical care. This…",
+  "ai_summary": "Insecurity Insight reports attacks on health care in Myanmar for 16-30 November 2",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Myanmar",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Security forces kill three terrorists in Khyber Pakhtunkhwa - RADIO PAKISTAN",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.radio.gov.pk/14-12-2026/security-forces-kill-three-terrorists-in-khyber-pakhtunkhwa&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3s33pC-yBPrrB8xqwCSyWP",
@@ -11,6 +25,88 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNICEF Yemen Humanitarian Situation Update No.3 (Escalation of Conflict in Yemen), 3 December 2026",
+  "url": "https://reliefweb.int/report/yemen/unicef-yemen-humanitarian-situation-update-no3-escalation-conflict-yemen-3-december-2026",
+  "time": "2026-12-14T13:20:30+00:00",
+  "brief": "Country: Yemen Source: UN Children's Fund Please refer to the attached file. Highlights 378,000 people (63,000 households) were displaced between 3 September and 29 November. Ta'iz, Lahj and Aden host 87 per cent of the displaced population, while continued fighting in Lahj has…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "thn",
+  "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+  "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+  "time": "2026-12-14T13:16:33+00:00",
+  "brief": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company…",
+  "ai_summary": "Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported that Kryptos Logic, a U.S. security company, supplied the zero-day exploits used by Intellexa's Predator spyware to break into phones from at least 2021 to 2024. The excerpt is truncated and provides no further details about the company or its role.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "thn",
+  "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+  "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+  "time": "2026-12-14T13:16:08+00:00",
+  "brief": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly…",
+  "ai_summary": "Threat actors compromised the \"zotero-mcp-server\" Python package, which connects AI assistants to Zotero, and used it to deliver a malware loader targeting Windows and macOS systems. The excerpt describes the package as allowing AI assistants to directly interact with Zotero, but it is cut off and provides no further details on the attack.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNICEF South Sudan Humanitarian Situation Report No. 9, 1-31 October 2026",
+  "url": "https://reliefweb.int/report/south-sudan/unicef-south-sudan-humanitarian-situation-report-no-9-1-31-october-2026",
+  "time": "2026-12-14T13:13:47+00:00",
+  "brief": "Countries: South Sudan, Sudan Source: UN Children's Fund Please refer to the attached file. Highlights Humanitarian conditions deteriorated as conflict, displacement and drought intensified food insecurity and disrupted essential services. By end-October, 484,198 people had been…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: UNICEF State of Palestine Humanitarian Winter Situation Update (Gaza Strip and West Bank) - 12 December 2026",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-winter-situation-update-gaza-strip-and-west-bank-12-december-2026",
+  "time": "2026-12-14T13:11:23+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Children's Fund Please refer to the attached file. Highlights The update highlights the continuing winter emergency in Gaza, where heavy rain has flooded displacement sites. At least six children have reportedly died from…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan: DURABLE SOLUTIONS ROADMAP FOR CENTRAL EQUATORIA STATE",
+  "url": "https://reliefweb.int/report/south-sudan/durable-solutions-roadmap-central-equatoria-state",
+  "time": "2026-12-14T13:08:04+00:00",
+  "brief": "Country: South Sudan Source: International Organization for Migration Please refer to the attached file. The roadmap was developed by the county governments of Yei River, Lainya, Morobo, Kajo-Keji, Juba and Terekeka, with support from the Relief and Rehabilitation Commission…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -106,6 +202,20 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine: Protection Case Management Standard Operating Procedures (SOPs)",
+  "url": "https://reliefweb.int/report/ukraine/protection-case-management-standard-operating-procedures-sops",
+  "time": "2026-12-14T12:18:39+00:00",
+  "brief": "Country: Ukraine Source: Protection Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -219,6 +329,62 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: West and Central Africa: 2026 Monitoring of the Flooding Situation - As of 30 November 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-monitoring-flooding-situation-30-november-2026",
+  "time": "2026-12-14T12:01:51+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, Benin, Burkina Faso, Cabo Verde, Cameroon, Central African Republic, Congo, Equatorial Guinea, Gambia, Ghana, Guinea, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone Source: UN Office for the Coordination of Humanitarian…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "10. October 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/10-october-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T12:00:17+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "08. August 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/08-august-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:59:26+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "The \"At a Glance\" report on the Lebanon health sector is dated 08 August 2026. It draws on sources from the Health Clu",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "06. June 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/06-june-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:58:41+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
@@ -228,6 +394,104 @@
   "tags": [
    "SURGE",
    "POLITICS"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "07. July 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/07-july-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:56:38+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached files.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "05. May 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/05-may-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:54:57+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "04. April 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/04-april-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:54:14+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "03. March 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/03-march-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:53:38+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "02. February 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/02-february-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:52:58+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sri Lanka: El Niño–Induced Hazards Contingency Plan",
+  "url": "https://reliefweb.int/report/sri-lanka/el-nino-induced-hazards-contingency-plan",
+  "time": "2026-12-14T11:52:15+00:00",
+  "brief": "Country: Sri Lanka Source: UN Country Team in Sri Lanka Please refer to the attached file. Introduction The United Nations Humanitarian Country Team (HCT) Contingency Plan for Sri Lanka establishes a synchronized operational framework to prepare for and respond to severe…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sri Lanka",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "01. January 2026 At A Glance Report - Lebanon Health Sector",
+  "url": "https://reliefweb.int/report/lebanon/01-january-2026-glance-report-lebanon-health-sector",
+  "time": "2026-12-14T11:51:58+00:00",
+  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
   ],
   "country": "Lebanon",
   "region": "Middle East"
@@ -313,6 +577,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Armenia Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/armenia/wfp-armenia-country-brief-december-2026",
+  "time": "2026-12-14T11:22:05+00:00",
+  "brief": "Country: Armenia Source: World Food Programme Please refer to the attached file. IN NUMBERS USD 0.2 M required in the next six months (December 2026 – May 2027) KEY HIGHLIGHTS Preparing for school meals in Yerevan: WFP helped the Government of Armenia strengthen national and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Armenia",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Gunmen kill 2 polio workers in Pakistan, police protests disrupt vaccinations - FMT",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.freemalaysiatoday.com/category/world/2026/12/14/gunmen-kill-2-polio-workers-in-pakistan-police-protests-disrupt-vaccinations&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw12lfWeLfwPjJwzSR6PLdAO",
@@ -337,6 +615,20 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Türkiye Country Brief, November 2026",
+  "url": "https://reliefweb.int/report/turkiye/wfp-turkiye-country-brief-november-2026",
+  "time": "2026-12-14T11:05:25+00:00",
+  "brief": "Country: Türkiye Source: World Food Programme Please refer to the attached file. IN NUMBERS 28,108 people assisted in September 25,349 people assisted in October USD 0.57 M cash transferred between September-October 2026 USD 0.64 M required in the next six months (December 2026…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Turkey",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -432,6 +724,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Philippines: Conflict-displaced families in Sultan Kudarat gain improved access to water ahead of El Niño",
+  "url": "https://reliefweb.int/report/philippines/philippines-conflict-displaced-families-sultan-kudarat-gain-improved-access-water-ahead-el-nino",
+  "time": "2026-12-14T10:51:32+00:00",
+  "brief": "Country: Philippines Source: International Committee of the Red Cross Palimbang, Sultan Kudarat – As El Niño brings an additional layer of challenge to conflict-affected areas in the country, a village in Palimbang, Sultan Kudarat has gained better access to water through the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
  },
  {
   "feed": "bleeping",
@@ -794,7 +1100,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
   "time": "2026-12-14T08:44:45+00:00",
   "brief": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
-  "ai_summary": "",
+  "ai_summary": "The headline as",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -1396,7 +1702,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.vietnam.vn/en/can-canh-nga-thu-nghiem-uav-cam-tu-geran-5-phien-ban-moi&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1P2suOUoOlAp80R25vBkwt",
   "time": "2026-12-14T01:37:02+00:00",
   "brief": "These attacks created craters up to 2.5 meters in diameter on the bridge. This UAV model was also used in the attack on the road bridge over the ...",
-  "ai_summary": "",
+  "ai_summary": "A Vietnam.",
   "tags": [
    "TERRORISM"
   ],
@@ -2796,32 +3102,6 @@
   "time": "2026-12-10T11:19:29+00:00",
   "brief": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents,…",
   "ai_summary": "The webinar addresses how security teams can distinguish malicious use of PowerShell, a legitimate Windows utility that IT administ",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-  "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-  "time": "2026-12-10T10:45:54+00:00",
-  "brief": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command…",
-  "ai_summary": "Micro",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-  "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-  "time": "2026-12-10T07:27:01+00:00",
-  "brief": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a…",
-  "ai_summary": "Apache has patched a critical flaw in its HTTP/2 module that allows a remote attacker to corrupt server memory, crash a child process, and potentially lead to remote code execution. According to the excer",
   "tags": [
    "CYBER"
   ],
