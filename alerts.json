@@ -1,5 +1,20 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+  "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+  "time": "2026-12-14T09:46:51+00:00",
+  "brief": "Al Jazeera maps 54 foreign arrangements in 18 countries signed since the 2023 start of the genocidal war on Gaza.",
+  "ai_summary": "Israeli arms companies are expanding overseas manufacturing to avoid boycotts and sanctions, according to a report. Al Jazeera's mapping identifies 54 foreign arrangements across 18 countries signed since the war on Gaza began in 2023.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
@@ -9,6 +24,34 @@
   "tags": [
    "SURGE",
    "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: Cluster Protection RDC : Aperçu des violations et abus des droits humains dans la province du Nord-Kivu, novembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/cluster-protection-rdc-apercu-des-violations-et-abus-des-droits-humains-dans-la-province-du-nord-kivu-novembre-2026",
+  "time": "2026-12-14T09:43:28+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: Protection Cluster Please refer to the attached file. En novembre 2026, l'environnement de protection au Nord-Kivu demeure critique. La reprise des attaques contre les civils à Cantine-Aloya et Kamanghu (Beni) aurait fait…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "China, Japan and South Korea bring competing interests to G20",
+  "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+  "time": "2026-12-14T09:41:33+00:00",
+  "brief": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
   ],
   "country": "China",
   "region": "Asia"
@@ -39,6 +82,21 @@
   ],
   "country": "Lebanon",
   "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Scores killed as earthquake strikes mountainous Chinese region",
+  "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T09:19:52+00:00",
+  "brief": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -749,7 +807,7 @@
   "url": "https://reliefweb.int/map/china/macroseismic-intensity-map-usgs-shakemap-79-km-ene-dingxi-china-dec-13-2026-211320-utc-m54-n3584-e10537-depth-100km-idus7000u61",
   "time": "2026-12-14T06:28:59+00:00",
   "brief": "Country: China Source: US Geological Survey Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "A magnitude",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -824,20 +882,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "reliefweb",
-  "title": "CAR: République centrafricaine - Bouar : le partenariat PBF-BAD redonne de l’espoir aux déplacés et retournés",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-bouar-le-partenariat-pbf-bad-redonne-de-lespoir-aux-deplaces-et-retournes",
-  "time": "2026-12-14T06:14:09+00:00",
-  "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic Une délégation du Fonds des Nations Unies pour la consolidation de la paix (PBF), conduite par Gillian Sheehan, a effectué une visite de terrain à Bouar…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1212,20 +1256,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Two killed, dozens trapped after Indian coal mine explosion",
-  "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-  "time": "2026-12-14T02:15:28+00:00",
-  "brief": "Officials in India's West Bengal state say 48 workers are feared trapped underground.",
-  "ai_summary": "Forty Indian coal miners are feared trapped after a mine explosion on Sunday evening in West Bengal, and officials say rescue operations are under way. Local media report two deaths.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Today in History: December 21, Pan Am Flight 103 bombing over Lockerbie",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.myplainview.com/news/article/today-in-history-december-21-pan-am-flight-103-22579632.php&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0TqgiCZFBj6plYXIR6vBmd",
@@ -1237,19 +1267,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli teens confronted after spitting at Armenian monastery",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss",
-  "time": "2026-12-14T02:12:27+00:00",
-  "brief": "Video shows two Israeli teenagers spitting at St. James Monastery in Jerusalem.",
-  "ai_summary": "A video shows two Israeli teenagers spitting at St. James Monastery",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2350,20 +2367,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-  "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T11:33:13+00:00",
-  "brief": "A number of people are dead and hundreds injured, local officials say.",
-  "ai_summary": "A blast tore through an explosives factory in Serbia, with a witness describing the event as a \"cat",
-  "tags": [
-   "SURGE",
-   "TERRORISM"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
  },
  {
   "feed": "thn",
