@@ -2629,6 +2629,20 @@
   "region": "Asia"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Nigeria",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427",
+  "time": "2026-12-13T00:04:36+00:00",
+  "brief": "On 09/12/2026, a forest fire started in Nigeria, until 14/12/2026.",
+  "ai_summary": "A forest fire in Nigeria started on 09/12/2026 and continued until 14/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, location, extent, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
   "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
@@ -2782,20 +2796,6 @@
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
   "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt states the fire lasted until 11/12/2026, and the headline describes it as a green forest fire notification, though the excerpt provides no further details.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
-  "time": "2026-12-12T00:04:03+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 09/12/2026, according to the notification. The excerpt indicates the fire was active until 14/12/2026, and the headline labels the notification as \"green,\" but the provided text does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
