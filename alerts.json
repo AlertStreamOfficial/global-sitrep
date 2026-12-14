@@ -55,18 +55,85 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Drone attack on Sudan’s capital Khartoum kills one",
+  "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+  "time": "2026-12-14T14:02:18+00:00",
+  "brief": "Sudanese military says drones were launched by the paramilitary Rapid Support Forces from Ethiopian territory.",
+  "ai_summary": "A drone attack on Khartoum, Sudan's capital, killed one person. The Sudanese military says the drones were launched by the paramilitary Rapid Support Forces from Ethiopian territory.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
+  "url": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss",
+  "time": "2026-12-14T13:59:25+00:00",
+  "brief": "Relatives gather near the coal mine as anger and anxiety grow with no contact 24 hours after the explosion.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Hezbollah supporters block access to Lebanon’s central bank",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
+  "time": "2026-12-14T13:56:38+00:00",
+  "brief": "Hezbollah supporters blocked off the entrances to Lebanon’s central bank in Beirut.",
+  "ai_summary": "Supporters of Hezbollah blocked the entrances to Lebanon's central bank in Beirut, according to the report. The excerpt does not provide further details about the reasons for the blockade or its outcome.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "reliefweb",
   "title": "Cluster santé Tchad: rapport réunion mensuelle_Nov2026",
   "url": "https://reliefweb.int/report/chad/cluster-sante-tchad-rapport-reunion-mensuellenov2026",
   "time": "2026-12-14T13:53:30+00:00",
   "brief": "Country: Chad Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "This document is",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": "Chad",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+  "time": "2026-12-14T13:49:34+00:00",
+  "brief": "The US president is preparing to welcome some of the world's most powerful leaders at his Florida golf resort.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran’s supreme leader rejects top clerical rank amid power consolidation",
+  "url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
+  "time": "2026-12-14T13:44:44+00:00",
+  "brief": "Iran's supreme leader lacks the highest title in Shia Islam, as did his father.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -1200,19 +1267,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
-  "time": "2026-12-14T07:58:46+00:00",
-  "brief": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
-  "ai_summary": "Javokhir Sindarov received a grand welcome in Tashkent, Uzbekistan, after winning the world chess championship. The headline describes the reception as a welcome",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Uzbekistan",
-  "region": "Asia"
- },
- {
   "feed": "thn",
   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
@@ -1250,45 +1304,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
-  "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
-  "time": "2026-12-14T07:45:38+00:00",
-  "brief": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
-  "ai_summary": "Two teenagers were reportedly killed in a farm in Bihar state, a death the headline describes as a \"killing\" of students. The excerpt says the deaths come amid a rise in anti-Muslim hate crimes and speech since Narendra Modi became prime minister.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Mussolini, Lazio & the legacy of fascism",
-  "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
-  "time": "2026-12-14T07:33:45+00:00",
-  "brief": "Game Theory explores why Mussolini’s legacy continues to surface in Italian football",
-  "ai_summary": "Game Theory's article examines the continued presence of Benito Mussolini's legacy in Italian football. The head",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Is the Trump administration abandoning Lebanon?",
-  "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-  "time": "2026-12-14T07:32:34+00:00",
-  "brief": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
-  "ai_summary": "The headline asks whether the Trump administration is abandoning Lebanon. The excerpt reports that, amid shifting US policy pri",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1393,19 +1408,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
-  "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
-  "time": "2026-12-14T06:54:14+00:00",
-  "brief": "BCCI sets out media guidelines for players and officials after Gautam Gambhir's attack on critics at news conference.",
-  "ai_summary": "The Board of Control for Cricket in India (BCCI) has set out media guidelines for players and officials, including a \"no personal remarks\" rule.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
