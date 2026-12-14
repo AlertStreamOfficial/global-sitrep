@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Satellite images show devastation of Serbia blast",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
-  "time": "2026-12-14T00:23:46+00:00",
-  "brief": "Satellite images show the devastation around a Serbian explosives factory before and after deadly blasts rocked Baric.",
-  "ai_summary": "Satellite images show the devastation around an explosives factory in Baric, Serbia, before and after deadly blasts struck the site. The images compare the area's condition before and after the explosions, though the excerpt provides no further details on the cause or casualties.",
-  "tags": [
-   "SURGE",
-   "TERRORISM"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
@@ -1519,6 +1505,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Arsenal end winless run to take charge at the top of Premier League",
+  "url": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league?traffic_source=rss",
+  "time": "2026-12-13T16:17:44+00:00",
+  "brief": "Premier League champions end six-match winless streak in all competitions with 4-1 home football win over Bournemouth.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "REPORT: Young Male Suicide Rate Climbs 13% in States with Legalized Sports Betting",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.breitbart.com/sports/2026/12/12/report-young-male-suicide-rate-climbs-13-states-legalized-sports-betting/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw25XhHpKQYuFSOiocwoZUng",
@@ -2467,7 +2466,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034345",
   "time": "2026-12-11T16:02:00+00:00",
   "brief": "On 09/12/2026, a forest fire started in South Sudan, until 12/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in South Sudan was reported as starting on 09/12/2026 and continuing until 12/12/2026. The headline labels it a \"Green\" forest fire notification, but the excerpt provides no further details about its cause, size, location, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
