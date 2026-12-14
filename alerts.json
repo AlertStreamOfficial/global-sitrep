@@ -1,5 +1,34 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+  "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T12:38:03+00:00",
+  "brief": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+  "ai_summary": "Six soldiers were killed and nine were injured in drone attacks in Colombia, according",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Colombia",
+  "region": "South America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+  "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T12:36:25+00:00",
+  "brief": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Players attack referee at a Uganda match over a decision dispute",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
@@ -661,19 +690,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-  "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T09:52:15+00:00",
-  "brief": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-  "ai_summary": "Meta has resolved an outage that affected Instagram, Facebook, and WhatsApp, according to the headline. A Meta spokesperson said the issues were fixed \"as quickly as possible\" and apologized to users.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -2385,19 +2401,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "500 applications and no luck: A top student's battle to find a job in China",
-  "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T22:59:55+00:00",
-  "brief": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-  "ai_summary": "A top student in China has sent out 500 job applications without success, reflecting a broader struggle among graduates. The excerpt adds that, amid a slowing economy, the belief that a degree guarantees a better life is breaking down for Chinese graduates.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034419",
@@ -2423,20 +2426,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034415",
-  "time": "2026-12-12T16:08:46+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 13/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -2551,6 +2540,20 @@
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
   "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt states the fire lasted until 11/12/2026, and the headline describes it as a green forest fire notification, though the excerpt provides no further details.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
+  "time": "2026-12-12T00:04:03+00:00",
+  "brief": "On 09/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 9 December 2026, and the excerpt indicates it lasted until 13 December 2026. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" refers to.",
   "tags": [
    "SURGE",
    "REGIONAL"
