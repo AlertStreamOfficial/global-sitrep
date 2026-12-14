@@ -96,6 +96,20 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+  "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T10:55:44+00:00",
+  "brief": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Fred Vasseur resigns as Ferrari Formula One team principal",
   "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss",
@@ -169,7 +183,7 @@
   "url": "https://reliefweb.int/report/pakistan/capacity-building-workshops-district-and-provincial-coordinators",
   "time": "2026-12-14T10:20:46+00:00",
   "brief": "Country: Pakistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Six Capacity Building Workshops on Humanitarian Coordination in Emergencies were conducted across Pakistan from August to September 2026, to strengthen…",
-  "ai_summary": "",
+  "ai_summary": "Six Capacity Building Workshops",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1492,20 +1506,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-  "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T01:08:02+00:00",
-  "brief": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-  "ai_summary": "Canada's former Prime Minister Paul Martin has died at the age of 88. Current Prime",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Canada",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
