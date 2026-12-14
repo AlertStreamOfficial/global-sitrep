@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+  "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T22:25:15+00:00",
+  "brief": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+  "ai_summary": "A teenager, Naizaya Gaddist, has pleaded not guilty to the murder of a chef in a New York subway attack. A judge has ruled that his case will remain in criminal court rather than family court, where sentencing is less severe.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "DOJ attempting to use long-dormant \"alien terrorist \" court for 2nd time to deport Iraqi refugee",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/doj-using-dormant-alien-terrorist-court-to-deport-iraqi-refugee/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw19UPEbNA_N4InG3PtJNOI2",
@@ -39,19 +52,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-  "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T22:03:12+00:00",
-  "brief": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
-  "ai_summary": "A teenager, Naizaya Gaddist, has pleaded not guilty to the murder of a chef in a New York subway attack. A judge has ruled that his case will remain in criminal court rather than family court, where sentencing is less severe.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "aj-all",
   "title": "David Alston’s sister remembers him as a hero after deadly mosque shooting",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss",
@@ -83,7 +83,7 @@
   "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
   "time": "2026-12-14T21:47:25+00:00",
   "brief": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.",
-  "ai_summary": "",
+  "ai_summary": "The United States and India announced a trade deal at the G20 summit, according to the headline. The deal, which had been in the works for months, will require India to buy goods worth $500 billion over the next five years.",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -394,7 +394,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3XSI5pWrS-JbGe_Td67-4-",
   "time": "2026-12-14T19:52:49+00:00",
   "brief": "“This terrorist led as many as three attacks per day against American troops and our Iraqi allies, and also provided food and money to terrorists , ...",
-  "ai_summary": "",
+  "ai_summary": "The Department of Justice has filed a case in the U.S. Alien Terr",
   "tags": [
    "TERRORISM"
   ],
@@ -2264,7 +2264,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Russia on December 14, 2026, at 10:08 UTC, potentially affecting about 3,000 people at MMI IV or higher. The event was classified as green on the alert scale.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2777,7 +2777,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034408",
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt states the fire was active until 11/12/2026, and the headline describes it as a green forest fire notification, but no further details about its size, cause, or impact are provided.",
   "tags": [
    "SURGE",
    "REGIONAL"
