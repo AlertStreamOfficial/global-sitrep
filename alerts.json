@@ -307,6 +307,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "thn",
+  "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+  "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+  "time": "2026-12-14T11:40:03+00:00",
+  "brief": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "WFP Armenia Country Brief, December 2026",
   "url": "https://reliefweb.int/report/armenia/wfp-armenia-country-brief-december-2026",
@@ -3086,19 +3099,6 @@
   "time": "2026-12-10T07:27:01+00:00",
   "brief": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a…",
   "ai_summary": "Apache has patched a critical flaw in its HTTP/2 module that allows a remote attacker to corrupt server memory, crash a child process, and potentially lead to remote code execution. According to the excer",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-  "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-  "time": "2026-12-10T06:41:22+00:00",
-  "brief": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global…",
-  "ai_summary": "Threat actors attempted to exploit a CVSS 10.0 remote code execution flaw in Ivanti IT Service Management (ITSM), according to telemetry from threat intelligence firm Previdian. The exploitation attempt was observed one day after a patch for the flaw was released.",
   "tags": [
    "CYBER"
   ],
