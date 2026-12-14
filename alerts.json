@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+  "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T11:03:53+00:00",
+  "brief": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+  "ai_summary": "Israel's cabinet has approved an inquiry into the 7 October 2023 attack, the first time the country will investigate the authorities' failures that enabled the deadly Hamas-led assault. The move marks the first official examination of those failures.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Fred Vasseur resigns as Ferrari Formula One team principal",
+  "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss",
+  "time": "2026-12-14T10:53:08+00:00",
+  "brief": "Ferrari ‌finished second in the constructors' standings in 2026, nearly 200 points behind Mercedes.",
+  "ai_summary": "Ferrari Formula One team principal Fred Vasseur has resigned from his position. The excerpt notes that Ferrari finished second in the 2026 constructors' standings, nearly 200 points behind Mercedes.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Deloitte discloses data breach affecting employee payroll info",
   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
@@ -36,20 +63,6 @@
   "tags": [
    "SURGE",
    "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-  "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T10:30:41+00:00",
-  "brief": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-  "ai_summary": "Israel's cabinet has approved an inquiry into the 7 October 2023 attack, the first time the country will investigate the authorities' failures that enabled the deadly Hamas-led assault. The move marks the first official examination of those failures.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
   ],
   "country": "Israel",
   "region": "Middle East"
@@ -165,7 +178,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+  "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
   "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-14T10:00:36+00:00",
   "brief": "Violence has also raised concerns ahead of the January 2027 presidential election.",
@@ -431,7 +444,7 @@
   "url": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-needs-and-response-review-january-september-2026",
   "time": "2026-12-14T09:03:02+00:00",
   "brief": "Country: Ukraine Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. In the third quarter of 2026, intensified attacks in densely populated areas, the widening geographical scope of strikes and damage to a broader range of civilian…",
-  "ai_summary": "",
+  "ai_summary": "This review from the UN Office",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1256,20 +1269,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Death tolls rises after earthquake hits northwest China",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-  "time": "2026-12-14T05:17:33+00:00",
-  "brief": "A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people.",
-  "ai_summary": "A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people. The reported death toll has risen following the quake.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
