@@ -1,6 +1,20 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034456",
+  "time": "2026-12-14T12:19:05+00:00",
+  "brief": "On 09/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 09/12/2026 and continued until 13/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the excerpt provides no further details about the fire's cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034440",
   "time": "2026-12-14T12:14:48+00:00",
@@ -103,7 +117,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-monitoring-flooding-situation-30-november-2026",
   "time": "2026-12-14T12:01:51+00:00",
   "brief": "Countries: Democratic Republic of the Congo, Benin, Burkina Faso, Cabo Verde, Cameroon, Central African Republic, Congo, Equatorial Guinea, Gambia, Ghana, Guinea, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone Source: UN Office for the Coordination of Humanitarian…",
-  "ai_summary": "",
+  "ai_summary": "A UN Office for the Coordination of Humanitarian Affairs (OCHA) update mon",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -173,7 +187,7 @@
   "url": "https://reliefweb.int/report/lebanon/07-july-2026-glance-report-lebanon-health-sector",
   "time": "2026-12-14T11:56:38+00:00",
   "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached files.",
-  "ai_summary": "",
+  "ai_summary": "A July 2026 \"At a Glance\" report cov",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -503,7 +517,7 @@
   "url": "https://reliefweb.int/report/pakistan/capacity-building-workshops-district-and-provincial-coordinators",
   "time": "2026-12-14T10:20:46+00:00",
   "brief": "Country: Pakistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Six Capacity Building Workshops on Humanitarian Coordination in Emergencies were conducted across Pakistan from August to September 2026, to strengthen…",
-  "ai_summary": "",
+  "ai_summary": "Six Capacity",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -947,20 +961,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034456",
-  "time": "2026-12-14T08:12:56+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 09/12/2026 and continued until 13/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the excerpt provides no further details about the fire's cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
