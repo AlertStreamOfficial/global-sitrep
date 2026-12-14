@@ -13,19 +13,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-  "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-  "time": "2026-12-14T08:34:18+00:00",
-  "brief": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
-  "ai_summary": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank, according to the report. The headline states that even the dead are not safe from these attacks.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Burnham will call out Putin if he joins G20 via video",
   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
@@ -546,7 +533,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-closing-16-days-activism-fight-against-sexual-violence-continues-ituri",
   "time": "2026-12-14T06:25:35+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo For sixteen days, Ituri joined the rest of the Democratic Republic of the Congo (DRC) in mobilizing as part of the global 16 Days of Activism Against…",
-  "ai_summary": "",
+  "ai_summary": "The UN Organization Stabilization Mission in the Democrat",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -924,7 +911,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.msn.com/en-us/news/other/ar-AA2jq4XG&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2j00na5_-y9Anp6GW7QAix",
   "time": "2026-12-14T04:17:20+00:00",
   "brief": "At least 11 people have been killed including a firefighter and over 1,770 injured after a wave of blasts at an explosives factory near the Serbian ...",
-  "ai_summary": "",
+  "ai_summary": "At least 11 people, including a firefighter, have been killed and more than 1,770",
   "tags": [
    "TERRORISM"
   ],
@@ -1370,6 +1357,21 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+  "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+  "time": "2026-12-14T00:05:57+00:00",
+  "brief": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
