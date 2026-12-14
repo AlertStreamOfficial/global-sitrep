@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+  "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T09:43:56+00:00",
+  "brief": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+  "ai_summary": "A earthquake in China's Gansu province has killed 61 people, and rescuers are searching for survivors in freezing weather. Dozens are believed to be trapped after the quake collapsed buildings and homes.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
   "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
@@ -635,20 +649,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-  "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T05:33:36+00:00",
-  "brief": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-  "ai_summary": "A earthquake in China's Gansu province has killed 61 people, and rescuers are searching for survivors in freezing weather. Dozens are believed to be trapped after the quake collapsed buildings and homes.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
