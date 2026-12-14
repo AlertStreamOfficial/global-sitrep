@@ -1,5 +1,46 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459",
+  "time": "2026-12-14T08:03:38+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, Sudan, until 14/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
+  "time": "2026-12-14T08:03:30+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and continued until 13/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+  "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
+  "time": "2026-12-14T07:45:38+00:00",
+  "brief": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Mussolini, Lazio & the legacy of fascism",
   "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
@@ -328,7 +369,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-authorities-curb-information-during-conflict-enar",
   "time": "2026-12-14T06:19:13+00:00",
   "brief": "Country: Yemen Source: Human Rights Watch Please refer to the attached file. Abuses Against Journalists, Fear of Retaliation Limit Free Expression (Beirut) – Restrictions on information during Yemen’s current conflict, especially by the Houthis, violate people’s right to freedom…",
-  "ai_summary": "",
+  "ai_summary": "Human Rights Wat",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -455,6 +496,19 @@
    "REGIONAL"
   ],
   "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Iran Begins 'Revenge' On G2O? Bombs Kuwait: US Drone Centre Destroyed In Kuwait",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DrCfyI3sJlJI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1k-0NSfZMj_GsoNhTiYDLd",
+  "time": "2026-12-14T05:46:18+00:00",
+  "brief": "Iran claims its Islamic Revolutionary Guard Corps destroyed a US drone control centre at Kuwait's Ali Al-Salem Air Base in a missile and drone ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
   "region": "Middle East"
  },
  {
@@ -1296,34 +1350,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
-  "time": "2026-12-14T00:01:36+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 12/12/2026 and continued until 13/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-  "time": "2026-12-14T00:00:00+00:00",
-  "brief": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting 'oil smuggling' in Hormuz Strait.",
-  "ai_summary": "The",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "A blast at an explosives factory in Baric, Serbia, on Saturday killed at least 14 people ... - Facebook",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/nytimes/posts/a-blast-at-an-explosives-factory-in-baric-serbia-on-saturday-killed-at-least-14/1583019417013849/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw39Ero4VJ7-CE5FDUq7eXcD",
@@ -1583,19 +1609,6 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Poland's Sikorski rebukes AfD leader Alice Weidel over WWII bombing comments and SS past",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.euronews.com/2026/12/13/polands-sikorski-rebukes-afd-leader-alice-weidel-over-wwii-bombing-comments-and-ss-past&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw15ful1Up9hg_tMl0JwVpK1",
-  "time": "2026-12-13T20:45:14+00:00",
-  "brief": "Alice Weidel called the Allied bombing of German cities \"a crime against humanity\". Radosław Sikorski replied, recalling Wieluń, alluding to the ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Poland",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2449,20 +2462,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034400",
-  "time": "2026-12-12T00:03:30+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Central African Republic, until 13/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 09/12/2026 and was reported as continuing until 13/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what this classification means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
