@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+  "time": "2026-12-14T19:32:22+00:00",
+  "brief": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+  "ai_summary": "A critical vulnerability in fastcore, a widely used Python library, remains unpatched five months after it was responsibly disclosed to the maintainer. Proof-of-concept",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Will the West’s ‘reset’ with Israel mean any change?",
   "url": "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss",
@@ -828,7 +841,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://theins.press/en/news/300645&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3KB_Ua6CQqLjD4EEkmXbus",
   "time": "2026-12-14T16:19:07+00:00",
   "brief": "Oleksandr Prokudin, head of the Kherson Regional Military Administration, urged residents of the southern Ukrainian city, particularly families ...",
-  "ai_summary": "",
+  "ai_summary": "Oleksandr Prokudin, head of the Kherson Regional Military Administration, urged residents of the southern Ukrainian city, particularly families, to evacuate. The headline reports that six Russian bombs crippled heating and power in Kherson.",
   "tags": [
    "TERRORISM"
   ],
@@ -1389,7 +1402,7 @@
   "url": "https://reliefweb.int/report/haiti/haiti-reponse-lechelle-nationale-situation-report-no4-au-31-octobre-2026",
   "time": "2026-12-14T14:23:00+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Faits saillants •Les inondations dans le Grand Sud ont causé plus de 9,2 millions de dollars américains (environ 1,2 milliard de gourdes) de dommages agricoles dans…",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1577,7 +1590,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://thenightly.com.au/australia/mass-casualty-attack-teen-accused-of-terror-act-plan-c-23295426&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Nnzw5FOqA2ahTDt1U-Kww",
   "time": "2026-12-14T13:42:34+00:00",
   "brief": "'Mass casualty attack': teen accused of terror act plan. An 18-year-old faces more than 300 charges after being accused of planning a terrorist act as ...",
-  "ai_summary": "",
+  "ai_summary": "An 18-year-old is accused of planning a terrorist act described as a \"mass casualty attack\" and faces more than 300",
   "tags": [
    "TERRORISM"
   ],
@@ -1604,7 +1617,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.radio.gov.pk/14-12-2026/security-forces-kill-three-terrorists-in-khyber-pakhtunkhwa&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3s33pC-yBPrrB8xqwCSyWP",
   "time": "2026-12-14T13:28:39+00:00",
   "brief": "... suicide attack in Tarlai, Islamabad. Meanwhile, police foiled a plan to attack a polio team and police personnel in Tank district. In a timely and ...",
-  "ai_summary": "",
+  "ai_summary": "Security forces killed three terrorists in Khyber",
   "tags": [
    "TERRORISM"
   ],
@@ -2756,19 +2769,6 @@
   ],
   "country": "Czechia",
   "region": "Europe"
- },
- {
-  "feed": "bleeping",
-  "title": "Unpatched critical orjson Python library flaws allow code execution",
-  "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-  "time": "2026-12-11T17:48:35+00:00",
-  "brief": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-  "ai_summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched. According to the report, attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
