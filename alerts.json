@@ -41,6 +41,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
+  "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+  "time": "2026-12-14T11:05:12+00:00",
+  "brief": "The inquiry is expected to focus on decision-making in the years before the 2023 attack.",
+  "ai_summary": "The Israeli cabinet has approved a state inquiry into the failures surrounding the October 7 attack. The inquiry is expected to focus on decision-making in the years before the 2023 attack.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
@@ -53,6 +67,33 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Six killed in military helicopter crash in Indonesia",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
+  "time": "2026-12-14T11:00:20+00:00",
+  "brief": "Six killed in military helicopter crash in Indonesia",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+  "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+  "time": "2026-12-14T10:59:08+00:00",
+  "brief": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -514,7 +555,7 @@
   "url": "https://reliefweb.int/report/ukraine/icrc-activities-donetsk-and-luhansk-facts-and-figures-january-june-2026",
   "time": "2026-12-14T08:55:59+00:00",
   "brief": "Country: Ukraine Source: International Committee of the Red Cross Please refer to the attached file. The ICRC in Donetsk and Luhansk worked with the local operational partners to deliver a range of emergency services. Emergency Housing and Water Support: Provided 71 tons of…",
-  "ai_summary": "",
+  "ai_summary": "The International Committee of the Red Cross (ICRC) published a fact",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1214,33 +1255,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "How anti-Muslim hatred was made respectable in the US",
-  "url": "https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss",
-  "time": "2026-12-14T05:32:24+00:00",
-  "brief": "The violence directed against American Muslims cannot be divorced from the normalisation of anti-Muslim hate.",
-  "ai_summary": "The article examines how anti-Muslim hatred came to be considered respectable in the United States. It argues that violence against American Muslims is inseparable from the normalisation of anti-Mu",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
-  "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
-  "time": "2026-12-14T05:31:51+00:00",
-  "brief": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -3082,19 +3096,6 @@
   "time": "2026-12-10T06:41:22+00:00",
   "brief": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global…",
   "ai_summary": "Threat actors attempted to exploit a CVSS 10.0 remote code execution flaw in Ivanti IT Service Management (ITSM), according to telemetry from threat intelligence firm Previdian. The exploitation attempt was observed one day after a patch for the flaw was released.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-  "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-  "time": "2026-12-10T06:25:53+00:00",
-  "brief": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web…",
-  "ai_summary": "F5 warned that two security vulnerabilities affecting BIG",
   "tags": [
    "CYBER"
   ],
