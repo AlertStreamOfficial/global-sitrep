@@ -14,6 +14,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "World: UNHCR Regional Bureau for Europe: Mixed Movements Arrival Trends - 2026 Q3",
+  "url": "https://reliefweb.int/report/world/unhcr-regional-bureau-europe-mixed-movements-arrival-trends-2026-q3",
+  "time": "2026-12-14T14:03:09+00:00",
+  "brief": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. This report presents the latest trends and patterns in mixed movements towards Europe, based on UNHCR’s monitoring across key routes. Behind the figures are people driven to move by…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Cluster santé Tchad: rapport réunion mensuelle_Nov2026",
   "url": "https://reliefweb.int/report/chad/cluster-sante-tchad-rapport-reunion-mensuellenov2026",
   "time": "2026-12-14T13:53:30+00:00",
@@ -25,6 +39,33 @@
   ],
   "country": "Chad",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+  "time": "2026-12-14T13:49:34+00:00",
+  "brief": "The US president is preparing to welcome some of the world's most powerful leaders at his Florida golf resort.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran’s supreme leader rejects top clerical rank amid power consolidation",
+  "url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
+  "time": "2026-12-14T13:44:44+00:00",
+  "brief": "Iran's supreme leader lacks the highest title in Shia Islam, as did his father.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -148,6 +189,20 @@
   ],
   "country": "Poland",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
+  "url": "https://reliefweb.int/report/world/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children-across-africa-and-asia",
+  "time": "2026-12-14T13:03:07+00:00",
+  "brief": "Countries: World, Afghanistan, Angola, Benin, Chad, Democratic Republic of the Congo, Lao People's Democratic Republic (the), Niger, Nigeria, Pakistan, Papua New Guinea, Somalia, Sudan, Togo, Zambia Source: Global Polio Eradication Initiative 14 December 2026 – Support from the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -445,7 +500,7 @@
   "url": "https://reliefweb.int/report/lebanon/07-july-2026-glance-report-lebanon-health-sector",
   "time": "2026-12-14T11:56:38+00:00",
   "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached files.",
-  "ai_summary": "",
+  "ai_summary": "This \"At a Glance\" report on the Lebanon health sector is dated 07 July 2026 and draws on sources including the Health Cluster and the World Health Organization. The excerpt contains no",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -522,20 +577,6 @@
   ],
   "country": "Sri Lanka",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "01. January 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/01-january-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T11:51:58+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -616,20 +657,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Armenia Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/armenia/wfp-armenia-country-brief-december-2026",
-  "time": "2026-12-14T11:22:05+00:00",
-  "brief": "Country: Armenia Source: World Food Programme Please refer to the attached file. IN NUMBERS USD 0.2 M required in the next six months (December 2026 – May 2027) KEY HIGHLIGHTS Preparing for school meals in Yerevan: WFP helped the Government of Armenia strengthen national and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Armenia",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1278,19 +1305,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Is the Trump administration abandoning Lebanon?",
-  "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-  "time": "2026-12-14T07:32:34+00:00",
-  "brief": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
-  "ai_summary": "The article asks whether the Trump administration is abandoning Lebanon. Its excerpt says that, amid shifting US policy priorities, Washington app",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Bondi pauses for terror attack anniversary; Woolworths hack costs $180 million - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dyw35ZLJbtr4&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1SPj3mx-87K7tud2wLrUgn",
@@ -1393,19 +1407,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
-  "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
-  "time": "2026-12-14T06:54:14+00:00",
-  "brief": "BCCI sets out media guidelines for players and officials after Gautam Gambhir's attack on critics at news conference.",
-  "ai_summary": "India's cricket board, the BCCI, has issued",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
