@@ -1,5 +1,20 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Burnham will call out Putin if he joins G20 via video",
+  "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T09:15:49+00:00",
+  "brief": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
@@ -26,6 +41,20 @@
   ],
   "country": "Serbia",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Tajikistan Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/tajikistan/wfp-tajikistan-country-brief-december-2026",
+  "time": "2026-12-14T09:00:06+00:00",
+  "brief": "Country: Tajikistan Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Tajikistan",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -92,21 +121,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Burnham will call out Putin if he joins G20 via video",
-  "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T08:13:56+00:00",
-  "brief": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -437,7 +451,7 @@
   "url": "https://reliefweb.int/report/world/caribbean-disaster-management-leaders-advance-data-driven-approaches-address-disaster-displacement",
   "time": "2026-12-14T07:02:32+00:00",
   "brief": "Country: World Sources: Caribbean Disaster Emergency Management Agency, Internal Displacement Monitoring Centre, International Organization for Migration As Caribbean countries face increasing risks from hurricanes, floods and other climate-related hazards, senior disaster…",
-  "ai_summary": "",
+  "ai_summary": "Caribbean disaster management leaders are advancing data",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -945,20 +959,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "CORE Emergency situation in Chad: Update on arrivals from Sudan (14 Dec. 2026)",
-  "url": "https://reliefweb.int/report/chad/core-emergency-situation-chad-update-arrivals-sudan-14-dec-2026",
-  "time": "2026-12-14T05:03:23+00:00",
-  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
