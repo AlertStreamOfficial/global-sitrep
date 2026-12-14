@@ -1,11 +1,39 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Haiti: HAÏTI : Réponse à l’échelle nationale Situation Report No.4 Au 31 octobre 2026",
+  "url": "https://reliefweb.int/report/haiti/haiti-reponse-lechelle-nationale-situation-report-no4-au-31-octobre-2026",
+  "time": "2026-12-14T14:23:00+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Faits saillants •Les inondations dans le Grand Sud ont causé plus de 9,2 millions de dollars américains (environ 1,2 milliard de gourdes) de dommages agricoles dans…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bbc-world",
   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-14T14:14:09+00:00",
   "brief": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
   "ai_summary": "Israel's cabinet has approved an inquiry into the 7 October 2023 attack, the first time the country will investigate the authorities' failures that enabled the deadly Hamas-led assault. The move marks the first official examination of those failures.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
+  "time": "2026-12-14T14:11:49+00:00",
+  "brief": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+  "ai_summary": "",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -128,7 +156,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
   "time": "2026-12-14T13:44:44+00:00",
   "brief": "Iran's supreme leader lacks the highest title in Shia Islam, as did his father.",
-  "ai_summary": "",
+  "ai_summary": "Iran's supreme leader has rejected the highest clerical rank, according to the head",
   "tags": [
    "SURGE"
   ],
@@ -625,20 +653,6 @@
   "time": "2026-12-14T11:53:38+00:00",
   "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
   "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "02. February 2026 At A Glance Report - Lebanon Health Sector",
-  "url": "https://reliefweb.int/report/lebanon/02-february-2026-glance-report-lebanon-health-sector",
-  "time": "2026-12-14T11:52:58+00:00",
-  "brief": "Country: Lebanon Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "The \"At A Glance\" report for February 2026 covers the health sector in Lebanon. It cites the Health Cluster and the World Health Organization as its sources, and the details are in an",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1200,19 +1214,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-  "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-  "time": "2026-12-14T08:34:18+00:00",
-  "brief": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
-  "ai_summary": "Settlers have attacked Palestinian graves and cemeteries in the occupied West Bank, according to the report. The headline frames these attacks as extending to the dead, though the excerpt provides no further details on the scope, dates, or perpetrators of the incidents.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
