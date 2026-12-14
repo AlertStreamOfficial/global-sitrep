@@ -1,5 +1,34 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+  "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T19:37:42+00:00",
+  "brief": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+  "ai_summary": "UThe UK's Chief of the Defence Staff, Sir Richard Knighton, told the BBC that the UK faces increased threats from Russia, and that Russia is likely to step up hybrid warfare against Europe. He also said it is \"very clear\" that Putin wants to avoid a war with Nato.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+  "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T19:35:45+00:00",
+  "brief": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "bleeping",
   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
@@ -11,6 +40,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Thousands dress up as Santa for annual Mexico City race",
+  "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T19:31:20+00:00",
+  "brief": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
+  "ai_summary": "Thousands of people dressed as Santa Claus took part in the eighth annual Santa run in Mexico City on Sunday. Children and pets also joined the runners in costume.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Mexico",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -80,6 +122,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "UK accuses Russia of launching major cyber-attack on energy sector - The Guardian",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1oFEg_CbBXTodPePn8l0Nj",
+  "time": "2026-12-14T18:57:53+00:00",
+  "brief": "... terrorism . UK accuses Russia of launching major cyber-attack on energy ... terrorism · Russia · Cyberwar · Hacking · Energy industry · Europe · news.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "CAIR-NJ, Mosque Leaders, and Elected Officials Condemn Milwaukee Mosque Attack ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cair.com/press_releases/cair-nj-mosque-leaders-and-elected-officials-condemn-milwaukee-mosque-attack-demand-concrete-action-against-rising-anti-muslim-violence/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw38UtCl0WZFRofn1hvNSGk8",
   "time": "2026-12-14T18:53:31+00:00",
@@ -120,6 +175,19 @@
   "region": "South America"
  },
  {
+  "feed": "ga-terror",
+  "title": "Memorial to be built to honour victims and survivors of terrorism - GOV.UK",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.gov.uk/government/news/memorial-to-be-built-to-honour-victims-and-survivors-of-terrorism&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1ShoAPMQEOg0IDg6UBCQMf",
+  "time": "2026-12-14T18:46:42+00:00",
+  "brief": "Prime Minister Andy Burnham said: Survivors of terrorism and the loved ones of those who were killed live with the pain of their experiences long ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "EU imposes new sanctions on Iran citing supermarket hacks",
   "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
@@ -136,19 +204,30 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-  "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T18:17:42+00:00",
-  "brief": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+  "feed": "ga-terror",
+  "title": "UK anti-immigration activist Tommy Robinson faces trial next year over terrorism offence",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/uk/uk-anti-immigration-activist-tommy-robinson-faces-trial-next-year-over-terrorism-2026-12-14/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1L-vGEJtnvVE5tIIm7fxpO",
+  "time": "2026-12-14T18:42:48+00:00",
+  "brief": "British anti-immigration activist Tommy Robinson will go on trial next year accused of committing an offence under counter- terrorism laws by ...",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
+   "TERRORISM"
   ],
-  "country": "Ukraine",
+  "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Weekend Strike in Gaza: 3 Terrorists Who Invaded Israel on Oct. 7 Eliminated - Ynet News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/article/f1g5txjp2&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw31hJovQkJYWk8zIEl3zq7K",
+  "time": "2026-12-14T18:18:59+00:00",
+  "brief": "The IDF and Shin Bet struck in the Khan Younis area over the weekend and eliminated the terrorist Tawfiq Manour Atiya Abu Musa, head of an anti ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -536,6 +615,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Did Russia really try to hack the UK's energy network, and how do we know? - The Guardian",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2Y8OvsE-eBHYx2_TedJ3DQ",
+  "time": "2026-12-14T17:05:51+00:00",
+  "brief": "It is made by senior politicians and diplomats.” Explore more on these topics. UK security and counter- terrorism · Cyberwar · Russia · Europe ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Bondi terror attack victims honoured with sacred Torah and tributes on first anniversary - ABC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-tributes-torah/107496470&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0zk_53B5PuWjuv21uHXBcw",
   "time": "2026-12-14T17:03:29+00:00",
@@ -670,7 +762,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wqad.com/article/news/crime/dixon-schools-evacuate-after-receiving-bomb-threat/526-0513d732-d073-418d-bd20-84d20f167ee0&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0MCBW2kulygPSkFhWSZzLt",
   "time": "2026-12-14T16:47:08+00:00",
   "brief": "The Dixon Police Department received an anonymous phone call stating that bombs were placed in Dixon High School. ... bomb threat Monday morning.",
-  "ai_summary": "",
+  "ai_summary": "Dixon schools were evacuated after a bomb threat, according to a headline from",
   "tags": [
    "TERRORISM"
   ],
@@ -718,19 +810,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Milwaukee Muslim Leader Salah Sarsour Responds to Deadly Mosque Attack - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DyS8sarLqZDM&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1kgJ8r2VB76pLqthEE4SxT",
-  "time": "2026-12-14T16:40:34+00:00",
-  "brief": "... terrorism . The shooter's “hatred [comes] from, unfortunately, some politicians and even from this administration. They are spreading hate instead ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Vero Beach High School on lockdown following bomb threat, sheriff's office says - WPBF",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wpbf.com/article/florida-vero-beach-high-school-on-lockdown-following-bomb-threat/74696914&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3dp4iopi9tr57pUMO4hX_F",
   "time": "2026-12-14T16:37:56+00:00",
@@ -770,19 +849,6 @@
   "region": "Europe"
  },
  {
-  "feed": "ga-terror",
-  "title": "The musician Noize MC has been added to the list of “ terrorists and extremists.” | OVD-Info",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://ovd.info/en/express-news/2026/12/14/musician-noize-mc-has-been-added-list-terrorists-and-extremists&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw37DdfUnoDBgPbX-moqtUPd",
-  "time": "2026-12-14T16:24:14+00:00",
-  "brief": "Rosfinmonitoring has added musician Ivan Alekseev (Noize MC) to its list of “ terrorists and extremists.” This was reported by 'Ostorozhno, ...",
-  "ai_summary": "Rosfinmonitoring, Russia's financial monitoring agency, has added musician Ivan Alekseev, known as Noize MC, to its list of \"terrorists and extremists,\" according to a report by the Ostorozhno, ... (the source name is truncated in the excerpt). The headline, from OVD-Info, reports the same development.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
   "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
@@ -808,19 +874,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Statement on qualifying worldwide revenue for the purpose of setting the maximum amount ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-non-compliance-penalties/statement-on-qualifying-worldwide-revenue-for-the-purpose-of-setting-the-maximum-amount-of-a-non-compliance-penalty&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw30AW5NEEcGmY5R7Bbzc0IL",
-  "time": "2026-12-14T16:20:11+00:00",
-  "brief": "The Terrorism (Protection of Premises) Act 2025 (the Act) is intended to improve organisational preparedness and protective security across the UK. It ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -863,19 +916,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Terrorism (Protection of Premises) Act 2025: non-compliance penalties - GOV.UK",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-non-compliance-penalties&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0BOOANgOEdpAEizsI96Xc_",
-  "time": "2026-12-14T16:14:07+00:00",
-  "brief": "Details. This statement, produced by the Security Industry Authority (SIA) under section 18 of the Terrorism (Protection of Premises) Act 2025 ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
   "title": "Residents recall how blasts tore through an explosives factory in Baric, Serbia, leaving more ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/nytimes/posts/residents-recall-how-blasts-tore-through-an-explosives-factory-in-baric-serbia-l/1583434716972319/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw18iibdiu-6x2FalwON4SkF",
   "time": "2026-12-14T16:13:40+00:00",
@@ -913,19 +953,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "ga-terror",
-  "title": "Vale Scours Suppliers for Ties to Gangs the US Labels Terrorists - Bloomberg",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-14/vale-vale-scours-suppliers-for-ties-to-gangs-the-us-rebranded-as-terrorists&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1k_zgoG6OGzwJSgbxApc2E",
-  "time": "2026-12-14T16:10:05+00:00",
-  "brief": "... terrorist organizations ... Fear of sanctions, hefty fines, asset seizures and reputational damage for supporting international terrorism hangs over the ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -1840,20 +1867,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-  "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T12:36:25+00:00",
-  "brief": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
-  "ai_summary": "UThe UK's Chief of the Defence Staff, Sir Richard Knighton, told the BBC that the UK faces increased threats from Russia, and that Russia is likely to step up hybrid warfare against Europe. He also said it is \"very clear\" that Putin wants to avoid a war with Nato.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Defense ministry planning NT$32.2bn drone procurement - Taipei Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869455&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2tackaFcDaFQ5jo6kFSEku",
@@ -2385,7 +2398,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582524",
   "time": "2026-12-13T21:29:15+00:00",
   "brief": "On 12/13/2026 9:13:20 PM, an earthquake occurred in China potentially affecting 40 thousand in MMI VI. The earthquake had Magnitude 5.4M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.4 and depth 10 km struck China on December 13, 2026, at 21:13 UTC, potentially affecting about 40,000 people at Modified Mercalli Intensity VI. The event was rated green on the alert scale.",
   "tags": [
    "SURGE",
    "REGIONAL"
