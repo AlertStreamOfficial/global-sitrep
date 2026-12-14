@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "16 dead in earthquake in north-west China - state media",
+  "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T02:00:49+00:00",
+  "brief": "Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.",
+  "ai_summary": "A 5.8 magnitude earthquake struck Gansu province in north-west China, injuring dozens of people. State media reported that 16 people have died.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
   "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
@@ -27,6 +41,21 @@
   "region": "North America"
  },
  {
+  "feed": "bbc-world",
+  "title": "Burnham will call out Putin if he joins G20 via video",
+  "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T01:18:38+00:00",
+  "brief": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Queensland man charged with additional terrorism and child exploitation offences",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.gov.au/news-centre/media-release/queensland-man-charged-additional-terrorism-and-child-exploitation&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2zXrEC-BMgpS9lO3gOAm7M",
@@ -38,6 +67,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+  "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T01:08:02+00:00",
+  "brief": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+  "ai_summary": "Canada's former Prime Minister Paul Martin has died at the age of 88. Current Prime",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Canada",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -1383,6 +1426,20 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+  "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-13T18:45:13+00:00",
+  "brief": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "reliefweb",
   "title": "Yemen Agrometeorological Update: Food Security and Early Warning Information System (01 - 30 November 2026) [EN/AR]",
   "url": "https://reliefweb.int/report/yemen/yemen-agrometeorological-update-food-security-and-early-warning-information-system-01-30-november-2026-enar",
@@ -1916,19 +1973,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-  "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T00:33:20+00:00",
-  "brief": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-  "ai_summary": "In an interview with the BBC, filmm",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
   "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-13T00:27:57+00:00",
@@ -2008,19 +2052,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-  "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-12T19:36:43+00:00",
-  "brief": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-  "ai_summary": "A powerful overnight explosion occurred in Barič, near Belgrade, Serbia. Survivors described waking to screams and blasts that shook their homes, and the government",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
