@@ -1,6 +1,48 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+  "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-14T16:03:02+00:00",
+  "brief": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+  "ai_summary": "Israel's cabinet has approved an inquiry into the 7 October 2023 attack, the first time the country will investigate the authorities' failures that enabled the deadly Hamas-led assault. The move marks the first official examination of those failures.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
+  "time": "2026-12-14T16:03:00+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12 December 2026 and continued until 13 December 2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034460",
+  "time": "2026-12-14T16:00:43+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 14/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and was active until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "bbc-world",
   "title": "At least 13 killed in armed attack in Colombia, president says",
   "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-14T15:59:13+00:00",
@@ -27,6 +69,20 @@
   ],
   "country": "Syria",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Several killed as five-storey building collapses in DR Congo",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+  "time": "2026-12-14T15:42:48+00:00",
+  "brief": "Over a dozen people have reportedly been killed after a five-storey building collapsed in Bukavu, eastern DR Congo.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -319,20 +375,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-  "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T14:14:09+00:00",
-  "brief": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-  "ai_summary": "Israel's cabinet has approved an inquiry into the 7 October 2023 attack, the first time the country will investigate the authorities' failures that enabled the deadly Hamas-led assault. The move marks the first official examination of those failures.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -890,34 +932,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
-  "time": "2026-12-14T12:04:36+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 12 December 2026 and continued until 13 December 2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034460",
-  "time": "2026-12-14T12:03:52+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 12/12/2026 and was active until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic, Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459",
   "time": "2026-12-14T12:03:36+00:00",
@@ -1429,20 +1443,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "China, Japan and South Korea bring competing interests to G20",
-  "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
-  "time": "2026-12-14T09:41:33+00:00",
-  "brief": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
-  "ai_summary": "China",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
