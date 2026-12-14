@@ -1,32 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
-  "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
-  "time": "2026-12-14T01:38:28+00:00",
-  "brief": "Expanding farms and settlements threaten migration routes across the Amboseli ecosystem.",
-  "ai_summary": "Elephant deaths have raised concern about shrinking wildlife habitats in Kenya. According to the excerpt, expanding farms and settlements are threatening migration routes across the Amboseli ecosystem.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-  "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
-  "time": "2026-12-14T01:27:34+00:00",
-  "brief": "An architect of the modern G20, the former Canadian leader is remembered for hauling Canada out of a fiscal crisis.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Queensland man charged with additional terrorism and child exploitation offences",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.gov.au/news-centre/media-release/queensland-man-charged-additional-terrorism-and-child-exploitation&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2zXrEC-BMgpS9lO3gOAm7M",
@@ -1529,6 +1502,20 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "France’s Greens vote to back Melenchon for president",
+  "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+  "time": "2026-12-13T16:47:06+00:00",
+  "brief": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "TV actor Lee Majors dies aged 87",
   "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
@@ -1540,6 +1527,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran’s FM makes historic Libya visit in push for African ties",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+  "time": "2026-12-13T16:41:14+00:00",
+  "brief": "Iran’s Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets amid a US naval blockade.",
+  "ai_summary": "Iran's Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets, according to the report. The visit comes amid a US naval blockade, and the headline describes it as a historic push for African ties.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2325,6 +2326,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Deputy Special Envoy of the Secretary-General for Syria Claudio Cordone Briefing to the Security Council (As Delivered) - 11 December 2026",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/deputy-special-envoy-secretary-general-syria-claudio-cordone-briefing-security-council-delivered-11-december-2026",
+  "time": "2026-12-11T21:33:06+00:00",
+  "brief": "Country: Syrian Arab Republic Source: UN Office of the Special Envoy for Syria Please refer to the attached file. Mr. President (Amb. Lewis Garseedah Brown II, Liberia), It has been two years since the fall of the Assad regime, and Syria is already a different country. It has…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 371 .",
   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
@@ -2569,20 +2584,6 @@
   ],
   "country": "Botswana",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "The Syrian child brides who found new hope in UNFPA safe spaces now under threat of being closed down",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-child-brides-who-found-new-hope-unfpa-safe-spaces-now-under-threat-being-closed-down",
-  "time": "2026-12-11T15:21:39+00:00",
-  "brief": "Country: Syrian Arab Republic Source: United Nations Population Fund DAMASCUS, Syrian Arab Republic – At school in Damascus, Hiyam* earned top marks in her classes and dreamed of becoming a doctor. But the war overshadowed that ambition, as her family were forced to flee their…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
  },
  {
   "feed": "bleeping",
@@ -3177,7 +3178,7 @@
   "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
   "time": "2026-12-09T14:27:04+00:00",
   "brief": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at…",
-  "ai_summary": "",
+  "ai_summary": "Cybersecurity researchers have disclosed TUR",
   "tags": [
    "CYBER"
   ],
