@@ -1,17 +1,32 @@
 [
  {
-  "feed": "reliefweb",
-  "title": "Uganda Flood 2026 - DREF Operation (MDRUG060)",
-  "url": "https://reliefweb.int/report/uganda/uganda-flood-2026-dref-operation-mdrug060",
-  "time": "2026-12-15T02:05:35+00:00",
-  "brief": "Country: Uganda Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 22-11-2026 What happened, where and when? On 22 November 2026, exceptionally heavy rainfall associated with the…",
-  "ai_summary": "",
+  "feed": "aj-all",
+  "title": "Going days without food: Inside South Sudan’s hunger crisis",
+  "url": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+  "time": "2026-12-15T02:29:24+00:00",
+  "brief": "Families are surviving on wild fruits and water lilies as conflict and drought deepen the hunger crisis.",
+  "ai_summary": "Families in South Sudan are going days without food and surviving on wild fruits and water lilies, according to the report. Conflict and drought are deepening the country's hunger crisis.",
   "tags": [
-   "CONFLICT",
+   "SURGE",
    "REGIONAL"
   ],
-  "country": "Uganda",
+  "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+  "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+  "time": "2026-12-15T02:22:15+00:00",
+  "brief": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -26,48 +41,6 @@
   ],
   "country": "Senegal",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sierra Leone: Urban Fire Emergencies in Maballa and Kroobay - DREF Operation (MDRSL023)",
-  "url": "https://reliefweb.int/report/sierra-leone/sierra-leone-urban-fire-emergencies-maballa-and-kroobay-dref-operation-mdrsl023",
-  "time": "2026-12-15T02:00:12+00:00",
-  "brief": "Country: Sierra Leone Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 02-12-2026 What happened, where and when? Between 16 November and 1 December 2026, two major urban fire…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sierra Leone",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan Complex Emergency - DREF Operational Update #2 (MDRAF020)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-complex-emergency-dref-operational-update-2-mdraf020",
-  "time": "2026-12-15T01:56:44+00:00",
-  "brief": "Countries: Afghanistan, Pakistan Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 04-03-2026 What happened, where and when? From 26 February to early March 2026, airstrikes and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Haïti - Mise à jour des messages clés : L’insécurité alimentaire aiguë persiste malgré des améliorations sécuritaires, Novembre 2026 - Mai 2027",
-  "url": "https://reliefweb.int/report/haiti/haiti-mise-jour-des-messages-cles-linsecurite-alimentaire-aigue-persiste-malgre-des-ameliorations-securitaires-novembre-2026-mai-2027",
-  "time": "2026-12-15T01:52:41+00:00",
-  "brief": "Country: Haiti Source: Famine Early Warning System Network Please refer to the attached file. Messages clé L’insécurité alimentaire aiguë d’Urgence (Phase 4 de l’IPC) devrait persister à Cité Soleil et Port-au-Prince, tandis que Crise (Phase 3 de l’IPC) devrait rester largement…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -151,20 +124,6 @@
   ],
   "country": "Saudi Arabia",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Childhood in the Shadow of Violence: The struggle to grow up safely in Latin America and the Caribbean",
-  "url": "https://reliefweb.int/report/world/childhood-shadow-violence-struggle-grow-safely-latin-america-and-caribbean",
-  "time": "2026-12-15T00:32:45+00:00",
-  "brief": "Countries: World, Brazil, Colombia, Costa Rica, Ecuador, Haiti, Honduras, Jamaica, Mexico, Venezuela (Bolivarian Republic of) Source: UN Children's Fund Please refer to the attached file. Child homicides in Latin America and the Caribbean are over three times the global average–…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Brazil",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -286,20 +245,6 @@
    "REGIONAL"
   ],
   "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "The abandoned Egyptian village that has become a safe haven for Sudanese refugees",
-  "url": "https://reliefweb.int/report/egypt/abandoned-egyptian-village-has-become-safe-haven-sudanese-refugees",
-  "time": "2026-12-15T00:01:00+00:00",
-  "brief": "Countries: Egypt, Sudan Source: Save the Children ASWAN, Egypt, 15 December 2026 – In a desert village in southern Egypt that stood empty for decades, Maria*, a Sudanese refugee, is busy making soaps to sell in the settlement and surrounding area. Maria is one of 5,000 Sudanese…",
-  "ai_summary": "An abando",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Egypt",
   "region": "Africa"
  },
  {
@@ -500,20 +445,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Tonga | NEOC Situation Report 11: National Drought Response 2026",
-  "url": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-11-national-drought-response-2026",
-  "time": "2026-12-14T22:26:16+00:00",
-  "brief": "Country: Tonga Source: Government of Tonga Please refer to the attached file. Response Highlights Tongatapu Water Distribution NDRMO continues to provide free water trucking services to communities and households, with the cost of water borne by the recipients. All 21 water…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Tonga",
-  "region": "Oceania"
  },
  {
   "feed": "bbc-world",
@@ -1153,19 +1084,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Antarctic Ice Marathon marks its 21st run",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/antarctic-ice-marathon-marks-its-21st-run?traffic_source=rss",
-  "time": "2026-12-14T19:12:23+00:00",
-  "brief": "Runners from around the world travel to Antarctica to take part in the extreme-endurance ice marathon.",
-  "ai_summary": "The Antarctic Ice Marathon has reached its 21st edition. Runners from around the world travel to Antarctica to compete in the extreme-endurance race.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Possible bomb threat prompts evacuations at schools in Dixon, Illinois | wqad.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wqad.com/video/news/local/public-safety/possible-bomb-threat-prompts-evacuations-at-schools-in-dixon-illinois/526-357559c7-7d1f-4c92-890a-b61809ab1985&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1UptVQUwcn4--xflEv9FgP",
@@ -1242,19 +1160,6 @@
   ],
   "country": "Iceland",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
-  "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
-  "time": "2026-12-14T19:00:56+00:00",
-  "brief": "Over 40,000 Meta users reported issues on Downdetector during the Monday outage, spanning multiple platforms.",
-  "ai_summary": "Instagram, Facebook, and WhatsApp were restored after a widespread outage affected users on Monday. More than 40,000 Meta users reported problems on Downdetector during the outage, which spanned multiple platforms.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1335,20 +1240,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "oPt: Remarks Delivered at the Second 2026 CSO Consultations convened by the Committee on the Exercise of the Inalienable Rights of the Palestinian People",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/remarks-delivered-second-2026-cso-consultations-convened-committee-exercise-inalienable-rights-palestinian-people",
-  "time": "2026-12-14T18:33:07+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Global Centre for the Responsibility to Protect Excellencies, friends and colleagues, Thank you for having me. It is a pleasure to join you. Today, we are gathered in this chamber to discuss what comes next for the Palestinian…",
-  "ai_summary": "The headline and excerpt describe remar",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Outcome of the Eighth Biennial Meeting on the UN Programme of Action to prevent, combat ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mea.gov.in/press-releases%3Fdtl/35471/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0o1YyNzcGTyZBobkMBPsNI",
@@ -1416,34 +1307,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Haїti : Aperçu des incidents d’accès humanitaire pour le mois de novembre 2026",
-  "url": "https://reliefweb.int/report/haiti/haiti-apercu-des-incidents-dacces-humanitaire-pour-le-mois-de-novembre-2026",
-  "time": "2026-12-14T18:05:22+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: La infancia a la sombra de la violencia: El desafío de crecer seguros en América Latina y el Caribe",
-  "url": "https://reliefweb.int/report/world/la-infancia-la-sombra-de-la-violencia-el-desafio-de-crecer-seguros-en-america-latina-y-el-caribe",
-  "time": "2026-12-14T18:03:06+00:00",
-  "brief": "Countries: World, Brazil, Colombia, Costa Rica, Ecuador, Haiti, Honduras, Jamaica, Mexico, Venezuela (Bolivarian Republic of) Source: UN Children's Fund Please refer to the attached file. En América Latina y el Caribe, las tasas de homicidio entre niños, niñas y adolescentes son…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Brazil",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -1629,20 +1492,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Japón aporta USD 3,3 millones al Programa Mundial de Alimentos para fortalecer la asistencia alimentaria en Venezuela",
-  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/japon-aporta-usd-33-millones-al-programa-mundial-de-alimentos-para-fortalecer-la-asistencia-alimentaria-en-venezuela",
-  "time": "2026-12-14T17:03:08+00:00",
-  "brief": "Countries: Venezuela (Bolivarian Republic of), Japan Source: World Food Programme CARACAS – El Gobierno del Japón ha confirmado una contribución de aproximadamente USD 3,3 millones al Programa Mundial de Alimentos de las Naciones Unidas (WFP) para apoyar a las familias afectadas…",
-  "ai_summary": "Japón ha confirmado una contribución de aproximadamente USD 3,3 millones al Programa Mundial de Alimentos (PMA) de las Naciones Unidas para apoyar a familias afectadas en Venezuela. El aporte busca fortalecer la asistencia alimentaria en el país, según informó el PMA desde Caracas.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Venezuela",
-  "region": "South America"
- },
- {
   "feed": "thn",
   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
@@ -1760,34 +1609,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: UNICEF Executive Director Catherine Russell remarks at the United Nations Security Council Briefing on the Humanitarian Situation in Ukraine (14 December 2026)",
-  "url": "https://reliefweb.int/report/world/unicef-executive-director-catherine-russell-remarks-united-nations-security-council-briefing-humanitarian-situation-ukraine-14-december-2026",
-  "time": "2026-12-14T16:33:09+00:00",
-  "brief": "Country: World Source: UN Children's Fund As delivered NEW YORK, 14 December 2026 – “Mr. President, Excellencies, colleagues … “I would like to thank Latvia, Denmark, France, Greece, and the United Kingdom for convening today's briefing, and Ambassador Brown of Liberia for…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine: Humanitarian Access Snapshot (September - October 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-access-snapshot-september-october-2026",
-  "time": "2026-12-14T16:27:46+00:00",
-  "brief": "Country: Ukraine Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Humanitarian access across Ukraine remained challenging in September-October 2026. While the overall number of reported humanitarian access incidents…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "SAF Says It Repelled Drone Attack on Khartoum - Oz Arab Media",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://ozarab.media/saf-says-it-repelled-drone-attack-on-khartoum/%3Futm_source%3Drss%26utm_medium%3Drss%26utm_campaign%3Dsaf-says-it-repelled-drone-attack-on-khartoum&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3G5ZgWcHyk_AzF9mML3EdH",
@@ -1855,20 +1676,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "oPt: Statement on Gaza by Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, 13 December 2026 [EN/HE]",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/statement-gaza-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-13-december-2026-enhe",
-  "time": "2026-12-14T16:08:22+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. I am concluding another week of practical discussions in the Middle East. Regrettably I did not receive clearance from the previous Israeli…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
@@ -1897,20 +1704,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Remarks by USG DiCarlo to the Security Council on Ukraine [as delivered] (14 December 2026)",
-  "url": "https://reliefweb.int/report/ukraine/remarks-usg-dicarlo-security-council-ukraine-delivered-14-december-2026",
-  "time": "2026-12-14T16:03:41+00:00",
-  "brief": "Country: Ukraine Source: UN Department of Political and Peacebuilding Affairs New York, UN Rosemary A. DiCarlo, Under-Secretary-General for Political and Peacebuilding Affairs Mr. President, Nearly five years ago, in this Chamber, the Secretary-General pleaded with the President…",
-  "ai_summary": "On 14",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
@@ -1925,20 +1718,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Mr. Mohamed Yahya, ASG for Humanitarian Affairs, on behalf of Mr. Tom Fletcher, USG for Humanitarian Affairs and Emergency Relief Coordinator – Briefing to the Security Council on the humanitarian situation in Syria, 11 December 2026",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/mr-mohamed-yahya-asg-humanitarian-affairs-behalf-mr-tom-fletcher-usg-humanitarian-affairs-and-emergency-relief-coordinator-briefing-security-council-humanitarian-situation-syria-11-december-2026",
-  "time": "2026-12-14T15:52:00+00:00",
-  "brief": "Country: Syrian Arab Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. As delivered Mr. President, Two years into Syria’s political transition, Syrians have witnessed developments that would have seemed unimaginable only…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
@@ -1950,20 +1729,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Measuring the value of using social protection for emergency response: Case study of the \"Lisha Jamii\" drought response in Kenya (2025)",
-  "url": "https://reliefweb.int/report/kenya/measuring-value-using-social-protection-emergency-response-case-study-lisha-jamii-drought-response-kenya-2025",
-  "time": "2026-12-14T15:33:18+00:00",
-  "brief": "Country: Kenya Source: World Food Programme Please refer to the attached file. Author: Clare O'Brien, Sara Pavanello, Duncan Ndhlovu & Mary Waweru Executive summary Study overview This research examines how the World Food Programme (WFP) used national social protection systems…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2030,48 +1795,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Aperçu de la réponse humanitaire de la thématique protection de l'enfance au sein du cluster protection en Haïti - Bulletin trimestriel septembre 2026",
-  "url": "https://reliefweb.int/report/haiti/apercu-de-la-reponse-humanitaire-de-la-thematique-protection-de-lenfance-au-sein-du-cluster-protection-en-haiti-bulletin-trimestriel-septembre-2026",
-  "time": "2026-12-14T14:39:16+00:00",
-  "brief": "Country: Haiti Sources: Protection Cluster, UN Children's Fund Please refer to the attached file. MESSAGES CLÉS Au 3ème trimestre 2026, les partenaires de protection de l’enfance ont rapporté 42 552 bénéficiaires : 20 333 enfants (11 283 filles et 9 050 garçons) et 22 219…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Afghanistan Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/afghanistan/wfp-afghanistan-country-brief-december-2026",
-  "time": "2026-12-14T14:28:21+00:00",
-  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW Afghanistan has entered the winter season with humanitarian needs remaining concerningly high. The latest IPC analysis points to a worsening food security and nutrition crisis…",
-  "ai_summary": "The",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Haïti : Réponse à l'échelle nationale – Rapport de situation n° 4 (au 31 octobre 2026)",
-  "url": "https://reliefweb.int/report/haiti/haiti-reponse-lechelle-nationale-rapport-de-situation-ndeg-4-au-31-octobre-2026",
-  "time": "2026-12-14T14:23:00+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Faits saillants • Les inondations dans le Grand Sud ont causé plus de 9,2 millions de dollars américains (environ 1,2 milliard de gourdes) de dommages agricoles dans…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
