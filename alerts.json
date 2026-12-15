@@ -190,20 +190,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034480",
-  "time": "2026-12-15T04:03:37+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "A forest fire in South Sudan was reported in a notification with the headline \"Green forest fire notification.\" According to the excerpt, the fire started on 09/12/2026 and lasted until 15/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
   "time": "2026-12-15T04:02:13+00:00",
@@ -490,7 +476,7 @@
   "url": "https://reliefweb.int/report/uganda/uganda-flood-2026-dref-operation-mdrug060",
   "time": "2026-12-15T02:05:35+00:00",
   "brief": "Country: Uganda Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 22-11-2026 What happened, where and when? On 22 November 2026, exceptionally heavy rainfall associated with the…",
-  "ai_summary": "",
+  "ai_summary": "The International Federation of Red Cross and Red Crescent Societies (IFRC) has laun",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2001,20 +1987,6 @@
   "region": "Europe"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034463",
-  "time": "2026-12-14T16:22:50+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Security Forces kill three khawarij terrorists after attack on polio workers in Bajaur and Tank",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.app.com.pk/domestic/security-forces-kill-three-khawarij-terrorists-after-attack-on-polio-workers-in-bajaur-and-tank/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1ErChi-oE4QWLBA53Be9n6",
@@ -2525,20 +2497,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
-  "time": "2026-12-14T00:09:07+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034449",
   "time": "2026-12-14T00:04:26+00:00",
@@ -2604,6 +2562,20 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034442",
+  "time": "2026-12-13T16:03:28+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 14/12/2026.",
+  "ai_summary": "A forest fire in South Sudan was reported as starting on 09/12/2026 and lasting until 14/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2703,6 +2675,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Nigeria",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427",
+  "time": "2026-12-13T00:04:36+00:00",
+  "brief": "On 09/12/2026, a forest fire started in Nigeria, until 14/12/2026.",
+  "ai_summary": "A forest fire in Nigeria started on 09/12/2026 and lasted until 14/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, location within Nigeria, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034419",
   "time": "2026-12-12T20:03:09+00:00",
@@ -2727,6 +2713,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034415",
+  "time": "2026-12-12T16:08:46+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
