@@ -1,5 +1,33 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Haiti: National wide Response Situation Report No. 4 As of 31 October 2026",
+  "url": "https://reliefweb.int/report/haiti/haiti-national-wide-response-situation-report-no-4-31-october-2026",
+  "time": "2026-12-15T14:11:27+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran hardliners upset after sidelined reformist Khatami calls for change",
+  "url": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss",
+  "time": "2026-12-15T14:07:09+00:00",
+  "brief": "Former President Mohammad Khatami believes people are ‘exhausted’, but the Islamic Republic must remain in power.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Burnham insists UK's Ukraine stance unchanged after Johnson criticism",
   "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
@@ -88,7 +116,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/15/uk-battles-hamas-in-court-over-terror-group-designation?traffic_source=rss",
   "time": "2026-12-15T13:49:49+00:00",
   "brief": "UK home secretary seeks to dismiss Hamas appeal challenging its designation as a 'terrorist group' in the UK.",
-  "ai_summary": "",
+  "ai_summary": "The UK home secretary is seeking to have a Hamas appeal dismissed. The appeal challenges Ham",
   "tags": [
    "SURGE",
    "TERRORISM"
@@ -782,7 +810,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-agrometeorological-early-warning-bulletin-11-20-december-2026",
   "time": "2026-12-15T11:01:23+00:00",
   "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Overview: During the second dekad of December 2026, Yemen will continue to experience a gradual decrease in precipitation and temperatures, in line with seasonal…",
-  "ai_summary": "",
+  "ai_summary": "The FAO has issued an Agrometeorological Early Warning Bulletin for",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1179,20 +1207,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
-  "url": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
-  "time": "2026-12-15T09:19:24+00:00",
-  "brief": "Even when a political motivation is apparent, white supremacist violence does not get the 'terrorism' label.",
-  "ai_summary": "The headline as",
-  "tags": [
-   "SURGE",
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Exact Moment Saudi Bombed Houthi-Run Prison In Yemen, 60+ Killed? On Cam-Bodies ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DIt11V32Ly-I&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2v_0AbX6TSGXp9IQmAmyGt",
@@ -1231,20 +1245,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: EMR Polio Bulletin - Issue No. 1471, Week 49 (ending on 13/12/2026)",
-  "url": "https://reliefweb.int/report/afghanistan/emr-polio-bulletin-issue-no-1471-week-49-ending-13122026",
-  "time": "2026-12-15T09:03:07+00:00",
-  "brief": "Countries: Afghanistan, Djibouti, Libya, occupied Palestinian territory, Pakistan, Somalia, Sudan, Syrian Arab Republic, Yemen Source: World Health Organization Please refer to the attached Infographic.",
-  "ai_summary": "The World Health Organization's EMR Polio Bulletin, Issue No.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "bleeping",
