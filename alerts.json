@@ -5,7 +5,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034509",
   "time": "2026-12-15T20:17:08+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt indicates the fire was active until 15/12/2026, and the headline describes it as a \"green\" forest fire notification, though the excerpt provides no further detail on what \"green\" refers to.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -47,7 +47,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034506",
   "time": "2026-12-15T20:10:32+00:00",
   "brief": "On 11/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in the Central African Republic",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -95,6 +95,19 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+  "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
+  "time": "2026-12-15T20:04:26+00:00",
+  "brief": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -1246,7 +1259,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://wtop.com/dc/2026/12/trump-administration-appeals-triumphal-arch-construction-citing-terror-attack/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0YnniUm7zDl2OU8-pe6vAl",
   "time": "2026-12-15T15:35:28+00:00",
   "brief": "... attack” without it. In a 36-page filing Monday night, the Justice ... terror attacks .” “This is a Military and National Security Emergency ...",
-  "ai_summary": "",
+  "ai_summary": "The Trump administration has argued that Washington, D.",
   "tags": [
    "TERRORISM"
   ],
@@ -1259,7 +1272,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnn.com/2026/12/14/politics/doj-alien-terrorist-court-iraq&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0HtfvIAZHn4-S1nMceHEc3",
   "time": "2026-12-15T15:28:54+00:00",
   "brief": "Congress created the Alien Terrorist Removal Court in 1996 to give the government a tribunal to obtain the speedy deportation of alleged terrorists .",
-  "ai_summary": "",
+  "ai_summary": "The Trump administration is attempting to use the Alien Terrorist Removal Court to deport a man whom it alleges attacked U.S. troops in Iraq. Congress created that court in 1996 to provide the government with a tribunal for obtaining the speedy deportation of alleged terrorists.",
   "tags": [
    "TERRORISM"
   ],
@@ -1356,20 +1369,6 @@
    "TERRORISM"
   ],
   "country": "Iraq",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Gaza’s conjoined newborn twins need urgent evacuation",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
-  "time": "2026-12-15T15:02:43+00:00",
-  "brief": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
-  "ai_summary": "Newborn conjoined twins in Gaza need urgent evacuation because the complex surgery they require is unavailable in the territory. The excerpt does not provide further details about the twins' condition, the evacuation process, or where they would be taken.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
   "region": "Middle East"
  },
  {
@@ -2751,7 +2750,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-14T23:08:01+00:00",
   "brief": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-  "ai_summary": "",
+  "ai_summary": "A schoolboy",
   "tags": [
    "SURGE",
    "CONFLICT",
