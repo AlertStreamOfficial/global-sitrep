@@ -1693,7 +1693,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/bulletin-ndeg65-surveillance-nutritionnelle-et-suivi-des-alertes-precoces-juillet-septembre-2026",
   "time": "2026-12-15T13:43:48+00:00",
   "brief": "Country: Democratic Republic of the Congo Sources: Government of the Democratic Republic of the Congo, Nutrition Cluster, UN Children's Fund Please refer to the attached file. A RETENIR DU BULLETIN SNSAP N° 65 Une situation nutritionnelle qui reste préoccupante Au troisième…",
-  "ai_summary": "",
+  "ai_summary": "Bulletin n°65 from the",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3091,20 +3091,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
-  "time": "2026-12-13T16:02:09+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 11/12/2026, and the excerpt indicates it lasted until 15/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
   "time": "2026-12-13T16:01:24+00:00",
@@ -3130,6 +3116,20 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034413",
+  "time": "2026-12-13T08:01:15+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026 and was expected to last until 13/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "thn",
