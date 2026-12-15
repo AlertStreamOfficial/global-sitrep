@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+  "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+  "time": "2026-12-15T19:10:18+00:00",
+  "brief": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
+  "ai_summary": "Trump is set to sit for a deposition starting January 19 in his defamation lawsuit against the BBC. He is seeking $10 billion in damages over a documentary about the January 6, 2021, attack on the US Capitol.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "MacDill AFB bomb suspect in U.S. custody after being expelled from China | wtsp.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wtsp.com/article/news/national/military-news/macdill-bomb-suspect-in-custody-expelled-from-china/67-acfa9a61-67f9-4b48-a1d0-160332fa33f7&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1p-X_5OdYd43R2xGjiU7TY",
@@ -1155,20 +1169,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "aj-all",
-  "title": "Iran hardliners upset after sidelined reformist Khatami calls for change",
-  "url": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss",
-  "time": "2026-12-15T14:07:09+00:00",
-  "brief": "Former President Mohammad Khatami believes people are ‘exhausted’, but the Islamic Republic must remain in power.",
-  "ai_summary": "Former President Mohammad Khatami, a reformist who has been sidelined, has called for change, saying people are \"exhausted\" while insisting the Islamic Republic must remain in power. The headline reports that Iran's hardliners are upset by his remarks.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Police give all clear after a bomb threat against a mosque in DC - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D9aD71_M-bxk&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0wpO1Of456wPaGWOadxVh1",
@@ -1635,20 +1635,6 @@
   ],
   "country": "Germany",
   "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-  "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -3416,6 +3402,20 @@
    "CYBER"
   ],
   "country": "Canada",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "time": "2026-12-10T12:00:00+00:00",
+  "brief": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
   "region": "North America"
  }
 ]
