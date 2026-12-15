@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Trend Micro discloses data breach after NemesIIS attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+  "time": "2026-12-15T16:00:30+00:00",
+  "brief": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
   "url": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
@@ -1051,7 +1064,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
-  "ai_summary": "",
+  "ai_summary": "Siemens has disclosed a vulnerability in debsbom",
   "tags": [
    "SURGE",
    "CYBER"
@@ -1845,7 +1858,7 @@
   "url": "https://reliefweb.int/report/kenya/press-release-adolescent-pregnancy-costs-kenya-usd-39-billion-year-lost-income-and-taxes-equal-342-gdp-new-study-finds",
   "time": "2026-12-15T09:56:11+00:00",
   "brief": "Country: Kenya Source: United Nations Population Fund Please refer to the attached file. Nairobi, 15th December, 2026 – Adolescent pregnancy and early motherhood cost Kenya an estimated USD 3.9 billion a year, equivalent to 3.42% of Gross Domestic Product (GDP), according to a…",
-  "ai_summary": "",
+  "ai_summary": "Adolescent pregnancy and early motherhood are estimated to cost Kenya USD 3.9 billion a year, equivalent to 3.42% of GDP, according to a new study cited in a United Nations Population Fund press release dated 15 December 2026 from Nairobi. The excerpt indicates the figure reflects lost income and taxes, but it is cut off before providing further details of the study's findings or methodology.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2585,7 +2598,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
   "time": "2026-12-14T16:06:44+00:00",
   "brief": "On 11/12/2026, a forest fire started in South Africa, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Africa on 11/12/2026 and continued until 15/12/2026. The headline describes it as a \"Green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2787,19 +2800,6 @@
   "time": "2026-12-14T10:59:08+00:00",
   "brief": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company…",
   "ai_summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, according to the company. The malware gave a potential attacker a way into affected computers.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Deloitte discloses data breach affecting employee payroll info",
-  "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-  "time": "2026-12-14T10:40:07+00:00",
-  "brief": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-  "ai_summary": "Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. The excerpt describes Deloitte as an accounting and consulting firm but provides no further details about the breach.",
   "tags": [
    "CYBER"
   ],
