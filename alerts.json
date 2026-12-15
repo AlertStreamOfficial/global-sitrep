@@ -2,6 +2,20 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034468",
+  "time": "2026-12-15T00:05:53+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026 and continued until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
   "time": "2026-12-15T00:03:31+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
@@ -656,20 +670,6 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034468",
-  "time": "2026-12-14T20:04:07+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 11/12/2026 and continued until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034460",
   "time": "2026-12-14T20:03:07+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 14/12/2026.",
@@ -1066,6 +1066,20 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: Remarks Delivered at the Second 2026 CSO Consultations convened by the Committee on the Exercise of the Inalienable Rights of the Palestinian People",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/remarks-delivered-second-2026-cso-consultations-convened-committee-exercise-inalienable-rights-palestinian-people",
+  "time": "2026-12-14T18:33:07+00:00",
+  "brief": "Country: occupied Palestinian territory Source: Global Centre for the Responsibility to Protect Excellencies, friends and colleagues, Thank you for having me. It is a pleasure to join you. Today, we are gathered in this chamber to discuss what comes next for the Palestinian…",
+  "ai_summary": "The Global Centre for the Responsibility",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1901,7 +1915,7 @@
   "url": "https://reliefweb.int/report/chad/cluster-sante-tchad-rapport-reunion-mensuellenov2026",
   "time": "2026-12-14T13:53:30+00:00",
   "brief": "Country: Chad Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The document is a monthly meeting report",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2045,20 +2059,6 @@
   ],
   "country": "Poland",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
-  "url": "https://reliefweb.int/report/world/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children-across-africa-and-asia",
-  "time": "2026-12-14T13:03:07+00:00",
-  "brief": "Countries: World, Afghanistan, Angola, Benin, Chad, Democratic Republic of the Congo, Lao People's Democratic Republic (the), Niger, Nigeria, Pakistan, Papua New Guinea, Somalia, Sudan, Togo, Zambia Source: Global Polio Eradication Initiative 14 December 2026 – Support from the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
