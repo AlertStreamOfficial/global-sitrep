@@ -1,17 +1,18 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-  "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
-  "time": "2026-12-15T00:41:35+00:00",
-  "brief": "Rodriguez's interim government has come under pressure from the US and opposition groups to release political prisoners.",
-  "ai_summary": "",
+  "feed": "bbc-world",
+  "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+  "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T00:57:29+00:00",
+  "brief": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+  "ai_summary": "At a G20 gathering held by video link, Putin told world leaders that the Ukraine",
   "tags": [
    "SURGE",
+   "CONFLICT",
    "POLITICS"
   ],
-  "country": "Venezuela",
-  "region": "South America"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -949,21 +950,6 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-  "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T19:35:45+00:00",
-  "brief": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-  "ai_summary": "At a G20 gathering held by video link, Putin told world leaders that the Ukraine",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "bleeping",
   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
@@ -1537,6 +1523,20 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+  "time": "2026-12-14T17:15:12+00:00",
+  "brief": "US President Donald Trump told leaders at the G20 summit that he's settled eight wars.",
+  "ai_summary": "At the G20 summit, U.S. President Donald Trump told leaders that he has settled e",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Calling Luigi Mangione a ' terrorist ,' prosecutors urge life sentence - Maryland Daily Record",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://thedailyrecord.com/2026/12/14/prosecutors-call-luigi-mangione-terrorist-seek-life-sentence/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2ZaLIvbeHM4-FRPg7bj8op",
@@ -1939,10 +1939,10 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Bulletin Protection de l'enfance haiti Trimestre 3_2026",
-  "url": "https://reliefweb.int/report/haiti/bulletin-protection-de-lenfance-haiti-trimestre-32026",
+  "title": "Haiti: Aperçu de la réponse humanitaire de la thématique protection de l'enfance au sein du cluster protection en Haïti - Bulletin trimestriel septembre 2026",
+  "url": "https://reliefweb.int/report/haiti/apercu-de-la-reponse-humanitaire-de-la-thematique-protection-de-lenfance-au-sein-du-cluster-protection-en-haiti-bulletin-trimestriel-septembre-2026",
   "time": "2026-12-14T14:39:16+00:00",
-  "brief": "Country: Haiti Source: Protection Cluster Please refer to the attached file.",
+  "brief": "Country: Haiti Sources: Protection Cluster, UN Children's Fund Please refer to the attached file. MESSAGES CLÉS Au 3ème trimestre 2026, les partenaires de protection de l’enfance ont rapporté 42 552 bénéficiaires : 20 333 enfants (11 283 filles et 9 050 garçons) et 22 219…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -2808,7 +2808,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034408",
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt states the fire lasted until 11/12/2026, and the headline describes it as a \"green\" forest fire notification, though the provided text does not explain what \"green\" means in this context.",
   "tags": [
    "SURGE",
    "REGIONAL"
