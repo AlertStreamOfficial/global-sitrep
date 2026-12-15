@@ -85,6 +85,19 @@
  },
  {
   "feed": "bbc-world",
+  "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+  "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T07:53:41+00:00",
+  "brief": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+  "ai_summary": "More than 50 miners remain trapped underground after a coal mine explosion in West Bengal state on Sunday. The headline describes the situation as one of hope and anguish for those awaiting news since the incident.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
   "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-15T07:53:08+00:00",
@@ -775,7 +788,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034480",
   "time": "2026-12-15T04:03:37+00:00",
   "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in South Sudan was reported in a notification with the headline \"Green forest fire notification in South Sudan.\" According to the excerpt, the fire started on 09/12/2026 and lasted until 15/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1474,10 +1487,10 @@
  },
  {
   "feed": "bbc-world",
-  "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+  "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
   "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-14T23:08:01+00:00",
-  "brief": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.",
+  "brief": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2467,19 +2480,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Race to find survivors as dozens feared trapped in India coal mine",
-  "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T06:57:45+00:00",
-  "brief": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-  "ai_summary": "An explosion at a coal mine in West Bengal, India, has left at least 40 workers feared trapped underground. Rescue teams are racing to find survivors.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034449",
@@ -2554,7 +2554,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
   "time": "2026-12-13T16:01:24+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan, Central African Republic, beginning on 12/12/2026 and lasting until 14/12/2026. The notification is labeled \"green,\" and no further details about the fire's size, cause, or impact are provided.",
   "tags": [
    "SURGE",
    "REGIONAL"
