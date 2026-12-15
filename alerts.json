@@ -1,6 +1,19 @@
 [
  {
   "feed": "bbc-world",
+  "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+  "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T12:17:43+00:00",
+  "brief": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
   "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-15T12:06:41+00:00",
@@ -11,6 +24,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
+  "time": "2026-12-15T12:05:45+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 12/12/2026 and was active until 15/12/2026. The notification is categorized as \"green,\" according to the headline.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -28,33 +55,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Photographer tells stories of children’s realities in Gaza",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
-  "time": "2026-12-15T11:58:16+00:00",
-  "brief": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
-  "ai_summary": "A photographer in Gaza has documented the realities, dreams, and wishes of displaced Palestinian children living in the Strip. The work is presented as a series of stories that tell of the children's lives.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Is the EU able to survive Europe’s rising far-right tide?",
-  "url": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss",
-  "time": "2026-12-15T11:57:48+00:00",
-  "brief": "Centre-right political parties have been collaborating with far-right parties, raising alarm.",
-  "ai_summary": "Centre-right parties in Europe have been collaborating with far-right parties, which has raised alarm. The headline asks whether the EU can survive Europe's rising far-right tide.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
+  "title": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
   "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
   "time": "2026-12-15T11:48:47+00:00",
   "brief": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
@@ -65,19 +66,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-  "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T11:43:25+00:00",
-  "brief": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -119,6 +107,19 @@
   ],
   "country": "South Africa",
   "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Top court asks for Air India crash report to be submitted confidentially",
+  "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T11:29:12+00:00",
+  "brief": "Global standards on aircraft accident investigations require countries to make reports public.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -299,7 +300,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-14-december-2026",
   "time": "2026-12-15T10:56:44+00:00",
   "brief": "Countries: Democratic Republic of the Congo, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Niger, Nigeria, World Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs (O",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -790,20 +791,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
-  "time": "2026-12-15T08:05:57+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 12/12/2026 and was active until 15/12/2026. The notification is categorized as \"green,\" according to the headline.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "reliefweb",
   "title": "Syria: Comprehensive Overview of Refugee Returns Dashboard 10 Dec 2026",
   "url": "https://reliefweb.int/report/syrian-arab-republic/comprehensive-overview-refugee-returns-dashboard-10-dec-2026",
@@ -1115,6 +1102,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Mamdani vows justice after not guilty plea in subway killing",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss",
+  "time": "2026-12-15T06:25:39+00:00",
+  "brief": "New York Mayor Zohran Mamdani has pledged to pursue justice for the Chinese migrant who was beaten to death on a subway.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Semmes Iraq War veteran who survived roadside bomb now helps fellow veterans ... - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DKnZO-ieodrM&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0S5_NqOF3gl5c76nl2HuBL",
@@ -1139,6 +1139,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
+  "time": "2026-12-15T06:15:15+00:00",
+  "brief": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Colombia",
+  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -1417,19 +1431,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "US signs trade deals with Vietnam and India at G20",
-  "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T04:05:57+00:00",
-  "brief": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-  "ai_summary": "The US has signed trade deals with Vietnam and India at the G20, according to the headline. President Trump says",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "gdacs",
