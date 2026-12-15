@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Woolworths reports $180 million sales loss after cyberattacks",
+  "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+  "time": "2026-12-15T11:14:19+00:00",
+  "brief": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+  "ai_summary": "Australian retailer Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down its online shopping service last week. The excerpt does not provide further details about the attack or the company's response.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+  "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T11:10:17+00:00",
+  "brief": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+  "ai_summary": "South Africa's top court has struck down a rape law in a landmark ruling on consent. According to the excerpt, the ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
   "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
@@ -675,7 +701,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "'Some of them I do not like', Trump on G20 leaders",
+  "title": "'Some of them I do not like': Trump on G20 leaders",
   "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-15T07:42:28+00:00",
   "brief": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
@@ -1056,7 +1082,7 @@
   "url": "https://reliefweb.int/report/chad/qatar-charity-provides-shelter-and-protection-thousands-sudanese-refugees-chad-enar",
   "time": "2026-12-15T05:29:08+00:00",
   "brief": "Countries: Chad, Sudan Source: Qatar Charity Please refer to the attached files. Doha, December 13, 2026 Qatar Charity (QC) has completed a shelter and non-food items project at Maiba refugee camp in eastern Chad, providing 752 tents equipped with essential household supplies to…",
-  "ai_summary": "",
+  "ai_summary": "Qatar Charity has completed a shelter and non-food items project at Maiba refugee camp in eastern Chad, providing 752 tents equipped with essential household supplies. The initiative aims to support Sudanese refugees sheltering in Chad, as reported in a December 13, 2026 release.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2195,19 +2221,6 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-  "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T16:23:19+00:00",
-  "brief": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-  "ai_summary": "Russia has confirmed ceasefires in Ukraine for Christmas and New Year. If both the December and January ceasefires are observed, Ukraine will get a total of six days of respite.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic, Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462",
@@ -2637,19 +2650,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "bleeping",
-  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-  "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-  "time": "2026-12-13T15:26:13+00:00",
-  "brief": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-  "ai_summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027. The withdrawal follows a court order requiring Cloudflare to block access to copyright-infringing websites.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Belgium",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
