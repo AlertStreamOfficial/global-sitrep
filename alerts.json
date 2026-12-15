@@ -66,20 +66,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034483",
-  "time": "2026-12-15T08:18:32+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "A forest fire was reported in South Sudan",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
@@ -529,17 +515,18 @@
  },
  {
   "feed": "aj-all",
-  "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
+  "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
   "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
   "time": "2026-12-15T05:57:44+00:00",
-  "brief": "Artificial intelligence, energy production to dominate discussions as Trump and Xi set to meet for a private dinner.",
+  "brief": "Trade disputes, Ukraine war, and AI regulations dominate discussions as G20 leaders gather for their annual summit.",
   "ai_summary": "The G20 summit has opened with leaders divided over the war in Ukraine and international trade. According to the excerpt, trade disputes, the Ukraine war, and AI regulations dominate discussions at the annual gathering.",
   "tags": [
    "SURGE",
+   "CONFLICT",
    "POLITICS"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2003,7 +1990,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://theins.press/en/news/300662&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2q6WDNqUWsUSPpK-CLvGbw",
   "time": "2026-12-14T19:54:26+00:00",
   "brief": "Heart attacks at a young age and two suicides in six weeks. On Sept. 20, 2025, a 26-year-old Russian national died of a heart attack in Bangladesh.",
-  "ai_summary": "",
+  "ai_summary": "The Insider",
   "tags": [
    "TERRORISM"
   ],
@@ -2141,6 +2128,20 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034463",
+  "time": "2026-12-14T16:22:50+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
