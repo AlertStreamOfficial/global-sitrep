@@ -1,6 +1,34 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034509",
+  "time": "2026-12-15T20:17:08+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034508",
+  "time": "2026-12-15T20:16:20+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Côte d'Ivoire, until 15/12/2026.",
+  "ai_summary": "A forest fire started in Côte d'Ivoire on 11/12/2026 and lasted until 15/12/2026. The notification is labeled as green, the headline's designation for this event.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034507",
   "time": "2026-12-15T20:13:01+00:00",
@@ -245,6 +273,19 @@
   ],
   "country": "Italy",
   "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Victims of Hamas attack claim Associated Press aided terrorists - Courthouse News Service",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.courthousenews.com/victims-of-hamas-attack-claim-associated-press-aided-terrorists&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2Z_m1NA1Dqz9-9UDZOuKkA",
+  "time": "2026-12-15T19:25:05+00:00",
+  "brief": "7, 2023, attack on Israel argued in front of an 11th Circuit panel Tuesday that the Associated Press aided and abetted terrorism by purchasing and ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -509,6 +550,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "IDF Kills Sinwar's Bodyguard & Hamas Terrorist In Gaza| On Cam- Khan Younis' Fiery Airstrike",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DW6k49gRKv6c&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2zffnXHwGm3eYDp961lB7A",
+  "time": "2026-12-15T17:55:59+00:00",
+  "brief": "IDF Kills Sinwar's Bodyguard & Hamas Terrorist In Gaza| On Cam- Khan Younis' Fiery Airstrike The IDF says it has eliminated three Hamas military ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1000,6 +1054,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "How Florida's crackdown on CAIR could have consequences beyond US Muslims",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1wH7A2xyttX565G-ouz0Do",
+  "time": "2026-12-15T16:06:14+00:00",
+  "brief": "Civil rights group forced to shut down in Florida after ' terrorism ' designation, impact may not be limited to Muslims.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034488",
@@ -1187,6 +1254,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "Trump admin tries to use secretive court to deport man it says attacked US troops in Iraq",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnn.com/2026/12/14/politics/doj-alien-terrorist-court-iraq&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0HtfvIAZHn4-S1nMceHEc3",
+  "time": "2026-12-15T15:28:54+00:00",
+  "brief": "Congress created the Alien Terrorist Removal Court in 1996 to give the government a tribunal to obtain the speedy deportation of alleged terrorists .",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Woman and child narrowly escape oncoming train in Australia",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss",
@@ -1372,32 +1452,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Swedish school sword attack may have been act of terrorism , prosecutor says | Reuters",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/swedish-school-sword-attack-may-have-been-act-terrorism-prosecutor-says-2026-12-15/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0GTiiz4xDECphzgVXV78_9",
-  "time": "2026-12-15T14:45:01+00:00",
-  "brief": "Swedish police are investigating whether a deadly sword attack at a school in ​August constituted a terrorism offence, the prosecution ‌authority ...",
-  "ai_summary": "Swedish police are investigating whether a deadly sword attack at a school in August constituted a terrorism offence, according to the prosecution authority. The prosecutor has said",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Spy and terrorism court cases could be televised for first time | The Independent",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.the-independent.com/news/uk/home-news/terrorism-court-cases-judge-televised-b3102958.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3vvcj6La2nWz1rGP-oCvEz",
-  "time": "2026-12-15T14:43:44+00:00",
-  "brief": "Spy and terrorism court cases are now eligible for broadcast on television for the first time after the government expanded the coverage of ...",
-  "ai_summary": "Spy and terrorism court cases are now eligible for television broadcast for the first time. The government made this possible by expanding the coverage of court proceedings, though the excerpt is cut off before gi",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "'Male voice' shared bomb threat at Ashland City Hall on Saturday; no credible threat found",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://ashland.news/male-voice-shared-bomb-threat-at-ashland-city-hall-on-saturday-no-credible-threat-found/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw05OOh0xJPuSWWng7PEyTG1",
   "time": "2026-12-15T14:38:10+00:00",
@@ -1423,19 +1477,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Swedish school sword attack may have been act of terrorism : prosecutor - TimesLIVE",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timeslive.co.za/news/world/2026-12-15-swedish-school-sword-attack-may-have-been-act-of-terrorism-prosecutor/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw282GJBGAOrO3SEgCAnR9MM",
-  "time": "2026-12-15T14:16:37+00:00",
-  "brief": "Swedish police are investigating whether a deadly sword attack at a school in August constituted a terrorism offence, the prosecution authority said ...",
-  "ai_summary": "Swedish police are investigating whether a deadly sword attack at a school in August constitu",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "Nigeria: Afrique de l’Ouest et centrale : Derniers événements en bref (du 8 au 14 décembre 2026)",
   "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-8-au-14-decembre-2026",
@@ -1448,19 +1489,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "The Pyro- Terrorism Threat and Regional Fire Governance - ICT",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://ict.org.il/the-pyro-terrorism-threat-and-regional-fire-governance/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3uSOl_HulyEet0RPhQvkXF",
-  "time": "2026-12-15T14:13:56+00:00",
-  "brief": "This document examines the phenomenon of pyro- terrorism , defined here as the deliberate use of fire as a means of sabotage and asymmetric violence ...",
-  "ai_summary": "The document examines pyro-terr",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -2301,7 +2329,7 @@
   "url": "https://reliefweb.int/report/kenya/press-release-adolescent-pregnancy-costs-kenya-usd-39-billion-year-lost-income-and-taxes-equal-342-gdp-new-study-finds",
   "time": "2026-12-15T09:56:11+00:00",
   "brief": "Country: Kenya Source: United Nations Population Fund Please refer to the attached file. Nairobi, 15th December, 2026 – Adolescent pregnancy and early motherhood cost Kenya an estimated USD 3.9 billion a year, equivalent to 3.42% of Gross Domestic Product (GDP), according to a…",
-  "ai_summary": "",
+  "ai_summary": "Adolescent pregnancy and early motherhood are estimated to cost Kenya USD 3.9 billion a year, equivalent to 3.42% of GDP, according to a new study released by the United Nations Population Fund (UNFPA). The press release, dated 15 December 2026 from Nairobi, attributes the figure to lost income and taxes.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2840,20 +2868,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Africa",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
-  "time": "2026-12-14T16:06:44+00:00",
-  "brief": "On 11/12/2026, a forest fire started in South Africa, until 15/12/2026.",
-  "ai_summary": "A forest fire started in South Africa on 11/12/2026 and lasted until 15/12/2026, according to the notification. The headline describes it as a \"Green\" forest fire notification, but the provided text does not explain what the \"Green\" designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Africa",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034461",
   "time": "2026-12-14T16:05:58+00:00",
@@ -3119,20 +3133,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034413",
-  "time": "2026-12-13T08:01:15+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 11/12/2026 and was expected to last until 13/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided information does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
