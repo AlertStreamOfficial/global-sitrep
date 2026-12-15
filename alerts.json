@@ -281,6 +281,19 @@
   "region": "Global"
  },
  {
+  "feed": "thn",
+  "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+  "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+  "time": "2026-12-15T11:00:00+00:00",
+  "brief": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 14 December 2026)",
   "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-14-december-2026",
@@ -1451,7 +1464,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2zS-aqcm_GfjplT8u5TIZX",
   "time": "2026-12-15T03:44:52+00:00",
   "brief": "Syria detains ISIS leader linked to attack that killed 4 Americans ... Among ISIS terrorist attacks al-Agal has been linked to was the suicide bombing ...",
-  "ai_summary": "",
+  "ai_summary": "Syrian forces have detained an ISI",
   "tags": [
    "TERRORISM"
   ],
@@ -3005,19 +3018,6 @@
   "time": "2026-12-10T18:44:25+00:00",
   "brief": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.…",
   "ai_summary": "A critical vulnerability in Fortinet FortiManager and FortiAnalyzer, tracked as CVE-2026-147577 with a CVSS score of 9.6, is under active exploitation in the wild, according to the company. The flaw is an authentication bypass in the administrative interface that allows unauthenticated code execution.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-  "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-  "time": "2026-12-10T18:18:28+00:00",
-  "brief": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper…",
-  "ai_summary": "Palo Alto Networks has warned that CVE-2026-0342 (CVSS 8.3), an improper signature validation flaw in PAN-OS software, is being actively exploited in the wild. The flaw is related to SAML authentication and can disrupt firewalls.",
   "tags": [
    "CYBER"
   ],
