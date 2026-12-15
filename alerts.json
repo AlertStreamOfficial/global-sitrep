@@ -1,6 +1,47 @@
 [
  {
   "feed": "bbc-world",
+  "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+  "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T11:43:25+00:00",
+  "brief": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
+  "url": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
+  "time": "2026-12-15T11:38:48+00:00",
+  "brief": "Israel's new Iranian-born deputy foreign minister called for an end to the Islamic Republic in Persian-language media.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Aden: Between the Houthi threat and political disputes",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
+  "time": "2026-12-15T11:36:36+00:00",
+  "brief": "The Yemeni government's main challenge in Aden is not the Houthi expansion but conflicting political projects.",
+  "ai_summary": "The article examines Aden, Yemen, where the government faces both a Houthi threat and political disputes. According to the excerpt, the government's main challenge in Aden is conflicting political projects r",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
   "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-15T11:32:52+00:00",
@@ -13,12 +54,26 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
+  "time": "2026-12-15T11:23:59+00:00",
+  "brief": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Venezuela pardons more than 1,000 people detained over political protests",
   "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-15T11:21:45+00:00",
   "brief": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-  "ai_summary": "",
+  "ai_summary": "Venezuela has",
   "tags": [
    "SURGE"
   ],
@@ -37,6 +92,19 @@
   ],
   "country": "South Africa",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
+  "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
+  "time": "2026-12-15T11:15:33+00:00",
+  "brief": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal.",
+  "ai_summary": "India and the United States have reached an interim trade deal after months of difficult negotiations. Under the deal, India is set to buy $500 billion",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -91,19 +159,6 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-  "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T11:06:26+00:00",
-  "brief": "PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "UNHCR Afghanistan: Monthly Protection Update (As of October 2026)",
   "url": "https://reliefweb.int/report/afghanistan/unhcr-afghanistan-monthly-protection-update-october-2026",
@@ -137,7 +192,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-agrometeorological-early-warning-bulletin-11-20-december-2026-enar",
   "time": "2026-12-15T11:01:23+00:00",
   "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Overview: During the second dekad of December 2026, Yemen will continue to experience a gradual decrease in precipitation and temperatures, in line with seasonal…",
-  "ai_summary": "",
+  "ai_summary": "The Food and Agriculture Organization of the United Nations (FAO) has published an agr",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -301,7 +356,7 @@
   "url": "https://reliefweb.int/report/kenya/press-release-adolescent-pregnancy-costs-kenya-usd-39-billion-year-lost-income-and-taxes-equal-342-gdp-new-study-finds",
   "time": "2026-12-15T09:56:11+00:00",
   "brief": "Country: Kenya Source: United Nations Population Fund Please refer to the attached file. Nairobi, 15th December, 2026 – Adolescent pregnancy and early motherhood cost Kenya an estimated USD 3.9 billion a year, equivalent to 3.42% of Gross Domestic Product (GDP), according to a…",
-  "ai_summary": "",
+  "ai_summary": "Adolescent pregnancy and early motherhood are estimated to cost Kenya USD 3.9 billion a year, equivalent to 3.42% of GDP, according to a study cited in a UNFPA press release dated 15 December 2026 from Nairobi. The excerpt does not describe the study's methodology or the specific sources of these losses beyond the headline's reference to lost income and taxes.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1115,20 +1170,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
-  "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-  "time": "2026-12-15T05:57:44+00:00",
-  "brief": "Artificial intelligence, energy production to dominate discussions as Trump and Xi set to meet for a private dinner.",
-  "ai_summary": "The G20 summit has opened with leaders divided over the war in Ukraine and international trade. According to the excerpt, trade disputes, the Ukraine war, and AI regulations dominate discussions at the annual gathering.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance | PBS News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1MJH5RErdjQivzVpKgJQGB",
@@ -1182,34 +1223,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Colombia plans to extradite four suspects to US over plot against president",
-  "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
-  "time": "2026-12-15T05:14:38+00:00",
-  "brief": "Authorities say the suspects belong to a rebel group Washington designated as a 'terrorist organisation' in 2021.",
-  "ai_summary": "Colombia plans to extradite four suspects to the United States over a plot against the president. Authorities say the su",
-  "tags": [
-   "SURGE",
-   "POLITICS",
-   "TERRORISM"
-  ],
-  "country": "Colombia",
-  "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss",
-  "time": "2026-12-15T05:07:48+00:00",
-  "brief": "Analysts say the latest understanding may have contained unrest without addressing the grievances that drive it.",
-  "ai_summary": "A protest in Pakistani-administered Kashmir has ended, but the calm appears to conceal lingering tensions. According to analysts, the latest understanding may have",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "How a terror attack shattered Australia's sense of safety | DW News - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Db05Wbqe6_bw&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0hoQ-IFZom4xWOe190Jtnv",
@@ -1234,19 +1247,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "India and US sign $500bn trade deal",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
-  "time": "2026-12-15T04:58:19+00:00",
-  "brief": "Donald Trump and Narendra Modi have overseen the signing of a major trade deal.",
-  "ai_summary": "India and the United States have signed a trade deal valued at $500 billion, according to the headline. Donald Trump and Narendra Modi oversaw the signing of what the excerpt describes as a major trade",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2493,7 +2493,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Russia on December 14, 2026, at 10:08 UTC, potentially affecting about 3,000 people at MMI IV or higher. The event was rated green on the alert scale.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2655,7 +2655,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034437",
   "time": "2026-12-13T16:00:56+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan, Central African Republic, beginning on 12/12/2026 and lasting until 14/12/2026. The notification is labeled \"Green,\" but the excerpt provides no further details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2710,7 +2710,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034414",
   "time": "2026-12-12T12:03:06+00:00",
   "brief": "On 10/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 10/12/2026 and was reported until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
