@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+  "time": "2026-12-15T16:18:25+00:00",
+  "brief": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+  "ai_summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations. According to the excerpt, it establishes persistent access in just 18 seconds.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034489",
@@ -12,19 +25,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Planes collide at JFK Airport, injuring three",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
-  "time": "2026-12-15T16:06:23+00:00",
-  "brief": "At least three people were injured after the tails of two aircraft collided at the JFK International Airport.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -1427,6 +1427,20 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Aden: Between the Houthi threat and political disputes",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
+  "time": "2026-12-15T11:36:36+00:00",
+  "brief": "The Yemeni government's main challenge in Aden is not the Houthi expansion but conflicting political projects.",
+  "ai_summary": "The Yemeni government's main challenge in Aden is conflicting political projects rather than Houthi expansion, according to the article. The headline frames Aden as caught between the Houthi threat and political disputes.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "World: En Amérique latine et dans les Caraïbes, les taux d’homicides d’enfants sont plus de trois fois supérieurs à la moyenne mondiale – UNICEF",
   "url": "https://reliefweb.int/report/world/en-amerique-latine-et-dans-les-caraibes-les-taux-dhomicides-denfants-sont-plus-de-trois-fois-superieurs-la-moyenne-mondiale-unicef",
@@ -2781,19 +2795,6 @@
   "region": "North America"
  },
  {
-  "feed": "bleeping",
-  "title": "Microsoft says December security updates may fail on some PCs",
-  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-  "time": "2026-12-14T11:46:23+00:00",
-  "brief": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
-  "ai_summary": "Microsoft says it is investigating installation failures affecting its December 2026 security update on some systems. The failures reportedly occur on systems that have installed updates released since October.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "thn",
   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
@@ -3029,7 +3030,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034414",
   "time": "2026-12-12T12:03:06+00:00",
   "brief": "On 10/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in",
   "tags": [
    "SURGE",
    "REGIONAL"
