@@ -55,7 +55,33 @@
  },
  {
   "feed": "aj-all",
-  "title": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
+  "title": "Photographer tells stories of children’s realities in Gaza",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
+  "time": "2026-12-15T11:58:16+00:00",
+  "brief": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
+  "ai_summary": "A photographer in Gaza has documented the realities, dreams, and wishes of displaced Palestinian children living in the Strip. The work is presented as a series of stories about these children's lives.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Is the EU able to survive Europe’s rising far-right tide?",
+  "url": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss",
+  "time": "2026-12-15T11:57:48+00:00",
+  "brief": "Centre-right political parties have been collaborating with far-right parties, raising alarm.",
+  "ai_summary": "Centre-right parties in Europe have been collaborating with far-right parties, a development that has raised alarm. The headline asks whether the EU can survive the rising far-right tide in Europe.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
   "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
   "time": "2026-12-15T11:48:47+00:00",
   "brief": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
@@ -109,6 +135,19 @@
   "region": "Africa"
  },
  {
+  "feed": "ga-terror",
+  "title": "Military buildup edges toward Hiroshima, Japan's living monument to peace",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.washingtonpost.com/world/2026/12/15/planned-military-base-near-hiroshima-city-peace-has-some-uneasy/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1Z4kZe9p1U5OnvgOO8a7rY",
+  "time": "2026-12-15T11:31:58+00:00",
+  "brief": "KURE, Japan — Yoshiro Mori's hazy memories of the United States bombing his hometown during World War II, when he was 3, are a mingling of his own ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "Top court asks for Air India crash report to be submitted confidentially",
   "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
@@ -160,6 +199,19 @@
   ],
   "country": "South Africa",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Russia's Fresh Bomb Attack On Ukraine! Homes Damaged, Child Among 9 Injured | World News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Ds8pqPDCFNOM&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1NDbYtlYVSxewUeYeamoo4",
+  "time": "2026-12-15T11:18:16+00:00",
+  "brief": "... bombs and injuring at least nine people, including a 13-year-old girl. The strikes hit the Shevchenkivskyi and Kosmichnyi districts on December 14 ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -227,20 +279,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "UNHCR Afghanistan: Monthly Protection Update (As of October 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/unhcr-afghanistan-monthly-protection-update-october-2026",
-  "time": "2026-12-15T11:03:10+00:00",
-  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan, Tajikistan, Turkmenistan, Uzbekistan Source: UN High Commissioner for Refugees Please refer to the attached file. This monthly protection update for Afghanistan provides a comprehensive overview of UNHCR’s different…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
   "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
@@ -252,20 +290,6 @@
    "POLITICS"
   ],
   "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Agrometeorological Early Warning Bulletin (11 - 20 December 2026) [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/yemen-agrometeorological-early-warning-bulletin-11-20-december-2026-enar",
-  "time": "2026-12-15T11:01:23+00:00",
-  "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Overview: During the second dekad of December 2026, Yemen will continue to experience a gradual decrease in precipitation and temperatures, in line with seasonal…",
-  "ai_summary": "The Food and Agriculture Organization of the United Nations (FAO) has published an agr",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
   "region": "Middle East"
  },
  {
@@ -295,18 +319,17 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 14 December 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-14-december-2026",
-  "time": "2026-12-15T10:56:44+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Niger, Nigeria, World Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs (O",
+  "feed": "ga-terror",
+  "title": "Ukraine is Attacked by 7,000-8,000 Guided Bombs Every Month - Technology Org",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.technology.org/2026/12/14/ukraine-is-attacked-by-7000-8000-guided-bombs-every-month/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2fmOMC0aLLUtLdtzLGqJ_m",
+  "time": "2026-12-15T10:56:08+00:00",
+  "brief": "Guided glide bombs remain one of Russia's most effective weapons against Ukrainian defences. These bombs come in from afar, with their carriers ...",
+  "ai_summary": "",
   "tags": [
-   "CONFLICT",
-   "REGIONAL"
+   "TERRORISM"
   ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -334,6 +357,19 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Russian Guided Bombs Pound Zaporizhzhia, Leaving Several Injured In Fresh Strikes | Watch",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D2XMOwbXrYqA&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1lB1r_h_OU48GjzdYixV9r",
+  "time": "2026-12-15T10:39:56+00:00",
+  "brief": "Russian forces continued attacks across Ukraine, striking residential areas in Zaporizhzhia and Sumy. Regional officials reported nine people ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -390,20 +426,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "MALI : Note d’informations humanitaires sur le cercle de Léré (région de Tombouctou) N° 2 - novembre 2026",
-  "url": "https://reliefweb.int/report/mali/mali-note-dinformations-humanitaires-sur-le-cercle-de-lere-region-de-tombouctou-ndeg-2-novembre-2026",
-  "time": "2026-12-15T10:10:40+00:00",
-  "brief": "Country: Mali Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. La levée des restrictions de mobilité à Léré et dans les localités environnantes le 31 août 2026 a permis la reprise progressive de l’accès humanitaire dans une zone…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mali",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "ISIS terrorist linked to 2019 Manbij bombing that killed 4 Americans captured in major Syrian raid",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/15/world-news/isis-terrorist-linked-to-2019-manbij-bombing-captured-in-syria/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2T_mdloN_Y9euhPJA5zp4S",
@@ -415,48 +437,6 @@
   ],
   "country": "Syria",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: UNHCR Regional Workshop on Operationalizing the Route-Based Approach (RBA) in Asia and the Pacific - Concept Note & Agenda",
-  "url": "https://reliefweb.int/report/afghanistan/unhcr-regional-workshop-operationalizing-route-based-approach-rba-asia-and-pacific-concept-note-agenda",
-  "time": "2026-12-15T10:03:10+00:00",
-  "brief": "Countries: Afghanistan, Bangladesh, India, Indonesia, Iran (Islamic Republic of), Kazakhstan, Kyrgyzstan, Malaysia, Myanmar, Pakistan Source: UN High Commissioner for Refugees Please refer to the attached file. Background and rationale The 2026 workshop on “Operationalizing the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Mali : Note d’informations humanitaires sur la relocalisation des personnes déplacées internes",
-  "url": "https://reliefweb.int/report/mali/mali-note-dinformations-humanitaires-sur-la-relocalisation-des-personnes-deplacees-internes",
-  "time": "2026-12-15T10:01:23+00:00",
-  "brief": "Country: Mali Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Le 18 juillet dernier, une attaque armée à Kouakourou (45 km de Djenné) a provoqué un déplacement forcé de centaines de personnes. Les autorités ont installé 175…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mali",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Press release: Adolescent pregnancy costs Kenya USD 3.9 billion a year in lost income and taxes, equal to 3.42% of GDP, new study finds",
-  "url": "https://reliefweb.int/report/kenya/press-release-adolescent-pregnancy-costs-kenya-usd-39-billion-year-lost-income-and-taxes-equal-342-gdp-new-study-finds",
-  "time": "2026-12-15T09:56:11+00:00",
-  "brief": "Country: Kenya Source: United Nations Population Fund Please refer to the attached file. Nairobi, 15th December, 2026 – Adolescent pregnancy and early motherhood cost Kenya an estimated USD 3.9 billion a year, equivalent to 3.42% of Gross Domestic Product (GDP), according to a…",
-  "ai_summary": "Adolescent pregnancy and early motherhood are estimated to cost Kenya USD 3.9 billion a year, equivalent to 3.42% of GDP, according to a study cited in a UNFPA press release dated 15 December 2026 from Nairobi. The excerpt does not describe the study's methodology or the specific sources of these losses beyond the headline's reference to lost income and taxes.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -577,20 +557,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Libya Market Price Monitoring, November 2026",
-  "url": "https://reliefweb.int/report/libya/wfp-libya-market-price-monitoring-november-2026",
-  "time": "2026-12-15T09:21:47+00:00",
-  "brief": "Country: Libya Source: World Food Programme Please refer to the attached file. Key Highlights: Market Prices Overview National MEB declines following October's sharp increase: The national Full Minimum Expenditure Basket fell by −9.5 percent in November to LYD 1,229.19, while…",
-  "ai_summary": "The World Food Programme published its Libya Market",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Libya",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
   "url": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
@@ -603,6 +569,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Exact Moment Saudi Bombed Houthi-Run Prison In Yemen, 60+ Killed? On Cam-Bodies ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DIt11V32Ly-I&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2v_0AbX6TSGXp9IQmAmyGt",
+  "time": "2026-12-15T09:18:49+00:00",
+  "brief": "Exact Moment Saudi Bombed Houthi-Run Prison In Yemen, 60+ Killed? On Cam-Bodies Pulled From Rubble A Saudi airstrike has reportedly hit a prison ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -629,20 +608,6 @@
    "TERRORISM"
   ],
   "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine Situation - Moldova: Protection Profiling and Monitoring Factsheet - October 2026",
-  "url": "https://reliefweb.int/report/moldova/ukraine-situation-moldova-protection-profiling-and-monitoring-factsheet-october-2026",
-  "time": "2026-12-15T09:03:11+00:00",
-  "brief": "Countries: Moldova, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. To strengthen and promote an evidence-based protection response, UNHCR and its partners are implementing a Protection Monitoring exercise in Moldova to regularly collect and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
   "region": "Europe"
  },
  {
@@ -791,48 +756,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Syria: Comprehensive Overview of Refugee Returns Dashboard 10 Dec 2026",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/comprehensive-overview-refugee-returns-dashboard-10-dec-2026",
-  "time": "2026-12-15T08:03:22+00:00",
-  "brief": "Countries: Syrian Arab Republic, Egypt, Iraq, Jordan, Lebanon, Türkiye Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Syria: Comprehensive Overview of IDPs and IDP Returns Dashboard 10 Dec 2026",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/comprehensive-overview-idps-and-idp-returns-dashboard-10-dec-2026",
-  "time": "2026-12-15T08:03:11+00:00",
-  "brief": "Country: Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: \"Longest and worst\" COP31 breaks all the wrong records | Oxfam International",
-  "url": "https://reliefweb.int/report/world/longest-and-worst-cop31-breaks-all-wrong-records-oxfam-international-0",
-  "time": "2026-12-15T08:03:05+00:00",
-  "brief": "Country: World Source: Oxfam Responding to the outcome of the COP31 UN Climate Summit, Oxfam International’s Climate Change Policy Lead, Nafkote Dabi said: “COP31 has failed to deliver any meaningful outcomes on climate action. Shame on rich polluting countries for once again…",
-  "ai_summary": "Oxf",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "aj-all",
   "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
   "url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
@@ -966,20 +889,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Philippines External Situation Report, 15 December 2026",
-  "url": "https://reliefweb.int/report/philippines/wfp-philippines-external-situation-report-15-december-2026",
-  "time": "2026-12-15T07:03:53+00:00",
-  "brief": "Country: Philippines Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • A very strong El Niño is ongoing and forecasted to bring drought conditions over the entire country by March 2027, compounding vulnerability to market and price shocks from…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
   "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
@@ -1008,20 +917,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Safe to Stay, Safe to Return? Regional Syria Crisis Protection Monitoring Quarterly Update (July – September 2026)",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/safe-stay-safe-return-regional-syria-crisis-protection-monitoring-quarterly-update-july-september-2026",
-  "time": "2026-12-15T06:59:03+00:00",
-  "brief": "Countries: Syrian Arab Republic, Jordan, Lebanon, Türkiye Source: Danish Refugee Council Please refer to the attached file. Danish Refugee Council is pleased to share the latest Quarterly Protection Monitoring (ProMo) Report from DRC’s Regional Syria Crisis Protection Monitoring…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Polio team attacked in Bajaur, again - Newspaper - DAWN.COM",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2051349/polio-team-attacked-in-bajaur-again&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw380DQ1vKAql8LJx6E9P-bw",
@@ -1032,20 +927,6 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Moving beyond a seat at the table: Power analysis conducted by the Feminist Humanitarian Network, in partnership with the Asia and the Pacific Gender in Humanitarian Action Working Group",
-  "url": "https://reliefweb.int/report/afghanistan/moving-beyond-seat-table-power-analysis-conducted-feminist-humanitarian-network-partnership-asia-and-pacific-gender-humanitarian-action-working-group",
-  "time": "2026-12-15T06:46:06+00:00",
-  "brief": "Countries: Afghanistan, Cambodia, Fiji, Myanmar, Pakistan, Philippines Sources: Asia Pacific Gender in Humanitarian Action Working Group, UN Women Please refer to the attached file. Power dynamics in coordination and decision-making spaces play a key role in determining whose…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
   "region": "Asia"
  },
  {
@@ -1075,20 +956,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "World Vision mobilises Emergency WASH and Anticipatory Response for over 23,000 people as El Niño threatens millions in Papua New Guinea",
-  "url": "https://reliefweb.int/report/papua-new-guinea/world-vision-mobilises-emergency-wash-and-anticipatory-response-over-23000-people-el-nino-threatens-millions-papua-new-guinea",
-  "time": "2026-12-15T06:30:33+00:00",
-  "brief": "Country: Papua New Guinea Source: World Vision Please refer to the attached file. PORT MORESBY, 09 December 2026: As El Nino conditions declared in Papua New Guinea on 16 June 2026 strengthen and are forecast to persist into March-May 2027, 3.8 million people across the country…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Papua New Guinea",
-  "region": "Oceania"
- },
- {
   "feed": "ga-terror",
   "title": "9 injured, including child, in glide bomb attacks on Zaporizhzhia - The Kyiv Independent",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://kyivindependent.com/9-injured-including-child-in-glide-bomb-attack-on-zaporizhzhia/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3-R7NAZoq8BWpNXpne7Q-4",
@@ -1100,19 +967,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Mamdani vows justice after not guilty plea in subway killing",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss",
-  "time": "2026-12-15T06:25:39+00:00",
-  "brief": "New York Mayor Zohran Mamdani has pledged to pursue justice for the Chinese migrant who was beaten to death on a subway.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1141,20 +995,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
-  "time": "2026-12-15T06:15:15+00:00",
-  "brief": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Colombia",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "Taliban authorities ban women health workers from polio vac campaign",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://macaudailytimes.com.mo/taliban-authorities-ban-women-health-workers-from-polio-vac-campaign.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3MZaYOADo9P9j_52l0KSfq",
@@ -1168,20 +1008,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "oPt: Gaza: Israeli Forces Impede Aid Near Shifting ‘Yellow Line’ [EN/AR]",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-impede-aid-near-shifting-yellow-line-enar",
-  "time": "2026-12-15T06:10:46+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Human Rights Watch Please refer to the attached file. Palestinians Effectively Denied Essential Humanitarian Services (Beirut) – The Israeli military’s conduct along the “Yellow Line” in Gaza has created areas where humanitarian…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Russian forces strike Zaporizhzhia with guided aerial bombs , injuring nine people, including child",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/15/8067774/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1ix2H2Fe-VXK9NaVUz1jNq",
@@ -1193,34 +1019,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "World Bank Group Supports Samoa’s Efforts to Boost Disaster Resilience and Promote Private Investment",
-  "url": "https://reliefweb.int/report/samoa/world-bank-group-supports-samoas-efforts-boost-disaster-resilience-and-promote-private-investment",
-  "time": "2026-12-15T06:04:22+00:00",
-  "brief": "Country: Samoa Source: World Bank APIA, December 14, 2026 — The World Bank Group is helping Samoa build a more resilient economy by strengthening preparedness for natural hazards like cyclones, droughts, and tsunamis, that threaten lives, livelihoods, and businesses; while also…",
-  "ai_summary": "The World Bank Group is supporting Samoa in strengthening its preparedness for natural hazards such as cyclones, droughts, and tsunamis, which threaten lives, livelihoods, and businesses. The initiative also aims to promote private investment, though the excerpt is cut off and does not provide further details.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Samoa",
-  "region": "Oceania"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: Regional Dashboard RBESA: Refugees, asylum-seekers, returnees and IDPs - 31 October 2026",
-  "url": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-refugees-asylum-seekers-returnees-and-idps-31-october-2026",
-  "time": "2026-12-15T06:03:14+00:00",
-  "brief": "Countries: Sudan, Burundi, Ethiopia, Somalia, South Sudan, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1237,6 +1035,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid - AOL",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aol.com/articles/isis-terrorist-tied-al-baghdadi-024604000.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3l833wcoH1hbAjDpmswS4j",
+  "time": "2026-12-15T05:44:25+00:00",
+  "brief": "Four years later, the 2019 ISIS suicide bombing in the northern Syrian city of Manbij killed four Americans—two U.S. service members, a Defense ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Two anti-polio workers shot dead in Bajaur - t.co / X",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://t.co/HJpSkzUrRS&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3Vw64jWahzboeD8VHXW9XB",
   "time": "2026-12-15T05:37:00+00:00",
@@ -1247,20 +1058,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: IRC 2027 Emergency Watchlist: Forever wars, fewer limits",
-  "url": "https://reliefweb.int/report/sudan/irc-2027-emergency-watchlist-forever-wars-fewer-limits",
-  "time": "2026-12-15T05:33:29+00:00",
-  "brief": "Countries: Sudan, Democratic Republic of the Congo, Ethiopia, Haiti, Lebanon, Myanmar, occupied Palestinian territory, Somalia, South Sudan, Yemen Source: International Rescue Committee Please refer to the attached files. IRC Emergency Watchlist 2027: Sudan tops list for fourth…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1316,32 +1113,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "9 injured in bomb attack on Thai security base",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nst.com.my/world/region/2026/12/1599503/9-injured-bomb-attack-thai-security-base&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0icx3rYT9sQSt_6M4fjk_U",
-  "time": "2026-12-15T04:47:54+00:00",
-  "brief": "PATTANI: Six Thai security personnel and three civilians were injured when a bomb planted on a three-wheeled motorcycle exploded at a security ...",
-  "ai_summary": "Nine people, including six Thai security personnel and three civilians, were injured when a bomb planted on a three-wheeled motorcycle exploded at a security base in Pattani. The excerpt is cut off, so further details about the attack are unavailable.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "No explosive device found in Dixon High School threat, police and district say - WQAD",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wqad.com/article/news/local/public-safety/dixon-schools-evacuate-after-receiving-bomb-threat/526-0513d732-d073-418d-bd20-84d20f167ee0&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3XYAMx89LvMiIHiaxLwxmu",
-  "time": "2026-12-15T04:44:04+00:00",
-  "brief": "DIXON, Ill. — Dixon High School students and staff were forced to evacuate and were dismissed after a bomb threat Monday morning.",
-  "ai_summary": "Students and staff at Dixon High School in Dixon, Illinois, were evacuated and dismissed after a bomb threat on Monday morning. Police and the school district said no explosive device was found.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Vale scours suppliers for ties to gangs the US labels terrorists - Mining Weekly",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.miningweekly.com/article/vale-scours-suppliers-for-ties-to-gangs-the-us-labels-terrorists-2026-12-15&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw21YHe9__4Jw2HoJrXjSNeD",
   "time": "2026-12-15T04:32:33+00:00",
@@ -1385,19 +1156,6 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.whmi.com/news/fox/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3Vus0H_GbQ3f7IJOMxpuIM",
   "time": "2026-12-15T04:07:09+00:00",
   "brief": "Brad Cooper said in a 2019 Manbij attack that claimed the lives of ... The suicide bomber had targeted a busy market street that was known to ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid - WHMI",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.whmi.com/news/fox/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Vus0H_GbQ3f7IJOMxpuIM",
-  "time": "2026-12-15T04:07:09+00:00",
-  "brief": "Radio Station WHMI 93.5 FM — Livingston County Michigan News, Weather, Traffic, Sports, School Updates, and the Best Classic Hits for Howell, ...",
   "ai_summary": "",
   "tags": [
    "TERRORISM"
@@ -1540,32 +1298,6 @@
  {
   "feed": "ga-terror",
   "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Ic95sGF3z44AkPGmDBF_C",
-  "time": "2026-12-15T03:09:20+00:00",
-  "brief": "Syrian forces captured senior ISIS operative Sulayman al-Agal in Raqqa province, tied to the 2015 death of Jordanian pilot Muath al-Kasasbeh, ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Beirut Port: Bombing or Explosion?.. Said Malek: The French technical report should have settled ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D4_sAC27pcb0&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1DUWgt5CIN7MX4TmuK5_Ql",
-  "time": "2026-12-15T02:59:51+00:00",
-  "brief": "إطرحوا هذا السؤال على ميشال عون؛ وقع الحادث بعهده ...و3/4 المسؤولين بالمرفأ (أمنيين و مدنيين) محسوبين على تياره.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3Ic95sGF3z44AkPGmDBF_C",
   "time": "2026-12-15T02:54:34+00:00",
   "brief": "An 18-year-old Minnesota man is accused of plotting an ISIS-inspired attack ... The suicide bomber had targeted a busy market street that was known to ...",
@@ -1667,19 +1399,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "CAIR-NY Calls for Stepped-Up Security After Bomb Threat Targeting Long Island Mosque",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cair-ny.org/news/12/14/26-cair-ny-calls-for-stepped-up-security-after-bomb-threat-targeting-long-island-mosque&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0D8gtlNwNZsHFabn_GlHEu",
-  "time": "2026-12-15T01:55:25+00:00",
-  "brief": "NEW YORK, NY, 12/14/2026) – The New York chapter of the Council on American-Islamic Relations (CAIR-NY), the nation's largest Muslim civil rights ...",
-  "ai_summary": "The New York chap",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
