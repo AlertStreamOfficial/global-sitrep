@@ -27,6 +27,19 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Planes collide at JFK Airport, injuring three",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+  "time": "2026-12-15T16:06:23+00:00",
+  "brief": "At least three people were injured after the tails of two aircraft collided at the JFK International Airport.",
+  "ai_summary": "At least three people were injured after the tails of two aircraft collided at JFK International Airport. The headline describes the incident as planes colliding at JFK Airport, but the excerpt provides no further details about the cause, timing, or extent of damage.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034488",
@@ -127,7 +140,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
   "time": "2026-12-15T15:53:26+00:00",
   "brief": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
-  "ai_summary": "",
+  "ai_summary": "More than 50 people were injured in an explosion at a concert in Colombia. The attack occurred amid a surge in fighting between armed groups and the country's new right-wing government",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -154,7 +167,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
   "time": "2026-12-15T15:37:36+00:00",
   "brief": "Civil rights group forced to shut down in Florida after 'terrorism' designation, impact may not be limited to Muslims.",
-  "ai_summary": "",
+  "ai_summary": "Florida has cracked down on",
   "tags": [
    "SURGE",
    "TERRORISM"
@@ -1479,26 +1492,12 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Aden: Between the Houthi threat and political disputes",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
-  "time": "2026-12-15T11:36:36+00:00",
-  "brief": "The Yemeni government's main challenge in Aden is not the Houthi expansion but conflicting political projects.",
-  "ai_summary": "The Yemeni government's main challenge in Aden is conflicting political projects rather than Houthi expansion, according to the article. The headline frames Aden as caught between the Houthi threat and political disputes.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "World: En Amérique latine et dans les Caraïbes, les taux d’homicides d’enfants sont plus de trois fois supérieurs à la moyenne mondiale – UNICEF",
   "url": "https://reliefweb.int/report/world/en-amerique-latine-et-dans-les-caraibes-les-taux-dhomicides-denfants-sont-plus-de-trois-fois-superieurs-la-moyenne-mondiale-unicef",
   "time": "2026-12-15T11:33:06+00:00",
   "brief": "Country: World Source: UN Children's Fund La violence armée qui sévit dans la région continue de faire des ravages parmi les enfants, alors que les homicides, les recrutements, les violences sexuelles et les déplacements de population se multiplient dans un climat de peur…",
-  "ai_summary": "",
+  "ai_summary": "Sel",
   "tags": [
    "CONFLICT",
    "REGIONAL"
