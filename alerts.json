@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "African Union says South Africa’s absence hurts G20 bloc",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
-  "time": "2026-12-15T07:58:30+00:00",
-  "brief": "The African Union expressed dismay that South Africa, a founding member, was excluded from the G20 summit.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "South Africa",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
   "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
@@ -26,19 +12,6 @@
   ],
   "country": "Ghana",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Why the French left is being demonised",
-  "url": "https://www.aljazeera.com/opinions/2026/12/15/why-the-french-left-is-being-demonised?traffic_source=rss",
-  "time": "2026-12-15T07:49:11+00:00",
-  "brief": "Facing growing unpopularity, the French establishment's strategy is to distract the public with smears against the left.",
-  "ai_summary": "The article argues that the French left is being demonised. According to the excerpt, this is part of a strategy by the French establishment, which faces growing unpopularity and is using smears against the left to distract the public.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -692,7 +665,7 @@
   "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
   "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
   "time": "2026-12-15T04:05:36+00:00",
-  "brief": "Laith Jaar is among dozens of Palestinians arrested across the occupied Palestinian territory early on Tuesday.",
+  "brief": "Laith Jaar among dozens of Palestinians arrested across the occupied Palestinian territory early on Tuesday.",
   "ai_summary": "Israeli forces arrested Al Jazeera correspondent Laith Jaar in the occupied West Bank. The arrest took place at his home northeast of Tulkarem.",
   "tags": [
    "SURGE"
@@ -1248,6 +1221,20 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+  "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+  "time": "2026-12-15T00:41:35+00:00",
+  "brief": "Rodriguez's interim government has come under pressure from the US and opposition groups to release political prisoners.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "FlyDubai co-pilot allegedly plotted 9/11-style attack on Israeli airport, UAE says - WPDE",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://wpde.com/news/nation-world/gallery/flydubai-co-pilot-hamam-al-hammami-allegedly-plotted-911-style-attack-on-israeli-ben-gurion-tel-aviv-airport-uae-united-arab-emirates-attorney-general-says-extremist-literature-terrorism-suicide-attacks-aviation-career-investigation%3Fphoto%3D4&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0IBP6T9qU1Rp-Uf9blKh3n",
@@ -1258,6 +1245,21 @@
    "TERRORISM"
   ],
   "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Houthis claim dozens killed in Saudi-led strike on prison",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+  "time": "2026-12-15T00:33:48+00:00",
+  "brief": "Footage from Houthi-run media claims to show a Saudi-led coalition strike on a prison facility in Saada, Yemen.",
+  "ai_summary": "Houthi-run media has released footage that it says shows a Saudi-led coalition strike on a prison facility in Saada, Yemen. The Houthis claim the strike killed dozens of people.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Saudi Arabia",
   "region": "Middle East"
  },
  {
