@@ -2867,6 +2867,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Africa",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
+  "time": "2026-12-14T16:06:44+00:00",
+  "brief": "On 11/12/2026, a forest fire started in South Africa, until 15/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034461",
   "time": "2026-12-14T16:05:58+00:00",
@@ -3084,20 +3098,6 @@
   "time": "2026-12-14T00:02:17+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 14/12/2026.",
   "ai_summary": "A forest fire",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
-  "time": "2026-12-13T16:02:09+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "A forest fire in Australia was re",
   "tags": [
    "SURGE",
    "REGIONAL"
