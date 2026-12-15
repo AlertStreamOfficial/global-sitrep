@@ -169,7 +169,7 @@
   "url": "https://reliefweb.int/report/philippines/wfp-philippines-external-situation-report-15-december-2026",
   "time": "2026-12-15T07:03:53+00:00",
   "brief": "Country: Philippines Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • A very strong El Niño is ongoing and forecasted to bring drought conditions over the entire country by March 2027, compounding vulnerability to market and price shocks from…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme's external situation report for the Philippines",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2481,6 +2481,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
+  "time": "2026-12-14T00:09:07+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034449",
   "time": "2026-12-14T00:04:26+00:00",
@@ -2629,20 +2643,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Nigeria",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427",
-  "time": "2026-12-13T00:04:36+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Nigeria, until 14/12/2026.",
-  "ai_summary": "A forest fire in Nigeria started on 09/12/2026 and continued until 14/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, location, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2796,7 +2796,7 @@
   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
   "time": "2026-12-11T20:21:00+00:00",
-  "brief": "From 11/12/2026 to 14/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is…",
+  "brief": "From 11/12/2026 to 15/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is…",
   "ai_summary": "",
   "tags": [
    "SURGE",
