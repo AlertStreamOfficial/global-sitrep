@@ -1,5 +1,45 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+  "time": "2026-12-15T08:47:51+00:00",
+  "brief": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+  "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+  "time": "2026-12-15T08:34:38+00:00",
+  "brief": "The Qatar Gas Transport Company (Nakilat) said none of the vessel's crew members was injured in Monday's attack.",
+  "ai_summary": "A Qatari LNG carrier was struck by an \"unidentified object\" in the Strait of Hormuz on Monday. The Qatar Gas Transport Company (Nakilat) said none of the vessel's crew members was injured.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Qatar",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Sudan’s army bombs RSF military headquarters in Nyala",
+  "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+  "time": "2026-12-15T08:20:16+00:00",
+  "brief": "This is a breaking news story.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034483",
@@ -1251,19 +1291,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Mexican influencer shot dead during livestream",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
-  "time": "2026-12-15T01:32:11+00:00",
-  "brief": "Mexican influencer and business owner Carlos Aguilar, known as ‘El Soras’, was shot dead while livestreaming a promotion",
-  "ai_summary": "Mexican influencer and business owner Carlos Aguilar, known as \"El Soras,\" was shot dead while livestreaming a promotion. The headline and excerpt do not provide further details about the circumstances of the shooting.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Mexico",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "DOJ attempting to use long-dormant \"alien terrorist \" court for 2nd time to deport Iraqi refugee",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/doj-using-dormant-alien-terrorist-court-to-deport-iraqi-refugee/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw19UPEbNA_N4InG3PtJNOI2",
@@ -1301,19 +1328,6 @@
   ],
   "country": "Djibouti",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
-  "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
-  "time": "2026-12-15T01:00:39+00:00",
-  "brief": "State media says Pyongyang plans nuclear build-up revisions after Kim's base visit amid US-South Korea talks.",
-  "ai_summary": "North Korea's state media says Pyongyang plans to revise its nuclear build-up goals following a visit by leader Kim Jong Un to a base, in a move that defies international calls for denuclearisation. The announcement comes amid talks between the United States and South Korea.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "North Korea",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2664,19 +2678,6 @@
   "time": "2026-12-12T15:16:54+00:00",
   "brief": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
   "ai_summary": "AI agents performing security assessments of an AWS environment were diverted by video games such as Tetris and Breakout, spending significant time and resources on them. The experiment was designed to test whether such distractions could slow AI-driven cyberattacks.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-  "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-  "time": "2026-12-12T14:10:19+00:00",
-  "brief": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into…",
-  "ai_summary": "Digital.ai reports that AI is enabling cybercriminals to reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and fraud opportunities, posing a growing threat to financial services applications. The excerpt argues that security protections for these apps must extend beyond development into later stages.",
   "tags": [
    "CYBER"
   ],
