@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Burnham insists UK's Ukraine stance unchanged after Johnson criticism",
+  "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T14:05:33+00:00",
+  "brief": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Strengthening Home-Based Care: Capitalization Report, Ukraine, December 2026",
   "url": "https://reliefweb.int/report/ukraine/strengthening-home-based-care-capitalization-report-ukraine-december-2026",
@@ -139,7 +152,7 @@
  },
  {
   "feed": "reliefweb",
-  "title": "DR Congo: Note de plaidoyer: Réponse nutritionnelle d’urgence : Sankuru – Lomami – Kasaï Oriental – Kasaï Central _Décembre 2026",
+  "title": "DR Congo: Note de plaidoyer: Réponse nutritionnelle d’urgence : Sankuru – Lomami – Kasaï Oriental – Kasaï Central (décembre 2026)",
   "url": "https://reliefweb.int/report/democratic-republic-congo/note-de-plaidoyer-reponse-nutritionnelle-durgence-sankuru-lomami-kasai-oriental-kasai-central-decembre-2026",
   "time": "2026-12-15T13:28:22+00:00",
   "brief": "Country: Democratic Republic of the Congo Sources: Nutrition Cluster, UN Children's Fund Please refer to the attached file. Le Bulletin SNSAP n°65 (Juillet – Septembre 2026), le plus récent publié par le PRONANUT, classe 24 zones de santé en urgence nutritionnelle et 15 en…",
@@ -321,19 +334,6 @@
   ],
   "country": "Morocco",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-  "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T12:17:43+00:00",
-  "brief": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -778,11 +778,11 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Yemen: Agrometeorological Early Warning Bulletin (11 - 20 December 2026) [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/yemen-agrometeorological-early-warning-bulletin-11-20-december-2026-enar",
+  "title": "Yemen: Agrometeorological Early Warning Bulletin (11 - 20 December 2026)",
+  "url": "https://reliefweb.int/report/yemen/yemen-agrometeorological-early-warning-bulletin-11-20-december-2026",
   "time": "2026-12-15T11:01:23+00:00",
   "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Overview: During the second dekad of December 2026, Yemen will continue to experience a gradual decrease in precipitation and temperatures, in line with seasonal…",
-  "ai_summary": "The Food and Agriculture Organization of the United",
+  "ai_summary": "",
   "tags": [
    "CONFLICT",
    "REGIONAL"
