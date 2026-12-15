@@ -16,20 +16,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-  "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
-  "time": "2026-12-15T00:41:35+00:00",
-  "brief": "Rodriguez's interim government has come under pressure from the US and opposition groups to release political prisoners.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Venezuela",
-  "region": "South America"
- },
- {
-  "feed": "aj-all",
   "title": "Houthis claim dozens killed in Saudi-led strike on prison",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
   "time": "2026-12-15T00:33:48+00:00",
@@ -1537,6 +1523,20 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+  "time": "2026-12-14T17:15:12+00:00",
+  "brief": "US President Donald Trump told leaders at the G20 summit that he's settled eight wars.",
+  "ai_summary": "Speaking at the G20 summit, US President Donald Trump told leaders he has settled eight wars and said he wants to \"get Iran done.\" The headline frames his remarks as touting a record of \"settling wars,\" though the excerpt itself only reports the eight-wars claim.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Calling Luigi Mangione a ' terrorist ,' prosecutors urge life sentence - Maryland Daily Record",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://thedailyrecord.com/2026/12/14/prosecutors-call-luigi-mangione-terrorist-seek-life-sentence/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2ZaLIvbeHM4-FRPg7bj8op",
@@ -2320,7 +2320,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Russia on December 14, 2026, at 10:08 UTC (10:08:23 AM local reference time as stated in the excerpt). It potentially affected about 3,000 people at Modified Mercalli Intensity (MMI) IV or higher.",
   "tags": [
    "SURGE",
    "REGIONAL"
