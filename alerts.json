@@ -1638,6 +1638,20 @@
  },
  {
   "feed": "cisa",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
   "title": "Siemens SIMATIC S7 PLCs Web Server",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
   "time": "2026-12-15T12:00:00+00:00",
@@ -2123,7 +2137,7 @@
   "url": "https://reliefweb.int/report/kenya/press-release-adolescent-pregnancy-costs-kenya-usd-39-billion-year-lost-income-and-taxes-equal-342-gdp-new-study-finds",
   "time": "2026-12-15T09:56:11+00:00",
   "brief": "Country: Kenya Source: United Nations Population Fund Please refer to the attached file. Nairobi, 15th December, 2026 – Adolescent pregnancy and early motherhood cost Kenya an estimated USD 3.9 billion a year, equivalent to 3.42% of Gross Domestic Product (GDP), according to a…",
-  "ai_summary": "",
+  "ai_summary": "According to a United Nations Population Fund press release dated 15 December 2026, adolescent pregnancy and early motherhood cost Kenya an estimated USD 3.9 billion a year, equivalent to 3.42% of GDP, according to a new study. The excerpt attributes these costs to lost income and taxes, though it is cut off before giving further details of the study's findings.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3402,20 +3416,6 @@
    "CYBER"
   ],
   "country": "Canada",
-  "region": "North America"
- },
- {
-  "feed": "cisa",
-  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-  "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-  "time": "2026-12-10T12:00:00+00:00",
-  "brief": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United States",
   "region": "North America"
  }
 ]
