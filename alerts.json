@@ -13,6 +13,34 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Russia and Ukraine conduct largest prisoner swap of war",
+  "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+  "time": "2026-12-15T16:18:17+00:00",
+  "brief": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+  "ai_summary": "Russia and Ukraine carried out what the headline describes as the largest prisoner swap of the war. According to the excerpt, the exchange involved 500 prisoners from each side and was mediated by the United States and the United Arab Emirates.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+  "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+  "time": "2026-12-15T16:12:40+00:00",
+  "brief": "Israel's foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034489",
@@ -315,7 +343,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.euronews.com/2026/12/15/sweden-probes-school-attack-as-a-suspected-terrorist-crime&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0mlBBefKVYZ6On7TxOXV8W",
   "time": "2026-12-15T14:58:07+00:00",
   "brief": "Sweden moves to prevent school attacks after deadly sword assault · school · Terrorism · Attack .",
-  "ai_summary": "",
+  "ai_summary": "Swedish",
   "tags": [
    "TERRORISM"
   ],
@@ -1399,20 +1427,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
-  "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
-  "time": "2026-12-15T11:48:47+00:00",
-  "brief": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
-  "ai_summary": "Trump and Xi are set to meet for the fourth time this year, with the regular meetings having kept a trade war at bay. Analysts say the underlying disputes between the two countries are no closer to being resolved.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Russia Bombs Ukraine! 9 Injured In Zaporizhzhia Attack; Education Facility Partially Hit #shorts",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/xcnhhcHZGzI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3rnqlfYu05_uzfDQpQhesI",
@@ -1463,20 +1477,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
-  "url": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
-  "time": "2026-12-15T11:38:48+00:00",
-  "brief": "Israel's new Iranian-born deputy foreign minister called for an end to the Islamic Republic in Persian-language media.",
-  "ai_summary": "Israel's new deputy foreign minister, Devorah Sharifian Bachar, is Iranian-born. According to the excerpt, she called for an end to the Islamic Republic in Persian-language media.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2946,7 +2946,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
   "time": "2026-12-13T16:02:09+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026 and was expected to last until 14/12/2026, according to the excerpt. The headline refers to it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
   "tags": [
    "SURGE",
    "REGIONAL"
