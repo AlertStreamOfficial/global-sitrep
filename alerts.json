@@ -173,10 +173,10 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Food Insecurity Remains a Major Concern in Pakistan, FAO and WFP Warn | World Food Programme",
-  "url": "https://reliefweb.int/report/pakistan/food-insecurity-remains-major-concern-pakistan-fao-and-wfp-warn-world-food-programme",
+  "title": "Food insecurity remains a major concern in Pakistan, FAO and WFP warn",
+  "url": "https://reliefweb.int/report/pakistan/food-insecurity-remains-major-concern-pakistan-fao-and-wfp-warn",
   "time": "2026-12-15T12:03:07+00:00",
-  "brief": "Country: Pakistan Source: World Food Programme Photo credit ISLAMABAD, Pakistan: The United Nations World Food Programme (WFP) and the Food and Agriculture Organization of the United Nations (FAO) warned today that high food prices, drought, and declining purchasing power are…",
+  "brief": "Country: Pakistan Sources: Food and Agriculture Organization of the United Nations, World Food Programme Photo credit ISLAMABAD, Pakistan: The United Nations World Food Programme (WFP) and the Food and Agriculture Organization of the United Nations (FAO) warned today that high…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -291,6 +291,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine war situation update | 28 November – 4 December 2026",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-war-situation-update-28-november-4-december-2026",
+  "time": "2026-12-15T11:33:05+00:00",
+  "brief": "Country: Ukraine Source: Armed Conflict Location & Event Data Ukraine Conflict Monitor Update Russia targets one of Ukraine’s key bridges as Ukraine makes territorial gains as part of Operation Whale. 1,733 conflict events 1% decrease compared to last week 226 incidents of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -490,6 +504,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "Brazil: UNICEF: Violence is taking childhood away from children across Latin America and the Caribbean",
+  "url": "https://reliefweb.int/report/brazil/unicef-violence-taking-childhood-away-children-across-latin-america-and-caribbean",
+  "time": "2026-12-15T11:03:04+00:00",
+  "brief": "Countries: Brazil, Anguilla, Antigua and Barbuda, Argentina, Aruba (The Netherlands), Barbados, Bolivia (Plurinational State of), Bonaire, Saint Eustatius and Saba (The Netherlands), Chile, Colombia, Curaçao (The Netherlands), Dominica, Ecuador, Falkland Islands (Malvinas),…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
   "feed": "aj-all",
   "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
   "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
@@ -549,7 +577,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-14-december-2026",
   "time": "2026-12-15T10:56:44+00:00",
   "brief": "Countries: Democratic Republic of the Congo, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Niger, Nigeria, World Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) published a general overview of the",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1124,7 +1152,7 @@
   "url": "https://reliefweb.int/report/syrian-arab-republic/comprehensive-overview-idps-and-idp-returns-dashboard-10-dec-2026",
   "time": "2026-12-15T08:03:11+00:00",
   "brief": "Country: Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN High Commissioner for Refugees (UNHCR) published a dashbo",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1298,7 +1326,7 @@
   "url": "https://reliefweb.int/report/philippines/wfp-philippines-external-situation-report-15-december-2026",
   "time": "2026-12-15T07:03:53+00:00",
   "brief": "Country: Philippines Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • A very strong El Niño is ongoing and forecasted to bring drought conditions over the entire country by March 2027, compounding vulnerability to market and price shocks from…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme's",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1440,20 +1468,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "oPt: Gaza: Israeli Forces Impede Aid Near Shifting ‘Yellow Line’ [EN/AR]",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-impede-aid-near-shifting-yellow-line-enar",
-  "time": "2026-12-15T06:10:46+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Human Rights Watch Please refer to the attached file. Palestinians Effectively Denied Essential Humanitarian Services (Beirut) – The Israeli military’s conduct along the “Yellow Line” in Gaza has created areas where humanitarian…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Russian forces strike Zaporizhzhia with guided aerial bombs , injuring nine people, including child",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/15/8067774/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1ix2H2Fe-VXK9NaVUz1jNq",
@@ -1465,20 +1479,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "World Bank Group Supports Samoa’s Efforts to Boost Disaster Resilience and Promote Private Investment",
-  "url": "https://reliefweb.int/report/samoa/world-bank-group-supports-samoas-efforts-boost-disaster-resilience-and-promote-private-investment",
-  "time": "2026-12-15T06:04:22+00:00",
-  "brief": "Country: Samoa Source: World Bank APIA, December 14, 2026 — The World Bank Group is helping Samoa build a more resilient economy by strengthening preparedness for natural hazards like cyclones, droughts, and tsunamis, that threaten lives, livelihoods, and businesses; while also…",
-  "ai_summary": "The World B",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Samoa",
-  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
