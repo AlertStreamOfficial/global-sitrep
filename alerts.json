@@ -503,6 +503,19 @@
   "region": "Europe"
  },
  {
+  "feed": "bbc-world",
+  "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+  "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T16:49:01+00:00",
+  "brief": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+  "ai_summary": "European ministers have voted to develop plans for a regional space programme that would send astronauts to space without the help of Nasa or SpaceX. The excerpt provides no further details on the programme's scope, timeline, or funding.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
   "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
@@ -1648,6 +1661,20 @@
   ],
   "country": "Germany",
   "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -2982,19 +3009,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "bbc-world",
-  "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-  "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-13T19:02:42+00:00",
-  "brief": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-  "ai_summary": "A year after the Bondi shooting, Australia is described as divided and searching for hope. According to the excer",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
@@ -3415,20 +3429,6 @@
    "CYBER"
   ],
   "country": "Canada",
-  "region": "North America"
- },
- {
-  "feed": "cisa",
-  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-  "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-  "time": "2026-12-10T12:00:00+00:00",
-  "brief": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United States",
   "region": "North America"
  }
 ]
