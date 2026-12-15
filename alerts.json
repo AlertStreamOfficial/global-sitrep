@@ -75,7 +75,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
   "time": "2026-12-14T23:33:57+00:00",
   "brief": "Comey has denounced the case as an abuse of power, while Trump has pledged to refile the charges.",
-  "ai_summary": "",
+  "ai_summary": "A judge has dismissed the classified leak case brought by the Trump administration against former F",
   "tags": [
    "SURGE"
   ],
@@ -179,7 +179,7 @@
   "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
   "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-14T22:25:15+00:00",
-  "brief": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+  "brief": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
   "ai_summary": "A teenager, Naizaya Gaddist, has pleaded not guilty to the murder of a chef in a New York subway attack. A judge has ruled that his case will remain in criminal court rather than family court, where sentencing is less severe.",
   "tags": [
    "SURGE"
@@ -598,20 +598,6 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034469",
-  "time": "2026-12-14T20:16:14+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2143,6 +2129,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
+  "time": "2026-12-14T00:09:07+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 14/12/2026.",
+  "ai_summary": "A forest fire in South Sudan was reported in a green-themed notification, with the excerpt stating that it started on 09/12/2026. The excerpt indicates the fire lasted until 14/12/2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034449",
   "time": "2026-12-14T00:04:26+00:00",
@@ -2235,6 +2235,20 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034442",
+  "time": "2026-12-13T16:03:28+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 14/12/2026.",
+  "ai_summary": "A forest fire in South Sudan was reported in a notification, with the excerpt stating that it started on 09/12/2026 and lasted until 14/12/2026. The headline labels it a \"green\" notification, but the provided text does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2344,20 +2358,6 @@
   ],
   "country": "Malaysia",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Nigeria",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427",
-  "time": "2026-12-13T00:04:36+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Nigeria, until 14/12/2026.",
-  "ai_summary": "A forest fire in Nigeria started on 09/12/2026 and continued until 14/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, location, extent, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
