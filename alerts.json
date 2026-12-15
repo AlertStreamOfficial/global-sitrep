@@ -26,6 +26,20 @@
   "region": "Asia"
  },
  {
+  "feed": "bbc-world",
+  "title": "Belgium confirms raids on houses linked to DR Congo president",
+  "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T16:49:17+00:00",
+  "brief": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Belgium",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Stellantis cuts North American production amid vehicle backlog",
   "url": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
@@ -408,7 +422,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.justsecurity.org/178873/uss-cole-bombing-trial-will-take-year/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3Iu1-6u4Pvjz9FGNG8fyQD",
   "time": "2026-12-15T14:55:31+00:00",
   "brief": "The case concerns Abd al-Rahim al-Nashiri, a Saudi man who is accused of conspiring in the suicide bombing of the Navy ship that killed 17 sailors on ...",
-  "ai_summary": "",
+  "ai_summary": "A judge",
   "tags": [
    "TERRORISM"
   ],
@@ -601,19 +615,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Tesla's self-driving system approved for whole of EU",
-  "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T14:06:38+00:00",
-  "brief": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-  "ai_summary": "Tesla's self-driving system has been approved for the whole of the EU, according to the headline. Tesla describes the approval as a \"positive step towards UK release\" of the technology, while campaigners have raised safety concerns.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -1975,7 +1976,7 @@
   "url": "https://reliefweb.int/report/world/whos-global-public-health-intelligence-activities-2025",
   "time": "2026-12-15T10:03:03+00:00",
   "brief": "Country: World Source: World Health Organization Please refer to the attached file. In 2025, WHO continued to conduct PHI activities to detect, verify, assess and disseminate information on acute public health threats. PHI in WHO is a core function and an integral component of…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization's 2025 report on Global",
   "tags": [
    "CONFLICT",
    "REGIONAL"
