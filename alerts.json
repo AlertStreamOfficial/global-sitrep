@@ -85,7 +85,7 @@
   "url": "https://reliefweb.int/report/argentina/arg-inundacion-12-2026-clorinda-formosa-crecida-del-rio-paraguay-y-temporales-2026-12-15",
   "time": "2026-12-15T02:52:47+00:00",
   "brief": "Country: Argentina Sources: Cruz Roja Argentina, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Fuentes para datos marcados como Otros Las cifras informadas en familias se convirtieron a personas con un promedio estimado de 5…",
-  "ai_summary": "",
+  "ai_summary": "A flood in Cl",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1951,6 +1951,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Compte rendu de la réunion de coordination (10 decembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-compte-rendu-de-la-reunion-de-coordination-10-decembre-2026",
+  "time": "2026-12-14T16:10:09+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: Logistics Cluster, World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "oPt: Statement on Gaza by Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, 13 December 2026 [EN/HE]",
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/statement-gaza-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-13-december-2026-enhe",
   "time": "2026-12-14T16:08:22+00:00",
@@ -2045,20 +2059,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Measuring the value of using social protection for emergency response: Case study of the \"Lisha Jamii\" drought response in Kenya (2025)",
-  "url": "https://reliefweb.int/report/kenya/measuring-value-using-social-protection-emergency-response-case-study-lisha-jamii-drought-response-kenya-2025",
-  "time": "2026-12-14T15:33:18+00:00",
-  "brief": "Country: Kenya Source: World Food Programme Please refer to the attached file. Author: Clare O'Brien, Sara Pavanello, Duncan Ndhlovu & Mary Waweru Executive summary Study overview This research examines how the World Food Programme (WFP) used national social protection systems…",
-  "ai_summary": "This 2025 World Food",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
