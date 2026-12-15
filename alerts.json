@@ -1,5 +1,46 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Yemen: Agrometeorological Early Warning Bulletin (11 - 20 December 2026) [EN/AR]",
+  "url": "https://reliefweb.int/report/yemen/yemen-agrometeorological-early-warning-bulletin-11-20-december-2026-enar",
+  "time": "2026-12-15T11:01:23+00:00",
+  "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Overview: During the second dekad of December 2026, Yemen will continue to experience a gradual decrease in precipitation and temperatures, in line with seasonal…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Oklahoma town reels after police force quits following violent traffic stop",
+  "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T11:00:17+00:00",
+  "brief": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+  "ai_summary": "A small Oklahoma town's",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 14 December 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-14-december-2026",
+  "time": "2026-12-15T10:56:44+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Niger, Nigeria, World Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "South Africa's poet laureate Wally Serote dies aged 82",
   "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
@@ -11,19 +52,6 @@
   ],
   "country": "South Africa",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
-  "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
-  "time": "2026-12-15T10:53:25+00:00",
-  "brief": "Rescue efforts intensify as teams face debris and toxic gases to save dozens of miners trapped in an Indian coal mine.",
-  "ai_summary": "At least 50 miners remain trapped in an Indian coal mine 36 hours after a blast. Rescue teams are working through debris and toxic gases in an effort to save dozens of them.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1010,20 +1038,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: Epidemic and emerging disease alerts in the Pacific as of 15 December 2026",
-  "url": "https://reliefweb.int/map/world/epidemic-and-emerging-disease-alerts-pacific-15-december-2026",
-  "time": "2026-12-15T05:19:58+00:00",
-  "brief": "Countries: World, American Samoa, Australia, French Polynesia (France), Germany, Guam, Kiribati, Marshall Islands, Micronesia (Federated States of), New Caledonia (France), New Zealand, Papua New Guinea, Samoa, Tonga, Vanuatu, Wallis and Futuna (France) Source: Pacific Community…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Samoa",
-  "region": "Oceania"
- },
- {
   "feed": "ga-terror",
   "title": "Northern Ireland Secretary condemns 'sick' people who placed pipe bomb on Christmas grotto van",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.the-independent.com/news/uk/politics/pipe-bomb-christmas-grotto-northern-ireland-b3102594.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1nWdCm5n-RqGqgHlvQm3wR",
@@ -1089,20 +1103,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Number of internally displaced people in Myanmar (As of 07 Dec 2026)",
-  "url": "https://reliefweb.int/report/myanmar/number-internally-displaced-people-myanmar-07-dec-2026",
-  "time": "2026-12-15T05:03:24+00:00",
-  "brief": "Country: Myanmar Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Myanmar",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1193,6 +1193,19 @@
    "TERRORISM"
   ],
   "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "91-year-old Greek woman evicted from Athens home by Israeli owner",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss",
+  "time": "2026-12-15T04:26:05+00:00",
+  "brief": "The eviction of a 91-year-old woman from her Athens home has sparked outrage in Greece.",
+  "ai_summary": "A 91-year-old Greek wo",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -1613,19 +1626,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
-  "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T00:25:06+00:00",
-  "brief": "A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.",
-  "ai_summary": "A small Oklahoma town's",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2467,7 +2467,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Russia on December 14, 2026, at 10:08 UTC, potentially affecting about 3,000 people at MMI IV or higher. The event was rated green in the alert classification.",
   "tags": [
    "SURGE",
    "REGIONAL"
