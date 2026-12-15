@@ -1,5 +1,45 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "South Africa's poet laureate Wally Serote dies aged 82",
+  "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T10:53:57+00:00",
+  "brief": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+  "ai_summary": "South Africa's poet laureate Wally Serote has died at the age of 82, according to the headline. He was known for winning numerous local and international awards for his work and for campaigning against apartheid.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
+  "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+  "time": "2026-12-15T10:53:25+00:00",
+  "brief": "Rescue efforts intensify as teams face debris and toxic gases to save dozens of miners trapped in an Indian coal mine.",
+  "ai_summary": "At least 50 miners remain trapped in an Indian coal mine 36 hours after a blast. Rescue teams are working through debris and toxic gases in an effort to save dozens of them.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
+  "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss",
+  "time": "2026-12-15T10:47:38+00:00",
+  "brief": "Israel's new government has promised a break from the Netanyahu regime, but killings in Gaza continue.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Palestine Action barrister appeals UK contempt of court charges",
   "url": "https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss",
@@ -66,6 +106,20 @@
   ],
   "country": "Syria",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: UNHCR Regional Workshop on Operationalizing the Route-Based Approach (RBA) in Asia and the Pacific - Concept Note & Agenda",
+  "url": "https://reliefweb.int/report/afghanistan/unhcr-regional-workshop-operationalizing-route-based-approach-rba-asia-and-pacific-concept-note-agenda",
+  "time": "2026-12-15T10:03:10+00:00",
+  "brief": "Countries: Afghanistan, Bangladesh, India, Indonesia, Iran (Islamic Republic of), Kazakhstan, Kyrgyzstan, Malaysia, Myanmar, Pakistan Source: UN High Commissioner for Refugees Please refer to the attached file. Background and rationale The 2026 workshop on “Operationalizing the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -140,7 +194,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
   "time": "2026-12-15T09:38:50+00:00",
   "brief": "While Russia's war in Ukraine was a major topic, there was hardly any mention of Israel's genocidal war on Gaza.",
-  "ai_summary": "",
+  "ai_summary": "The article reports",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -1077,20 +1131,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "South Sudan: UNMISS calls for de-escalation amid tensions in Jonglei State and the Greater Pibor Administrative Area",
-  "url": "https://reliefweb.int/report/south-sudan/unmiss-calls-de-escalation-amid-tensions-jonglei-state-and-greater-pibor-administrative-area",
-  "time": "2026-12-15T04:48:53+00:00",
-  "brief": "Country: South Sudan Source: UN Mission in South Sudan JUBA - The United Nations Mission in South Sudan is concerned by reports of attacks and the mobilization of armed youth amid rising tensions between communities in Jonglei State and the Greater Pibor Administrative Area…",
-  "ai_summary": "The UN Mission in South Sudan (UNMISS) has called for de-escalation after reports of attacks and the mobilization of armed youth amid rising tensions between communities in Jonglei State and the Greater Pibor Administrative Area. The Mission said it is concerned by these developments.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "9 injured in bomb attack on Thai security base",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nst.com.my/world/region/2026/12/1599503/9-injured-bomb-attack-thai-security-base&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0icx3rYT9sQSt_6M4fjk_U",
@@ -1156,19 +1196,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "91-year-old Greek woman evicted from Athens home by Israeli owner",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss",
-  "time": "2026-12-15T04:26:05+00:00",
-  "brief": "The eviction of a 91-year-old woman from her Athens home has sparked outrage in Greece.",
-  "ai_summary": "A 91-year-old Greek woman was evicted from her home in Athens by its Israeli owner, according to the headline. The e",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
   "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
@@ -1226,7 +1253,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034468",
   "time": "2026-12-15T04:06:34+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in Australia on 11/12/2026 and was reported as lasting until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details on its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1246,19 +1273,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli forces release Al Jazeera correspondent in occupied West Bank",
-  "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
-  "time": "2026-12-15T04:05:36+00:00",
-  "brief": "Laith Jaar released several hours after he was arrested in sweeping Israeli raids across occupied West Bank.",
-  "ai_summary": "Israeli forces arrested Al Jazeera correspondent Laith Jaar in the occupied West Bank. The arrest took place at his home northeast of Tulkarem.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -1606,7 +1620,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-15T00:25:06+00:00",
   "brief": "A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.",
-  "ai_summary": "",
+  "ai_summary": "A small Oklahoma town's",
   "tags": [
    "SURGE"
   ],
@@ -2260,20 +2274,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-  "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T15:03:43+00:00",
-  "brief": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-  "ai_summary": "A earthquake in China's Gansu province has killed 61 people, and rescuers are searching for survivors in freezing weather. Dozens are believed to be trapped after the quake collapsed buildings and homes.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "bleeping",
