@@ -16,6 +16,34 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
+  "time": "2026-12-15T08:05:57+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and was reported as lasting until 15/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: \"Longest and worst\" COP31 breaks all the wrong records | Oxfam International",
+  "url": "https://reliefweb.int/report/world/longest-and-worst-cop31-breaks-all-wrong-records-oxfam-international-0",
+  "time": "2026-12-15T08:03:05+00:00",
+  "brief": "Country: World Source: Oxfam Responding to the outcome of the COP31 UN Climate Summit, Oxfam International’s Climate Change Policy Lead, Nafkote Dabi said: “COP31 has failed to deliver any meaningful outcomes on climate action. Shame on rich polluting countries for once again…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
   "time": "2026-12-15T08:01:12+00:00",
@@ -27,33 +55,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
-  "url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
-  "time": "2026-12-15T08:00:12+00:00",
-  "brief": "Analysts say Hezbollah is still active in Yemen and Syria, though its regional relations have evolved with developments.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "African Union says South Africa’s absence hurts G20 bloc",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
-  "time": "2026-12-15T07:58:30+00:00",
-  "brief": "The African Union expressed dismay that South Africa, a founding member, was excluded from the G20 summit.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "South Africa",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -68,19 +69,6 @@
   ],
   "country": "Ghana",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Why the French left is being demonised",
-  "url": "https://www.aljazeera.com/opinions/2026/12/15/why-the-french-left-is-being-demonised?traffic_source=rss",
-  "time": "2026-12-15T07:49:11+00:00",
-  "brief": "Facing growing unpopularity, the French establishment's strategy is to distract the public with smears against the left.",
-  "ai_summary": "The article argues that the French left is being demonised. According to its excerpt, this is because the French establishment, facing growing unpopularity, is using smears against the left to distract the public.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -720,7 +708,7 @@
   "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
   "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
   "time": "2026-12-15T04:05:36+00:00",
-  "brief": "Laith Jaar is among dozens of Palestinians arrested across the occupied Palestinian territory early on Tuesday.",
+  "brief": "Laith Jaar among dozens of Palestinians arrested across the occupied Palestinian territory early on Tuesday.",
   "ai_summary": "Israeli forces arrested Al Jazeera correspondent Laith Jaar in the occupied West Bank. The arrest took place at his home northeast of Tulkarem.",
   "tags": [
    "SURGE"
@@ -740,20 +728,6 @@
    "REGIONAL"
   ],
   "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
-  "time": "2026-12-15T04:02:13+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and was reported as lasting until 15/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
   "region": "Africa"
  },
  {
@@ -1118,20 +1092,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Philippines: ASEAN Weekly Disaster Update Week 50 | 7 - 13 December 2026",
-  "url": "https://reliefweb.int/report/philippines/asean-weekly-disaster-update-week-50-7-13-december-2026",
-  "time": "2026-12-15T02:05:08+00:00",
-  "brief": "Countries: Philippines, Brunei Darussalam, Indonesia, Malaysia, Singapore, Thailand, Timor-Leste Source: ASEAN Coordinating Centre for Humanitarian Assistance Please refer to the attached Infographic. REGIONAL SUMMARY: During the fiftieth week of 2026, a total of twenty-one (21)…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
   "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
@@ -1263,6 +1223,33 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Is US political rhetoric fuelling anti-Muslim violence?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence?traffic_source=rss",
+  "time": "2026-12-15T00:50:52+00:00",
+  "brief": "Following the deadly attack on Milwaukee’s Muslim community, Al Jazeera examines rising Islamophobia in the US.",
+  "ai_summary": "A deadly attack targeted Milwaukee's Muslim community, according to an Al Jazeera report. The outlet is examining rising Islamoph",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+  "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+  "time": "2026-12-15T00:41:35+00:00",
+  "brief": "Rodriguez's interim government has come under pressure from the US and opposition groups to release political prisoners.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "FlyDubai co-pilot allegedly plotted 9/11-style attack on Israeli airport, UAE says - WPDE",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://wpde.com/news/nation-world/gallery/flydubai-co-pilot-hamam-al-hammami-allegedly-plotted-911-style-attack-on-israeli-ben-gurion-tel-aviv-airport-uae-united-arab-emirates-attorney-general-says-extremist-literature-terrorism-suicide-attacks-aviation-career-investigation%3Fphoto%3D4&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0IBP6T9qU1Rp-Uf9blKh3n",
@@ -1273,6 +1260,21 @@
    "TERRORISM"
   ],
   "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Houthis claim dozens killed in Saudi-led strike on prison",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+  "time": "2026-12-15T00:33:48+00:00",
+  "brief": "Footage from Houthi-run media claims to show a Saudi-led coalition strike on a prison facility in Saada, Yemen.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Saudi Arabia",
   "region": "Middle East"
  },
  {
@@ -2091,6 +2093,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034463",
+  "time": "2026-12-14T16:22:50+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic, Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462",
   "time": "2026-12-14T16:12:20+00:00",
@@ -2656,20 +2672,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034415",
-  "time": "2026-12-12T16:08:46+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "A forest fire notification labeled",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
