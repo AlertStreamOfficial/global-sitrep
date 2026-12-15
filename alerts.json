@@ -1,5 +1,85 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+  "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T15:06:25+00:00",
+  "brief": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Gaza’s conjoined newborn twins need urgent evacuation",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
+  "time": "2026-12-15T15:02:43+00:00",
+  "brief": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
+  "ai_summary": "Newborn conjoined twins in Gaza need urgent evacuation because the complex surgery they require is unavailable in the territory. The excerpt does not provide further details about the twins' condition, the evacuation process, or where they might be taken.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bleeping",
+  "title": "Cloud security: Credentials can be rotated, but trust can't",
+  "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+  "time": "2026-12-15T15:01:11+00:00",
+  "brief": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated…",
+  "ai_summary": "The headline and excerpt argue that rotating credentials is not enough to secure cloud environments that trust external CI/CD platforms to issue credentials, using an HCP Terraform security incident as the example. The excerpt says Token Security explains how organizations can investigate, restrict, and revoke federated trust relationships.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "When does a hate crime become terrorism?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism?traffic_source=rss",
+  "time": "2026-12-15T15:00:23+00:00",
+  "brief": "After the deadly Milwaukee shooting, how does the US distinguish hate crimes from terrorism, and why does it matter?",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Sweden probes school attack as a suspected \" terrorist crime\" | Euronews",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.euronews.com/2026/12/15/sweden-probes-school-attack-as-a-suspected-terrorist-crime&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0mlBBefKVYZ6On7TxOXV8W",
+  "time": "2026-12-15T14:58:07+00:00",
+  "brief": "Sweden moves to prevent school attacks after deadly sword assault · school · Terrorism · Attack .",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Sweden",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Australia pays tribute to Bondi terror attack victims - DW.com",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/australia-pays-tribute-to-bondi-terror-attack-victims/video-80224842&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw38clkKjjDhoUToJzNXzhva",
+  "time": "2026-12-15T14:56:37+00:00",
+  "brief": "The December 14, 2025, terror attack left Australia's Jewish community deeply traumatized. Survivors and witnesses recalled the violence and acts of ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "ga-terror",
   "title": "Guantanamo Dispatches: Judge Forecasts the USS Cole Bombing Trial Will Take a Year",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.justsecurity.org/178873/uss-cole-bombing-trial-will-take-year/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3Iu1-6u4Pvjz9FGNG8fyQD",
@@ -31,7 +111,7 @@
   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
   "time": "2026-12-15T14:27:17+00:00",
   "brief": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an…",
-  "ai_summary": "",
+  "ai_summary": "Apple has reintroduced a bug that exposes real IP addresses through iCloud Private Relay, according to a report on its latest",
   "tags": [
    "CYBER"
   ],
@@ -277,7 +357,7 @@
   "url": "https://reliefweb.int/report/ethiopia/ethiopia-humanitarian-fund-list-eligible-partners-15th-december-2026",
   "time": "2026-12-15T13:35:38+00:00",
   "brief": "Country: Ethiopia Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Ethiopia Humanitarian Fund has published a",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -297,6 +377,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Energy sector cyber attack attributed to Russia - Counter Terror Business",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://counterterrorbusiness.com/news/15122026/energy-sector-cyber-attack-attributed-russia&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3zSdrFX2IqcVUO9-MW6iLc",
+  "time": "2026-12-15T13:34:56+00:00",
+  "brief": "This cyber- attack on our energy sector shows the lengths the Kremlin is willing to go to. ADVERTISEMENT. \"We will not tolerate state-backed attacks on ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -416,6 +509,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Monday 14/12/2026 7.30 - ABC iview",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://iview.abc.net.au/show/7-30/series/0/video/NC2601H197S00&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1x7wcjUgBPAAIRUWqvnT6W",
+  "time": "2026-12-15T12:53:58+00:00",
+  "brief": "Survivors of the Bondi terror attack speak about their experiences one year on. Home Affairs Minister Tony Burke discusses the threats facing ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -573,19 +679,6 @@
   ],
   "country": "Tunisia",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-  "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T12:06:41+00:00",
-  "brief": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -747,6 +840,19 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks - POLITICO",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw38ZUK4-yVTyz179GinszXW",
+  "time": "2026-12-15T11:38:29+00:00",
+  "brief": "... attack on U.S. forces in 1941, in connection to the risks from AI. ... Authorities are treating the blast as a terrorist attack . Dec 11 2 mins ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -1242,17 +1348,17 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row",
-  "url": "https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss",
-  "time": "2026-12-15T10:16:19+00:00",
-  "brief": "Algeria's first female boxing gold medallist returns to the ring after two years, looking to make a successful pro debut",
-  "ai_summary": "Imane Khelif, Algeria's first female boxing gold medallist, is set to face Elsa Hemat in a professional bout, with the start time, venue, and gender row surrounding the fight also in focus. The excerpt notes that Khelif returns to the ring after two years and is aiming for a successful pro debut.",
+  "feed": "ga-terror",
+  "title": "FBI Warns Hackers Can Strike in Under Three Hours as AI Speeds Up Attacks - HSToday",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hstoday.us/subject-matter-areas/ai-and-advanced-tech/fbi-warns-hackers-can-strike-in-under-three-hours-as-ai-speeds-up-attacks/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2NIkxMVccdwaduoE45g8g4",
+  "time": "2026-12-15T10:18:55+00:00",
+  "brief": "DOJ Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq. LEAVE A REPLY Cancel ...",
+  "ai_summary": "",
   "tags": [
-   "SURGE"
+   "TERRORISM"
   ],
-  "country": "Algeria",
-  "region": "Africa"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -1349,19 +1455,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
-  "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss",
-  "time": "2026-12-15T09:46:54+00:00",
-  "brief": "Poisonous gas and the mine’s depth are hindering efforts to save more than 50 trapped miners at Eastern Coalfields mine.",
-  "ai_summary": "Rescue teams in West Bengal, India, are racing to save more than 50 coal miners trapped at an Eastern Coalfields mine. Poisonous gas and the depth of the mine are hindering these efforts.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1768,19 +1861,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "Colombia moves to extradite four attack suspects - BNamericas",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bnamericas.com/en/news/colombia-moves-to-extradite-four-attack-suspects&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1XvdLk8n5pYUFjtTSGHoQR",
-  "time": "2026-12-15T04:06:53+00:00",
-  "brief": "BNamericas reported in November 2026 that what the presidency called a terrorist attack on transmission circuits caused a blackout affecting five ...",
-  "ai_summary": "Colombia is moving to extradite four suspects in an attack, and BNamericas reported in November 2026 that the presidency called a terrorist attack on transmission circuits the cause of a blackout affecting five (regions or departments, per the truncated excerpt). The excerpt is cut off, so the full scope of the blackout and the details of the extradition effort cannot be confirmed from the text provided.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Colombia",
-  "region": "South America"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034468",
@@ -1810,19 +1890,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Funeral for Dawud Alston, victim in Milwaukee mosque terror attack , will take place four days ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://civicmedia.us/news/2026/12/14/funeral-for-dawud-alston-victim-in-milwaukee-mosque-terror-attack-will-take-place-four-days-after-shooting/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1XS0LdCNxdD7AW4slc9fcK",
-  "time": "2026-12-15T03:51:06+00:00",
-  "brief": "David (Dawud) Alston, the victim in the Dec.11 terror attack at a Milwaukee mosque , will be laid to rest on Dec. 15, according to the Islamic ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Syrian forces detain ISIS leader linked to attack that killed Americans - UPI.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2zS-aqcm_GfjplT8u5TIZX",
   "time": "2026-12-15T03:44:52+00:00",
@@ -1845,19 +1912,6 @@
    "TERRORISM"
   ],
   "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran - WSJ",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1vRo4Ez9oBHzqz-NSPw-x0",
-  "time": "2026-12-15T03:31:19+00:00",
-  "brief": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran. Missile ... attack from Iran. The crew met and made a fateful decision to stay ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
   "region": "Middle East"
  },
  {
@@ -1914,19 +1968,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Russian car bomb in Kyiv kills highest-ranking Ukrainian officer in 10 years, while Moscow is ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://euobserver.com/259243/russian-car-bomb-in-kyiv-kills-highest-ranking-ukrainian-officer-in-10-years-while-moscow-is-also-recruiting-children-for-assassinations-ukraine-battlefield-update-day-1754/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3hIIP5_zBUfcRmmt3rylQs",
-  "time": "2026-12-15T02:51:03+00:00",
-  "brief": "Authorities confirmed that he had become the victim of a terrorist attack orchestrated by Russians. The main suspect is 66-year-old Viktor ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
   "title": "Two polio workers shot dead in Pakistan's Bajaur as district's vaccination drive comes under ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://asianews.network/two-polio-workers-shot-dead-in-pakistans-bajaur-as-districts-vaccination-drive-comes-under-attack-again/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0rl8HSP8fDeG9CU0Q9yk5-",
   "time": "2026-12-15T02:34:30+00:00",
@@ -1953,19 +1994,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "19-year-old gunman kills 1 in 'targeted attack ' at Milwaukee mosque. Here's what we know.",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DXH0odC2Bg20&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2xbgHllgvCxJxDeOa6y_H-",
-  "time": "2026-12-15T01:59:31+00:00",
-  "brief": "19-year-old gunman kills 1 in 'targeted attack ' at Milwaukee mosque. ... \"He's a Terrorist \": Milwaukee Muslim Leader Salah Sarsour Responds to Deadly ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Oct. 7 inquiry has all the tools to deliver a true verdict on Israel's greatest catastrophe",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/oct-7-inquiry-has-all-the-tools-to-deliver-a-true-verdict-on-one-of-israels-greatest-traumas/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw13C09MfyhWg8RwOkjZw2x2",
   "time": "2026-12-15T01:56:38+00:00",
@@ -1989,19 +2017,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "DOJ attempting to use long-dormant \"alien terrorist \" court for 2nd time to deport Iraqi refugee",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/doj-using-dormant-alien-terrorist-court-to-deport-iraqi-refugee/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw19UPEbNA_N4InG3PtJNOI2",
-  "time": "2026-12-15T01:11:45+00:00",
-  "brief": "... terrorist attacks against American troops before gaining permanent residency in the U.S. ... 7 attack. Go deeper with The Free Press. Immigration ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2563,19 +2578,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "bleeping",
-  "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-  "time": "2026-12-14T08:44:29+00:00",
-  "brief": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-  "ai_summary": "Microsoft has released emergency updates to fix a known issue causing Bluetooth hands-free calling problems after the installation of this month's Windows 11 KB5135566 security update. The fix is intended to resolve the Bluetooth hands-free calling issues that users experience following that update.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
