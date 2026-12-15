@@ -1,20 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-  "time": "2026-12-15T21:45:45+00:00",
-  "brief": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
-  "ai_summary": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami. His remarks came alongside a stated EU intention to keep up pressure on Russia in Ukraine peace talks.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
   "title": "Who’s in control of the Strait of Hormuz?",
   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
   "time": "2026-12-15T21:36:53+00:00",
@@ -317,7 +303,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034501",
   "time": "2026-12-15T20:01:12+00:00",
   "brief": "On 13/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, beginning on 13 December 2026 and lasting until 15 December 2026. The notification is labeled \"green,\" and the excerpt provides no further details on the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1346,6 +1332,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "More than 50 injured in explosion at concert in Colombia",
+  "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+  "time": "2026-12-15T15:53:26+00:00",
+  "brief": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Colombia",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "After cross-border tunnel detection, security forces conduct anti-Fidayeen drill in Samba",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tribuneindia.com/news/j-k/after-cross-border-tunnel-detection-security-forces-conduct-anti-fidayeen-drill-in-samba/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0DuKFBQaQtGbrkFs_3Ix2s",
@@ -1913,7 +1913,7 @@
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
-  "ai_summary": "",
+  "ai_summary": "CISA added two v",
   "tags": [
    "SURGE",
    "CYBER"
