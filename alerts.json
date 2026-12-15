@@ -2,6 +2,47 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034489",
+  "time": "2026-12-15T16:06:44+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 12/12/2026 and was reported as lasting until 15/12/2026. The headline identifies the item as a green forest fire notification for South Sudan.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Planes collide at JFK Airport, injuring three",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+  "time": "2026-12-15T16:06:23+00:00",
+  "brief": "At least three people were injured after the tails of two aircraft collided at the JFK International Airport.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034488",
+  "time": "2026-12-15T16:05:16+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 12/12/2026 and was set to continue until 15/12/2026. The source describes it as a green forest fire notification, but it provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034487",
   "time": "2026-12-15T16:04:42+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
@@ -28,6 +69,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "aj-all",
+  "title": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
+  "time": "2026-12-15T16:01:34+00:00",
+  "brief": "Arbitrary arrests and home demolitions continue in the occupied West Bank, despite a new Israeli government.",
+  "ai_summary": "Israeli authorities arrested 100 Palestinians, including two journalists, according to the Jerusalem Daily headline. The excerpt adds that arbitrary arrests and home demolitions are continuing in the occupied West Bank despite a new Israeli government.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "bleeping",
   "title": "Trend Micro discloses data breach after NemesIIS attacks",
   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
@@ -39,6 +94,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
+  "time": "2026-12-15T16:00:07+00:00",
+  "brief": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -920,6 +988,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034485",
+  "time": "2026-12-15T12:07:14+00:00",
+  "brief": "On 09/12/2026, a forest fire started in Australia, until 15/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 09/12/2026, according to the notification. The excerpt indicates the fire was expected to last until 15/12/2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
   "time": "2026-12-15T12:05:45+00:00",
@@ -965,7 +1047,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.…",
-  "ai_summary": "",
+  "ai_summary": "Siemens reports that Polarion versions before V2512 are affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service, or execute arbitrary code. The company has released a new version for Polarion V2506 and recommends updating to the latest version.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -1091,7 +1173,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
-  "ai_summary": "",
+  "ai_summary": "Siemens reported a vulnerability in its debsbom product, where improper checksum verification in the download functionality could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source files.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -1345,20 +1427,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Aden: Between the Houthi threat and political disputes",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
-  "time": "2026-12-15T11:36:36+00:00",
-  "brief": "The Yemeni government's main challenge in Aden is not the Houthi expansion but conflicting political projects.",
-  "ai_summary": "The article examines Aden, Yemen, where the government faces both a Houthi threat and political disputes. According to the excerpt, the government's main challenge in Aden is conflicting political projects r",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "World: En Amérique latine et dans les Caraïbes, les taux d’homicides d’enfants sont plus de trois fois supérieurs à la moyenne mondiale – UNICEF",
   "url": "https://reliefweb.int/report/world/en-amerique-latine-et-dans-les-caraibes-les-taux-dhomicides-denfants-sont-plus-de-trois-fois-superieurs-la-moyenne-mondiale-unicef",
@@ -1426,20 +1494,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
-  "time": "2026-12-15T11:23:59+00:00",
-  "brief": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
-  "ai_summary": "Former President Donald Trump is hosting a G20 summit.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "TV series revisits 2016 Berlin Christmas market attack - DW News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/tv-series-revisits-2016-berlin-christmas-market-attack/video-80204815&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1LJqO3y-EtEhoRGz_DG86R",
@@ -1490,19 +1544,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
-  "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-  "time": "2026-12-15T11:15:33+00:00",
-  "brief": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal.",
-  "ai_summary": "India and the United States have reached an interim trade deal after months of difficult negotiations. Under the deal, India is set to buy $500 billion",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -2580,20 +2621,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462",
-  "time": "2026-12-14T16:12:20+00:00",
-  "brief": "On 10/12/2026, a forest fire started in Central African Republic, Sudan, until 14/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
   "time": "2026-12-14T16:06:44+00:00",
@@ -2737,20 +2764,6 @@
    "REGIONAL"
   ],
   "country": "Cameroon",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459",
-  "time": "2026-12-14T12:03:36+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, Sudan, until 14/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
   "region": "Africa"
  },
  {
@@ -3097,20 +3110,6 @@
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
   "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt does not provide further details, such as the fire's size, cause, or current status, and it indicates only that the event lasted until 11/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
-  "time": "2026-12-12T00:04:03+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 09/12/2026, according to the notification. The excerpt indicates the fire was active until 14/12/2026, and no further details such as size, cause, or damage are provided.",
   "tags": [
    "SURGE",
    "REGIONAL"
