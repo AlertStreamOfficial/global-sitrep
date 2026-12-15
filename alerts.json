@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+  "time": "2026-12-15T09:54:27+00:00",
+  "brief": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+  "ai_summary": "Microsoft warned customers on Monday that PCs without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. The warning applies specifically to systems lacking TPM 2.0, as stated in the excerpt.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+  "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
+  "time": "2026-12-15T09:38:50+00:00",
+  "brief": "While Russia's war in Ukraine was a major topic, there was hardly any mention of Israel's genocidal war on Gaza.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "thn",
   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
@@ -1012,10 +1039,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+  "title": "Israeli forces release Al Jazeera correspondent in occupied West Bank",
   "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
   "time": "2026-12-15T04:05:36+00:00",
-  "brief": "Laith Jaar is among dozens of Palestinians arrested across the occupied Palestinian territory early on Tuesday.",
+  "brief": "Laith Jaar released several hours after he was detained in sweeping Israeli raids across occupied West Bank.",
   "ai_summary": "Israeli forces arrested Al Jazeera correspondent Laith Jaar in the occupied West Bank. The arrest took place at his home northeast of Tulkarem.",
   "tags": [
    "SURGE"
@@ -1274,20 +1301,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Going days without food: Inside South Sudan’s hunger crisis",
-  "url": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
-  "time": "2026-12-15T02:29:24+00:00",
-  "brief": "Families are surviving on wild fruits and water lilies as conflict and drought deepen the hunger crisis.",
-  "ai_summary": "Families in South Sudan are going days without food and surviving on wild fruits and water lilies, according to the report. Conflict and drought are deepening the country's hunger crisis.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "First major redesign of euro banknotes revealed",
   "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
@@ -1541,7 +1554,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034467",
   "time": "2026-12-15T00:03:13+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in the Central",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2169,20 +2182,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034463",
-  "time": "2026-12-14T16:22:50+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic, Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462",
   "time": "2026-12-14T16:12:20+00:00",
@@ -2633,7 +2632,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034437",
   "time": "2026-12-13T16:00:56+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, starting on 12 December 2026 and lasting until 14 December 2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2708,19 +2707,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "bleeping",
-  "title": "EVE Online data breach exposes players' real-world identities",
-  "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-  "time": "2026-12-12T17:50:56+00:00",
-  "brief": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-  "ai_summary": "Icelandic developer Fenris Creations has warned that it suffered a data breach affecting EVE Online players. The breach allows a threat actor to link players' in-game characters to their real-world identities.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -2809,6 +2795,20 @@
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
   "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
+  "time": "2026-12-12T00:04:03+00:00",
+  "brief": "On 09/12/2026, a forest fire started in Australia, until 14/12/2026.",
+  "ai_summary": "A forest fire in Australia started on 09/12/2026 and was set to last until 14/12/2026, according to the notification. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about the fire's cause, size, or location.",
   "tags": [
    "SURGE",
    "REGIONAL"
