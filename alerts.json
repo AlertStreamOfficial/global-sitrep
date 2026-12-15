@@ -1,6 +1,33 @@
 [
  {
   "feed": "aj-all",
+  "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+  "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+  "time": "2026-12-15T22:03:24+00:00",
+  "brief": "Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents.",
+  "ai_summary": "Jesus Ochoa, 44, a US immigration agent, has been charged with second-degree murder in the shooting of Alex Pretti, a nurse who was observing immigration agents. He is accused of firing eight times at Pretti.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+  "time": "2026-12-15T22:00:42+00:00",
+  "brief": "Residents of Baric, Serbia returned to shattered homes after a factory explosion killed at least 14 people.",
+  "ai_summary": "Residents of Baric, Serbia, returned to shattered homes after a factory explosion there killed at least 14 people. The blast's effects were severe enough to wreck houses in the area.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
   "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
   "time": "2026-12-15T21:45:45+00:00",
@@ -207,7 +234,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034506",
   "time": "2026-12-15T20:10:32+00:00",
   "brief": "On 11/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in the Central African Republic was reported in a notification titled \"Green forest fire notification.\" According",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1280,20 +1307,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
-  "time": "2026-12-15T16:01:34+00:00",
-  "brief": "Arbitrary arrests and home demolitions continue in the occupied West Bank, despite a new Israeli government.",
-  "ai_summary": "Israeli authorities arrested 100 Palestinians, including two journalists, according to the Jerusalem Daily headline. The excerpt adds that arbitrary arrests and home demolitions are continuing in the occupied West Bank despite a new Israeli government.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Trend Micro discloses data breach after NemesIIS attacks",
   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
@@ -1305,19 +1318,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
-  "time": "2026-12-15T16:00:07+00:00",
-  "brief": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Algeria",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1787,7 +1787,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034485",
   "time": "2026-12-15T12:07:14+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Australia, until 15/12/2026.",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2640,7 +2640,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034468",
   "time": "2026-12-15T04:06:34+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2651,16 +2651,16 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
+  "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034480",
   "time": "2026-12-15T04:03:37+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
   "ai_summary": "A forest fire in South Sudan was reported starting on 09/12/2026 and continuing until 15/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
-  "country": "South Sudan",
+  "country": "Central African Republic",
   "region": "Africa"
  },
  {
@@ -2747,8 +2747,8 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034466",
   "time": "2026-12-15T00:02:02+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 12/12/2026 and was reported as continuing until 15/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2816,7 +2816,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034460",
   "time": "2026-12-14T20:03:07+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Australia, until 14/12/2026.",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 15/12/2026.",
   "ai_summary": "A forest fire started in Australia on 12/12/2026 and continued until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" refers to or provide further details about the fire.",
   "tags": [
    "SURGE",
@@ -2882,7 +2882,7 @@
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034461",
   "time": "2026-12-14T16:05:58+00:00",
-  "brief": "On 11/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
+  "brief": "On 11/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -3067,7 +3067,7 @@
   "title": "Green forest fire notification in Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034447",
   "time": "2026-12-14T00:04:07+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Côte d'Ivoire, until 14/12/2026.",
+  "brief": "On 11/12/2026, a forest fire started in Côte d'Ivoire, until 15/12/2026.",
   "ai_summary": "A forest fire in Côte d'Ivoire was reported starting on 11/12/2026, and it continued until 14/12/2026. The headline describes it as a green forest fire notification, but the source provides no further details on its cause, size, or impact.",
   "tags": [
    "SURGE",
@@ -3095,7 +3095,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
   "time": "2026-12-13T16:02:09+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
