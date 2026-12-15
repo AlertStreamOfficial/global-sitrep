@@ -1,5 +1,33 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034487",
+  "time": "2026-12-15T16:04:42+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 12/12/2026, according to a notification with the headline \"Green forest fire notification in South Sudan.\" The excerpt indicates the fire lasted until 15/12/2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
+  "time": "2026-12-15T16:03:42+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire began in Australia on 12/12/2026 and was set to continue until 13/12/2026. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "bleeping",
   "title": "Trend Micro discloses data breach after NemesIIS attacks",
   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
@@ -364,7 +392,7 @@
   "url": "https://reliefweb.int/report/haiti/haiti-national-response-situation-report-no-4-31-october-2026",
   "time": "2026-12-15T14:11:27+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights • Flooding in the Grand Sud caused more than US$9.2 million (about 1.2 billion gourdes) in agricultural damage in the South Department alone, according to…",
-  "ai_summary": "",
+  "ai_summary": "The U",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -838,20 +866,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034483",
-  "time": "2026-12-15T12:22:53+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
   "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
@@ -892,20 +906,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
-  "time": "2026-12-15T12:05:22+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire began in Australia on 12/12/2026 and was set to continue until 13/12/2026. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "reliefweb",
   "title": "Food insecurity remains a major concern in Pakistan, FAO and WFP warn",
   "url": "https://reliefweb.int/report/pakistan/food-insecurity-remains-major-concern-pakistan-fao-and-wfp-warn",
@@ -931,272 +931,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens Polarion",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.…",
-  "ai_summary": "Siemens reports that Polarion versions before V2512 are affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service, or execute arbitrary code. The company has released a new version for Polarion V2506 and recommends updating to the latest version.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens COMOS",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has…",
-  "ai_summary": "Siemens COMOS is affected by multiple heap-based buffer overflows in the third-party PDFium component, which could allow an attacker to execute arbitrary code if a user is tricked into importing or opening a crafted PDF file. Siemens has released a CSAF summary addressing these vulnerabilities.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens WIBU CodeMeter Runtime",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected…",
-  "ai_summary": "Siemens reports that WIBU Systems has published information about multiple vulnerabilities in CodeMeter Runtime, a WIBU Systems product used in several Siemens industrial products, along with associated fix releases. Siemens has released new versions for several of the affected products.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Schneider Electric PowerLogic Engineering Suite",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens SIMATIC S7 PLCs Web Server",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery.…",
-  "ai_summary": "Siemens SIMATIC S7-1500 PLCs contain multiple vulnerabilities in their integrated web server. These flaws could allow remote attackers to keep unauthorized access through active sessions or to perform unintended PLC variable writes via cross-site request forgery.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk…",
-  "ai_summary": "Schneider Electric has disclosed critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, which affects the CODESYS Control runtime and multiple Schneider Electric products, including Modicon, PacDrive, EcoStruxure Microgrid, and Battery Energy Storage System. The company states that failure to apply the mitigations it provides may risk exposure, though the excerpt is truncated and does not specify the nature of that",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Schneider Electric Google Brotli Decoder",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components,…",
-  "ai_summary": "Schneider Electric has disclosed aw",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens SCALANCE LPE9403 and LPE9423",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where…",
-  "ai_summary": "Siemens SCALANCE LPE9403 and LPE9423 devices with firmware version V5.0 or earlier contain memory corruption vulnerabilities. An unauthenticated attacker with adjacent network access could exploit these to cause a denial-of-service condition, and Siemens recommends mitigations for affected products.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens debsbom",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
-  "ai_summary": "Siemens has disclosed a vulnerability in debsbom",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens Tecnomatix Plant Simulation",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to…",
-  "ai_summary": "Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, the application could crash or be led to other harmful outcomes.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens Building X Access for Android/iOS",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data.…",
-  "ai_summary": "Siemens has disclosed that its Building X Access app for Android and iOS contains multiple vulnerabilities related to OAuth authorization handling. According to the excerpt, these flaws could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Advance Care IP Nurse Call System",
-  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/*…",
-  "ai_summary": "A vulnerability in the Advance Care IP Nurse Call System's web management interface could",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens SIMATIC S7 PLCs Web Server",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate…",
-  "ai_summary": "Siemens SIMATIC S7-1500 PLCs contain two HTTP request smuggling vulnerabilities in their integrated web server. The excerpt indicates that an unauthenticated remote attacker could cause HTTP request desynchronization when the affected devices are deployed behind an intermediate component.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens Private Mendix Platform",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens SIMATIC S7-1500",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens SICAM FCM Configurator",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not…",
-  "ai_summary": "Siemens' SICAM FCM Configurator contains a directory path traversal vulnerability that lets an attacker overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not yet available.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "CISA Malcolm",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285,…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "cisa",
-  "title": "Mitsubishi Electric GX Works3",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Japan",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -2250,7 +1984,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034468",
   "time": "2026-12-15T04:06:34+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026 and was expected to last until 14/12/2026, according to the excerpt. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" refers to or provide further details about the fire.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3096,7 +2830,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034408",
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt does not provide further details, such as the fire's size, cause, or current status, and it indicates only that the event lasted until 11/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3280,11 +3014,11 @@
  },
  {
   "feed": "cisa",
-  "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
   "time": "2026-12-10T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis /…",
-  "ai_summary": "A CISA advisory concerns vulnerabilities in the Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+  "brief": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper…",
+  "ai_summary": "",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3313,6 +3047,20 @@
   "time": "2026-12-10T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819,…",
   "ai_summary": "Sunhillo Sureline versions earlier than 9.1.5 are affected by vulnerabilities",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+  "time": "2026-12-10T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis /…",
+  "ai_summary": "A CISA advisory concerns vulnerabilities in the Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3392,10 +3140,262 @@
  },
  {
   "feed": "cisa",
-  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-  "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-  "time": "2026-12-10T12:00:00+00:00",
-  "brief": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper…",
+  "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+  "time": "2026-12-09T12:00:00+00:00",
+  "brief": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "Schneider Electric Oracle Java SE and OpenJDK",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+  "time": "2026-12-08T12:00:00+00:00",
+  "brief": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across…",
+  "ai_summary": "Schneider Electric is aware of a vulnerability, referred to as Java4Shell, that affects certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. The excerpt notes that Java is a widely used software platform that enables applications to run across platforms.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "CISA Malcolm",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+  "time": "2026-12-08T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens Industrial Edge Management Pro/Virtual",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+  "time": "2026-12-08T12:00:00+00:00",
+  "brief": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Hitachi Energy RTU500 series CMU",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+  "time": "2026-12-08T12:00:00+00:00",
+  "brief": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate…",
+  "ai_summary": "Hitachi Energy has identified vulnerabilities affecting listed versions of its RTU500 series CMU, which could impact the confidentiality, integrity, and availability of the product if exploited. The excerpt directs readers to a Recommended Immediate Actions section for guidance, but the provided text does not specify the actions or the individual vulnerabilities.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Switzerland",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens Mendix OIDC Provider",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+  "time": "2026-12-08T12:00:00+00:00",
+  "brief": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of…",
+  "ai_summary": "Siemens has disclosed a token verification vulnerability in the Mendix OID",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "CEFALY Connected",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+  "time": "2026-12-08T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor…",
+  "ai_summary": "CEFALY Connected is affected by vulnerability CVE-2026-3414, which affects all versions of the product. Successful exploitation could allow an attacker to take control of the active connection or impersonate a legitimate device.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens Desigo CC, Siveillance Control",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+  "time": "2026-12-08T12:00:00+00:00",
+  "brief": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens Mendix Runtime",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+  "time": "2026-12-08T12:00:00+00:00",
+  "brief": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several…",
+  "ai_summary": "Siemens has disclosed a session management vulnerability in its Mendix Runtime products that could allow a deactivated user to keep using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several of the affected products.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens Industrial Edge",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+  "time": "2026-12-08T12:00:00+00:00",
+  "brief": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or…",
+  "ai_summary": "Siemens is assessing how the NGINX",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "time": "2026-12-07T12:00:00+00:00",
+  "brief": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "time": "2026-12-04T12:00:00+00:00",
+  "brief": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "time": "2026-12-03T12:00:00+00:00",
+  "brief": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "Defense Critical Infrastructure Community Coordination Guide",
+  "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+  "time": "2026-12-02T12:00:00+00:00",
+  "brief": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S.…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
+  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+  "time": "2026-12-01T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) (Update A) are affected: Toolkit…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Nextgen Healthcare Mirth Connect (Update A)",
+  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+  "time": "2026-12-01T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "WAGO OS Linux",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+  "time": "2026-12-01T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "time": "2026-11-30T12:00:00+00:00",
+  "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+  "time": "2026-11-30T12:00:00+00:00",
+  "brief": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity. Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and…",
   "ai_summary": "",
   "tags": [
    "SURGE",
