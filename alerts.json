@@ -42,6 +42,20 @@
   "region": "Asia"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034469",
+  "time": "2026-12-15T00:15:19+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Bomb threat shuts down Sunday services at Long Island mosque - CBS New York",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/newyork/video/bomb-threat-shuts-down-sunday-services-at-long-island-mosque/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1PElg7d62ixG1wuYGOkIPK",
@@ -1524,6 +1538,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Japón aporta USD 3,3 millones al Programa Mundial de Alimentos para fortalecer la asistencia alimentaria en Venezuela",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/japon-aporta-usd-33-millones-al-programa-mundial-de-alimentos-para-fortalecer-la-asistencia-alimentaria-en-venezuela",
+  "time": "2026-12-14T17:03:08+00:00",
+  "brief": "Countries: Venezuela (Bolivarian Republic of), Japan Source: World Food Programme CARACAS – El Gobierno del Japón ha confirmado una contribución de aproximadamente USD 3,3 millones al Programa Mundial de Alimentos de las Naciones Unidas (WFP) para apoyar a las familias afectadas…",
+  "ai_summary": "Japón ha confirmado una contribución de aproximadamente USD 3,3 millones al Programa Mundial de Alimentos (PMA) de la ONU para apoyar a las familias afectadas en Venezuela. El aporte tiene como objetivo fortalecer la asistencia alimentaria en el país.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
   "feed": "thn",
   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
@@ -1981,8 +2009,8 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Cluster santé Tchad: rapport réunion mensuelle_Nov2026",
-  "url": "https://reliefweb.int/report/chad/cluster-sante-tchad-rapport-reunion-mensuellenov2026",
+  "title": "Chad: Rapport reunion mensuelle du cluster sante - 5 novembre 2026 de 10h00 - 12h00 – salle de réunion UNICEF/en ligne",
+  "url": "https://reliefweb.int/report/chad/rapport-reunion-mensuelle-du-cluster-sante-5-novembre-2026-de-10h00-12h00-salle-de-reunion-unicefen-ligne",
   "time": "2026-12-14T13:53:30+00:00",
   "brief": "Country: Chad Sources: Health Cluster, World Health Organization Please refer to the attached file.",
   "ai_summary": "",
@@ -2087,20 +2115,6 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "South Sudan: Durable solutions roadmap for Central Equatoria State",
-  "url": "https://reliefweb.int/report/south-sudan/durable-solutions-roadmap-central-equatoria-state",
-  "time": "2026-12-14T13:08:04+00:00",
-  "brief": "Country: South Sudan Source: International Organization for Migration Please refer to the attached file. The roadmap was developed by the county governments of Yei River, Lainya, Morobo, Kajo-Keji, Juba and Terekeka, with support from the Relief and Rehabilitation Commission…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2465,20 +2479,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
-  "time": "2026-12-14T00:09:07+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 14/12/2026.",
-  "ai_summary": "A forest fire in South Sudan was reported in a notification with the headline \"Green forest fire notification,\" and the excerpt states that it started on 09/12/2026 and lasted until 14/12/2026. The source does not provide further details about the fire's location, size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034449",
   "time": "2026-12-14T00:04:26+00:00",
@@ -2525,7 +2525,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582524",
   "time": "2026-12-13T21:29:15+00:00",
   "brief": "On 12/13/2026 9:13:20 PM, an earthquake occurred in China potentially affecting 40 thousand in MMI VI. The earthquake had Magnitude 5.4M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.4 and depth 10 km struck China on December 13, 2026, at 21:13 UTC, potentially affecting about 40,000 people at MMI VI. The event was rated green on the alert scale.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2558,20 +2558,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034442",
-  "time": "2026-12-13T16:03:28+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 14/12/2026.",
-  "ai_summary": "A forest fire in South Sudan was reported as starting on 9 December 2026 and continuing until 14 December 2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2695,6 +2681,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034415",
+  "time": "2026-12-12T16:08:46+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 13/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
