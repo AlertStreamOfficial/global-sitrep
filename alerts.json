@@ -31,7 +31,7 @@
   "url": "https://reliefweb.int/report/madagascar/sexual-and-reproductive-healthcare-air-drones-transform-health-supply-delivery-madagascar",
   "time": "2026-12-15T20:49:29+00:00",
   "brief": "Country: Madagascar Source: United Nations Population Fund Please refer to the attached files.",
-  "ai_summary": "",
+  "ai_summary": "The United Nations Population Fund (UNFPA) reports that drones are transfor",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1816,7 +1816,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://periskopi.com/en/2026/12/syrian-forces-capture-senior-isis-operative-linked-baghdadi-manbij-bombing-4b1173&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw29qjJQPCGhdCsURp7wdEVH",
   "time": "2026-12-15T12:04:40+00:00",
   "brief": "... attack on the most basic principles of humanity.” The 2019 suicide bombing in Manbij targeted a busy market street known to be frequented by ...",
-  "ai_summary": "",
+  "ai_summary": "Syrian forces have capt",
   "tags": [
    "TERRORISM"
   ],
@@ -2365,7 +2365,7 @@
   "url": "https://reliefweb.int/report/world/whos-global-public-health-intelligence-activities-2025",
   "time": "2026-12-15T10:03:03+00:00",
   "brief": "Country: World Source: World Health Organization Please refer to the attached file. In 2025, WHO continued to conduct PHI activities to detect, verify, assess and disseminate information on acute public health threats. PHI in WHO is a core function and an integral component of…",
-  "ai_summary": "",
+  "ai_summary": "WHO's 2025 report on Global Public Health Intelligence activities states that the organization continued its work to detect, verify, assess, and disseminate information on acute public health threats. It describes public health intelligence (PHI) as a core function and integral component of WHO's work.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2879,20 +2879,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Africa",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
-  "time": "2026-12-14T16:06:44+00:00",
-  "brief": "On 11/12/2026, a forest fire started in South Africa, until 15/12/2026.",
-  "ai_summary": "A forest fire started in South Africa on 11/12/2026 and lasted until 15/12/2026, according to a notification. The headline describes it as a green forest fire notification, but the provided information does not specify the fire's cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Africa",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034461",
   "time": "2026-12-14T16:05:58+00:00",
@@ -3097,6 +3083,20 @@
   "time": "2026-12-14T00:02:17+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 14/12/2026.",
   "ai_summary": "A forest fire",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
+  "time": "2026-12-13T16:02:09+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
+  "ai_summary": "",
   "tags": [
    "SURGE",
    "REGIONAL"
