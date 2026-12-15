@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+  "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T12:06:41+00:00",
+  "brief": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
+  "time": "2026-12-15T12:05:22+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and continued until 13/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "aj-all",
   "title": "Photographer tells stories of children’s realities in Gaza",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
@@ -27,7 +54,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
+  "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
   "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
   "time": "2026-12-15T11:48:47+00:00",
   "brief": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
@@ -800,20 +827,6 @@
   "ai_summary": "Oxf",
   "tags": [
    "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
-  "time": "2026-12-15T08:01:12+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 12/12/2026 and continued until 13/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
    "REGIONAL"
   ],
   "country": "Australia",
@@ -1837,19 +1850,6 @@
   ],
   "country": "Vietnam",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-  "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T23:27:58+00:00",
-  "brief": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
