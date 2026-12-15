@@ -1,5 +1,33 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+  "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T10:24:52+00:00",
+  "brief": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+  "ai_summary": "Former U.S. President Donald",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row",
+  "url": "https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss",
+  "time": "2026-12-15T10:16:19+00:00",
+  "brief": "Algeria's first female boxing gold medallist returns to the ring after two years, looking to make a successful pro debut",
+  "ai_summary": "Algerian boxer Imane Khelif, Algeria's first female boxing gold medallist, is set to face Elsa Hemat in a professional fight, her first in two years, amid a gender row surrounding the bout. The headline also covers the fight's start time and venue, though those details are not provided in the excerpt.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "MALI : Note d’informations humanitaires sur le cercle de Léré (région de Tombouctou) N° 2 - novembre 2026",
   "url": "https://reliefweb.int/report/mali/mali-note-dinformations-humanitaires-sur-le-cercle-de-lere-region-de-tombouctou-ndeg-2-novembre-2026",
@@ -388,21 +416,6 @@
   "region": "Africa"
  },
  {
-  "feed": "bbc-world",
-  "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-  "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T08:08:27+00:00",
-  "brief": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-  "ai_summary": "Former U.S. President Donald",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
@@ -598,7 +611,7 @@
   "url": "https://reliefweb.int/report/philippines/wfp-philippines-external-situation-report-15-december-2026",
   "time": "2026-12-15T07:03:53+00:00",
   "brief": "Country: Philippines Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • A very strong El Niño is ongoing and forecasted to bring drought conditions over the entire country by March 2027, compounding vulnerability to market and price shocks from…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1228,7 +1241,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034480",
   "time": "2026-12-15T04:03:37+00:00",
   "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in South Sudan was reported in a notification head",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1287,19 +1300,6 @@
   ],
   "country": "Syria",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Entire police department resigns after 70-year-old woman is tasered",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
-  "time": "2026-12-15T03:37:37+00:00",
-  "brief": "An entire Oklahoma police department has resigned after an officer pepper-sprayed and tasered a 70-year-old woman.",
-  "ai_summary": "An entire Oklahoma police department has resigned after an officer pepper-sprayed and tasered a 70-year-old woman. No further details about the incident, the officer, or the reasons for the resignations are provided.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1633,7 +1633,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034467",
   "time": "2026-12-15T00:03:13+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and continued until 14/12/2026. The notification is labeled \"Green,\" but the source provides no further details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2227,7 +2227,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034461",
   "time": "2026-12-14T16:05:58+00:00",
   "brief": "On 11/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2778,7 +2778,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034408",
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt gives no further details about the fire, and the headline's reference to a \"green\" notification is not explained.",
   "tags": [
    "SURGE",
    "REGIONAL"
