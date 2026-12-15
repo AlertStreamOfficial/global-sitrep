@@ -221,7 +221,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss",
   "time": "2026-12-15T15:06:34+00:00",
   "brief": "Israel’s foreign minister said that the outgoing government “did not do enough to eradicate” settler violence.",
-  "ai_summary": "",
+  "ai_summary": "Israel's foreign minister told the EU that settler violence should be stopped. He said the outgoing government \"did not do enough to eradicate\" such violence.",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -1351,7 +1351,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in…",
-  "ai_summary": "",
+  "ai_summary": "A security bypass vulnerability in the Block Password function of Mitsubishi Electric's GX Works3 could allow a local attacker to get past Block Password authentication by directly opening control program information stored in the product. The excerpt indicates the flaw is exploitable locally, and it is presented in a CSAF (Common Security Advisory Framework) summary.",
   "tags": [
    "SURGE",
    "CYBER"
