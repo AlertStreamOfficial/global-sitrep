@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+  "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T17:45:32+00:00",
+  "brief": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+  "ai_summary": "Donald Trump has agreed to answer questions under oath in a defamation lawsu",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-15T17:38:11+00:00",
@@ -26,20 +40,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-  "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T17:31:51+00:00",
-  "brief": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-  "ai_summary": "Donald Trump has agreed to answer questions under oath in a defamation lawsu",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -219,7 +219,7 @@
   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
   "time": "2026-12-15T16:22:43+00:00",
   "brief": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration…",
-  "ai_summary": "",
+  "ai_summary": "Cybersecurity researchers have identified a software",
   "tags": [
    "CYBER"
   ],
@@ -806,7 +806,7 @@
   "url": "https://reliefweb.int/report/haiti/haiti-national-response-situation-report-no-4-31-october-2026",
   "time": "2026-12-15T14:11:27+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights • Flooding in the Grand Sud caused more than US$9.2 million (about 1.2 billion gourdes) in agricultural damage in the South Department alone, according to…",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
