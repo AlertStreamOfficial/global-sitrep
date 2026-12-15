@@ -14,6 +14,19 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+  "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
+  "time": "2026-12-15T12:18:24+00:00",
+  "brief": "Morocco names first ambassador to Israel, deepening ties six years after signing the Abraham Accords.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Morocco",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
   "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
@@ -25,6 +38,19 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Tunisia’s court upholds life sentence for Rached Ghannouchi",
+  "url": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss",
+  "time": "2026-12-15T12:14:54+00:00",
+  "brief": "Lawyer claims Ghannouchi’s sentence reflects judicial interference and violates principles of independence and fairness.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Tunisia",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -648,7 +674,7 @@
   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
   "time": "2026-12-15T09:27:30+00:00",
   "brief": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows…",
-  "ai_summary": "",
+  "ai_summary": "Cybersecurity researchers, according to ESET, have disclosed",
   "tags": [
    "CYBER"
   ],
@@ -1071,21 +1097,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-  "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
-  "time": "2026-12-15T07:03:02+00:00",
-  "brief": "The Russian president says sanctions on Moscow have brought 'deindustrialisation to Europe'.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Schools evacuated after bomb threat | Iowa-Illinois-Wisconsin | telegraphherald.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.telegraphherald.com/news/iowa-illinois-wisconsin/article_08a30c25-7485-46a9-a971-56f08784ac64.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2kSpfSLYc1Ks60EYD0GKt8",
@@ -1138,19 +1149,6 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards",
-  "url": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss",
-  "time": "2026-12-15T06:36:33+00:00",
-  "brief": "Tennis legend Serena Williams and Australian veteran Nick Kyrgios are likely to get two of the remaining five wildcards.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
