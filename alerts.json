@@ -39,20 +39,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Gaza’s conjoined newborn twins need urgent evacuation",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
-  "time": "2026-12-15T15:02:43+00:00",
-  "brief": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
-  "ai_summary": "Newborn conjoined twins in Gaza need urgent evacuation because the complex surgery they require is unavailable in the territory. The excerpt does not provide further details about the twins' condition, the evacuation process, or where they might be taken.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Cloud security: Credentials can be rotated, but trust can't",
   "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
@@ -215,7 +201,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timeslive.co.za/news/world/2026-12-15-swedish-school-sword-attack-may-have-been-act-of-terrorism-prosecutor/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw282GJBGAOrO3SEgCAnR9MM",
   "time": "2026-12-15T14:16:37+00:00",
   "brief": "Swedish police are investigating whether a deadly sword attack at a school in August constituted a terrorism offence, the prosecution authority said ...",
-  "ai_summary": "",
+  "ai_summary": "Swedish police are investigating whether a deadly sword attack at a school in August constitu",
   "tags": [
    "TERRORISM"
   ],
@@ -1463,6 +1449,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row",
+  "url": "https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss",
+  "time": "2026-12-15T10:16:19+00:00",
+  "brief": "Algeria's first female boxing gold medallist returns to the ring after two years, looking to make a successful pro debut",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
