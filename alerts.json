@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+  "time": "2026-12-15T20:53:52+00:00",
+  "brief": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+  "ai_summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway. The breach reportedly exposed data for about 500,000 payment cards.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sexual and reproductive healthcare by air: Drones transform health supply delivery in Madagascar",
+  "url": "https://reliefweb.int/report/madagascar/sexual-and-reproductive-healthcare-air-drones-transform-health-supply-delivery-madagascar",
+  "time": "2026-12-15T20:49:29+00:00",
+  "brief": "Country: Madagascar Source: United Nations Population Fund Please refer to the attached files.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Madagascar",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034509",
@@ -1658,7 +1685,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://omaha.com/news/state-regional/nebraska/article_37d90f45-56e9-57d2-b2ba-a7ccc11d5ee5.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw043kZ08cPFJoSlgSHEQH2C",
   "time": "2026-12-15T12:56:52+00:00",
   "brief": "Grand Island police say they arrested a Davenport, Iowa, man Friday after he claimed there was a bomb on a plane at Central Nebraska Regional ...",
-  "ai_summary": "",
+  "ai_summary": "Grand Island police arrested a Davenport, Iowa, man on Friday after he claimed there was a bomb on a plane at Central Nebraska Regional Airport. The excerpt is cut off, so no further details about the incident are available.",
   "tags": [
    "TERRORISM"
   ],
@@ -2323,20 +2350,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Press release: Adolescent pregnancy costs Kenya USD 3.9 billion a year in lost income and taxes, equal to 3.42% of GDP, new study finds",
-  "url": "https://reliefweb.int/report/kenya/press-release-adolescent-pregnancy-costs-kenya-usd-39-billion-year-lost-income-and-taxes-equal-342-gdp-new-study-finds",
-  "time": "2026-12-15T09:56:11+00:00",
-  "brief": "Country: Kenya Source: United Nations Population Fund Please refer to the attached file. Nairobi, 15th December, 2026 – Adolescent pregnancy and early motherhood cost Kenya an estimated USD 3.9 billion a year, equivalent to 3.42% of Gross Domestic Product (GDP), according to a…",
-  "ai_summary": "Adolescent pregnancy and early motherhood are estimated to cost Kenya USD 3.9 billion a year, equivalent to 3.42% of GDP, according to a new study released by the United Nations Population Fund (UNFPA). The press release, dated 15 December 2026 from Nairobi, attributes the figure to lost income and taxes.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
@@ -2871,7 +2884,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
   "time": "2026-12-14T16:06:44+00:00",
   "brief": "On 11/12/2026, a forest fire started in South Africa, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Africa on 11/12/2026 and lasted until 15/12/2026, according to a notification. The headline describes it as a green forest fire notification, but the provided information does not specify the fire's cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2931,19 +2944,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "bleeping",
-  "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-  "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-  "time": "2026-12-14T14:04:56+00:00",
-  "brief": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-  "ai_summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands by exploiting a flaw in Microsoft 365 dubbed SoftSeal. The emails passed Microsoft 365's email authentication checks, allowing the spoofed brands to appear legitimate.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
