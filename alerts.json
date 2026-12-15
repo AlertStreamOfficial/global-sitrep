@@ -1,44 +1,31 @@
 [
  {
   "feed": "reliefweb",
-  "title": "Haiti: National wide Response Situation Report No. 4 As of 31 October 2026",
-  "url": "https://reliefweb.int/report/haiti/haiti-national-wide-response-situation-report-no-4-31-october-2026",
-  "time": "2026-12-15T14:11:27+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
+  "title": "Nigeria: West and Central Africa: Latest Events at a glance (8–14 December 2026)",
+  "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
+  "time": "2026-12-15T14:12:07+00:00",
+  "brief": "Countries: Nigeria, Central African Republic, Democratic Republic of the Congo, Niger Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Nigeria Yobe State confirms arrival of more than 4,700 people from Niger On 13 December,…",
   "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: National Response Situation Report No. 4 As of 31 October 2026",
+  "url": "https://reliefweb.int/report/haiti/haiti-national-response-situation-report-no-4-31-october-2026",
+  "time": "2026-12-15T14:11:27+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights • Flooding in the Grand Sud caused more than US$9.2 million (about 1.2 billion gourdes) in agricultural damage in the South Department alone, according to…",
+  "ai_summary": "OCH",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran hardliners upset after sidelined reformist Khatami calls for change",
-  "url": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss",
-  "time": "2026-12-15T14:07:09+00:00",
-  "brief": "Former President Mohammad Khatami believes people are ‘exhausted’, but the Islamic Republic must remain in power.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Burnham insists UK's Ukraine stance unchanged after Johnson criticism",
-  "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T14:05:33+00:00",
-  "brief": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -53,33 +40,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
-  "time": "2026-12-15T13:59:00+00:00",
-  "brief": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Brazil",
-  "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "G20 summit live: Trump–Xi talks among Day 2 highlights",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
-  "time": "2026-12-15T13:57:49+00:00",
-  "brief": "Trump and Xi will meet for ⁠⁠trade talks and a private dinner on Tuesday, their fourth meeting this year.",
-  "ai_summary": "Trump and Xi are scheduled to meet on Tuesday, during Day 2 of the G20 summit, for trade talks and a private dinner. The excerpt notes that this will be their fourth meeting this year.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -270,6 +230,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Three people injured after planes clip tails at JFK airport in New York",
+  "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T12:51:18+00:00",
+  "brief": "Authorities say three people received minor injuries and that the airport is running as normal.",
+  "ai_summary": "Three people were minor injured after planes clipped tails at John F. Kennedy",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "thn",
@@ -1207,6 +1180,20 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+  "url": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
+  "time": "2026-12-15T09:19:24+00:00",
+  "brief": "Even when a political motivation is apparent, white supremacist violence does not get the 'terrorism' label.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Exact Moment Saudi Bombed Houthi-Run Prison In Yemen, 60+ Killed? On Cam-Bodies ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DIt11V32Ly-I&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2v_0AbX6TSGXp9IQmAmyGt",
@@ -1220,6 +1207,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Thousands displaced by earthquake in northwest China face extreme cold",
+  "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
+  "time": "2026-12-15T09:18:09+00:00",
+  "brief": "Temperatures dip below freezing in Gansu, intensifying struggles for displaced families after Monday's deadly quake.",
+  "ai_summary": "Thousands of people displaced by a deadly earthquake in northwest China are facing extreme cold, with temperatures falling below freezing in Gansu province. The quake struck on Monday, and the cold is intensifying the difficulties faced by displaced families.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Terrorism (Protection of Premises) Act 2025 section 12 guidance - GOV.UK",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0sflXd1iX5s8IrvT4qov0N",
@@ -1230,20 +1231,6 @@
    "TERRORISM"
   ],
   "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine Situation - Moldova: Protection Profiling and Monitoring Factsheet - October 2026",
-  "url": "https://reliefweb.int/report/moldova/ukraine-situation-moldova-protection-profiling-and-monitoring-factsheet-october-2026",
-  "time": "2026-12-15T09:03:11+00:00",
-  "brief": "Countries: Moldova, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. To strengthen and promote an evidence-based protection response, UNHCR and its partners are implementing a Protection Monitoring exercise in Moldova to regularly collect and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
   "region": "Europe"
  },
  {
@@ -1323,6 +1310,19 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+  "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+  "time": "2026-12-15T08:34:38+00:00",
+  "brief": "The Qatar Gas Transport Company (Nakilat) said none of the vessel's crew members was injured in Monday's attack.",
+  "ai_summary": "A Qatari LNG carrier was reportedly hit by an \"unidentified object\" in the Strait of Hormuz. The Qatar Gas Transport Company (Nakilat) said none of the vessel's crew members were injured in the Monday attack.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Qatar",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
