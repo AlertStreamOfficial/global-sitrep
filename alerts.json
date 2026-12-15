@@ -1,13 +1,13 @@
 [
  {
-  "feed": "aj-all",
-  "title": "UN report warns of AI safety risk to children’s safety",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
-  "time": "2026-12-15T14:21:34+00:00",
-  "brief": "A new UN report identifies 10 areas in which artificial intelligence could harm children.",
+  "feed": "thn",
+  "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+  "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "time": "2026-12-15T14:27:17+00:00",
+  "brief": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an…",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "CYBER"
   ],
   "country": null,
   "region": "Global"
@@ -1169,6 +1169,19 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
+  "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss",
+  "time": "2026-12-15T09:46:33+00:00",
+  "brief": "More than 7,000 people relocated after homes destroyed in Gansu, and many are staying in tents.",
+  "ai_summary": "A deadly earthquake in China has left thousands homeless in freezing cold conditions, according to the headline. The excerpt states that more than 7,000 people have been relocated after their homes were destroyed in Gansu, with many staying in tents.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Commando Vault: C-130 Bombers of Vietnam | MiGFlug",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://migflug.com/afterburner/commando-vault-c-130-blu-82-daisy-cutter-m121-vietnam-landing-zones/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0D-L47s9KYR3E9R4jS8ubx",
@@ -2048,7 +2061,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034467",
   "time": "2026-12-15T00:03:13+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in the Central African Republic on 12/12/2026 and was recorded as lasting until 14/12/2026. The headline describes it as a green forest fire notification, but the source provides no further details about its size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2990,19 +3003,6 @@
   "time": "2026-12-11T07:06:30+00:00",
   "brief": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure…",
   "ai_summary": "Citrix has released security updates for six critical flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products, which could allow remote code execution and authentication bypass. The excerpt notes that the updates are part of Cloud Software Group's expanded secure development efforts, but it is cut off and provides no further details.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-  "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-  "time": "2026-12-11T06:35:13+00:00",
-  "brief": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows…",
-  "ai_summary": "Attackers are using a malicious Chrome extension, which Milan-based fraud-prevention company Cleafy calls WalletLink, to take over online banking sessions and reroute victims' money. The kit runs inside the browser on victims' Windows computers.",
   "tags": [
    "CYBER"
   ],
