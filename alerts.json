@@ -1,11 +1,25 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "WFP Libya Market Price Monitoring, November 2026",
+  "url": "https://reliefweb.int/report/libya/wfp-libya-market-price-monitoring-november-2026",
+  "time": "2026-12-15T09:21:47+00:00",
+  "brief": "Country: Libya Source: World Food Programme Please refer to the attached file. Key Highlights: Market Prices Overview National MEB declines following October's sharp increase: The national Full Minimum Expenditure Basket fell by −9.5 percent in November to LYD 1,229.19, while…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Libya",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
   "url": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
   "time": "2026-12-15T09:19:24+00:00",
   "brief": "Even when a political motivation is apparent, white supremacist violence does not get the 'terrorism' label.",
-  "ai_summary": "",
+  "ai_summary": "The headline as",
   "tags": [
    "SURGE",
    "TERRORISM"
@@ -105,6 +119,20 @@
    "CONFLICT"
   ],
   "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034483",
+  "time": "2026-12-15T08:18:32+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
   "region": "Africa"
  },
  {
@@ -629,7 +657,7 @@
   "url": "https://reliefweb.int/report/chad/qatar-charity-provides-shelter-and-protection-thousands-sudanese-refugees-chad-enar",
   "time": "2026-12-15T05:29:08+00:00",
   "brief": "Countries: Chad, Sudan Source: Qatar Charity Please refer to the attached files. Doha, December 13, 2026 Qatar Charity (QC) has completed a shelter and non-food items project at Maiba refugee camp in eastern Chad, providing 752 tents equipped with essential household supplies to…",
-  "ai_summary": "",
+  "ai_summary": "Qatar Charity has completed a shelter and non-food items project at Maiba refugee camp in eastern Chad, providing 752 tents equipped with essential household supplies. The project serves Sudanese refugees, according to the headline, which describes it as providing shelter and protection for thousands of refugees.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1049,20 +1077,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Guatemala - Actualización de mensajes clave: Retraso y reducción de cosechas de subsistencia prolonga dependencia en el mercado, Noviembre 2026 - Mayo 2027",
-  "url": "https://reliefweb.int/report/guatemala/guatemala-actualizacion-de-mensajes-clave-retraso-y-reduccion-de-cosechas-de-subsistencia-prolonga-dependencia-en-el-mercado-noviembre-2026-mayo-2027",
-  "time": "2026-12-15T03:34:59+00:00",
-  "brief": "Country: Guatemala Source: Famine Early Warning System Network Mensajes Clave Entre noviembre y enero de 2027, la mejora estacional en la disponibilidad de alimentos y el aumento temporal de ingresos por empleo agrícola sostendrán resultados de inseguridad alimentaria Acentuada…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Guatemala",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -2768,21 +2782,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034408",
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
-  "time": "2026-12-12T00:04:03+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 09/12/2026, according to the notification. The excerpt indicates the fire was active until 14/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt does not provide further details about the fire, and the headline's reference to a \"green\" notification is not explained.",
   "tags": [
    "SURGE",
    "REGIONAL"
