@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Venezuelan political prisoners freed after mass pardon",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
-  "time": "2026-12-15T07:29:30+00:00",
-  "brief": "There have been emotional reunions in Venezuela after the government freed hundreds of political detainees.",
-  "ai_summary": "Venezuela's government has freed hundreds of political detainees under a mass pardon, and emotional reunions have followed. The excerpt does not provide further details about the pardon, the number of people involved beyond \"hundreds,\" or the individuals affected.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Venezuela",
-  "region": "South America"
- },
- {
   "feed": "bleeping",
   "title": "Barnes & Noble discloses data breach exposing customer info",
   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
@@ -25,6 +11,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Philippines External Situation Report, 15 December 2026",
+  "url": "https://reliefweb.int/report/philippines/wfp-philippines-external-situation-report-15-december-2026",
+  "time": "2026-12-15T07:03:53+00:00",
+  "brief": "Country: Philippines Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • A very strong El Niño is ongoing and forecasted to bring drought conditions over the entire country by March 2027, compounding vulnerability to market and price shocks from…",
+  "ai_summary": "The World Food Programme (WFP) published a Philippines external situation report dated",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -55,6 +55,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Safe to Stay, Safe to Return? Regional Syria Crisis Protection Monitoring Quarterly Update (July – September 2026)",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/safe-stay-safe-return-regional-syria-crisis-protection-monitoring-quarterly-update-july-september-2026",
+  "time": "2026-12-15T06:59:03+00:00",
+  "brief": "Countries: Syrian Arab Republic, Jordan, Lebanon, Türkiye Source: Danish Refugee Council Please refer to the attached file. Danish Refugee Council is pleased to share the latest Quarterly Protection Monitoring (ProMo) Report from DRC’s Regional Syria Crisis Protection Monitoring…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Polio team attacked in Bajaur, again - Newspaper - DAWN.COM",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2051349/polio-team-attacked-in-bajaur-again&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw380DQ1vKAql8LJx6E9P-bw",
@@ -65,6 +79,20 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Moving beyond a seat at the table: Power analysis conducted by the Feminist Humanitarian Network, in partnership with the Asia and the Pacific Gender in Humanitarian Action Working Group",
+  "url": "https://reliefweb.int/report/afghanistan/moving-beyond-seat-table-power-analysis-conducted-feminist-humanitarian-network-partnership-asia-and-pacific-gender-humanitarian-action-working-group",
+  "time": "2026-12-15T06:46:06+00:00",
+  "brief": "Countries: Afghanistan, Cambodia, Fiji, Myanmar, Pakistan, Philippines Sources: Asia Pacific Gender in Humanitarian Action Working Group, UN Women Please refer to the attached file. Power dynamics in coordination and decision-making spaces play a key role in determining whose…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
   "region": "Asia"
  },
  {
@@ -79,6 +107,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World Vision mobilises Emergency WASH and Anticipatory Response for over 23,000 people as El Niño threatens millions in Papua New Guinea",
+  "url": "https://reliefweb.int/report/papua-new-guinea/world-vision-mobilises-emergency-wash-and-anticipatory-response-over-23000-people-el-nino-threatens-millions-papua-new-guinea",
+  "time": "2026-12-15T06:30:33+00:00",
+  "brief": "Country: Papua New Guinea Source: World Vision Please refer to the attached file. PORT MORESBY, 09 December 2026: As El Nino conditions declared in Papua New Guinea on 16 June 2026 strengthen and are forecast to persist into March-May 2027, 3.8 million people across the country…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Papua New Guinea",
+  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -147,6 +189,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "oPt: Gaza: Israeli Forces Impede Aid Near Shifting ‘Yellow Line’ [EN/AR]",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-impede-aid-near-shifting-yellow-line-enar",
+  "time": "2026-12-15T06:10:46+00:00",
+  "brief": "Country: occupied Palestinian territory Source: Human Rights Watch Please refer to the attached file. Palestinians Effectively Denied Essential Humanitarian Services (Beirut) – The Israeli military’s conduct along the “Yellow Line” in Gaza has created areas where humanitarian…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Russian forces strike Zaporizhzhia with guided aerial bombs , injuring nine people, including child",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/15/8067774/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1ix2H2Fe-VXK9NaVUz1jNq",
@@ -158,6 +214,34 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World Bank Group Supports Samoa’s Efforts to Boost Disaster Resilience and Promote Private Investment",
+  "url": "https://reliefweb.int/report/samoa/world-bank-group-supports-samoas-efforts-boost-disaster-resilience-and-promote-private-investment",
+  "time": "2026-12-15T06:04:22+00:00",
+  "brief": "Country: Samoa Source: World Bank APIA, December 14, 2026 — The World Bank Group is helping Samoa build a more resilient economy by strengthening preparedness for natural hazards like cyclones, droughts, and tsunamis, that threaten lives, livelihoods, and businesses; while also…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Samoa",
+  "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan: Regional Dashboard RBESA: Refugees, asylum-seekers, returnees and IDPs - 31 October 2026",
+  "url": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-refugees-asylum-seekers-returnees-and-idps-31-october-2026",
+  "time": "2026-12-15T06:03:14+00:00",
+  "brief": "Countries: Sudan, Burundi, Ethiopia, Somalia, South Sudan, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -193,7 +277,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1MJH5RErdjQivzVpKgJQGB",
   "time": "2026-12-15T05:50:33+00:00",
   "brief": "The new Israeli government created a state commission of inquiry into the 2023 Oct. 7 terror attacks . It is the first step in a series of changes ...",
-  "ai_summary": "",
+  "ai_summary": "The new Israe",
   "tags": [
    "TERRORISM"
   ],
@@ -212,6 +296,48 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan: IRC 2027 Emergency Watchlist: Forever wars, fewer limits",
+  "url": "https://reliefweb.int/report/sudan/irc-2027-emergency-watchlist-forever-wars-fewer-limits",
+  "time": "2026-12-15T05:33:29+00:00",
+  "brief": "Countries: Sudan, Democratic Republic of the Congo, Ethiopia, Haiti, Lebanon, Myanmar, occupied Palestinian territory, Somalia, South Sudan, Yemen Source: International Rescue Committee Please refer to the attached files. IRC Emergency Watchlist 2027: Sudan tops list for fourth…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Qatar Charity Provides Shelter and Protection for Thousands of Sudanese Refugees in Chad [EN/AR]",
+  "url": "https://reliefweb.int/report/chad/qatar-charity-provides-shelter-and-protection-thousands-sudanese-refugees-chad-enar",
+  "time": "2026-12-15T05:29:08+00:00",
+  "brief": "Countries: Chad, Sudan Source: Qatar Charity Please refer to the attached files. Doha, December 13, 2026 Qatar Charity (QC) has completed a shelter and non-food items project at Maiba refugee camp in eastern Chad, providing 752 tents equipped with essential household supplies to…",
+  "ai_summary": "Qatar Charity has completed a shelter and non-food items project at Maiba refugee camp in eastern Chad, providing 752 tents equipped with essential household supplies. The project serves Sudanese refugees in Chad, according to a Qatar Charity statement dated December 13, 2026.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Qatar",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Epidemic and emerging disease alerts in the Pacific as of 15 December 2026",
+  "url": "https://reliefweb.int/map/world/epidemic-and-emerging-disease-alerts-pacific-15-december-2026",
+  "time": "2026-12-15T05:19:58+00:00",
+  "brief": "Countries: World, American Samoa, Australia, French Polynesia (France), Germany, Guam, Kiribati, Marshall Islands, Micronesia (Federated States of), New Caledonia (France), New Zealand, Papua New Guinea, Samoa, Tonga, Vanuatu, Wallis and Futuna (France) Source: Pacific Community…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Samoa",
+  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -281,6 +407,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "Number of internally displaced people in Myanmar (As of 07 Dec 2026)",
+  "url": "https://reliefweb.int/report/myanmar/number-internally-displaced-people-myanmar-07-dec-2026",
+  "time": "2026-12-15T05:03:24+00:00",
+  "brief": "Country: Myanmar Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Myanmar",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "India and US sign $500bn trade deal",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
@@ -305,6 +445,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan: UNMISS calls for de-escalation amid tensions in Jonglei State and the Greater Pibor Administrative Area",
+  "url": "https://reliefweb.int/report/south-sudan/unmiss-calls-de-escalation-amid-tensions-jonglei-state-and-greater-pibor-administrative-area",
+  "time": "2026-12-15T04:48:53+00:00",
+  "brief": "Country: South Sudan Source: UN Mission in South Sudan JUBA - The United Nations Mission in South Sudan is concerned by reports of attacks and the mobilization of armed youth amid rising tensions between communities in Jonglei State and the Greater Pibor Administrative Area…",
+  "ai_summary": "The United Nations Mission in South Sudan (UNMISS) has called for de-escalation after reports of attacks and the mobilization of armed youth amid rising tensions between communities in Jonglei State and the Greater Pibor Administrative Area. The Mission said it is concerned by these developments.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -384,6 +538,20 @@
   ],
   "country": "Brazil",
   "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: UN 2720 Mechanism for Gaza Infographic: Monthly Overview (November 2026)",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/un-2720-mechanism-gaza-infographic-monthly-overview-november-2026",
+  "time": "2026-12-15T04:10:12+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UNOPS Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -493,6 +661,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "reliefweb",
+  "title": "Myanmar: Regional Humanitarian Access Severity Overview (As of October 2026)",
+  "url": "https://reliefweb.int/report/myanmar/myanmar-regional-humanitarian-access-severity-overview-october-2026",
+  "time": "2026-12-15T03:57:59+00:00",
+  "brief": "Country: Myanmar Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Myanmar",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Funeral for Dawud Alston, victim in Milwaukee mosque terror attack , will take place four days ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://civicmedia.us/news/2026/12/14/funeral-for-dawud-alston-victim-in-milwaukee-mosque-terror-attack-will-take-place-four-days-after-shooting/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1XS0LdCNxdD7AW4slc9fcK",
@@ -532,6 +714,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "Pakistan: IPC Acute Food Insecurity Analysis (October 2026 - June 2027) Published on 14 December 2026",
+  "url": "https://reliefweb.int/report/pakistan/pakistan-ipc-acute-food-insecurity-analysis-october-2026-june-2027-published-14-december-2026",
+  "time": "2026-12-15T03:44:12+00:00",
+  "brief": "Country: Pakistan Source: Integrated Food Security Phase Classification Please refer to the attached file. PAKISTAN: High prices, localised conflict and below-average rainfall drive high levels of acute food insecurity Nearly one in five people in the 71 rural districts analysed…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wfiwradio.com/2026/12/14/isis-terrorist-tied-to-al-baghdadi-2019-manbij-bombing-captured-in-major-syrian-raid/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw28Of1CnGtEAYnQrm_EPpvC",
@@ -556,6 +752,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Guatemala - Actualización de mensajes clave: Retraso y reducción de cosechas de subsistencia prolonga dependencia en el mercado, Noviembre 2026 - Mayo 2027",
+  "url": "https://reliefweb.int/report/guatemala/guatemala-actualizacion-de-mensajes-clave-retraso-y-reduccion-de-cosechas-de-subsistencia-prolonga-dependencia-en-el-mercado-noviembre-2026-mayo-2027",
+  "time": "2026-12-15T03:34:59+00:00",
+  "brief": "Country: Guatemala Source: Famine Early Warning System Network Mensajes Clave Entre noviembre y enero de 2027, la mejora estacional en la disponibilidad de alimentos y el aumento temporal de ingresos por empleo agrícola sostendrán resultados de inseguridad alimentaria Acentuada…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Guatemala",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -662,6 +872,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "Argentina: ARG: Inundación - 12-2026 - Clorinda (Formosa) - Crecida del río Paraguay y temporales (2026-12-15)",
+  "url": "https://reliefweb.int/report/argentina/arg-inundacion-12-2026-clorinda-formosa-crecida-del-rio-paraguay-y-temporales-2026-12-15",
+  "time": "2026-12-15T02:52:47+00:00",
+  "brief": "Country: Argentina Sources: Cruz Roja Argentina, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Fuentes para datos marcados como Otros Las cifras informadas en familias se convirtieron a personas con un promedio estimado de 5…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Russian car bomb in Kyiv kills highest-ranking Ukrainian officer in 10 years, while Moscow is ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://euobserver.com/259243/russian-car-bomb-in-kyiv-kills-highest-ranking-ukrainian-officer-in-10-years-while-moscow-is-also-recruiting-children-for-assassinations-ukraine-battlefield-update-day-1754/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3hIIP5_zBUfcRmmt3rylQs",
@@ -756,6 +980,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Paraguay: Severe Storms and Flooding in Asunción, San Pedro and Other Affected Areas - Situational Report No. 2 (December 14th, 2026)",
+  "url": "https://reliefweb.int/report/paraguay/paraguay-severe-storms-and-flooding-asuncion-san-pedro-and-other-affected-areas-situational-report-no-2-december-14th-2026",
+  "time": "2026-12-15T02:17:31+00:00",
+  "brief": "Country: Paraguay Source: Plan International Please refer to the attached file. The emergency keeps getting worse after the 8–9 December storms. The 30-day state of emergency (Decree 7320/2026) now also covers San Pedro and Concepción. Asunción: the Paraguay River reached 6.38 m…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Paraguay",
+  "region": "South America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Judge throws out classified leak case against former FBI boss James Comey",
   "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
@@ -768,6 +1006,34 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Uganda Flood 2026 - DREF Operation (MDRUG060)",
+  "url": "https://reliefweb.int/report/uganda/uganda-flood-2026-dref-operation-mdrug060",
+  "time": "2026-12-15T02:05:35+00:00",
+  "brief": "Country: Uganda Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 22-11-2026 What happened, where and when? On 22 November 2026, exceptionally heavy rainfall associated with the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Uganda",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Philippines: ASEAN Weekly Disaster Update Week 50 | 7 - 13 December 2026",
+  "url": "https://reliefweb.int/report/philippines/asean-weekly-disaster-update-week-50-7-13-december-2026",
+  "time": "2026-12-15T02:05:08+00:00",
+  "brief": "Countries: Philippines, Brunei Darussalam, Indonesia, Malaysia, Singapore, Thailand, Timor-Leste Source: ASEAN Coordinating Centre for Humanitarian Assistance Please refer to the attached Infographic. REGIONAL SUMMARY: During the fiftieth week of 2026, a total of twenty-one (21)…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1060,6 +1326,20 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran war live: Qatari ship hit in Hormuz; Houthi missile downed near Riyadh",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+  "time": "2026-12-15T00:00:00+00:00",
+  "brief": "Iran's armed forces say eight tankers hit naval mines in the Strait of Hormuz over past day.",
+  "ai_summary": "Iran's armed forces say eight tankers struck naval mines in the Strait of Hormuz over the past day. The headline also reports a Qatari ship hit in Hormuz and a Houthi missile downed near Riyadh.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2561,7 +2841,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034410",
   "time": "2026-12-12T08:03:08+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026 and is noted as lasting until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
