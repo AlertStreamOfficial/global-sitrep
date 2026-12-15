@@ -1203,7 +1203,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cair-ny.org/news/12/14/26-cair-ny-calls-for-stepped-up-security-after-bomb-threat-targeting-long-island-mosque&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0D8gtlNwNZsHFabn_GlHEu",
   "time": "2026-12-15T01:55:25+00:00",
   "brief": "NEW YORK, NY, 12/14/2026) – The New York chapter of the Council on American-Islamic Relations (CAIR-NY), the nation's largest Muslim civil rights ...",
-  "ai_summary": "",
+  "ai_summary": "The New York chap",
   "tags": [
    "TERRORISM"
   ],
@@ -2135,7 +2135,7 @@
   "title": "Green forest fire notification in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
   "time": "2026-12-14T16:06:44+00:00",
-  "brief": "On 11/12/2026, a forest fire started in South Africa, until 13/12/2026.",
+  "brief": "On 11/12/2026, a forest fire started in South Africa, until 15/12/2026.",
   "ai_summary": "A forest fire began in South Africa on 11/12/2026 and was reported as continuing until 13/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its location, size, or cause.",
   "tags": [
    "SURGE",
@@ -2481,20 +2481,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
-  "time": "2026-12-14T00:09:07+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034449",
   "time": "2026-12-14T00:04:26+00:00",
@@ -2784,6 +2770,20 @@
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
   "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt states that the fire lasted until 11/12/2026, and the headline describes it as a green forest fire notification, but no further details about its size, cause, or impact are provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
+  "time": "2026-12-12T00:04:03+00:00",
+  "brief": "On 09/12/2026, a forest fire started in Australia, until 14/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 09/12/2026 and is listed as lasting until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
