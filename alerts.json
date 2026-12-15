@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "African Union says South Africa’s absence hurts G20 bloc",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
+  "time": "2026-12-15T07:58:30+00:00",
+  "brief": "The African Union expressed dismay that South Africa, a founding member, was excluded from the G20 summit.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
   "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
@@ -371,7 +385,7 @@
   "url": "https://reliefweb.int/report/chad/qatar-charity-provides-shelter-and-protection-thousands-sudanese-refugees-chad-enar",
   "time": "2026-12-15T05:29:08+00:00",
   "brief": "Countries: Chad, Sudan Source: Qatar Charity Please refer to the attached files. Doha, December 13, 2026 Qatar Charity (QC) has completed a shelter and non-food items project at Maiba refugee camp in eastern Chad, providing 752 tents equipped with essential household supplies to…",
-  "ai_summary": "",
+  "ai_summary": "Qatar Charity has completed a shelter and non-food items project at Maiba refugee camp in eastern Chad, providing 752 tents equipped with essential household supplies. The project serves Sudanese refugees, according to the headline, which describes it as providing shelter and protection for thousands of people.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1234,20 +1248,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-  "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
-  "time": "2026-12-15T00:41:35+00:00",
-  "brief": "Rodriguez's interim government has come under pressure from the US and opposition groups to release political prisoners.",
-  "ai_summary": "Delcy Rodriguez has announced what is described as Venez",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Venezuela",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "FlyDubai co-pilot allegedly plotted 9/11-style attack on Israeli airport, UAE says - WPDE",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://wpde.com/news/nation-world/gallery/flydubai-co-pilot-hamam-al-hammami-allegedly-plotted-911-style-attack-on-israeli-ben-gurion-tel-aviv-airport-uae-united-arab-emirates-attorney-general-says-extremist-literature-terrorism-suicide-attacks-aviation-career-investigation%3Fphoto%3D4&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0IBP6T9qU1Rp-Uf9blKh3n",
@@ -2080,7 +2080,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462",
   "time": "2026-12-14T16:12:20+00:00",
   "brief": "On 10/12/2026, a forest fire started in Central African Republic, Sudan, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification labeled \"Green\" was issued for the Central",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2662,7 +2662,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034415",
   "time": "2026-12-12T16:08:46+00:00",
   "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification labeled",
   "tags": [
    "SURGE",
    "REGIONAL"
