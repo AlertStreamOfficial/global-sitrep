@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+  "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T04:15:13+00:00",
+  "brief": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+  "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T04:14:31+00:00",
+  "brief": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+  "ai_summary": "Chief Raoni Metuktire, a prominent Brazilian Indigenous leader known as the \"Guardian of the Amazon,\" has died at age 94. He first brought his advocacy for the Amazon to a global audience when he toured with Sting in the 1980s.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
   "feed": "reliefweb",
   "title": "oPt: UN 2720 Mechanism for Gaza Infographic: Monthly Overview (November 2026)",
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/un-2720-mechanism-gaza-infographic-monthly-overview-november-2026",
@@ -26,6 +53,32 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "US signs trade deals with Vietnam and India at G20",
+  "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-15T04:05:57+00:00",
+  "brief": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+  "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
+  "time": "2026-12-15T04:05:36+00:00",
+  "brief": "Laith Jaar's arrest took place at his home northeast of Tulkarem.",
+  "ai_summary": "Israeli forces arrested Al Jazeera correspondent Laith Jaar in the occupied West Bank. The arrest took place at his home northeast of Tulkarem.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -432,21 +485,6 @@
   "region": "Asia"
  },
  {
-  "feed": "bbc-world",
-  "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-  "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T00:57:29+00:00",
-  "brief": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-  "ai_summary": "At a G20 gathering held by video link, Putin told world leaders that the Ukraine",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "149 Iranian historic sites hit by US-Israeli bombing - Workers Revolutionary Party",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://wrp.org.uk/features/149-iranian-historic-sites-hit-by-us-israeli-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1B6Md0r82inXxvBXaBPTFT",
@@ -560,7 +598,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034469",
   "time": "2026-12-15T00:15:19+00:00",
   "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1137,20 +1175,6 @@
   "ai_summary": "An 18-year-old Queensland man has been charged with 328 alleged terror and child exploitation offences. He is accused of plotting a mass-casualty terror attack and faces more than 300 charges.",
   "tags": [
    "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Finnish president warns of ‘AI catastrophe’ at G20",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
-  "time": "2026-12-14T21:09:00+00:00",
-  "brief": "Finnish President Alexander Stubb warns of an ‘AI catastrophe’ within the next six months as he speaks during the G20.",
-  "ai_summary": "Finnish President Alexander Stubb warned of an \"AI catastrophe\" within the next six months while speaking at the G20. The excerpt provides no further details about the nature of the warning or what prompted it.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
   ],
   "country": null,
   "region": "Global"
@@ -1956,7 +1980,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://ozarab.media/saf-says-it-repelled-drone-attack-on-khartoum/%3Futm_source%3Drss%26utm_medium%3Drss%26utm_campaign%3Dsaf-says-it-repelled-drone-attack-on-khartoum&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3G5ZgWcHyk_AzF9mML3EdH",
   "time": "2026-12-14T16:24:04+00:00",
   "brief": "... suicide drones targeting Khartoum early Monday. The SAF said the attack caused damage and injuries among civilians in the city. It did not provide ...",
-  "ai_summary": "",
+  "ai_summary": "The Sudanese Armed For",
   "tags": [
    "TERRORISM"
   ],
@@ -1981,7 +2005,7 @@
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034463",
   "time": "2026-12-14T16:22:50+00:00",
-  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
   "ai_summary": "A forest fire was reported in South Sud",
   "tags": [
    "SURGE",
@@ -2124,19 +2148,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-  "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-14T14:56:59+00:00",
-  "brief": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-  "ai_summary": "Organisers in Lagos held a fancy pet carnival as part of an attempt to set a Guinness World Record. The event aimed to break the record for the largest gathering of pets in Africa.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2514,6 +2525,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
+  "time": "2026-12-14T00:09:07+00:00",
+  "brief": "On 09/12/2026, a forest fire started in South Sudan, until 14/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034449",
   "time": "2026-12-14T00:04:26+00:00",
@@ -2816,20 +2841,6 @@
   "time": "2026-12-12T08:02:15+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 11/12/2026.",
   "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt states the fire lasted until 11/12/2026, and the headline describes it as a \"green\" forest fire notification, though the provided text does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
-  "time": "2026-12-12T00:04:03+00:00",
-  "brief": "On 09/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 09/12/2026, according to the notification. The excerpt indicates the fire was active until 14/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
