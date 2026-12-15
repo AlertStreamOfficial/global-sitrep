@@ -13,19 +13,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "UN report warns of AI safety risk to children’s safety",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
-  "time": "2026-12-15T14:21:34+00:00",
-  "brief": "A new UN report identifies 10 areas in which artificial intelligence could harm children.",
-  "ai_summary": "A new UN report identifies 10 areas in which artificial intelligence could",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "Nigeria: Afrique de l’Ouest et centrale : Derniers événements en bref (du 8 au 14 décembre 2026)",
   "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-8-au-14-decembre-2026",
@@ -59,7 +46,7 @@
   "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
   "time": "2026-12-15T14:12:07+00:00",
   "brief": "Countries: Nigeria, Central African Republic, Democratic Republic of the Congo, Niger Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Nigeria Yobe State confirms arrival of more than 4,700 people from Niger On 13 December,…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -638,7 +625,7 @@
   "url": "https://reliefweb.int/report/world/en-amerique-latine-et-dans-les-caraibes-les-taux-dhomicides-denfants-sont-plus-de-trois-fois-superieurs-la-moyenne-mondiale-unicef",
   "time": "2026-12-15T11:33:06+00:00",
   "brief": "Country: World Source: UN Children's Fund La violence armée qui sévit dans la région continue de faire des ravages parmi les enfants, alors que les homicides, les recrutements, les violences sexuelles et les déplacements de population se multiplient dans un climat de peur…",
-  "ai_summary": "",
+  "ai_summary": "D'après l'UNICEF, les taux d'homicides d'enfants en Amérique latine et d",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1179,6 +1166,19 @@
    "SURGE"
   ],
   "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
+  "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss",
+  "time": "2026-12-15T09:46:33+00:00",
+  "brief": "More than 7,000 people relocated after homes destroyed in Gansu, and many are staying in tents.",
+  "ai_summary": "A deadly earthquake in China has left thousands homeless in freezing conditions, with more than 7,000 people relocated after their homes were destroyed in Gansu. Many of those displaced are staying in tents.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
   "region": "Asia"
  },
  {
