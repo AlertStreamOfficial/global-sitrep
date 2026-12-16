@@ -2126,7 +2126,7 @@
   "url": "https://reliefweb.int/report/world/defending-humanity-war-turning-commitments-international-humanitarian-law-accountability",
   "time": "2026-12-16T11:33:08+00:00",
   "brief": "Country: World Sources: ACT Alliance, Caritas Caritas Internationalis issued the following joint statement with Act Alliance on 11th December 2026 We welcome the renewed commitment of 133 states at the Humanity in War conference to uphold the rules of war and defend…",
-  "ai_summary": "",
+  "ai_summary": "Caritas International",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2641,34 +2641,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034489",
-  "time": "2026-12-15T16:06:44+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 12/12/2026 and was reported as lasting until 16/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034487",
-  "time": "2026-12-15T16:04:42+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
@@ -2706,6 +2678,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
+  "time": "2026-12-15T12:05:45+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 12/12/2026 and continued until 16/12/2026. The notification is labeled \"Green,\" but the excerpt provides no further details about the fire's location, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "cisa",
@@ -3077,6 +3063,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034466",
+  "time": "2026-12-15T00:02:02+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and was reported as lasting until 16/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
