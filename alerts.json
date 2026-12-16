@@ -14,6 +14,20 @@
   "region": "North America"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034526",
+  "time": "2026-12-16T13:10:06+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "A forest fire began in Australia on 11 December 2026 and was active until 16 December 2026. The headline describes it as a \"green\" forest fire notification, but no further details about its cause, size, or impact are provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "aj-all",
   "title": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
   "url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss",
@@ -94,6 +108,20 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Strengthening Lebanon’s Child Protection Sub-Sector Resilience",
+  "url": "https://reliefweb.int/report/lebanon/strengthening-lebanons-child-protection-sub-sector-resilience",
+  "time": "2026-12-16T13:03:13+00:00",
+  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. Introduction Child Protection system maturity depends not only on national income but also on governance, institutional capacity, coordination, financing and policy choices. For low-…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -358,7 +386,7 @@
   "title": "Jamaica: WFP Caribbean Multi Country Office Country Brief December 2026",
   "url": "https://reliefweb.int/report/jamaica/wfp-caribbean-multi-country-office-country-brief-december-2026",
   "time": "2026-12-16T11:44:12+00:00",
-  "brief": "Country: Jamaica Source: World Food Programme Please refer to the attached file.",
+  "brief": "Countries: Jamaica, Barbados, Belize, Saint Lucia Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP’s 2027–2031 Caribbean Multi-Country Strategic Plan was approved, prioritizing nationally led preparedness, response and resilience systems. •…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -387,7 +415,7 @@
   "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-household-health-analysis-rapid-health-cluster-analysis-report-oblast-dec-2026",
   "time": "2026-12-16T11:30:22+00:00",
   "brief": "Country: Ukraine Sources: Health Cluster, World Health Organization Please refer to the attached file. Ongoing hostilities, population displacement and repeated disruptions to critical infrastructure continue to undermine access to essential health services across…",
-  "ai_summary": "",
+  "ai_summary": "A Health Cluster and World Health",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -751,20 +779,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Al-Hasakeh Governorate - Syria Acute Needs Analysis",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/al-hasakeh-governorate-syria-acute-needs-analysis",
-  "time": "2026-12-16T09:33:08+00:00",
-  "brief": "Country: Syrian Arab Republic Source: REACH Initiative Please refer to the attached file. WHAT IS THE ACUTE NEEDS ANALYSIS? The 2026 Acute Needs Analysis (ANA) seeks to support needs-based prioritisation by identifying populations facing the most acute, life-threatening needs.…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2359,20 +2373,6 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034485",
-  "time": "2026-12-15T12:07:14+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 11/12/2026, and the excerpt indicates it lasted until 15/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" refers to.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
