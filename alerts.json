@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+  "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T20:46:34+00:00",
+  "brief": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+  "ai_summary": "Two UN peacek",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bleeping",
+  "title": "Resy dining reservation service taken offline after security incident",
+  "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+  "time": "2026-12-16T20:46:03+00:00",
+  "brief": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+  "ai_summary": "Resy, a restaurant reservation service, has confirmed it is investigating suspicious activity on its systems that took its booking service offline for more than seven hours on Wednesday. The excerpt does not provide further details about the cause or the extent of the incident.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
@@ -13,17 +40,43 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Alaska says no criminality in same-name US Senate race investigation",
-  "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-  "time": "2026-12-16T20:35:55+00:00",
-  "brief": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
-  "ai_summary": "Alaska officials say an investigation into a same-name U.S. Senate race found no criminality. Critics have accused Democrats of recruiting a candidate with the same name as a",
+  "feed": "ga-terror",
+  "title": "India, Belgium condemn Pahalgam terror attack , call for global action against terrorism",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://newsonair.gov.in/india-belgium-condemn-pahalgam-terror-attack-call-for-global-action-against-terrorism/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1VNys30sup7CtdemMsN1Mf",
+  "time": "2026-12-16T20:34:21+00:00",
+  "brief": "India, Belgium condemn Pahalgam terror attack , call for global action against terrorism ... act together against terrorist networks, their safe ...",
+  "ai_summary": "India and Belgium have condemned the Pahalgam terror attack and called for global action against terrorism. The excerpt also indicates that they urged countries to act together against terrorist networks and their safe havens.",
   "tags": [
-   "SURGE"
+   "TERRORISM"
   ],
-  "country": "United States",
-  "region": "North America"
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "British man jailed over plot to attack soldiers and behead royal family members | Euronews",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.euronews.com/2026/12/16/british-man-jailed-over-plot-to-attack-soldiers-and-behead-royal-family-members&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1NdKLArm-WFkbK_DIz9vHA",
+  "time": "2026-12-16T20:33:47+00:00",
+  "brief": "A British court has sentenced a 22-year-old man to 20 years in prison for plotting to commit terrorist attacks , including beheading members of the ...",
+  "ai_summary": "A British court sentenced a 22-year-old man to 20 years in prison for plotting terrorist attacks, including beheading members of the royal family. The excerpt is cut off, so the details of the plot, such as the targets of the planned attack on soldiers, are not specified.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Man who plotted terror attack in Windsor and Slough jailed for 20 years - Channel 4",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.channel4.com/news/man-who-plotted-terror-attack-in-windsor-and-slough-jailed-for-20-years&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1KNSFkvmxhkwL-fWBbP3UK",
+  "time": "2026-12-16T20:26:42+00:00",
+  "brief": "A would-be lone wolf terrorist who wanted to 'behead' the royal ... Man who plotted terror attack in Windsor and Slough jailed for 20 years.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -142,7 +195,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
   "time": "2026-12-16T20:08:52+00:00",
   "brief": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
-  "ai_summary": "",
+  "ai_summary": "An Israeli strike has killed four UN peacekeepers in Syria, according to the headline. The deadly strike comes ahead of a UN Security Council vote on the mandate of UNDOF, the UN peacekeeping force in the Golan Heights, and is a test for Israel's government.",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -449,20 +502,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-  "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T19:24:43+00:00",
-  "brief": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-  "ai_summary": "Two UN peacek",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -494,7 +533,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fox7austin.com/news/texas-custodian-told-police-the-devil-was-after-her-after-faking-school-bomb-threat&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3-TLPD1qDD48FtCKtnHcP9",
   "time": "2026-12-16T18:59:11+00:00",
   "brief": "College Station police arrested 28-year-old school custodian Alyssa Danielle Marshall after she allegedly faked a bomb threat and a student gun ...",
-  "ai_summary": "",
+  "ai_summary": "College Station police arrested 28-year-old school custodian Alyssa Danielle Marshall after she allegedly faked a bomb threat and a student gun threat. According to the headline, she told police \"the devil was after her.\"",
   "tags": [
    "TERRORISM"
   ],
@@ -618,6 +657,19 @@
   ],
   "country": "Mexico",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Islamist extremist jailed for 20 years over mass-casualty attack plots | The Jerusalem Post",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/international/article-918447&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0739DHCN1CDKH0DgUThrom",
+  "time": "2026-12-16T18:24:57+00:00",
+  "brief": "\"Over approximately 11 months you became increasingly absorbed in extremist material and made sustained preparations for acts of terrorist violence,\" ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1462,19 +1514,6 @@
   "region": "Europe"
  },
  {
-  "feed": "ga-terror",
-  "title": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years - The Guardian",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw053apG0Bu8uQaCZumqAPpP",
-  "time": "2026-12-16T15:48:27+00:00",
-  "brief": "... Terrorism Policing South East. UK news. Terrorist who plotted to behead soldier and attack royals jailed for 20 years. Ilyas Akhtar, 22, told police ...",
-  "ai_summary": "Ilyas Akhtar, 22, was jailed for 20 years after being convicted as a terrorist who",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Beyond politics: Viral moments from this year’s G20 summit",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
@@ -1502,19 +1541,6 @@
   "region": "North America"
  },
  {
-  "feed": "ga-terror",
-  "title": "Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage - Radio Free Europe",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0xrxn7YxyxwhEfeY4X7myd",
-  "time": "2026-12-16T15:46:03+00:00",
-  "brief": "\"I would not rule out the possibility of something I would call a terrorist attack ,\" Kubilius said, expressing hope that Serbian authorities would ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
@@ -1530,19 +1556,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Militants Kill 10 Civilians, Soldier in Pakistan After Barrick Mine Attack This Month",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.usnews.com/news/world/articles/2026-12-16/militants-kill-10-civilians-soldier-in-pakistan-after-barrick-mine-attack-this-month&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3OmwY4FUEKeTCX9GroaW--",
-  "time": "2026-12-16T15:36:33+00:00",
-  "brief": "The military said it repulsed the insurgents after they tried to launch \" terrorist activities\" on a coastal highway. \"The terrorists resorted to ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
   "title": "A fire broke out in Odesa after a suicide bomb struck a house; a teenager was injured",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://intent.press/en/news/war/2026/a-fire-broke-out-in-odesa-after-a-suicide-bomb-struck-a-house-a-teenager-was-injured/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3aNCBZWwytPoXdEum6hiPW",
   "time": "2026-12-16T15:34:26+00:00",
@@ -1553,19 +1566,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Türkiye condemns attack that killed 11 in Pakistan - Hürriyet Daily News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hurriyetdailynews.com/turkiye-condemns-attack-that-killed-11-in-pakistan-230635&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw384srzLrAfkxphdae7nUV9",
-  "time": "2026-12-16T15:32:56+00:00",
-  "brief": "Türkiye on Dec. 16 strongly condemned a terrorist attack in Pakistan's southwestern Balochistan province that killed 11 people and wounded seven ...",
-  "ai_summary": "Türkiye strongly condemned a terrorist attack on Dec. 16 in Pakistan's southwestern Balochistan province that killed 11 people and wounded seven others. The excerpt was cut off, so no further details about the attack or its perpetrators are available.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1742,6 +1742,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Why has Australia sold half of its gold reserves?",
+  "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+  "time": "2026-12-16T14:34:41+00:00",
+  "brief": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "reliefweb",
   "title": "Community-led resilience amid displacement: lessons from Lebanon | The Chronicles of Displacement",
   "url": "https://reliefweb.int/report/lebanon/community-led-resilience-amid-displacement-lessons-lebanon-chronicles-displacement",
@@ -1844,7 +1857,7 @@
   "url": "https://reliefweb.int/report/libya/iom-libya-migrant-report-round-64-july-september-2026",
   "time": "2026-12-16T13:51:22+00:00",
   "brief": "Country: Libya Source: International Organization for Migration Please refer to the attached file. During the July–September 2026 reporting period (Round 64), the International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) identified 962,920 migrants…",
-  "ai_summary": "",
+  "ai_summary": "The International Organization for",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1885,7 +1898,7 @@
   "url": "https://reliefweb.int/report/lebanon/lebanon-response-plan-storm-response-situation-update-december-2026",
   "time": "2026-12-16T13:03:22+00:00",
   "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. GENERAL SITURATION Unlike previous winter seasons, which were marked by a delayed onset of rainfall, the 2026–2027 season witnessed its first significant storm in early December.…",
-  "ai_summary": "",
+  "ai_summary": "A UNHCR situation update for Lebanon, dated December 2026",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2615,19 +2628,6 @@
   "region": "Global"
  },
  {
-  "feed": "bleeping",
-  "title": "Trend Micro discloses data breach after NemesIIS attacks",
-  "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-  "time": "2026-12-15T16:00:30+00:00",
-  "brief": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-  "ai_summary": "Cybersecurity company Trend Micro has disclosed a data breach in which threat actors exploited the widely targeted Microsoft IIS \"NemesIIS\" vulnerability. The attackers report",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "After cross-border tunnel detection, security forces conduct anti-Fidayeen drill in Samba",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tribuneindia.com/news/j-k/after-cross-border-tunnel-detection-security-forces-conduct-anti-fidayeen-drill-in-samba/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0DuKFBQaQtGbrkFs_3Ix2s",
@@ -3051,6 +3051,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034466",
+  "time": "2026-12-15T00:02:02+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
   "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
@@ -3064,20 +3078,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034460",
-  "time": "2026-12-14T20:03:07+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Australia, until 16/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 12/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 16/12/2026, and the headline describes it as a \"green\" forest fire notification, though the provided text does not explain what \"green\" means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
