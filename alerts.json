@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+  "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+  "time": "2026-12-16T09:34:00+00:00",
+  "brief": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+  "ai_summary": "Allstate, one of the largest property and casualty insurers in the United States, has blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" The excerpt is truncated, so no further details about the attacks or the disruptions are available.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
   "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
@@ -18,7 +31,7 @@
   "url": "https://reliefweb.int/report/south-sudan/latest-ipc-report",
   "time": "2026-12-16T09:22:48+00:00",
   "brief": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file. Overview Conflict and displacement, a prolonged El Niño-induced dry spell, a protracted economic crisis, and declining humanitarian assistance are driving a sharp deterioration in acute food…",
-  "ai_summary": "",
+  "ai_summary": "South Sudan's latest IPC report, sourced from the Nutrition Cluster, attributes a sharp deterioration in acute food insecurity to conflict and displacement, a prolonged El Niño-induced dry spell, a protracted economic crisis, and declining humanitarian assistance. The excerpt indicates that the full details are in an attached file, which is not included in the excerpt provided.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -83,6 +96,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "UNHCR Sudan: South Sudanese Refugees in Sudan Dashboard as of 30 November 2026",
+  "url": "https://reliefweb.int/report/sudan/unhcr-sudan-south-sudanese-refugees-sudan-dashboard-30-november-2026",
+  "time": "2026-12-16T09:04:12+00:00",
+  "brief": "Countries: Sudan, South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "The UN High Commissioner for Ref",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "South Sudan 2027 People in Need (PIN) and Targets",
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-2027-people-need-pin-and-targets",
   "time": "2026-12-16T09:03:28+00:00",
@@ -94,6 +121,20 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Building on Yemen’s disaster risk reduction milestones: Strengthening disaster statistics for anticipatory action",
+  "url": "https://reliefweb.int/report/yemen/building-yemens-disaster-risk-reduction-milestones-strengthening-disaster-statistics-anticipatory-action",
+  "time": "2026-12-16T09:03:06+00:00",
+  "brief": "Country: Yemen Source: UN Office for Disaster Risk Reduction In August 2026, Yemen marked an important milestone with the endorsement of its National Disaster Risk Reduction Strategy and action plan, advancing national efforts to address disaster risks in a context shaped by…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -389,7 +430,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-taiz-governorate-humanitarian-presence-4ws-october-2026",
   "time": "2026-12-16T07:24:59+00:00",
   "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "This",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -403,7 +444,7 @@
   "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
   "time": "2026-12-16T07:24:57+00:00",
   "brief": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
-  "ai_summary": "",
+  "ai_summary": "The G20 group photo has",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -514,34 +555,6 @@
   "title": "Yemen: Lahj Governorate Humanitarian Presence (4Ws) October 2026",
   "url": "https://reliefweb.int/report/yemen/yemen-lahj-governorate-humanitarian-presence-4ws-october-2026",
   "time": "2026-12-16T07:20:50+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Ibb Governorate Humanitarian Presence (4Ws) October 2026",
-  "url": "https://reliefweb.int/report/yemen/yemen-ibb-governorate-humanitarian-presence-4ws-october-2026",
-  "time": "2026-12-16T07:20:19+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Hajjah Governorate Humanitarian Presence (4Ws) October 2026",
-  "url": "https://reliefweb.int/report/yemen/yemen-hajjah-governorate-humanitarian-presence-4ws-october-2026",
-  "time": "2026-12-16T07:19:37+00:00",
   "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
   "ai_summary": "",
   "tags": [
@@ -2974,19 +2987,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "bleeping",
-  "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-  "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-  "time": "2026-12-14T19:32:22+00:00",
-  "brief": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-  "ai_summary": "A critical vulnerability in fastcore, a widely used Python library, remains unpatched five months after it was responsibly disclosed to the maintainer. Proof-of-concept",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "thn",
   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
@@ -3270,7 +3270,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
   "time": "2026-12-11T20:21:00+00:00",
   "brief": "From 11/12/2026 to 16/12/2026, a Tropical Storm (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
-  "ai_summary": "",
+  "ai_summary": "From 11",
   "tags": [
    "SURGE",
    "REGIONAL"
