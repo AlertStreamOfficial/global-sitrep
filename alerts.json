@@ -41,6 +41,32 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Why has Australia sold half of its gold reserves?",
+  "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+  "time": "2026-12-16T14:34:41+00:00",
+  "brief": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
+  "url": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
+  "time": "2026-12-16T14:34:16+00:00",
+  "brief": "Analysts say spending public funds in Trump's private venues 'creates undue influence opportunities'.",
+  "ai_summary": "Some G20 leaders chose not to stay at a resort owned by Donald Trump",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Community-led resilience amid displacement: lessons from Lebanon | The Chronicles of Displacement",
   "url": "https://reliefweb.int/report/lebanon/community-led-resilience-amid-displacement-lessons-lebanon-chronicles-displacement",
@@ -60,7 +86,7 @@
   "url": "https://reliefweb.int/report/bhutan/bhutan-certified-malaria-free-who",
   "time": "2026-12-16T14:28:51+00:00",
   "brief": "Country: Bhutan Source: World Health Organization The World Health Organization (WHO) has certified Bhutan as malaria-free, marking the culmination of six decades of sustained political commitment, effective public health measures and cross-border collaboration. The achievement…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization (WHO) has certified Bhutan as malaria-free. According to the",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -328,8 +354,8 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Strengthening Lebanon’s Child Protection Sub-Sector Resilience",
-  "url": "https://reliefweb.int/report/lebanon/strengthening-lebanons-child-protection-sub-sector-resilience",
+  "title": "Strengthening Lebanon’s Child Protection Sub-Sector Resilience (2026)",
+  "url": "https://reliefweb.int/report/lebanon/strengthening-lebanons-child-protection-sub-sector-resilience-2026",
   "time": "2026-12-16T13:03:13+00:00",
   "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. Introduction Child Protection system maturity depends not only on national income but also on governance, institutional capacity, coordination, financing and policy choices. For low-…",
   "ai_summary": "",
@@ -1001,33 +1027,6 @@
    "POLITICS"
   ],
   "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
-  "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
-  "time": "2026-12-16T07:54:11+00:00",
-  "brief": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
-  "ai_summary": "Thousands gathered in Thailand for the funeral of Queen Mother Sirikit. Her remains will be placed in the same final resting places as her husband, the Grand Palace and two royal temples.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Thailand",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-  "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
-  "time": "2026-12-16T07:52:47+00:00",
-  "brief": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-  "ai_summary": "The headline reports that Europe's Palestine allies have moved",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Palestine",
   "region": "Middle East"
  },
  {
