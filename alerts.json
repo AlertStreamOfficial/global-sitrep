@@ -14,12 +14,25 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Israeli forces raid school, detain students in occupied West Bank",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+  "time": "2026-12-16T16:07:43+00:00",
+  "brief": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
+  "ai_summary": "Israeli forces raided al-Mughayyir secondary school in the occupied West Bank. Several students and teachers were detained following the raid.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
   "time": "2026-12-16T16:03:27+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and lasted until 16/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that label means.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -249,6 +262,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "At Least 160 Are Killed as Sudan's Military Bombs RSF Training Camp in Darfur",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.democracynow.org/2026/12/16/headlines/at_least_160_are_killed_as_sudans_military_bombs_rsf_training_camp_in_darfur&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2nYh9c5c9zBfCIOYsBx6lN",
+  "time": "2026-12-16T15:14:08+00:00",
+  "brief": "Sudan's military government says it bombed a training camp used by the rival paramilitary group the Rapid Support Forces in the southwestern city ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Estranged Husband of Leah Malka, Murdered in Ayalon Freeway Car Bombing , Arrested Aga",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/article/ipmin8z9d&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2z_VeA_zd9Nw8wUQGXg-yO",
   "time": "2026-12-16T15:12:14+00:00",
@@ -273,6 +299,19 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Ukraine carrying out reforms 'in the trenches and under bombs ,' EU ambassador says",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.euronews.com/2026/12/16/ukraine-carrying-out-eu-reforms-in-the-trenches-and-under-bombs-eu-ambassador-says&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0h3KGGbHJXSTVlsZOLZRVv",
+  "time": "2026-12-16T15:08:16+00:00",
+  "brief": "“But what is amazing that in the trenches and in the shelters and under bombs they actually are carrying out reforms,” she said. As an example, ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -719,6 +758,19 @@
   "region": "Asia"
  },
  {
+  "feed": "ga-terror",
+  "title": "USA: Boston marks bombing anniversary with somber ceremony | Images & Videos for Licensing",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/collection/video/usa-boston-marks-bombing-anniversary-with-somber-ceremony/dGFnOnJldXRlcnMuY29tLDIwMTQ6bmV3c21sX1ZBMk9FM0RIRVk2RjQ0T1NCM0JSWjRXSU9HQg&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2jdp-QQHRWp27yuF4L18oR",
+  "time": "2026-12-16T12:39:07+00:00",
+  "brief": "U.S. Vice President Joe Biden, other leaders and survivors of the Boston Marathon bombing shared messages of thanks and defiance on Tuesday (April ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Iran says it has begun to break the US naval blockade: What are its options?",
   "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
@@ -1027,21 +1079,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Tribal protesters demanding land and jobs storm India state parliament",
-  "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-  "time": "2026-12-16T10:02:47+00:00",
-  "brief": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
-  "ai_summary": "Tribal protesters demanding land and jobs stormed a state parliament in India, laying siege for two hours. The siege led to violence between protesters and police, which prompted a rebuke from opposition groups.",
-  "tags": [
-   "SURGE",
-   "POLITICS",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -1495,6 +1532,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "G20, Meloni: \"If Moscow wants peace, it must stop the bombing \" - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/30xL_EFkt04&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw174qNxYcplK8473TPwwXNR",
+  "time": "2026-12-16T00:22:58+00:00",
+  "brief": "G20, Meloni: \"If Moscow wants peace, it must stop the bombing \". 172. 51. Share. Video unavailable. This content isn't available. Skip video.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "North Texas bomb shelters are in growing demand - NBC 5 Dallas-Fort Worth",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nbcdfw.com/news/local/from-25000-to-millions-north-texas-bomb-shelters-are-in-growing-demand/4118772/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0ALeoi_z80QK7gLmPefiYX",
   "time": "2026-12-16T00:18:10+00:00",
@@ -1505,32 +1555,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ex-New Iberia police officer sentenced in bombing plot case - KALB",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kalb.com/video/2026/12/15/ex-new-iberia-police-officer-sentenced-bombing-plot-case/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0W3nzqFHU00mNzYdBjteL0",
-  "time": "2026-12-16T00:17:42+00:00",
-  "brief": "A former New Iberia police officer was sentenced to more than five years in federal prison for conspiring to provide support to terrorists, ...",
-  "ai_summary": "A former New Iberia police officer was sentenced to",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "IRA bombing survivor to go on hunger strike in compensation campaign | ITV News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.itv.com/news/2026-12-15/ira-bombing-survivor-to-go-on-hunger-strike-in-compensation-campaign&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2RaI1AEbOfDVyzBIT0QygX",
-  "time": "2026-12-16T00:08:31+00:00",
-  "brief": "Paris Panther was severely injured in the Aldwych bus bombing on February 18 1996. | ITV National News.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -1600,32 +1624,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Peoria plant bomb threat trial faces delays due to AI debate - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DH47cG1Bhkh0&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0Mg_ca6B8SV_EUfVrzIpf_",
-  "time": "2026-12-15T23:36:33+00:00",
-  "brief": "Andrew Kozak's trial for sending a bomb threat to a South Peoria ethanol plant is scheduled for January 11, though defense attorney Jessica ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "The House GOP's Bomb -Throwers Become the Bosses - The Bulwark",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thebulwark.com/p/house-gop-bomb-throwers-become-bosses-house-freedom-caucus&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Nrey8l3yQB6CGqs1tyRIk",
-  "time": "2026-12-15T23:33:41+00:00",
-  "brief": "There's a running joke among members of the ultra-right-wing House Freedom Caucus that when Republicans are in the minority, everyone is a Freedom ...",
-  "ai_summary": "The Bulwark article",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2309,19 +2307,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "DOJ uses rare terrorism court in bid to deport Kentucky man - Denver Gazette",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.denvergazette.com/2026/12/15/doj-uses-rare-terrorism-court-in-bid-to-deport-kentucky-man/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw04WT7GW2eDuIRWZm1DI_XP",
-  "time": "2026-12-15T15:38:21+00:00",
-  "brief": "DOJ uses rare terrorism court in bid to deport Kentucky man ... The Justice Department on Monday announced its second filing in the Alien Terrorist ...",
-  "ai_summary": "The Justice Department is using the rarely invoked Alien Terrorist Removal Court in an effort to deport a Kentuc",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Former New Iberia Police Officer Sentenced to More Than Five Years in Prison for ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.justice.gov/usao-wdla/pr/former-new-iberia-police-officer-sentenced-more-five-years-prison-conspiring-provide&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2orI40exLUA9esapwsiEz_",
   "time": "2026-12-15T15:36:06+00:00",
@@ -2394,6 +2379,19 @@
   "ai_summary": "Apple has reintroduced a bug that exposes real IP addresses through iCloud Private Relay, according to a report on its latest",
   "tags": [
    "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Journalism as terrorist activity: A closer look at the evidence against Matsaddash journalists",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://eipr.org/en/press/2026/12/journalism-terrorist-activity-closer-look-evidence-against-matsaddash-journalists&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1bMJZn8U1KoA958Sa2f0q0",
+  "time": "2026-12-15T14:11:19+00:00",
+  "brief": "All six detained journalists face charges of participating in a terrorist group under Article 12(2) of the Anti- Terrorism Law, which prescribes a term ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
   ],
   "country": null,
   "region": "Global"
