@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "time": "2026-12-16T20:42:34+00:00",
+  "brief": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+  "ai_summary": "Hackers are exploiting a critical authentication bypass vulnerability in Fortinet FortiWeb to create backdoor administrator accounts, steal device configurations, and access internal applications. The campaign uses this flaw to create rogue admin accounts on affected devices.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Alaska says no criminality in same-name US Senate race investigation",
+  "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+  "time": "2026-12-16T20:35:55+00:00",
+  "brief": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+  "ai_summary": "Alaska officials say an investigation into a same-name U.S. Senate race found no criminality. Critics have accused Democrats of recruiting a candidate with the same name as a",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034546",
@@ -743,7 +769,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.itv.com/news/2026-12-16/would-be-lone-wolf-terrorist-who-wanted-to-behead-royal-family-jailed&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0EwEhlDKZXwHKwWliuLgo3",
   "time": "2026-12-16T17:48:39+00:00",
   "brief": "He made internet searches of various terrorist attacks including ... terrorist attack plans. Mr Wright told the Press Association: “What ...",
-  "ai_summary": "",
+  "ai_summary": "A would-be lone wolf terrorist who wan",
   "tags": [
    "TERRORISM"
   ],
@@ -1716,19 +1742,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Why has Australia sold half of its gold reserves?",
-  "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
-  "time": "2026-12-16T14:34:41+00:00",
-  "brief": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "reliefweb",
   "title": "Community-led resilience amid displacement: lessons from Lebanon | The Chronicles of Displacement",
   "url": "https://reliefweb.int/report/lebanon/community-led-resilience-amid-displacement-lessons-lebanon-chronicles-displacement",
@@ -2628,19 +2641,6 @@
   "region": "Global"
  },
  {
-  "feed": "bleeping",
-  "title": "Cloud security: Credentials can be rotated, but trust can't",
-  "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-  "time": "2026-12-15T15:01:11+00:00",
-  "brief": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated…",
-  "ai_summary": "The headline and excerpt argue that rotating credentials is not enough to secure cloud environments that trust external CI/CD platforms to issue credentials, using an HCP Terraform security incident as the example. The excerpt says Token Security explains how organizations can investigate, restrict, and revoke federated trust relationships.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "thn",
   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
@@ -3071,7 +3071,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034460",
   "time": "2026-12-14T20:03:07+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 16/12/2026, and the headline describes it as a \"green\" forest fire notification, though the provided text does not explain what \"green\" means.",
   "tags": [
    "SURGE",
    "REGIONAL"
