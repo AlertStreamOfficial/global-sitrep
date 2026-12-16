@@ -1,5 +1,46 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+  "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T09:49:23+00:00",
+  "brief": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+  "ai_summary": "President Trump closed the G20 summit",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Japan’s yen continues slide, nearing low that triggered intervention",
+  "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+  "time": "2026-12-16T09:44:09+00:00",
+  "brief": "Currency sinks below 162 per dollar, close to 40-year low that prompted joint US-Japanese response.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why have sanctions failed to make Iran and Russia back down?",
+  "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+  "time": "2026-12-16T09:43:27+00:00",
+  "brief": "Iran and Russia's adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
+  "ai_summary": "The headline asks why sanctions have not made Iran and Russia back down. The excerpt attributes this to",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "bleeping",
   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
@@ -11,6 +52,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+  "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+  "time": "2026-12-16T09:26:09+00:00",
+  "brief": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
+  "ai_summary": "Palestinians fear for relatives who have gone missing behind Israel's Gaza \"Yellow Line,\" which Israel controls and which is ever-expanding. Hundreds of Palestinians are reported missing in the area around this line.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -97,11 +151,25 @@
  },
  {
   "feed": "reliefweb",
-  "title": "UNHCR Sudan: South Sudanese Refugees in Sudan Dashboard as of 30 November 2026",
+  "title": "UNHCR Sudan - South Sudanese Refugees in Sudan Dashboard as of 30 November 2026",
   "url": "https://reliefweb.int/report/sudan/unhcr-sudan-south-sudanese-refugees-sudan-dashboard-30-november-2026",
   "time": "2026-12-16T09:04:12+00:00",
   "brief": "Countries: Sudan, South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
   "ai_summary": "The UN High Commissioner for Ref",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan: Population Dashboard - Overview of Refugees and IDPs in Sudan Dashboard (as of 30 November 2026)",
+  "url": "https://reliefweb.int/report/sudan/sudan-population-dashboard-overview-refugees-and-idps-sudan-dashboard-30-november-2026",
+  "time": "2026-12-16T09:04:00+00:00",
+  "brief": "Country: Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -538,20 +606,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen: Marib Governorate Humanitarian Presence (4Ws) October 2026",
-  "url": "https://reliefweb.int/report/yemen/yemen-marib-governorate-humanitarian-presence-4ws-october-2026",
-  "time": "2026-12-16T07:21:14+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
@@ -670,21 +724,6 @@
   ],
   "country": "Algeria",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-  "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T05:53:15+00:00",
-  "brief": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-  "ai_summary": "President Trump closed the G20 summit",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -870,46 +909,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-  "url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
-  "time": "2026-12-16T03:24:06+00:00",
-  "brief": "Imane Khelif defeats Elsa Hemat by technical knockout in the sixth and final two-minute round in Paris.",
-  "ai_summary": "Algeria's Olympic champion Imane Khelif won her first professional boxing bout. She defe",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Algeria",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-  "url": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
-  "time": "2026-12-16T03:06:25+00:00",
-  "brief": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
-  "ai_summary": "US lawmakers cri",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "US Border Patrol agent charged with murder of Alex Pretti",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
-  "time": "2026-12-16T02:56:01+00:00",
-  "brief": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.",
-  "ai_summary": "A US Border Patrol agent, Jesus Ochoa, has been charged with the murder of Alex Pretti. Pretti was an intensive care nurse who was shot dead.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
