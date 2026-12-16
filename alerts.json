@@ -14,20 +14,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Monthly Market Report Issue 78: November 2026",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-monthly-market-report-issue-78-november-2026",
-  "time": "2026-12-16T12:43:03+00:00",
-  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS Markets remain functional, but seasonal price increases, higher fuel costs, declining employment opportunities and persistent affordability constraints are placing additional…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
   "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
@@ -114,7 +100,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034504",
   "time": "2026-12-16T12:08:23+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, South Sudan, Sudan, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in the Central African Republic, South",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -309,7 +295,7 @@
   "url": "https://reliefweb.int/report/world/defending-humanity-war-turning-commitments-international-humanitarian-law-accountability",
   "time": "2026-12-16T11:33:08+00:00",
   "brief": "Country: World Sources: ACT Alliance, Caritas Caritas Internationalis issued the following joint statement with Act Alliance on 11th December 2026 We welcome the renewed commitment of 133 states at the Humanity in War conference to uphold the rules of war and defend…",
-  "ai_summary": "",
+  "ai_summary": "Caritas Internationalis and",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -676,6 +662,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "Al-Hasakeh Governorate - Syria Acute Needs Analysis",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/al-hasakeh-governorate-syria-acute-needs-analysis",
+  "time": "2026-12-16T09:33:08+00:00",
+  "brief": "Country: Syrian Arab Republic Source: REACH Initiative Please refer to the attached file. WHAT IS THE ACUTE NEEDS ANALYSIS? The 2026 Acute Needs Analysis (ANA) seeks to support needs-based prioritisation by identifying populations facing the most acute, life-threatening needs.…",
+  "ai_summary": "The REACH Initiative has published an Acute Needs Analysis for Al-Hasak",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
   "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
@@ -760,7 +760,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034525",
   "time": "2026-12-16T08:07:40+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in Australia was reported in a notification headlined \"Green forest",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1320,7 +1320,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034501",
   "time": "2026-12-16T00:01:20+00:00",
   "brief": "On 13/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification",
   "tags": [
    "SURGE",
    "REGIONAL"
