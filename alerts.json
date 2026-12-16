@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+  "time": "2026-12-16T08:29:14+00:00",
+  "brief": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+  "ai_summary": "Ransomware gangs are actively exploiting an authentication bypass flaw in VMware Tools, according to a warning issued by the US Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday. The excerpt is truncated, so no further details about the flaw or the attacks are available.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
@@ -379,7 +392,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-ibb-governorate-humanitarian-presence-4ws-october-2026",
   "time": "2026-12-16T07:20:19+00:00",
   "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN Office",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -510,6 +523,19 @@
    "REGIONAL"
   ],
   "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "thn",
+  "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+  "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+  "time": "2026-12-16T07:14:09+00:00",
+  "brief": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -2883,7 +2909,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034467",
   "time": "2026-12-15T00:03:13+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire not",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3024,19 +3050,6 @@
    "CYBER"
   ],
   "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "bleeping",
-  "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-  "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-  "time": "2026-12-14T16:36:17+00:00",
-  "brief": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.…",
-  "ai_summary": "An international law enforcement operation against the Akira ransomware gang led to the arrest of a suspected member in Romania. The operation also resulted in the seizure or disruption of more than 300 servers and domains and the seizure of over €3 million in cryptocurrency and fiat currency.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Romania",
   "region": "Europe"
  },
  {
@@ -3204,7 +3217,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
   "time": "2026-12-13T16:01:24+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan, Central African Republic, beginning on 12/12/2026 and lasting until 14/12/2026. The source describes it only as a \"green\" forest fire notification, and no further details about its size, cause, or impact are provided.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3338,19 +3351,6 @@
   "time": "2026-12-11T12:40:00+00:00",
   "brief": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed…",
   "ai_summary": "The article, titled \"",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-  "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-  "time": "2026-12-11T12:00:03+00:00",
-  "brief": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the…",
-  "ai_summary": "GitHub confirmed that a May supply",
   "tags": [
    "CYBER"
   ],
