@@ -1,6 +1,72 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+  "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T18:08:21+00:00",
+  "brief": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+  "ai_summary": "Two UN peacek",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Islamist plotted Lee Rigby-style attack at Windsor barracks - The Telegraph",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.telegraph.co.uk/news/2026/12/16/islamist-plotted-lee-rigby-attack-windsor-barracks-slough/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3BSI3DI0tAN8T7eulNT0EV",
+  "time": "2026-12-16T18:06:44+00:00",
+  "brief": "Akhtar, who admitted preparing acts of terrorism , was sentenced on Wednesday to 20 years in prison for plotting a mass-casualty attack . In a televised ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "UK man jailed for 20 years over planned terrorist attacks - Anadolu Ajansı",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aa.com.tr/en/europe/uk-man-jailed-for-20-years-over-planned-terrorist-attacks/4161821&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1fu89PG9s-9YfpHuK0dX_0",
+  "time": "2026-12-16T17:57:01+00:00",
+  "brief": "... terrorist acts , possessing terrorist information, arson and a bomb hoax. Prosecutors said Akhtar carried out arson attacks on a church and an ice ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+  "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+  "time": "2026-12-16T17:52:13+00:00",
+  "brief": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
+  "ai_summary": "Palestinian conjoined twins died in Gaza amid a shortage of medical supplies, according to the headline. Doctors at al-Shifa hospital had earlier appealed for the twins to be transferred immediately to a facility outside Gaza.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Would-be lone wolf terrorist who wanted to 'behead' royal family jailed | ITV News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.itv.com/news/2026-12-16/would-be-lone-wolf-terrorist-who-wanted-to-behead-royal-family-jailed&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0EwEhlDKZXwHKwWliuLgo3",
+  "time": "2026-12-16T17:48:39+00:00",
+  "brief": "He made internet searches of various terrorist attacks including ... terrorist attack plans. Mr Wright told the Press Association: “What ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Florida couple charged after pet raccoon kills baby at nursery",
   "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-16T17:46:06+00:00",
@@ -122,7 +188,7 @@
   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
   "time": "2026-12-16T17:00:55+00:00",
   "brief": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to…",
-  "ai_summary": "",
+  "ai_summary": "Germany's Federal Office for Information Security (BSI) has started showing warnings on the screens of Android devices infected with Keenadu, a backdoor preinstalled in the firmware and apps of low-cost tablets. The agency reportedly delivers these alerts by sending commands through the backdoor itself.",
   "tags": [
    "CYBER"
   ],
@@ -195,20 +261,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "bbc-world",
-  "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-  "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T16:46:13+00:00",
-  "brief": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-  "ai_summary": "Two UN peacek",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "bleeping",
@@ -452,6 +504,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "Terrorist who wanted to behead royal family jailed for 20 years - The Times",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thetimes.com/uk/crime/article/ilyas-akhtar-jailed-terror-8jmsdjwmc&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0lN0p5DGvjeROurrH8qMCV",
+  "time": "2026-12-16T16:01:55+00:00",
+  "brief": "Detectives from Counter- Terrorism Policing South East believe that Akhtar was building up to his attack by launching a series of arson attacks on a ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034500",
@@ -601,6 +666,19 @@
   "region": "North America"
  },
  {
+  "feed": "ga-terror",
+  "title": "Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage - Radio Free Europe",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0xrxn7YxyxwhEfeY4X7myd",
+  "time": "2026-12-16T15:46:03+00:00",
+  "brief": "\"I would not rule out the possibility of something I would call a terrorist attack ,\" Kubilius said, expressing hope that Serbian authorities would ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
@@ -613,6 +691,19 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Militants Kill 10 Civilians, Soldier in Pakistan After Barrick Mine Attack This Month",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.usnews.com/news/world/articles/2026-12-16/militants-kill-10-civilians-soldier-in-pakistan-after-barrick-mine-attack-this-month&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3OmwY4FUEKeTCX9GroaW--",
+  "time": "2026-12-16T15:36:33+00:00",
+  "brief": "The military said it repulsed the insurgents after they tried to launch \" terrorist activities\" on a coastal highway. \"The terrorists resorted to ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -666,6 +757,19 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "After mosque attack , US lawmakers blast colleagues' Islamophobic remarks - Al Jazeera",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2XEKOblh4uB3XzZJdNrSM9",
+  "time": "2026-12-16T15:28:57+00:00",
+  "brief": "list 4 of 4Why isn't the Milwaukee mosque shooting described as a terror attack ? ... It's a terrorist act ,” Qureshi told Al Jazeera. “He is not ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "bleeping",
@@ -932,19 +1036,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Saudi Arabia Strongly Condemns Terrorist Attack in Pakistan",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.aawsat.com/gulf/5353438-saudi-arabia-strongly-condemns-terrorist-attack-pakistan&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1coq9w55SDtZO8uSfh6g7P",
-  "time": "2026-12-16T14:47:12+00:00",
-  "brief": "Saudi Arabia strongly condemned on Wednesday the terrorist attack that took place in Balochistan Province and the bombing that targeted the ...",
-  "ai_summary": "Saudi Arabia strongly condemned a terrorist attack in Balochistan Province, Pakistan, on Wednesday. The statement also addressed a bombing that targeted an unspecified location,",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Saudi Arabia",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "Photograph of an American Ambulance Waiting outside of a Bombed Building in Bastogne, Belgium",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dvidshub.net/image/10161559/photograph-american-ambulance-waiting-outside-bombed-building-bastogne-belgium&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0oYQhYhL6nJrlg-Ft_yn3m",
   "time": "2026-12-16T14:41:18+00:00",
@@ -1025,19 +1116,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Pakistan Army In Terror As TTP Blows Up War Vehicles Like Toys In KPK, Munir's Men ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D088LsS-Ou8A&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3jeN2zWdgKGHjsZv9jTM0a",
-  "time": "2026-12-16T14:33:15+00:00",
-  "brief": "Pakistan Army In Terror As TTP Blows Up War Vehicles Like Toys In KPK, Munir's Men Bleed In Strikes A drone attack in Pakistan's Khyber ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
   "title": "Exercise Heatbeat 2024: Counter- terrorism drill at ITE College West - The Straits Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.straitstimes.com/videos/6364856767112&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1dmJy-UYtW5lKG7KwgvPAi",
   "time": "2026-12-16T14:31:35+00:00",
@@ -1088,19 +1166,6 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pakistan: 10 dead in Balochistan militant attack , army says - DW News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1vYJt5IyrlewmjcIdoSZwb",
-  "time": "2026-12-16T14:23:54+00:00",
-  "brief": "Pakistan attacks Afghan site after terror attack on mine project · Pakistan says it has killed dozens of militants in an overnight strike in ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -1272,39 +1337,13 @@
   "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-us-award-second-tranche",
   "time": "2026-12-16T13:45:35+00:00",
   "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. The Sudan Humanitarian Fund thanks the United States for its generous contribution to the Fund. This dashboard shows how the US$175.0 million Second US Award…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": "Sudan",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Revisiting the sites of the 26/11 Mumbai terrorist attacks - The Kathmandu Post",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://kathmandupost.com/visual-stories/2026/12/16/revisiting-the-sites-of-the-26-11-mumbai-terrorist-attacks&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3Hn9rnEExJneZO8zVdU3kO",
-  "time": "2026-12-16T13:37:34+00:00",
-  "brief": "Eighteen years ago, Mumbai witnessed one of the deadliest terrorist attacks in its history. ... attack. The site has preserved traces of that ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "In Israel, a belated reckoning takes shape | Opinion - Miami Herald",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.miamiherald.com/opinion/article318581149.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1e-wpSg5kut-M1wwlXVuR_",
-  "time": "2026-12-16T13:32:21+00:00",
-  "brief": "After al-Qaida's attacks of Sept. 11, 2001, Congress set up a bipartisan commission to examine how the worst terrorist attack in American history ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -1346,19 +1385,6 @@
   "region": "Africa"
  },
  {
-  "feed": "ga-terror",
-  "title": "Jordan Condemns Terrorist Attack in Balochistan, Expresses Solidarity with Pakistan",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DaD3WqQK4htU&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2gE-OCofsl8G9-0KliC2da",
-  "time": "2026-12-16T13:19:50+00:00",
-  "brief": "Jordan #Pakistan #BreakingNews #Balochistan # Terrorism # TerroristAttack ... Jordan Condemns Terrorist Attack in Balochistan, Expresses Solidarity with ...",
-  "ai_summary": "Jordan has condemned a terrorist attack in Bal",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Jordan",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
   "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
@@ -1383,19 +1409,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "The SBU has launched an investigation into a terrorist attack following a car explosion in Odesa",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://intent.press/en/news/crime/2026/the-sbu-has-launched-an-investigation-into-a-terrorist-attack-following-a-car-explosion-in-odesa/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw112j3yXAknJh5RY0KNje_t",
-  "time": "2026-12-16T13:06:11+00:00",
-  "brief": "On the morning of December 16, a BMW exploded in the Kyivsky District of Odesa. The SBU classified the explosion as a terrorist act and opened a ...",
-  "ai_summary": "On the morning of December 16,",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1594,19 +1607,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-  "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
-  "time": "2026-12-16T12:10:26+00:00",
-  "brief": "Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.",
-  "ai_summary": "Sixteen years after the revolution that began in Sidi Bouzid and helped spark the Arab Spring, many of its promises remain unfulfilled. Daily life for many Tunisians is still a struggle, according to the report.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Tunisia",
-  "region": "Africa"
  },
  {
   "feed": "reliefweb",
