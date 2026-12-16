@@ -14,6 +14,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "gdacs",
+  "title": "Volcanic eruption is on going for Kanlaon in Philippines",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
+  "time": "2026-12-16T07:27:18+00:00",
+  "brief": "Volcano Kanlaon is emitting ash clouds according to the regional VAAC. The aviation alert level is Green.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "Yemen: Ta'iz Governorate Humanitarian Presence (4Ws) October 2026",
   "url": "https://reliefweb.int/report/yemen/yemen-taiz-governorate-humanitarian-presence-4ws-october-2026",
@@ -26,6 +40,20 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+  "time": "2026-12-16T07:24:57+00:00",
+  "brief": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -298,7 +326,7 @@
   "url": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
   "time": "2026-12-16T07:12:22+00:00",
   "brief": "Should AI be shaped by faith?",
-  "ai_summary": "",
+  "ai_summary": "The headline and excerpt both pose the question of whether artificial intelligence should be",
   "tags": [
    "SURGE"
   ],
@@ -833,7 +861,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034507",
   "time": "2026-12-16T00:14:28+00:00",
   "brief": "On 11/12/2026, a forest fire started in South Africa, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Africa on 11/12/2026 and continued until 15/12/2026. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -965,20 +993,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "Apartment evictions spark violent clashes in Berlin",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-  "time": "2026-12-16T00:02:33+00:00",
-  "brief": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
-  "ai_summary": "German police clashed with hundreds of protesters in Berlin after a court-ordered eviction, according to the report. The headline attributes the unrest to apartment evictions, which the excerpt links to a single court-ordered eviction.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Germany",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -2813,20 +2827,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034468",
-  "time": "2026-12-15T04:06:34+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 11/12/2026 and was set to last until 15/12/2026, according to the excerpt. The headline describes it as a green forest fire notification, but the material provided gives no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034480",
   "time": "2026-12-15T04:03:37+00:00",
@@ -3028,6 +3028,20 @@
   "region": "Europe"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Africa",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
+  "time": "2026-12-14T16:06:44+00:00",
+  "brief": "On 11/12/2026, a forest fire started in South Africa, until 15/12/2026.",
+  "ai_summary": "A forest fire began in South Africa on 11/12/2026 and lasted until 15/12/2026. The source describes this as a \"green\" forest fire notification, but it provides no further details about the fire's cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
@@ -3192,7 +3206,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
   "time": "2026-12-13T16:01:24+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan, Central African Republic, starting on 12/12/2026 and lasting until 14/12/2026. The notification is labeled \"Green,\" but the source material does not explain what this designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3213,20 +3227,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034413",
-  "time": "2026-12-13T08:01:15+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 11/12/2026 and was reported to last until 13/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about the fire's size, location, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
