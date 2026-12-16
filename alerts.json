@@ -1,5 +1,87 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T12:45:48+00:00",
+  "brief": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+  "ai_summary": "US envoys Jared Kushner and Steve Witkoff are reported to be attending a Russia-Ukraine prisoner swap. The exch",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Monthly Market Report Issue 78: November 2026",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-monthly-market-report-issue-78-november-2026",
+  "time": "2026-12-16T12:43:03+00:00",
+  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS Markets remain functional, but seasonal price increases, higher fuel costs, declining employment opportunities and persistent affordability constraints are placing additional…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
+  "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
+  "time": "2026-12-16T12:40:50+00:00",
+  "brief": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+  "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+  "time": "2026-12-16T12:36:18+00:00",
+  "brief": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
+  "ai_summary": "Iran's top security official says orders have been issued to its armed forces to challenge the US naval blockade, amid mounting economic challenges. The headline indicates Iran claims to have begun breaking the blockade and asks what options it has, though the excerpt does not detail those options.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Benin Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
+  "time": "2026-12-16T12:29:35+00:00",
+  "brief": "Country: Benin Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Benin",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Dominican Republic Country Brief November 2026",
+  "url": "https://reliefweb.int/report/dominican-republic/wfp-dominican-republic-country-brief-november-2026-0",
+  "time": "2026-12-16T12:24:03+00:00",
+  "brief": "Country: Dominican Republic Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Dominican Republic",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "aj-all",
   "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
   "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
@@ -11,6 +93,62 @@
   ],
   "country": "Tunisia",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: Bulletin d’information-T3 : Cluster Nutrition _Période d'Aout-Septembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/bulletin-dinformation-t3-cluster-nutrition-periode-daout-septembre-2026",
+  "time": "2026-12-16T12:08:29+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: Nutrition Cluster, UN Children's Fund Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034504",
+  "time": "2026-12-16T12:08:23+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, South Sudan, Sudan, until 15/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034502",
+  "time": "2026-12-16T12:07:25+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire in South Sudan began on 12/12/2026 and continued until 15/12/2026, according to a notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
+  "time": "2026-12-16T12:06:40+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -26,6 +164,104 @@
   ],
   "country": "India",
   "region": "Asia"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
+  "time": "2026-12-16T12:04:31+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Route-Based Approach Newsletter: From Strategy to Action - October 2026",
+  "url": "https://reliefweb.int/report/world/route-based-approach-newsletter-strategy-action-october-2026",
+  "time": "2026-12-16T12:03:12+00:00",
+  "brief": "Countries: World, Burundi, Kenya, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached file. This UNHCR update shares selected highlights from October 2026 on the operationalization of the route-based approach, illustrating how…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burundi",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034530",
+  "time": "2026-12-16T12:02:41+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 13 December 2026 and was set to continue until 16 December 2026. The headline describes it as a \"green\" forest fire notification, but no further details about its cause, size, or impact are provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034500",
+  "time": "2026-12-16T12:02:13+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Ethiopia, South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire in Ethiopia and South Sudan began on 13 December 2026 and was reported as lasting until 15 December 2026. The source material is a notification headlined \"Green,\" but it provides no further details on the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034499",
+  "time": "2026-12-16T12:02:02+00:00",
+  "brief": "On 15/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034529",
+  "time": "2026-12-16T12:01:35+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
+  "time": "2026-12-16T12:00:52+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -54,18 +290,46 @@
   "region": "Asia"
  },
  {
-  "feed": "bbc-world",
-  "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
-  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T11:36:02+00:00",
-  "brief": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-  "ai_summary": "US envoys Jared Kushner and Steve Witkoff are reported to be attending a Russia-Ukraine prisoner swap. The exch",
+  "feed": "reliefweb",
+  "title": "Jamaica: WFP Caribbean Multi Country Office Country Brief December 2026",
+  "url": "https://reliefweb.int/report/jamaica/wfp-caribbean-multi-country-office-country-brief-december-2026",
+  "time": "2026-12-16T11:44:12+00:00",
+  "brief": "Country: Jamaica Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "The World Food Programme's Caribbean Multi Country Office published a country brief on Jamaica, dated December 2",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "United States",
-  "region": "North America"
+  "country": "Jamaica",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Defending humanity in war: turning commitments to international humanitarian law into accountability",
+  "url": "https://reliefweb.int/report/world/defending-humanity-war-turning-commitments-international-humanitarian-law-accountability",
+  "time": "2026-12-16T11:33:08+00:00",
+  "brief": "Country: World Sources: ACT Alliance, Caritas Caritas Internationalis issued the following joint statement with Act Alliance on 11th December 2026 We welcome the renewed commitment of 133 states at the Humanity in War conference to uphold the rules of war and defend…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine Health Cluster: Household Health Analysis - Rapid Health Cluster Analysis - Report by Oblast, Dec 2026",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-household-health-analysis-rapid-health-cluster-analysis-report-oblast-dec-2026",
+  "time": "2026-12-16T11:30:22+00:00",
+  "brief": "Country: Ukraine Source: Health Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -79,6 +343,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 30, Data as of 6 December 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
+  "time": "2026-12-16T11:03:17+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Please refer to the attached file. Event description The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues at a high and sustained level of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan Humanitarian Response: WASH Cluster Updates - Cluster Achievements - November 2026",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-response-wash-cluster-updates-cluster-achievements-november-2026",
+  "time": "2026-12-16T10:58:34+00:00",
+  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan Sources: Danish Committee for Aid to Afghan Refugees, UN Children's Fund, WASH Cluster Please refer to the attached Infographic. Key updates WASH Cluster and its partners continued delivering essential WASH assistance…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Health Cluster Ukraine: 2026 Cluster Coordination Performance Monitoring Workshop Report, December 2026",
+  "url": "https://reliefweb.int/report/ukraine/health-cluster-ukraine-2026-cluster-coordination-performance-monitoring-workshop-report-december-2026",
+  "time": "2026-12-16T10:56:29+00:00",
+  "brief": "Country: Ukraine Source: Health Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -120,6 +426,48 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Malawi Country Brief December 2026",
+  "url": "https://reliefweb.int/report/malawi/wfp-malawi-country-brief-december-2026",
+  "time": "2026-12-16T10:37:03+00:00",
+  "brief": "Country: Malawi Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Malawi",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Idleb Governorate - Syria Acute Needs Analysis",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/idleb-governorate-syria-acute-needs-analysis",
+  "time": "2026-12-16T10:33:20+00:00",
+  "brief": "Country: Syrian Arab Republic Source: REACH Initiative Please refer to the attached file. WHAT IS THE ACUTE NEEDS ANALYSIS? The 2026 Acute Needs Analysis (ANA) seeks to support needs-based prioritisation by identifying populations facing the most acute, life-threatening needs.…",
+  "ai_summary": "The REACH Initiative has published an Acute Needs Analysis for Idleb Governor",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Deir-ez-Zor Governorate - Syria Acute Needs Analysis",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/deir-ez-zor-governorate-syria-acute-needs-analysis",
+  "time": "2026-12-16T10:33:10+00:00",
+  "brief": "Country: Syrian Arab Republic Source: REACH Initiative Please refer to the attached file. WHAT IS THE ACUTE NEEDS ANALYSIS? The 2026 Acute Needs Analysis (ANA) seeks to support needs-based prioritisation by identifying populations facing the most acute, life-threatening needs.…",
+  "ai_summary": "The REACH Initiative has published a 2026 Acute Needs Analysis for Deir-ez-Zor Governorate in",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
   "feed": "thn",
   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
@@ -131,6 +479,76 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CORE Sudan: Influx from South Sudan - 30 November 2026",
+  "url": "https://reliefweb.int/report/sudan/core-sudan-influx-south-sudan-30-november-2026",
+  "time": "2026-12-16T10:03:52+00:00",
+  "brief": "Countries: Sudan, South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CORE Sudan: Sudanese Returns from Abroad - 30 November 2026",
+  "url": "https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026",
+  "time": "2026-12-16T10:03:42+00:00",
+  "brief": "Countries: Sudan, Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya, Mauritania, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Overview of Intended Districts of Return for Assisted Returnees, 01 January to 30 November 2026",
+  "url": "https://reliefweb.int/map/afghanistan/overview-intended-districts-return-assisted-returnees-01-january-30-november-2026",
+  "time": "2026-12-16T10:03:32+00:00",
+  "brief": "Country: Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNHCR Sudan - Ethiopian Refugees in Sudan Dashboard as of 30 November 2026",
+  "url": "https://reliefweb.int/report/sudan/unhcr-sudan-ethiopian-refugees-sudan-dashboard-30-november-2026",
+  "time": "2026-12-16T10:03:21+00:00",
+  "brief": "Countries: Sudan, Ethiopia Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan: Eritrean Refugees Overview in Sudan (as of 30 November 2026)",
+  "url": "https://reliefweb.int/report/sudan/sudan-eritrean-refugees-overview-sudan-30-november-2026",
+  "time": "2026-12-16T10:03:10+00:00",
+  "brief": "Countries: Sudan, Eritrea Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -187,6 +605,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine: Public Health Situation Analysis (PHSA) (October 2026)",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-public-health-situation-analysis-phsa-october-2026",
+  "time": "2026-12-16T09:54:22+00:00",
+  "brief": "Country: Ukraine Sources: Health Cluster, World Health Organization Please refer to the attached file. The terminology, designations and presentation of information in this publication do not constitute or imply any position by Health Cluster Ukraine or the World Health…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -309,6 +741,34 @@
   "region": "South America"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034526",
+  "time": "2026-12-16T08:08:37+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 16/12/2026, and the headline describes it as a \"green\" forest fire notification, though the excerpt does not explain what \"green\" means in this context.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034525",
+  "time": "2026-12-16T08:07:40+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "aj-all",
   "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
   "url": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
@@ -374,6 +834,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Volcanic eruption is on going for Kanlaon in Philippines",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
+  "time": "2026-12-16T07:27:18+00:00",
+  "brief": "Volcano Kanlaon is emitting ash clouds according to the regional VAAC. The aviation alert level is Green.",
+  "ai_summary": "Kan",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -497,19 +971,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
-  "time": "2026-12-16T06:16:31+00:00",
-  "brief": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight.",
-  "ai_summary": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight, according to the report. The headline and excerpt do not provide details about the opponent, the fight's location, or the result's specifics.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Algeria",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "IRA bombing survivor to go on hunger strike in compensation campaign - Evening Standard",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.standard.co.uk/news/politics/andy-burnham-aldwych-london-government-prime-minister-b1309195.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0KoR_QvM_KnDVWRsx68E81",
@@ -534,20 +995,6 @@
   ],
   "country": "Sudan",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Death toll from India’s mine blast rises to at least 18",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-  "time": "2026-12-16T05:52:18+00:00",
-  "brief": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
-  "ai_summary": "Rescuers have recovered seven more bodies from a mine in India, raising the death toll from an explosion there to at least 18. The headline confirms that the toll has risen to at least 18, and the excerpt indicates the count comes from the same mine blast.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -721,6 +1168,20 @@
   "region": "North America"
  },
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
+  "time": "2026-12-16T01:12:49+00:00",
+  "brief": "On 12/16/2026 1:00:47 AM, an earthquake occurred in Bonin Islands, Japan Region potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:550.078km.",
+  "ai_summary": "A magnitude 5.7 earthquake with a depth of 550.078 km struck the Bonin Islands region of Japan on December 16, 2026, at 01:00 UTC. According to the report, no people were affected within 100 km of the epicenter.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "stanislaw-ulam-computing-history - Los Alamos National Laboratory",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lanl.gov/media/publications/the-vault/stanislaw-ulam-computing-history&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0jjbec8Zzy-6DEVQ9fPpR7",
@@ -810,6 +1271,62 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034505",
+  "time": "2026-12-16T00:06:56+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Côte d'Ivoire, until 15/12/2026.",
+  "ai_summary": "A forest fire started in Côte d'Ivoire on 12 December 2026 and lasted until 15 December 2026. The notification is labeled \"Green,\" but the source provides no further details on its cause, location, or extent.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034503",
+  "time": "2026-12-16T00:04:29+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and continued until 15/12/2026. The notification is labeled \"Green,\" but the source provides no further details about the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034522",
+  "time": "2026-12-16T00:02:27+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026 and was set to last until 15/12/2026, according to the notification. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about the fire's cause, size, location, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034501",
+  "time": "2026-12-16T00:01:20+00:00",
+  "brief": "On 13/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1570,6 +2087,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034489",
+  "time": "2026-12-15T16:06:44+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 12/12/2026 and was active until 15/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that label signifies.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "How Florida's crackdown on CAIR could have consequences beyond US Muslims",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1wH7A2xyttX565G-ouz0Do",
@@ -1581,6 +2112,34 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034488",
+  "time": "2026-12-15T16:05:16+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 12/12/2026 and was set to run until 15/12/2026, according to a notification labeled \"Green.\" The provided information does not specify the fire's location within South Sudan, its size, its cause, or its current status.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034487",
+  "time": "2026-12-15T16:04:42+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 12/12/2026 and lasted until 15/12/2026. The source describes it as a green forest fire notification, but it provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -1791,6 +2350,20 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
+  "time": "2026-12-15T12:05:45+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and lasted until 15/12/2026. The notification is labeled \"green,\" but the excerpt provides no further details about the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2321,6 +2894,20 @@
   "region": "South America"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034480",
+  "time": "2026-12-15T04:03:37+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and was reported as lasting until 15/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "How India became the world's 'protest capital'",
   "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
@@ -2345,6 +2932,34 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034467",
+  "time": "2026-12-15T00:03:13+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 14/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034466",
+  "time": "2026-12-15T00:02:02+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 15/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and lasted until 15/12/2026, according to a notification labeled \"green.\" The excerpt does not describe the fire's size, cause, location within the country, or any damage or response.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -2386,6 +3001,20 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034460",
+  "time": "2026-12-14T20:03:07+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 15/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and was reported as lasting until 15/12/2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -2493,6 +3122,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Russia 14/12/2026 10:08 UTC, 3 thousand in MMI>=IV.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
+  "time": "2026-12-14T10:24:59+00:00",
+  "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "thn",
   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
@@ -2543,6 +3186,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034455",
+  "time": "2026-12-14T00:02:17+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 14/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and continued until 14/12/2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
+  "time": "2026-12-13T16:01:24+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034437",
+  "time": "2026-12-13T16:00:56+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -2608,6 +3293,20 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+  "time": "2026-12-11T20:21:00+00:00",
+  "brief": "From 11/12/2026 to 16/12/2026, a Tropical Storm (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "cisa",
