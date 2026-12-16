@@ -14,6 +14,20 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+  "time": "2026-12-16T01:35:40+00:00",
+  "brief": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
@@ -1146,20 +1160,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
-  "time": "2026-12-15T18:28:23+00:00",
-  "brief": "US President Donald Trump says a long-delayed deal to sell Turkiye F-35 and F-16 fighter jets is ‘all set to go’.",
-  "ai_summary": "US President Donald Trump has said that a long-delayed deal to sell Turkiye F-35 and F-16 fighter jets is \"all set to go.\" The headline frames this as Trump's statement that Turkiye's F-35 purchase is ready to proceed.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2448,7 +2448,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-14-december-2026",
   "time": "2026-12-15T10:56:44+00:00",
   "brief": "Countries: Democratic Republic of the Congo, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Niger, Nigeria, World Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "This OCHA general over",
   "tags": [
    "CONFLICT",
    "REGIONAL"
