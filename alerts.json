@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+  "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+  "time": "2026-12-16T18:15:05+00:00",
+  "brief": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+  "ai_summary": "A critical pre-authentication remote code execution vulnerability, dubbed Oracle24Shell, has reportedly been present for 24 years in the default configuration of Oracle Database. According to the excerpt, it could allow remote attackers to execute commands with system privileges.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
@@ -38,19 +51,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-  "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-  "time": "2026-12-16T17:52:13+00:00",
-  "brief": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
-  "ai_summary": "Palestinian conjoined twins died in Gaza amid a shortage of medical supplies, according to the headline. Doctors at al-Shifa hospital had earlier appealed for the twins to be transferred immediately to a facility outside Gaza.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1283,7 +1283,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
   "time": "2026-12-16T14:04:07+00:00",
   "brief": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
-  "ai_summary": "",
+  "ai_summary": "The headline reports that",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -1607,6 +1607,19 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
+  "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+  "time": "2026-12-16T12:10:26+00:00",
+  "brief": "Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Tunisia",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -2867,19 +2880,6 @@
   "time": "2026-12-15T11:00:00+00:00",
   "brief": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI…",
   "ai_summary": "The article argues that developers need",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-  "time": "2026-12-15T09:54:27+00:00",
-  "brief": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-  "ai_summary": "Microsoft warned customers on Monday that PCs without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. The warning applies specifically to systems lacking TPM 2.0, as stated in the excerpt.",
   "tags": [
    "CYBER"
   ],
