@@ -1,6 +1,33 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Ukraine Health Cluster: Household Health Analysis - Rapid Health Cluster Analysis - Report by Oblast, Dec 2026",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-household-health-analysis-rapid-health-cluster-analysis-report-oblast-dec-2026",
+  "time": "2026-12-16T11:30:22+00:00",
+  "brief": "Country: Ukraine Source: Health Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "thn",
+  "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+  "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+  "time": "2026-12-16T11:24:34+00:00",
+  "brief": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Afghanistan Humanitarian Response: WASH Cluster Updates - Cluster Achievements - November 2026",
   "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-response-wash-cluster-updates-cluster-achievements-november-2026",
   "time": "2026-12-16T10:58:34+00:00",
@@ -79,6 +106,19 @@
   ],
   "country": "Malawi",
   "region": "Africa"
+ },
+ {
+  "feed": "thn",
+  "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+  "time": "2026-12-16T10:24:02+00:00",
+  "brief": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication…",
+  "ai_summary": "Threat actors are actively exploiting CVE-2026-120017, a now-patched SAP NetWeaver AS ABAP and ABAP Platform vulnerability with a CVSS score of 10.0 caused by missing authentication, according to Onapsis. The attacks are reportedly targeting privileged accounts.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -308,7 +348,7 @@
   "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-98-15-december-2026",
   "time": "2026-12-16T09:22:27+00:00",
   "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Humanitarian partners strengthen preparedness and response to the risk of Ebola importation. Access to health care compromised for more…",
-  "ai_summary": "",
+  "ai_summary": "The U",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -440,20 +480,6 @@
   ],
   "country": "Syria",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "South Sudan 2027 People in Need (PIN) and Targets",
-  "url": "https://reliefweb.int/report/south-sudan/south-sudan-2027-people-need-pin-and-targets",
-  "time": "2026-12-16T09:03:28+00:00",
-  "brief": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -3287,32 +3313,6 @@
   "time": "2026-12-11T16:41:37+00:00",
   "brief": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in…",
   "ai_summary": "Threat actors have reportedly",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-  "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-  "time": "2026-12-11T13:37:18+00:00",
-  "brief": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The…",
-  "ai_summary": "Threat actors have been probing for a",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-  "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-  "time": "2026-12-11T12:40:00+00:00",
-  "brief": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed…",
-  "ai_summary": "The article, titled \"",
   "tags": [
    "CYBER"
   ],
