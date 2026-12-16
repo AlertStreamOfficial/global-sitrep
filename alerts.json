@@ -1,5 +1,33 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T14:22:58+00:00",
+  "brief": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+  "ai_summary": "US envoys Jared Kushner and Steve Witkoff are reported to be attending a Russia-Ukraine prisoner swap. The exch",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan: Humanitarian Needs and Response Plan 2027 (Issued: December 2026)",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-issued-december-2026",
+  "time": "2026-12-16T14:16:15+00:00",
+  "brief": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights: South Sudan enters the 2027 planning period facing a deepening and increasingly complex humanitarian crisis, driven by the convergence of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "Mozambique: Linha_Verde_Dashboard_November_2026",
   "url": "https://reliefweb.int/report/mozambique/linhaverdedashboardnovember2026",
@@ -52,20 +80,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "bbc-world",
-  "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T13:16:43+00:00",
-  "brief": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-  "ai_summary": "US envoys Jared Kushner and Steve Witkoff are reported to be attending a Russia-Ukraine prisoner swap. The exch",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -344,7 +358,7 @@
   "title": "WFP Benin Country Brief, December 2026",
   "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
   "time": "2026-12-16T12:29:35+00:00",
-  "brief": "Country: Benin Source: World Food Programme Please refer to the attached file.",
+  "brief": "Country: Benin Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • The ongoing Quelea birds infestation is worsening crop losses and increasing pressure on preparedness, targeting and resource mobilization. As humanitarian needs continue to rise, the…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -365,20 +379,6 @@
   ],
   "country": "Poland",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Dominican Republic Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/dominican-republic/wfp-dominican-republic-country-brief-november-2026-0",
-  "time": "2026-12-16T12:24:03+00:00",
-  "brief": "Country: Dominican Republic Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP provided cash assistance to floodaffected households in Puerto Plata, prioritizing female-headed households to meet immediate needs and facilitating the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Dominican Republic",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
