@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+  "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+  "time": "2026-12-16T13:01:09+00:00",
+  "brief": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+  "ai_summary": "A live webinar hosted by BleepingComputer and Nord Security will examine how browser-based attacks bypass traditional EDR and SSE defenses. It will also cover how organizations can better protect users, sessions, and credentials.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
@@ -14,32 +27,30 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Benin Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
-  "time": "2026-12-16T12:29:35+00:00",
-  "brief": "Country: Benin Source: World Food Programme Please refer to the attached file.",
+  "feed": "aj-all",
+  "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
+  "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
+  "time": "2026-12-16T12:40:50+00:00",
+  "brief": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
   "ai_summary": "",
   "tags": [
-   "CONFLICT",
-   "REGIONAL"
+   "SURGE"
   ],
-  "country": "Benin",
-  "region": "Africa"
+  "country": "India",
+  "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Dominican Republic Country Brief November 2026",
-  "url": "https://reliefweb.int/report/dominican-republic/wfp-dominican-republic-country-brief-november-2026-0",
-  "time": "2026-12-16T12:24:03+00:00",
-  "brief": "Country: Dominican Republic Source: World Food Programme Please refer to the attached file.",
+  "feed": "aj-all",
+  "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+  "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+  "time": "2026-12-16T12:36:18+00:00",
+  "brief": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
   "ai_summary": "",
   "tags": [
-   "CONFLICT",
-   "REGIONAL"
+   "SURGE"
   ],
-  "country": "Dominican Republic",
-  "region": "Central America & Caribbean"
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -52,20 +63,6 @@
    "SURGE"
   ],
   "country": "Tunisia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Bulletin d’information-T3 : Cluster Nutrition _Période d'Aout-Septembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/bulletin-dinformation-t3-cluster-nutrition-periode-daout-septembre-2026",
-  "time": "2026-12-16T12:08:29+00:00",
-  "brief": "Country: Democratic Republic of the Congo Sources: Nutrition Cluster, UN Children's Fund Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
   "region": "Africa"
  },
  {
@@ -102,7 +99,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
   "time": "2026-12-16T12:06:40+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and continued until 13/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -137,20 +134,6 @@
    "REGIONAL"
   ],
   "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Route-Based Approach Newsletter: From Strategy to Action - October 2026",
-  "url": "https://reliefweb.int/report/world/route-based-approach-newsletter-strategy-action-october-2026",
-  "time": "2026-12-16T12:03:12+00:00",
-  "brief": "Countries: World, Burundi, Kenya, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached file. This UNHCR update shares selected highlights from October 2026 on the operationalization of the route-based approach, illustrating how…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Burundi",
   "region": "Africa"
  },
  {
@@ -250,48 +233,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Jamaica: WFP Caribbean Multi Country Office Country Brief December 2026",
-  "url": "https://reliefweb.int/report/jamaica/wfp-caribbean-multi-country-office-country-brief-december-2026",
-  "time": "2026-12-16T11:44:12+00:00",
-  "brief": "Country: Jamaica Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "The World Food Programme's Caribbean Multi Country Office published a country brief on Jamaica, dated December 2",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Jamaica",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Defending humanity in war: turning commitments to international humanitarian law into accountability",
-  "url": "https://reliefweb.int/report/world/defending-humanity-war-turning-commitments-international-humanitarian-law-accountability",
-  "time": "2026-12-16T11:33:08+00:00",
-  "brief": "Country: World Sources: ACT Alliance, Caritas Caritas Internationalis issued the following joint statement with Act Alliance on 11th December 2026 We welcome the renewed commitment of 133 states at the Humanity in War conference to uphold the rules of war and defend…",
-  "ai_summary": "Caritas Internationalis and",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine Health Cluster: Household Health Analysis - Rapid Health Cluster Analysis - Report by Oblast, Dec 2026",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-household-health-analysis-rapid-health-cluster-analysis-report-oblast-dec-2026",
-  "time": "2026-12-16T11:30:22+00:00",
-  "brief": "Country: Ukraine Source: Health Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
@@ -303,48 +244,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 30, Data as of 6 December 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
-  "time": "2026-12-16T11:03:17+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Please refer to the attached file. Event description The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues at a high and sustained level of…",
-  "ai_summary": "The World Health Organization's Weekly External Situation",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan Humanitarian Response: WASH Cluster Updates - Cluster Achievements - November 2026",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-response-wash-cluster-updates-cluster-achievements-november-2026",
-  "time": "2026-12-16T10:58:34+00:00",
-  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan Sources: Danish Committee for Aid to Afghan Refugees, UN Children's Fund, WASH Cluster Please refer to the attached Infographic. Key updates WASH Cluster and its partners continued delivering essential WASH assistance…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Health Cluster Ukraine: 2026 Cluster Coordination Performance Monitoring Workshop Report, December 2026",
-  "url": "https://reliefweb.int/report/ukraine/health-cluster-ukraine-2026-cluster-coordination-performance-monitoring-workshop-report-december-2026",
-  "time": "2026-12-16T10:56:29+00:00",
-  "brief": "Country: Ukraine Source: Health Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -386,48 +285,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Malawi Country Brief December 2026",
-  "url": "https://reliefweb.int/report/malawi/wfp-malawi-country-brief-december-2026",
-  "time": "2026-12-16T10:37:03+00:00",
-  "brief": "Country: Malawi Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Malawi",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Idleb Governorate - Syria Acute Needs Analysis",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/idleb-governorate-syria-acute-needs-analysis",
-  "time": "2026-12-16T10:33:20+00:00",
-  "brief": "Country: Syrian Arab Republic Source: REACH Initiative Please refer to the attached file. WHAT IS THE ACUTE NEEDS ANALYSIS? The 2026 Acute Needs Analysis (ANA) seeks to support needs-based prioritisation by identifying populations facing the most acute, life-threatening needs.…",
-  "ai_summary": "The REACH Initiative has published an Acute Needs Analysis for Idleb Governor",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Deir-ez-Zor Governorate - Syria Acute Needs Analysis",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/deir-ez-zor-governorate-syria-acute-needs-analysis",
-  "time": "2026-12-16T10:33:10+00:00",
-  "brief": "Country: Syrian Arab Republic Source: REACH Initiative Please refer to the attached file. WHAT IS THE ACUTE NEEDS ANALYSIS? The 2026 Acute Needs Analysis (ANA) seeks to support needs-based prioritisation by identifying populations facing the most acute, life-threatening needs.…",
-  "ai_summary": "The REACH Initiative has published a 2026 Acute Needs Analysis for Deir-ez-Zor Governorate in",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
@@ -439,76 +296,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "CORE Sudan: Influx from South Sudan - 30 November 2026",
-  "url": "https://reliefweb.int/report/sudan/core-sudan-influx-south-sudan-30-november-2026",
-  "time": "2026-12-16T10:03:52+00:00",
-  "brief": "Countries: Sudan, South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "CORE Sudan: Sudanese Returns from Abroad - 30 November 2026",
-  "url": "https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026",
-  "time": "2026-12-16T10:03:42+00:00",
-  "brief": "Countries: Sudan, Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya, Mauritania, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Overview of Intended Districts of Return for Assisted Returnees, 01 January to 30 November 2026",
-  "url": "https://reliefweb.int/map/afghanistan/overview-intended-districts-return-assisted-returnees-01-january-30-november-2026",
-  "time": "2026-12-16T10:03:32+00:00",
-  "brief": "Country: Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR Sudan - Ethiopian Refugees in Sudan Dashboard as of 30 November 2026",
-  "url": "https://reliefweb.int/report/sudan/unhcr-sudan-ethiopian-refugees-sudan-dashboard-30-november-2026",
-  "time": "2026-12-16T10:03:21+00:00",
-  "brief": "Countries: Sudan, Ethiopia Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: Eritrean Refugees Overview in Sudan (as of 30 November 2026)",
-  "url": "https://reliefweb.int/report/sudan/sudan-eritrean-refugees-overview-sudan-30-november-2026",
-  "time": "2026-12-16T10:03:10+00:00",
-  "brief": "Countries: Sudan, Eritrea Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -567,20 +354,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine: Public Health Situation Analysis (PHSA) (October 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-public-health-situation-analysis-phsa-october-2026",
-  "time": "2026-12-16T09:54:22+00:00",
-  "brief": "Country: Ukraine Sources: Health Cluster, World Health Organization Please refer to the attached file. The terminology, designations and presentation of information in this publication do not constitute or imply any position by Health Cluster Ukraine or the World Health…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
   "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
@@ -634,20 +407,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Al-Hasakeh Governorate - Syria Acute Needs Analysis",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/al-hasakeh-governorate-syria-acute-needs-analysis",
-  "time": "2026-12-16T09:33:08+00:00",
-  "brief": "Country: Syrian Arab Republic Source: REACH Initiative Please refer to the attached file. WHAT IS THE ACUTE NEEDS ANALYSIS? The 2026 Acute Needs Analysis (ANA) seeks to support needs-based prioritisation by identifying populations facing the most acute, life-threatening needs.…",
-  "ai_summary": "The REACH Initiative has published an Acute Needs Analysis for Al-Hasak",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -945,19 +704,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
-  "time": "2026-12-16T06:16:31+00:00",
-  "brief": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight.",
-  "ai_summary": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight, according to the headline and excerpt. The excerpt provides no further details about the bout, such as the opponent, venue, or result method.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Algeria",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "IRA bombing survivor to go on hunger strike in compensation campaign - Evening Standard",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.standard.co.uk/news/politics/andy-burnham-aldwych-london-government-prime-minister-b1309195.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0KoR_QvM_KnDVWRsx68E81",
@@ -982,20 +728,6 @@
   ],
   "country": "Sudan",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Death toll from India’s mine blast rises to at least 18",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-  "time": "2026-12-16T05:52:18+00:00",
-  "brief": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
-  "ai_summary": "Rescuers have recovered seven more bodies from a mine in India, bringing the death toll from an explosion there to at least 18. The headline confirms that the toll has risen to at least 18, but the excerpt does not provide further details about the cause or location beyond the mine in India.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -2960,19 +2692,6 @@
    "SURGE",
    "CONFLICT",
    "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-  "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-  "time": "2026-12-14T21:56:54+00:00",
-  "brief": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-  "ai_summary": "Hackers abused the official notification feed of the Popup Maker WordPress plugin in a supply-chain attack. The attack was used to distribute malicious JavaScript that backdoors WordPress websites.",
-  "tags": [
-   "CYBER"
   ],
   "country": null,
   "region": "Global"
