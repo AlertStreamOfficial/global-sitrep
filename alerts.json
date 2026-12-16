@@ -1,6 +1,32 @@
 [
  {
   "feed": "aj-all",
+  "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+  "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+  "time": "2026-12-16T18:31:27+00:00",
+  "brief": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+  "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+  "time": "2026-12-16T18:30:20+00:00",
+  "brief": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
   "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
   "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
   "time": "2026-12-16T18:23:42+00:00",
@@ -44,7 +70,7 @@
   "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
   "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-16T18:10:29+00:00",
-  "brief": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady - he denies any wrongdoing.",
+  "brief": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
   "ai_summary": "US prosecutors have re-filed child sex abuse charges against actor Timothy Busfield, according to the headline. The charges stem from accusations by child actors he worked with on the TV series The Cleaning Lady, and Busfield denies any wrongdoing.",
   "tags": [
    "SURGE"
@@ -1555,19 +1581,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "PSG 2-0 Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
-  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
-  "time": "2026-12-16T13:04:50+00:00",
-  "brief": "Updates, with build-up and team news coverage, from our live text commentary stream as Ousmane Dembele headlined.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "Lebanon Response Plan: Storm Response Situation Update - December 2026",
   "url": "https://reliefweb.int/report/lebanon/lebanon-response-plan-storm-response-situation-update-december-2026",
@@ -1635,19 +1648,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
-  "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-  "time": "2026-12-16T12:49:57+00:00",
-  "brief": "Toronto rally's sponsor also heads conglomerate cleared to acquire controlling stake in major Indian bank.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "USA: Boston marks bombing anniversary with somber ceremony | Images & Videos for Licensing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/collection/video/usa-boston-marks-bombing-anniversary-with-somber-ceremony/dGFnOnJldXRlcnMuY29tLDIwMTQ6bmV3c21sX1ZBMk9FM0RIRVk2RjQ0T1NCM0JSWjRXSU9HQg&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2jdp-QQHRWp27yuF4L18oR",
@@ -1666,7 +1666,7 @@
   "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
   "time": "2026-12-16T12:29:35+00:00",
   "brief": "Country: Benin Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • The ongoing Quelea birds infestation is worsening crop losses and increasing pressure on preparedness, targeting and resource mobilization. As humanitarian needs continue to rise, the…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme",
   "tags": [
    "CONFLICT",
    "REGIONAL"
