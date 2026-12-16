@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "G20 exposes rifts between Trump and allies on Russia",
+  "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T01:44:27+00:00",
+  "brief": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
@@ -1762,7 +1776,7 @@
   "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
   "time": "2026-12-15T14:12:07+00:00",
   "brief": "Countries: Nigeria, Central African Republic, Democratic Republic of the Congo, Niger Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Nigeria Yobe State confirms arrival of more than 4,700 people from Niger On 13 December,…",
-  "ai_summary": "",
+  "ai_summary": "This OCHA overview covers humanitarian events in West",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2023,7 +2037,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or…",
-  "ai_summary": "",
+  "ai_summary": "The Siemens SENTRON 7KT PAC1261 Data Manager is affected by CVE-2",
   "tags": [
    "SURGE",
    "CYBER"
