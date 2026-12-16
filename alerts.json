@@ -29,6 +29,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "UNHCR Sudan - Ethiopian Refugees in Sudan Dashboard as of 30 November 2026",
+  "url": "https://reliefweb.int/report/sudan/unhcr-sudan-ethiopian-refugees-sudan-dashboard-30-november-2026",
+  "time": "2026-12-16T10:03:21+00:00",
+  "brief": "Countries: Sudan, Ethiopia Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Sudan: Eritrean Refugees Overview in Sudan (as of 30 November 2026)",
   "url": "https://reliefweb.int/report/sudan/sudan-eritrean-refugees-overview-sudan-30-november-2026",
   "time": "2026-12-16T10:03:10+00:00",
@@ -40,6 +54,21 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Tribal protesters demanding land and jobs storm India state parliament",
+  "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+  "time": "2026-12-16T10:02:47+00:00",
+  "brief": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+  "ai_summary": "Tribal protesters demanding land and jobs stormed an Indian state parliament, laying siege for two hours. The siege led to violence between protesters and police, prompting a rebuke from opposition groups.",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "REGIONAL"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -54,6 +83,20 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+  "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+  "time": "2026-12-16T10:01:50+00:00",
+  "brief": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -461,7 +504,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
   "time": "2026-12-16T08:03:02+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in the Central African Republic was reported as starting on 12/12/2026. The excerpt states that it lasted until 16/",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -569,20 +612,6 @@
   "title": "Yemen: Organizations’ Presence - October 2026",
   "url": "https://reliefweb.int/report/yemen/yemen-organizations-presence-october-2026",
   "time": "2026-12-16T07:32:18+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Humanitarian Response Snapshot - October 2026",
-  "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-response-snapshot-october-2026",
-  "time": "2026-12-16T07:27:42+00:00",
   "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
   "ai_summary": "",
   "tags": [
@@ -873,20 +902,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-  "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-  "time": "2026-12-16T04:21:37+00:00",
-  "brief": "Anthropic, OpenAI and Meta say the network used their services to recruit foreign nationals for Russia's army.",
-  "ai_summary": "Anthropic, OpenAI, and Meta say a network used their services to recruit foreign nationals for Russia's army. The companies reportedly busted the campaign, which was linked to Russia's war in Ukraine.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Syria Captures Senior ISIS Operative Linked to 2019 Bombing That Killed Four Americans",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.sofx.com/syria-captures-senior-isis-operative-linked-to-2019-bombing-that-killed-four-americans/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3u77ygHOuV8GfY9GKpjeWN",
@@ -898,19 +913,6 @@
   ],
   "country": "Syria",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
-  "url": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
-  "time": "2026-12-16T03:48:34+00:00",
-  "brief": "Suspect involved in Venezuelan leader's abduction accused of using insider knowledge to win $400,000.",
-  "ai_summary": "A US soldier has been charged over allegedly using insider knowledge to win about $400,000 on Polymarket bets related to the raid on Venezuela. The suspect, who was involved in the abduction of Venezuelan leader Nicolás Maduro, denies any wrongdoing.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1090,7 +1092,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034507",
   "time": "2026-12-16T00:14:28+00:00",
   "brief": "On 11/12/2026, a forest fire started in South Africa, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Africa on 11/12/2026 and continued until 15/12/2026, according to the notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1159,7 +1161,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034522",
   "time": "2026-12-16T00:02:27+00:00",
   "brief": "On 11/12/2026, a forest fire started in Australia, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt indicates the fire was active until 15/12/2026, and the headline describes it as a \"green\" forest fire notification, though the provided text does not explain what \"green\" means in this context.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3164,7 +3166,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034455",
   "time": "2026-12-14T00:02:17+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 14/12/2026, and the headline describes it as a \"green\" forest fire notification, though the provided text does not explain what \"green\" means.",
   "tags": [
    "SURGE",
    "REGIONAL"
