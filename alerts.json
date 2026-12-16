@@ -214,6 +214,19 @@
   "region": "Asia"
  },
  {
+  "feed": "bbc-world",
+  "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+  "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T21:30:21+00:00",
+  "brief": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "US man accused of planting bomb at Florida air base pleads not guilty after China kicks him out",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.sfchronicle.com/news/article/us-man-accused-of-planting-bomb-at-florida-air-22584686.php&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw18HKx5jqdZ0QzEJaRDszSm",
@@ -3023,19 +3036,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-  "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T04:14:31+00:00",
-  "brief": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-  "ai_summary": "Chief Raoni Metuktire, a prominent Brazilian Indigenous leader known as the \"Guardian of the Amazon,\" has died at age 94. He first brought his advocacy for the Amazon to a global audience when he toured with Sting in the 1980s.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Brazil",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
