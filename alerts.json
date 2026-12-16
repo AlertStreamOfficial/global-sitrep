@@ -1,6 +1,34 @@
 [
  {
   "feed": "reliefweb",
+  "title": "South Sudan Humanitarian Needs and Response Plan 2027 – At a Glance",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-glance",
+  "time": "2026-12-16T15:09:14+00:00",
+  "brief": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights An estimated 11.7 million people in South Sudan, including 652,000 refugees, will need humanitarian assistance and protection in 2027, a 17…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+  "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T15:06:04+00:00",
+  "brief": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
   "title": "WFP Guatemala Country Brief December 2026",
   "url": "https://reliefweb.int/report/guatemala/wfp-guatemala-country-brief-december-2026",
   "time": "2026-12-16T15:02:21+00:00",
@@ -25,6 +53,59 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+  "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+  "time": "2026-12-16T14:58:11+00:00",
+  "brief": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
+  "ai_summary": "A British court handed far-right activist Tommy Robinson, whose real name is Stephen Yaxley-Lennon, a suspended 12-month prison sentence. The court sentenced him for harassing two journalists.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Papuan protesters clash with Indonesian police after deadly riots",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
+  "time": "2026-12-16T14:55:08+00:00",
+  "brief": "Papuan protesters clashed with Indonesian police during a week-long demonstration to demand independence.",
+  "ai_summary": "Papuan protesters clashed with Indonesian police during a week-long demonstration demanding independence. The headline also reports that the unrest followed deadly riots, though the excerpt does not provide further details about them.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+  "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+  "time": "2026-12-16T14:53:16+00:00",
+  "brief": "This is a breaking news story.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+  "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+  "time": "2026-12-16T14:50:41+00:00",
+  "brief": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
+  "ai_summary": "Cuba has announced pardons for 709 prisoners ahead of Christmas. The pardons were granted on the basis of health, behaviour, and types of offences.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "reliefweb",
@@ -136,16 +217,18 @@
  },
  {
   "feed": "aj-all",
-  "title": "Erdogan says political will growing for Turkiye rejoining F-35 programme",
+  "title": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
   "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
   "time": "2026-12-16T14:16:44+00:00",
-  "brief": "This is a breaking news story.",
-  "ai_summary": "",
+  "brief": "Turkish President says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems.",
+  "ai_summary": "Turkish President Erdogan says Ankara has held talks with Indonesia about selling Turkey's Russian-made S-400 missile defence systems. The headline and excerpt do not provide further details on the terms, status, or outcome of those discussions.",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Indonesia",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -507,7 +590,7 @@
   "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
   "time": "2026-12-16T12:29:35+00:00",
   "brief": "Country: Benin Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • The ongoing Quelea birds infestation is worsening crop losses and increasing pressure on preparedness, targeting and resource mobilization. As humanitarian needs continue to rise, the…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme (WFP)",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -773,20 +856,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Malawi Country Brief December 2026",
-  "url": "https://reliefweb.int/report/malawi/wfp-malawi-country-brief-december-2026",
-  "time": "2026-12-16T10:37:03+00:00",
-  "brief": "Country: Malawi Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP began the Government-led 2026/27 lean season response in Chikwawa and Nsanje in November, with distributions in Phalombe scheduled for December. The response aims to address…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Malawi",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ndtv.com/world-news/baloch-separatists-say-they-killed-46-pakistani-troops-days-after-reko-diq-bombing-12470505&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw388kpWy9pkJtkJB0eTjjZY",
@@ -950,32 +1019,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-  "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
-  "time": "2026-12-16T09:11:53+00:00",
-  "brief": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
-  "ai_summary": "Russia has carried out deadly attacks on Ukraine while the largest prisoner swap of the conflict is underway. Peace talks are stalled, but more than 3,000 prisoners are scheduled to be exchanged over two days.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Mapping the growing threats facing mosques across the US",
-  "url": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
-  "time": "2026-12-16T08:56:33+00:00",
-  "brief": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
-  "ai_summary": "The article maps the growing",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bleeping",
   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
@@ -987,19 +1030,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-  "time": "2026-12-16T08:17:07+00:00",
-  "brief": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
-  "ai_summary": "Argentina's President Javier Milei reportedly rejected artificial intelligence regulation at the G20 and expressed support for Donald Trump's position on the issue. The headline and excerpt do not provide further details about the specific arguments or actions involved.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Argentina",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
@@ -1014,20 +1044,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
-  "url": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
-  "time": "2026-12-16T08:01:55+00:00",
-  "brief": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
-  "ai_summary": "The article argues that genocide is Israel's crime and not solely",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2945,7 +2961,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034467",
   "time": "2026-12-15T00:03:13+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and continued until 14/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
