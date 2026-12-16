@@ -1,5 +1,58 @@
 [
  {
+  "feed": "aj-all",
+  "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+  "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+  "time": "2026-12-16T18:31:27+00:00",
+  "brief": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+  "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+  "time": "2026-12-16T18:30:20+00:00",
+  "brief": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+  "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+  "time": "2026-12-16T18:23:42+00:00",
+  "brief": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Qatar",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+  "time": "2026-12-16T18:22:32+00:00",
+  "brief": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
+  "ai_summary": "UN Secretary-General Antonio Guterres mourned two Nepalese peacekeepers who were killed by Israeli fire. He expressed \"profound sorrow",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "bleeping",
   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
@@ -11,6 +64,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+  "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T18:10:29+00:00",
+  "brief": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady - he denies any wrongdoing.",
+  "ai_summary": "US prosecutors have re-filed child sex abuse charges against actor Timothy Busfield, according to the headline. The charges stem from accusations by child actors he worked with on the TV series The Cleaning Lady, and Busfield denies any wrongdoing.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -485,7 +551,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+  "title": "Live: Israeli shelling of UN position in Syria kills four peacekeepers",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
   "time": "2026-12-16T16:20:50+00:00",
   "brief": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
@@ -919,7 +985,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thamesvalley.police.uk/news/thames-valley/news/2026/december/w.c.-14-december/man-sentenced-to-prison-for-planning-terrorist-attack-in-windsor-and-slough/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3bgCa0hdgihCCnesQ50xsU",
   "time": "2026-12-16T15:39:10+00:00",
   "brief": "Possessing terrorist information, contrary to the section 58 of the Terrorism Act 2000; Two counts of arson reckless as to whether life is endangered ...",
-  "ai_summary": "",
+  "ai_summary": "A man has been sentenced to prison for planning a ter",
   "tags": [
    "TERRORISM"
   ],
@@ -1515,19 +1581,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
-  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
-  "time": "2026-12-16T13:04:50+00:00",
-  "brief": "Follow updates, with build-up and team news coverage, from our live text commentary stream as Ousmane Dembele headlines.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "Lebanon Response Plan: Storm Response Situation Update - December 2026",
   "url": "https://reliefweb.int/report/lebanon/lebanon-response-plan-storm-response-situation-update-december-2026",
@@ -1595,32 +1648,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
-  "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-  "time": "2026-12-16T12:49:57+00:00",
-  "brief": "Toronto rally's sponsor also heads conglomerate cleared to acquire controlling stake in major Indian bank.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
-  "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
-  "time": "2026-12-16T12:40:50+00:00",
-  "brief": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
-  "ai_summary": "Mitchell Marsh",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "USA: Boston marks bombing anniversary with somber ceremony | Images & Videos for Licensing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/collection/video/usa-boston-marks-bombing-anniversary-with-somber-ceremony/dGFnOnJldXRlcnMuY29tLDIwMTQ6bmV3c21sX1ZBMk9FM0RIRVk2RjQ0T1NCM0JSWjRXSU9HQg&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2jdp-QQHRWp27yuF4L18oR",
@@ -1632,19 +1659,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran says it has begun to break the US naval blockade: What are its options?",
-  "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
-  "time": "2026-12-16T12:36:18+00:00",
-  "brief": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
-  "ai_summary": "Iran's top security official says orders have been issued to its armed forces to challenge the US naval blockade, amid mounting economic challenges. The headline indicates Iran claims it has begun to break the blockade and asks what options Tehran has.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -2277,19 +2291,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-  "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T19:32:53+00:00",
-  "brief": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-  "ai_summary": "The museum that houses Leonardo da Vinci's *The Last Supper* will increase its daily admissions, making it easier to see the painting. However, ticket prices will also rise.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Six Children Injured in Houthi Drone Attack in Taiz",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.sabanew.net/story/en/157800&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3H9djsffsrM4L7oJlh0JZb",
@@ -2326,19 +2327,6 @@
    "SURGE"
   ],
   "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-  "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T17:02:38+00:00",
-  "brief": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-  "ai_summary": "The AfD's",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Germany",
   "region": "Europe"
  },
  {
@@ -2861,19 +2849,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Oklahoma town reels after police force quits following violent traffic stop",
-  "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T11:00:17+00:00",
-  "brief": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-  "ai_summary": "A small Oklahoma town's",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "thn",
   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
@@ -3239,7 +3214,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
   "time": "2026-12-13T16:01:24+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan, Central African Republic, beginning on 12/12/2026 and lasting until 14/12/2026. The headline labels it a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
