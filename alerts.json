@@ -1,6 +1,19 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+  "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T19:26:16+00:00",
+  "brief": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+  "ai_summary": "A nationwide arrest",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-16T19:24:43+00:00",
@@ -51,19 +64,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "US immigration agent charged over death of Alex Pretti still being sought",
-  "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T18:53:22+00:00",
-  "brief": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-  "ai_summary": "A nationwide arrest",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -137,7 +137,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fbi.gov/contact-us/field-offices/newyork/news/fugitive-wanted-for-supporting-a-foreign-terrorist-organization-in-new-york-added-to-the-fbis-list-of-ten-most-wanted-fugitives-reward-of-up-to-10000000-offered&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0HxxB7-pev6BGVa5NVOLTF",
   "time": "2026-12-16T18:26:55+00:00",
   "brief": "... in Mexico in direct support of Jalisco New Generation Cartel (CJNG), a designated Foreign Terrorist Organization.",
-  "ai_summary": "",
+  "ai_summary": "A fugitive wanted in New York",
   "tags": [
    "TERRORISM"
   ],
@@ -346,7 +346,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wftv.com/news/local/man-who-tried-bomb-florida-air-force-base-returns-us-trial/LQ6S7X2JKBDEVL2LGR3NGPY4QY/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1_RDQZfiie8m8ztJdQ1Jgm",
   "time": "2026-12-16T17:35:05+00:00",
   "brief": "Man who tried to bomb Florida Air Force base returns to U.S. for trial. Alen Zheng faces charges after an alleged explosive attack on MacDill Air ...",
-  "ai_summary": "",
+  "ai_summary": "Alen Zheng, a man who allegedly tried to bom",
   "tags": [
    "TERRORISM"
   ],
@@ -1638,7 +1638,7 @@
   "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-us-award-second-tranche",
   "time": "2026-12-16T13:45:35+00:00",
   "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. The Sudan Humanitarian Fund thanks the United States for its generous contribution to the Fund. This dashboard shows how the US$175.0 million Second US Award…",
-  "ai_summary": "",
+  "ai_summary": "The UN",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1732,7 +1732,7 @@
   "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
   "time": "2026-12-16T12:29:35+00:00",
   "brief": "Country: Benin Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • The ongoing Quelea birds infestation is worsening crop losses and increasing pressure on preparedness, targeting and resource mobilization. As humanitarian needs continue to rise, the…",
-  "ai_summary": "",
+  "ai_summary": "The World Food",
   "tags": [
    "CONFLICT",
    "REGIONAL"
