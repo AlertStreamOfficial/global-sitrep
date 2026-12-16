@@ -19,7 +19,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
   "time": "2026-12-16T07:27:18+00:00",
   "brief": "Volcano Kanlaon is emitting ash clouds according to the regional VAAC. The aviation alert level is Green.",
-  "ai_summary": "",
+  "ai_summary": "Mount Kanlaon in the Philippines is reportedly undergoing an ongoing volcanic eruption, with the regional VAAC noting that it is emitting ash clouds. The aviation alert level for the volcano is Green.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -40,20 +40,6 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
-  "time": "2026-12-16T07:24:57+00:00",
-  "brief": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -319,19 +305,6 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Should AI be shaped by faith?",
-  "url": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-  "time": "2026-12-16T07:12:22+00:00",
-  "brief": "Should AI be shaped by faith?",
-  "ai_summary": "The headline and excerpt both pose the question of whether artificial intelligence should be",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -995,6 +968,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "aj-all",
+  "title": "Apartment evictions spark violent clashes in Berlin",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+  "time": "2026-12-16T00:02:33+00:00",
+  "brief": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
+  "ai_summary": "German police clashed with hundreds of protesters in Berlin after a court-ordered eviction, according to the report. The headline frames the events as apartment evictions sparking violent clashes in the city.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034522",
@@ -1051,6 +1038,20 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+  "time": "2026-12-16T00:00:00+00:00",
+  "brief": "Iran's security chief says steps to break the US naval blockade are under way alongside efforts to neutralise it.",
+  "ai_summary": "Iran's security chief says steps to break the US naval blockade are underway, along with efforts to neutralise it. The report is part of live coverage of the Iran war, in which Tehran is reportedly moving to \"break\" the US blockade as orders go out.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Peoria plant bomb threat trial faces delays due to AI debate - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DH47cG1Bhkh0&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0Mg_ca6B8SV_EUfVrzIpf_",
@@ -1069,7 +1070,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thebulwark.com/p/house-gop-bomb-throwers-become-bosses-house-freedom-caucus&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Nrey8l3yQB6CGqs1tyRIk",
   "time": "2026-12-15T23:33:41+00:00",
   "brief": "There's a running joke among members of the ultra-right-wing House Freedom Caucus that when Republicans are in the minority, everyone is a Freedom ...",
-  "ai_summary": "",
+  "ai_summary": "The Bulwark article",
   "tags": [
    "TERRORISM"
   ],
@@ -2871,7 +2872,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034467",
   "time": "2026-12-15T00:03:13+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in the Central African Republic was reported to have started on 12 December 2026. The excerpt states that it was active until 14 December 2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
