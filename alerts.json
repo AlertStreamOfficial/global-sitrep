@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+  "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "time": "2026-12-16T19:26:51+00:00",
+  "brief": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
@@ -11,6 +24,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "New York AG probes Nvidia board on CEO’s affair",
+  "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+  "time": "2026-12-16T19:24:52+00:00",
+  "brief": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -78,6 +104,19 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "thn",
+  "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+  "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "time": "2026-12-16T18:49:03+00:00",
+  "brief": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the…",
+  "ai_summary": "Cisco disclosed that a critical flaw, tracked as CVE-2026-131524 with a CVSS score of 10.0, is being actively exploited in its Secure Firewall ASA and FTD software. According to the excerpt, a remote attacker with no login access could exploit the bug to run code as root or crash the device.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -476,7 +515,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw053apG0Bu8uQaCZumqAPpP",
   "time": "2026-12-16T17:10:05+00:00",
   "brief": "... terrorism . Terrorist who plotted to behead ... terrorism police during searches of his devices. Photograph: Counter Terrorism Policing South East.",
-  "ai_summary": "",
+  "ai_summary": "A man described as a terrorist who plotted",
   "tags": [
    "TERRORISM"
   ],
@@ -1414,7 +1453,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
+  "title": "Four peacekeepers killed as Israeli fire hits UN post in Syria",
   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
   "time": "2026-12-16T14:53:16+00:00",
   "brief": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
@@ -1605,20 +1644,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-  "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-  "time": "2026-12-16T14:04:07+00:00",
-  "brief": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "IOM Libya: Migrant report round 64, July – September 2026",
   "url": "https://reliefweb.int/report/libya/iom-libya-migrant-report-round-64-july-september-2026",
@@ -1705,7 +1730,7 @@
   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
   "time": "2026-12-16T12:54:08+00:00",
-  "brief": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux…",
+  "brief": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system…",
   "ai_summary": "Two Redis engineers' GitHub accounts were hijacked on Monday, and an attacker used them to push secret-dumping workflows to nine Redis code repositories, according to two security firms. Two of those workflows targeted the part of Redis's build system that holds the key used to sign its Linux packages.",
   "tags": [
    "CYBER"
@@ -3183,19 +3208,6 @@
   "region": "Global"
  },
  {
-  "feed": "thn",
-  "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-  "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-  "time": "2026-12-14T07:48:35+00:00",
-  "brief": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and…",
-  "ai_summary": "Mitel has released an updated hardening script to help customers reduce their exposure to security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that the company says are being actively exploited. The script is being provided ahead of patches for these flaws.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034455",
@@ -3236,19 +3248,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "thn",
-  "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-  "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-  "time": "2026-12-13T06:14:43+00:00",
-  "brief": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that…",
-  "ai_summary": "A China-nexus threat actor used lures related to",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "gdacs",
