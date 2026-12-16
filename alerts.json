@@ -1,6 +1,48 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034504",
+  "time": "2026-12-16T12:08:23+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, South Sudan, Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic, South Sudan, and Sudan, beginning on 12 December 2026 and lasting until 15 December 2026. The headline categorizes this as a green forest fire notification, but the excerpt provides no further details on the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034502",
+  "time": "2026-12-16T12:07:25+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 12/12/2026 and continued until 15/12/2026, according to a notification headlined \"Green forest fire notification in South Sudan.\" The provided text does not give further details about the fire's cause, size, location within South Sudan, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
+  "time": "2026-12-16T12:06:40+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12 December 2026 and was reported as continuing until 13 December 2026. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
   "time": "2026-12-16T12:04:31+00:00",
@@ -102,7 +144,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-16T11:36:02+00:00",
   "brief": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-  "ai_summary": "",
+  "ai_summary": "US envoys Jared Kushner and Steve Witkoff are reported to be attending a Russia-Ukraine prisoner swap. The exch",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -142,7 +184,7 @@
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
   "time": "2026-12-16T10:54:04+00:00",
   "brief": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-  "ai_summary": "",
+  "ai_summary": "Microsoft has fixed a known issue that caused Windows Hello sign-in problems after users installed the December 2026 Windows security updates. The headline indicates that the fix addresses problems that originated with the December updates.",
   "tags": [
    "CYBER"
   ],
@@ -380,48 +422,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
-  "time": "2026-12-16T08:04:48+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 12 December 2026 and was reported as continuing until 13 December 2026. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034504",
-  "time": "2026-12-16T08:04:00+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, South Sudan, Sudan, until 15/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic, South Sudan, and Sudan, beginning on 12 December 2026 and lasting until 15 December 2026. The headline categorizes this as a green forest fire notification, but the excerpt provides no further details on the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034502",
-  "time": "2026-12-16T08:03:22+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 12/12/2026 and continued until 15/12/2026, according to a notification headlined \"Green forest fire notification in South Sudan.\" The provided text does not give further details about the fire's cause, size, location within South Sudan, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
   "url": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
@@ -642,7 +642,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.standard.co.uk/news/politics/andy-burnham-aldwych-london-government-prime-minister-b1309195.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0KoR_QvM_KnDVWRsx68E81",
   "time": "2026-12-16T06:05:00+00:00",
   "brief": "Paris Panther was severely injured in the Aldwych bus bombing on February 18 1996.",
-  "ai_summary": "",
+  "ai_summary": "Paris",
   "tags": [
    "TERRORISM"
   ],
@@ -1509,7 +1509,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.courthousenews.com/victims-of-hamas-attack-claim-associated-press-aided-terrorists/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3wd_bNn-kdotQSPFmoqS0p",
   "time": "2026-12-15T18:55:10+00:00",
   "brief": "... terrorism by purchasing and publishing freelancers' photos of the attack . ... terrorist activities or knowingly assisted Hamas. The lower court ...",
-  "ai_summary": "",
+  "ai_summary": "Victims of a Hamas att",
   "tags": [
    "TERRORISM"
   ],
