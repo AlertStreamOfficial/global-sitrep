@@ -101,13 +101,27 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
   "time": "2026-12-16T13:03:37+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and was reported as lasting until 16/12/2026. The headline labels it a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
   "country": "Central African Republic",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Lebanon Response Plan: Storm Response Situation Update - December 2026",
+  "url": "https://reliefweb.int/report/lebanon/lebanon-response-plan-storm-response-situation-update-december-2026",
+  "time": "2026-12-16T13:03:22+00:00",
+  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. GENERAL SITURATION Unlike previous winter seasons, which were marked by a delayed onset of rainfall, the 2026–2027 season witnessed its first significant storm in early December.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -208,7 +222,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Modi’s mega diaspora rallies cause backlash over conflict of interest",
+  "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
   "time": "2026-12-16T12:49:57+00:00",
   "brief": "Toronto rally's sponsor also heads conglomerate cleared to acquire controlling stake in major Indian bank.",
@@ -605,7 +619,7 @@
   "url": "https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026",
   "time": "2026-12-16T10:03:42+00:00",
   "brief": "Countries: Sudan, Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya, Mauritania, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The CORE Sudan report, dated 30 November",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -710,20 +724,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine: Public Health Situation Analysis (PHSA) (October 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-public-health-situation-analysis-phsa-october-2026",
-  "time": "2026-12-16T09:54:22+00:00",
-  "brief": "Country: Ukraine Sources: Health Cluster, World Health Organization Please refer to the attached file. The terminology, designations and presentation of information in this publication do not constitute or imply any position by Health Cluster Ukraine or the World Health…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
