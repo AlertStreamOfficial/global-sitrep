@@ -1,5 +1,33 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+  "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T16:40:10+00:00",
+  "brief": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+  "ai_summary": "The US Supreme Court has agreed to hear Donald Trump's appeal in the E. Jean Carroll case. The excerpt notes that Trump was ordered in 2024 to pay $83.3 million (£65.6 million) to Carroll, a writer, for defaming her.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+  "time": "2026-12-16T16:20:50+00:00",
+  "brief": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
@@ -25,20 +53,6 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-  "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T16:13:29+00:00",
-  "brief": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-  "ai_summary": "The US Supreme Court has agreed to hear Donald Trump's appeal in the E. Jean Carroll case. The excerpt notes that Trump was ordered in 2024 to pay $83.3 million (£65.6 million) to Carroll, a writer, for defaming her.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -73,7 +87,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
   "time": "2026-12-16T16:02:47+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 13/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and lasted until 13/12/2026, according to the excerpt. The headline describes it as a green forest fire notification, but the provided text does not explain what \"green\" means or give any further details about the fire.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -519,7 +533,7 @@
   "url": "https://reliefweb.int/report/bhutan/bhutan-certified-malaria-free-who",
   "time": "2026-12-16T14:28:51+00:00",
   "brief": "Country: Bhutan Source: World Health Organization The World Health Organization (WHO) has certified Bhutan as malaria-free, marking the culmination of six decades of sustained political commitment, effective public health measures and cross-border collaboration. The achievement…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization (WHO) has certified Bhutan as malaria-free. The certification",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -737,7 +751,7 @@
   "url": "https://reliefweb.int/report/lebanon/lebanon-response-plan-storm-response-situation-update-december-2026",
   "time": "2026-12-16T13:03:22+00:00",
   "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. GENERAL SITURATION Unlike previous winter seasons, which were marked by a delayed onset of rainfall, the 2026–2027 season witnessed its first significant storm in early December.…",
-  "ai_summary": "",
+  "ai_summary": "A UNHCR situation update for Lebanon, dated December 2026, reports on the stor",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -916,21 +930,6 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Indigenous protesters storm Indian state parliament",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
-  "time": "2026-12-16T12:05:50+00:00",
-  "brief": "Indigenous protesters stormed the Chhattisgarh Legislative Assembly in India.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "reliefweb",
