@@ -1,21 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-  "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-  "time": "2026-12-16T06:40:21+00:00",
-  "brief": "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
-  "ai_summary": "Australia is investigating a wave of cyberattacks, and Prime Minister Anthony Albanese has urged AI safeguards. Albanese has called a virtual meeting of state and federal leaders next week to discuss the breaches.",
-  "tags": [
-   "SURGE",
-   "POLITICS",
-   "CYBER"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "aj-all",
   "title": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
   "url": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
   "time": "2026-12-16T06:25:22+00:00",
@@ -498,7 +483,7 @@
   "url": "https://reliefweb.int/map/occupied-palestinian-territory/preliminary-satellite-derived-flood-impact-assessment-gaza-strip-occupied-palestinian-territory-report-issued-15-dec-2026-based-data-11-dec-2026",
   "time": "2026-12-16T02:27:21+00:00",
   "brief": "Country: occupied Palestinian territory Source: UN Satellite Centre Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "A preliminary, satellite-derived flood",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1020,6 +1005,19 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "EU seeks ban on AI use to discipline, fire employees",
+  "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+  "time": "2026-12-15T23:29:56+00:00",
+  "brief": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
+  "ai_summary": "The European Union is seeking to ban the use of artificial intelligence to discipline or fire employees. The bloc is also proposing that workers have the right to \"disconnect\" from their jobs across the EU.",
+  "tags": [
+   "SURGE"
   ],
   "country": null,
   "region": "Global"
