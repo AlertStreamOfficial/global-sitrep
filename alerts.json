@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "WFP Benin Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
+  "time": "2026-12-16T12:29:35+00:00",
+  "brief": "Country: Benin Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Benin",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "WFP Dominican Republic Country Brief November 2026",
   "url": "https://reliefweb.int/report/dominican-republic/wfp-dominican-republic-country-brief-november-2026-0",
   "time": "2026-12-16T12:24:03+00:00",
@@ -12,6 +26,19 @@
   ],
   "country": "Dominican Republic",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
+  "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+  "time": "2026-12-16T12:10:26+00:00",
+  "brief": "Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.",
+  "ai_summary": "Sixteen years after the revolution that began in Sidi Bouzid and helped spark the Arab Spring, many of its promises remain unfulfilled. Daily life for many Tunisians is still a struggle, according to the report.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Tunisia",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -228,7 +255,7 @@
   "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-household-health-analysis-rapid-health-cluster-analysis-report-oblast-dec-2026",
   "time": "2026-12-16T11:30:22+00:00",
   "brief": "Country: Ukraine Source: Health Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Ukraine Health Cluster published a rapid household health analysis, reported by oblast, dated December 2026. The excerpt identifies the country as Ukraine",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -599,7 +626,7 @@
   "url": "https://reliefweb.int/report/south-sudan/latest-ipc-report",
   "time": "2026-12-16T09:22:48+00:00",
   "brief": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file. Overview Conflict and displacement, a prolonged El Niño-induced dry spell, a protracted economic crisis, and declining humanitarian assistance are driving a sharp deterioration in acute food…",
-  "ai_summary": "",
+  "ai_summary": "South Sudan's latest IPC report, sourced from the Nutrition Cluster, attributes a sharp deterioration in acute food insecurity to conflict and displacement, a prolonged El Niño-induced dry spell, a protracted economic crisis, and declining humanitarian assistance. The excerpt is truncated and refers to an attached file for full details.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -634,20 +661,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "CAR: République centrafricaine : Rapport de situation N° 98 au 15 décembre 2026",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-rapport-de-situation-ndeg-98-au-15-decembre-2026",
-  "time": "2026-12-16T09:18:15+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS Les partenaires humanitaires renforcent la préparation et la riposte face au risque d’importation d’Ebola. L’accès aux soins…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1009,19 +1022,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-  "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
-  "time": "2026-12-16T05:09:41+00:00",
-  "brief": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
-  "ai_summary": "Indian Prime Minister Narendra Modi is visiting Brussels, where the EU and India are reportedly",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
