@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+  "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+  "time": "2026-12-16T22:38:57+00:00",
+  "brief": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bleeping",
   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -8,6 +22,19 @@
   "ai_summary": "Luxury Swiss watchmaker OMEGA has disclosed a data breach affecting its customers. According to the disclosure, hackers exploited a vulnerability in a third-party component to access customers' personal data.",
   "tags": [
    "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+  "time": "2026-12-16T22:32:00+00:00",
+  "brief": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+  "ai_summary": "Rubbish has piled up on Beirut's streets after Hezbollah supporters blocked access to a landfill. The disruption has interrupted waste collection services in the Lebanese capital.",
+  "tags": [
+   "SURGE"
   ],
   "country": null,
   "region": "Global"
@@ -84,7 +111,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.sfchronicle.com/news/article/us-man-accused-of-planting-bomb-at-florida-air-22584686.php&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw18HKx5jqdZ0QzEJaRDszSm",
   "time": "2026-12-16T21:29:36+00:00",
   "brief": "Agents determined that Zheng had planted it on March 10 and made a 911 call minutes later saying there was a bomb at the base. Then he and his sister, ...",
-  "ai_summary": "",
+  "ai_summary": "A man identified as Zheng, who is acc",
   "tags": [
    "TERRORISM"
   ],
@@ -97,7 +124,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wusf.org/courts-law/2026-12-16/man-accused-planting-bomb-macdill-air-force-base-tampa-pleads-not-guilty&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2zBnYMImN_4yVclCDcRPSP",
   "time": "2026-12-16T21:29:00+00:00",
   "brief": "Agents determined that Zheng had planted it on March 10 and made a 911 call minutes later saying there was a bomb at the base. Then he and his sister, ...",
-  "ai_summary": "",
+  "ai_summary": "A man identified as Zheng",
   "tags": [
    "TERRORISM"
   ],
@@ -783,7 +810,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.uup.org/terrorist_organisations_must_disband_not_rebrand&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2XcWoZ2Rsa3CzN1BBatLKl",
   "time": "2026-12-16T19:38:35+00:00",
   "brief": "Terrorist organisations must disband, not rebrand. Responding to the ... terrorism . “I have also warned that clear intelligence gaps have ...",
-  "ai_summary": "",
+  "ai_summary": "The Ulster Unionist Party (UUP) has stated that",
   "tags": [
    "TERRORISM"
   ],
@@ -1712,20 +1739,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Gaza families struggle to survive winter as rain floods displacement tents",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
-  "time": "2026-12-16T15:29:24+00:00",
-  "brief": "Gaza families struggle to survive winter as rain floods displacement tents",
-  "ai_summary": "Gaza families are struggling to survive the winter. Rain has fl",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
@@ -1737,19 +1750,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Khelif empowering a new generation of female boxers",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
-  "time": "2026-12-16T15:25:20+00:00",
-  "brief": "Khelif empowering a new generation of female boxers",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
@@ -1949,7 +1949,7 @@
   "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-us-award-second-tranche",
   "time": "2026-12-16T13:45:35+00:00",
   "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. The Sudan Humanitarian Fund thanks the United States for its generous contribution to the Fund. This dashboard shows how the US$175.0 million Second US Award…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2300,7 +2300,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
   "time": "2026-12-16T07:27:18+00:00",
   "brief": "Volcano Kanlaon is emitting ash clouds according to the regional VAAC. The aviation alert level is Green.",
-  "ai_summary": "",
+  "ai_summary": "An ongoing volcanic eruption is",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2527,7 +2527,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034522",
   "time": "2026-12-16T00:02:27+00:00",
   "brief": "On 13/12/2026, a forest fire started in Australia, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 13 December 2026 and was active until 15 December 2026. The headline describes it as a green forest fire notification, but the material provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3217,7 +3217,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Russia on December 14, 2026, at 10:08 UTC, potentially affecting about 3,000 people at MMI intensity IV or higher. The event was rated green on the alert scale.",
   "tags": [
    "SURGE",
    "REGIONAL"
