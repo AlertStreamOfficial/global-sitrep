@@ -19,7 +19,7 @@
   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
   "time": "2026-12-16T11:24:34+00:00",
   "brief": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool…",
-  "ai_summary": "",
+  "ai_summary": "GitLab has released security updates for its Community Edition and Enterprise Edition to fix a critical flaw in the Image::ExifTool library that could be explo",
   "tags": [
    "CYBER"
   ],
@@ -540,7 +540,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034525",
   "time": "2026-12-16T08:07:40+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in Australia was reported as",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3219,7 +3219,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034437",
   "time": "2026-12-13T16:00:56+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan, Central African Republic, beginning on 12 December 2026 and lasting until 14 December 2026. The headline describes this as a green forest fire notification, but the excerpt provides no further details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
