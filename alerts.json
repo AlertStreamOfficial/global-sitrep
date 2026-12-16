@@ -13,19 +13,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-  "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
-  "time": "2026-12-16T09:26:09+00:00",
-  "brief": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
-  "ai_summary": "Palestinians are fearing for the safety of relatives who have gone missing behind Israel's Gaza \"Yellow Line.\" According to the report, Israel controls this ever-expanding line, and hundreds of Palestinians have disappeared in the area.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "reliefweb",
   "title": "South Sudan: Latest IPC Report",
   "url": "https://reliefweb.int/report/south-sudan/latest-ipc-report",
@@ -52,6 +39,20 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNICEF Haiti Humanitarian Flash Update No. 1 (Displacement Following Armed Confrontations in Carrefour and Port-au-Prince), 30 November – 15 December 2026",
+  "url": "https://reliefweb.int/report/haiti/unicef-haiti-humanitarian-flash-update-no-1-displacement-following-armed-confrontations-carrefour-and-port-au-prince-30-november-15-december-2026",
+  "time": "2026-12-16T09:19:29+00:00",
+  "brief": "Country: Haiti Source: UN Children's Fund Please refer to the attached file. Highlights • Since 30 November, armed confrontations in the communes of Carrefour and Port-au-Prince, Ouest Department, have displaced an estimated 30,421 people (8,006 households), 70 per cent of whom…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "reliefweb",
@@ -128,7 +129,7 @@
   "url": "https://reliefweb.int/report/yemen/building-yemens-disaster-risk-reduction-milestones-strengthening-disaster-statistics-anticipatory-action",
   "time": "2026-12-16T09:03:06+00:00",
   "brief": "Country: Yemen Source: UN Office for Disaster Risk Reduction In August 2026, Yemen marked an important milestone with the endorsement of its National Disaster Risk Reduction Strategy and action plan, advancing national efforts to address disaster risks in a context shaped by…",
-  "ai_summary": "",
+  "ai_summary": "In August 2026, Yemen endorsed its National Disaster Risk Reduction Strategy and action plan, a milestone that the UN Office for Disaster",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -551,20 +552,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen: Lahj Governorate Humanitarian Presence (4Ws) October 2026",
-  "url": "https://reliefweb.int/report/yemen/yemen-lahj-governorate-humanitarian-presence-4ws-october-2026",
-  "time": "2026-12-16T07:20:50+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
@@ -907,6 +894,19 @@
   "tags": [
    "SURGE",
    "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US Border Patrol agent charged with murder of Alex Pretti",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
+  "time": "2026-12-16T02:56:01+00:00",
+  "brief": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.",
+  "ai_summary": "A US Border Patrol agent, Jesus Ochoa, has been charged with the murder of Alex Pretti. Pretti was an intensive care nurse who was shot dead.",
+  "tags": [
+   "SURGE"
   ],
   "country": "United States",
   "region": "North America"
@@ -1328,7 +1328,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wwltv.com/article/news/crime/ex-louisiana-police-officer-gets-5-years-in-terrorism-conspiracy-case/289-d1d4f302-5409-43a5-81b8-2baecfe73df0&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0Lq3BxaK6IvcTf8Upi4v6B",
   "time": "2026-12-15T21:47:45+00:00",
   "brief": "... A former Marine and New Iberia police officer has pleaded guilty to a federal terrorism conspiracy charge, authorities said.",
-  "ai_summary": "",
+  "ai_summary": "A former Marine and New Iber",
   "tags": [
    "TERRORISM"
   ],
@@ -3191,7 +3191,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034437",
   "time": "2026-12-13T16:00:56+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan, Central African Republic, starting on 12 December 2026 and lasting until 14 December 2026. The headline labels it a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
