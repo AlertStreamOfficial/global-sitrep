@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
+  "time": "2026-12-16T01:12:49+00:00",
+  "brief": "On 12/16/2026 1:00:47 AM, an earthquake occurred in Bonin Islands, Japan Region potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:550.078km.",
+  "ai_summary": "A magnitude 5.7 earthquake struck the Bonin Islands region of Japan on December 16, 2026, at 01:00 UTC, at a depth of 550.078 km. According to the alert, no people were affected within 100 km of the epicenter.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
   "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
@@ -2945,20 +2959,6 @@
   ],
   "country": "Romania",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034461",
-  "time": "2026-12-14T16:05:58+00:00",
-  "brief": "On 11/12/2026, a forest fire started in South Sudan, Central African Republic, until 15/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "thn",
