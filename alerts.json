@@ -59,7 +59,7 @@
   "url": "https://reliefweb.int/report/south-sudan/world-bank-group-approves-150-million-ida-grants-boost-health-food-security-and-resilience-south-sudan",
   "time": "2026-12-16T02:45:32+00:00",
   "brief": "Country: South Sudan Source: World Bank Three additional financing grants, backed by Government commitments to co-finance, reform and deliver results, will reach millions of South Sudanese, including refugees, returnees and host communities SOUTH SUDAN, December 3, 2026 – The…",
-  "ai_summary": "",
+  "ai_summary": "The World Bank Group approved $150 million",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -95,17 +95,18 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Trump closes G20 summit by defending relationship with Putin",
+  "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-16T02:34:59+00:00",
-  "brief": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+  "brief": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
   "ai_summary": "President Trump closed the G20 summit",
   "tags": [
    "SURGE",
+   "CONFLICT",
    "POLITICS"
   ],
-  "country": "United States",
-  "region": "North America"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -666,6 +667,20 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Remarks by Assistant Secretary-General for Peacebuilding and Peace Support to the Security Council on Youth, Peace and Security [as delivered] (15 December 2026)",
+  "url": "https://reliefweb.int/report/world/remarks-assistant-secretary-general-peacebuilding-and-peace-support-security-council-youth-peace-and-security-delivered-15-december-2026",
+  "time": "2026-12-15T23:12:09+00:00",
+  "brief": "Countries: World, Central African Republic, Cyprus, Libya, Yemen Source: UN Department of Political and Peacebuilding Affairs New York, UN Elizabeth Spehar, Assistant Secretary-General for Peacebuilding and Peace Support Excellencies, I thank Liberia for convening this…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1814,6 +1829,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "Jamaica: Caribbean countries strengthen disaster preparedness to protect development gains",
+  "url": "https://reliefweb.int/report/jamaica/caribbean-countries-strengthen-disaster-preparedness-protect-development-gains",
+  "time": "2026-12-15T15:33:10+00:00",
+  "brief": "Countries: Jamaica, Belize, Cuba, Dominica, Grenada, Saint Kitts and Nevis, Suriname, Trinidad and Tobago Source: UN Office for Disaster Risk Reduction In St. Ann's Bay, on Jamaica's north coast, fishing families know that the impact of a hurricane does not end when the storm…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Jamaica",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
   "title": "New proposals to improve wildfire risk communication in the Peruvian Amazon bring together institutions, Indigenous Peoples, and media",
   "url": "https://reliefweb.int/report/peru/new-proposals-improve-wildfire-risk-communication-peruvian-amazon-bring-together-institutions-indigenous-peoples-and-media",
   "time": "2026-12-15T15:33:08+00:00",
@@ -1825,6 +1854,20 @@
   ],
   "country": "Peru",
   "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: From commitment to action: how UNDRR is putting youth at the heart of disaster risk reduction",
+  "url": "https://reliefweb.int/report/world/commitment-action-how-undrr-putting-youth-heart-disaster-risk-reduction",
+  "time": "2026-12-15T15:33:06+00:00",
+  "brief": "Country: World Source: UN Office for Disaster Risk Reduction At the first-ever UN Youth Townhall convened by the United Nations Youth Office in Heidelberg, young people from around the world stepped into the roles of decision-makers to negotiate solutions to growing disaster…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2002,48 +2045,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: National Response Situation Report No. 4 As of 31 October 2026",
-  "url": "https://reliefweb.int/report/haiti/haiti-national-response-situation-report-no-4-31-october-2026",
-  "time": "2026-12-15T14:11:27+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights • Flooding in the Grand Sud caused more than US$9.2 million (about 1.2 billion gourdes) in agricultural damage in the South Department alone, according to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Strengthening Home-Based Care: Capitalization Report, Ukraine, December 2026",
-  "url": "https://reliefweb.int/report/ukraine/strengthening-home-based-care-capitalization-report-ukraine-december-2026",
-  "time": "2026-12-15T13:59:02+00:00",
-  "brief": "Country: Ukraine Source: International Rescue Committee Please refer to the attached file. The ongoing war in Ukraine has increased the need for accessible and continuous home-based care, particularly among older people, persons with disabilities and people living with chronic…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Funding cuts put 600+ health facilities at risk across Afghanistan",
-  "url": "https://reliefweb.int/report/afghanistan/funding-cuts-put-600-health-facilities-risk-across-afghanistan",
-  "time": "2026-12-15T13:54:28+00:00",
-  "brief": "Country: Afghanistan Source: Relief International Relief International warns that women and children in remote areas could face even longer journeys for lifesaving care this winter It has recently been projected that annual support for health and nutrition services in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
