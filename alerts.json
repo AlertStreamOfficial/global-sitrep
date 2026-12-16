@@ -56,19 +56,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-  "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
-  "time": "2026-12-16T13:09:47+00:00",
-  "brief": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
-  "ai_summary": "The headline asks what is behind the killings of state-linked Musl",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
   "title": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
   "url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss",
   "time": "2026-12-16T13:06:20+00:00",
@@ -261,6 +248,19 @@
   "region": "Oceania"
  },
  {
+  "feed": "thn",
+  "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+  "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+  "time": "2026-12-16T12:54:08+00:00",
+  "brief": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
@@ -328,10 +328,10 @@
  },
  {
   "feed": "reliefweb",
-  "title": "WFP Dominican Republic Country Brief November 2026",
+  "title": "WFP Dominican Republic Country Brief, November 2026",
   "url": "https://reliefweb.int/report/dominican-republic/wfp-dominican-republic-country-brief-november-2026-0",
   "time": "2026-12-16T12:24:03+00:00",
-  "brief": "Country: Dominican Republic Source: World Food Programme Please refer to the attached file.",
+  "brief": "Country: Dominican Republic Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP provided cash assistance to floodaffected households in Puerto Plata, prioritizing female-headed households to meet immediate needs and facilitating the…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -1032,6 +1032,19 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Should AI be shaped by faith?",
+  "url": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+  "time": "2026-12-16T07:12:22+00:00",
+  "brief": "Should AI be shaped by faith?",
+  "ai_summary": "The article asks whether artificial intelligence should be shaped by faith.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -3261,19 +3274,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-  "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-  "time": "2026-12-12T09:44:28+00:00",
-  "brief": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the…",
-  "ai_summary": "Microsoft reported that attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith, which compiles and runs C# source code sent by its operators directly in memory on infected machines. The excerpt is cut off, so details about the rest of the attack and its implications are not available.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
