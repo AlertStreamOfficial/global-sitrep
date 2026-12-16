@@ -1,32 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
-  "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
-  "time": "2026-12-16T18:31:27+00:00",
-  "brief": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-  "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
-  "time": "2026-12-16T18:30:20+00:00",
-  "brief": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
   "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
   "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
   "time": "2026-12-16T18:23:42+00:00",
@@ -1394,7 +1368,7 @@
   "url": "https://reliefweb.int/report/bhutan/bhutan-certified-malaria-free-who",
   "time": "2026-12-16T14:28:51+00:00",
   "brief": "Country: Bhutan Source: World Health Organization The World Health Organization (WHO) has certified Bhutan as malaria-free, marking the culmination of six decades of sustained political commitment, effective public health measures and cross-border collaboration. The achievement…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization (WHO) has certified Bhutan as malaria-free. The certification marks",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1581,6 +1555,19 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "PSG 2-0 Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
+  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
+  "time": "2026-12-16T13:04:50+00:00",
+  "brief": "Updates, with build-up and team news coverage, from our live text commentary stream as Ousmane Dembele headlined.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Lebanon Response Plan: Storm Response Situation Update - December 2026",
   "url": "https://reliefweb.int/report/lebanon/lebanon-response-plan-storm-response-situation-update-december-2026",
@@ -1645,6 +1632,19 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
+  "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+  "time": "2026-12-16T12:49:57+00:00",
+  "brief": "Toronto rally's sponsor also heads conglomerate cleared to acquire controlling stake in major Indian bank.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
   "region": "Asia"
  },
  {
