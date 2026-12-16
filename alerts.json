@@ -1,5 +1,20 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+  "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T04:49:00+00:00",
+  "brief": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+  "ai_summary": "President Trump closed the G20 summit",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
   "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
@@ -243,21 +258,6 @@
    "SURGE"
   ],
   "country": "Spain",
-  "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-  "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T02:34:59+00:00",
-  "brief": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-  "ai_summary": "President Trump closed the G20 summit",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
   "region": "Europe"
  },
  {
