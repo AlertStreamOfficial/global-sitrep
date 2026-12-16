@@ -70,6 +70,21 @@
   "region": "Oceania"
  },
  {
+  "feed": "aj-all",
+  "title": "Indigenous protesters storm Indian state parliament",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
+  "time": "2026-12-16T12:05:50+00:00",
+  "brief": "Indigenous protesters stormed the Chhattisgarh Legislative Assembly in India.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "REGIONAL"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
@@ -159,7 +174,7 @@
   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
   "time": "2026-12-16T11:46:04+00:00",
   "brief": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a…",
-  "ai_summary": "",
+  "ai_summary": "The author writ",
   "tags": [
    "CYBER"
   ],
@@ -1020,19 +1035,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
-  "time": "2026-12-16T04:54:05+00:00",
-  "brief": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
-  "ai_summary": "Colombia's navy, backed by US forces, seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean. The excerpt gives no further details about the operation.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Colombia",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
