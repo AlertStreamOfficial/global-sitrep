@@ -308,6 +308,19 @@
  },
  {
   "feed": "aj-all",
+  "title": "Should AI be shaped by faith?",
+  "url": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+  "time": "2026-12-16T07:12:22+00:00",
+  "brief": "Should AI be shaped by faith?",
+  "ai_summary": "The article asks whether artificial intelligence should",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
   "title": "India coal mine blast death toll rises to 18",
   "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
   "time": "2026-12-16T06:55:11+00:00",
@@ -340,7 +353,7 @@
   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
   "time": "2026-12-16T06:26:32+00:00",
   "brief": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that…",
-  "ai_summary": "",
+  "ai_summary": "A flaw in Oracle Database, nicknamed Oracle24Shell and reported to be 24 years old, allows an attacker with network access to the database but no database account to run operating-system commands on the host server. Oracle fixed the flaw in its monthly security update, and the security firm Xint is credited with discovering it.",
   "tags": [
    "CYBER"
   ],
@@ -1036,20 +1049,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-  "time": "2026-12-16T00:00:00+00:00",
-  "brief": "Iran's security chief says steps to break the US naval blockade are under way alongside efforts to neutralise it.",
-  "ai_summary": "Iran's security chief says steps to break the US naval blockade are underway, along with efforts to neutralise it. The report is part of live coverage of the Iran war, in which Tehran is reportedly moving to \"break\" the US blockade as orders go out.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -3299,7 +3298,7 @@
   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
   "time": "2026-12-11T20:21:00+00:00",
-  "brief": "From 11/12/2026 to 15/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is…",
+  "brief": "From 11/12/2026 to 16/12/2026, a Tropical Storm (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
   "ai_summary": "",
   "tags": [
    "SURGE",
