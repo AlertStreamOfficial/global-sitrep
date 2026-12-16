@@ -14,32 +14,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
-  "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
-  "time": "2026-12-16T12:40:50+00:00",
-  "brief": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran says it has begun to break the US naval blockade: What are its options?",
-  "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
-  "time": "2026-12-16T12:36:18+00:00",
-  "brief": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
-  "ai_summary": "Iran's top security official says orders have been issued to its armed forces to challenge the US naval blockade, amid mounting economic challenges. The headline indicates Iran claims to have begun breaking the blockade and asks what options it has, though the excerpt does not detail those options.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "reliefweb",
   "title": "WFP Benin Country Brief, December 2026",
   "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
@@ -336,7 +310,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
   "time": "2026-12-16T11:03:17+00:00",
   "brief": "Countries: Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Please refer to the attached file. Event description The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues at a high and sustained level of…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization's Weekly External Situation",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -971,6 +945,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+  "time": "2026-12-16T06:16:31+00:00",
+  "brief": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight.",
+  "ai_summary": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight, according to the headline and excerpt. The excerpt provides no further details about the bout, such as the opponent, venue, or result method.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "IRA bombing survivor to go on hunger strike in compensation campaign - Evening Standard",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.standard.co.uk/news/politics/andy-burnham-aldwych-london-government-prime-minister-b1309195.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0KoR_QvM_KnDVWRsx68E81",
@@ -995,6 +982,20 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Death toll from India’s mine blast rises to at least 18",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+  "time": "2026-12-16T05:52:18+00:00",
+  "brief": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
+  "ai_summary": "Rescuers have recovered seven more bodies from a mine in India, bringing the death toll from an explosion there to at least 18. The headline confirms that the toll has risen to at least 18, but the excerpt does not provide further details about the cause or location beyond the mine in India.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -2855,19 +2856,6 @@
   "region": "Africa"
  },
  {
-  "feed": "ga-terror",
-  "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid - foxbangor.com",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxbangor.com/news/national/isis-terrorist-tied-to-al-baghdadi-2019-manbij-bombing-captured-in-major-syrian-raid/article_00c097d5-f9f9-52a6-af9c-6bd3e8027a7d.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2R6iBeFaFpsG7ebwD_bwmb",
-  "time": "2026-12-15T07:48:31+00:00",
-  "brief": "... attack on the most basic principles of humanity.\" Four years later ... The suicide bomber had targeted a busy market street that was known to ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Barnes & Noble discloses data breach exposing customer info",
   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
@@ -3127,7 +3115,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Russia on December 14, 2026, at 10:08 UTC (10:08:23 AM local reference time as stated in the excerpt). It potentially affected about 3,000 people at MMI intensity IV or higher.",
   "tags": [
    "SURGE",
    "REGIONAL"
