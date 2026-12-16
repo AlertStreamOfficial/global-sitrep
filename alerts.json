@@ -1,5 +1,46 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:171.3km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
+  "time": "2026-12-16T21:22:30+00:00",
+  "brief": "On 12/16/2026 9:13:02 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.7M, Depth:171.3km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+  "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T21:19:43+00:00",
+  "brief": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+  "ai_summary": "Millions of migrating monarch butterflies have arrived in Mexico, as the headline reports. According to the excerpt, the butterflies began their roughly two-month journey from Canada between late August and September, ahead of winter.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Mexico",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+  "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+  "time": "2026-12-16T21:04:10+00:00",
+  "brief": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Florida military base bomb suspect's motivations revealed - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D_hrlJGn51Qo&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3ZicYspAyoQSmU4OIQ9iJI",
@@ -520,7 +561,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/terrorist-who-planned-mass-casualty-attack-and-wrote-he-would-behead-royal-family-jailed-13624142&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3NRYeK0ObmVITerjvFqMg0",
   "time": "2026-12-16T19:46:39+00:00",
   "brief": "Akhtar, who was aged 19 and 20 at the time, admitted preparation of terrorist acts and five other offences and was jailed for 20 years, with a further ...",
-  "ai_summary": "",
+  "ai_summary": "A",
   "tags": [
    "TERRORISM"
   ],
@@ -1259,6 +1300,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "HAITI: Violence and displacement in the communes of Port-au-Prince and Carrefour Flash Update No. 2 As of 15 December 2026",
+  "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-communes-port-au-prince-and-carrefour-flash-update-no-2-15-december-2026",
+  "time": "2026-12-16T16:47:09+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS More than 30,000 people have been displaced byarmed violence in Carrefour and Port-au-Prince since30 November, according to a partial count by the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bleeping",
   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
@@ -1645,6 +1700,34 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "South Sudan Humanitarian Needs and Response Plan 2027 – At a Glance",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-glance",
+  "time": "2026-12-16T15:09:14+00:00",
+  "brief": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights An estimated 11.7 million people in South Sudan, including 652,000 refugees, will need humanitarian assistance and protection in 2027, a 17…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Guatemala Country Brief December 2026",
+  "url": "https://reliefweb.int/report/guatemala/wfp-guatemala-country-brief-december-2026",
+  "time": "2026-12-16T15:02:21+00:00",
+  "brief": "Country: Guatemala Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Guatemala",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bleeping",
   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
@@ -1671,17 +1754,32 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Papuan protesters clash with Indonesian police after deadly riots",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
-  "time": "2026-12-16T14:55:08+00:00",
-  "brief": "Papuan protesters clashed with Indonesian police during a week-long demonstration to demand independence.",
-  "ai_summary": "Papuan protesters clashed with Indonesian police during a week-long demonstration demanding independence. The headline also reports that the unrest followed deadly riots, though the excerpt does not provide further details about them.",
+  "feed": "reliefweb",
+  "title": "Yemen: At a Crossroads: Renewed Conflict and Uncertainty, Fall 2026",
+  "url": "https://reliefweb.int/report/yemen/crossroads-renewed-conflict-and-uncertainty-fall-2026",
+  "time": "2026-12-16T14:37:59+00:00",
+  "brief": "Country: Yemen Source: World Bank Please refer to the attached file. Renewed Conflict Deepens Economic Strain in Yemen Washington, December 16, 2026 – Yemen’s economy remains under severe strain, with renewed conflict deepening the economic contraction and adding to longstanding…",
+  "ai_summary": "",
   "tags": [
-   "SURGE"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Community-led resilience amid displacement: lessons from Lebanon | The Chronicles of Displacement",
+  "url": "https://reliefweb.int/report/lebanon/community-led-resilience-amid-displacement-lessons-lebanon-chronicles-displacement",
+  "time": "2026-12-16T14:33:21+00:00",
+  "brief": "Country: Lebanon Source: ODI - Humanitarian Practice Network The conflict in Lebanon has unfolded in devastating waves, beginning with the initial outbreak of hostilities in October 2023, followed by a massive resurgence of war in early 2026. Escalating hostilities triggered a…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1695,6 +1793,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Bhutan certified malaria-free by WHO",
+  "url": "https://reliefweb.int/report/bhutan/bhutan-certified-malaria-free-who",
+  "time": "2026-12-16T14:28:51+00:00",
+  "brief": "Country: Bhutan Source: World Health Organization The World Health Organization (WHO) has certified Bhutan as malaria-free, marking the culmination of six decades of sustained political commitment, effective public health measures and cross-border collaboration. The achievement…",
+  "ai_summary": "The World Health Organization (WHO) has certified Bhutan as malaria-free. The excerpt attributes this to six",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Bhutan",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -1724,6 +1836,76 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "Humanitarian needs rise in South Sudan as 11.7 million people require assistance in 2027",
+  "url": "https://reliefweb.int/report/south-sudan/humanitarian-needs-rise-south-sudan-117-million-people-require-assistance-2027",
+  "time": "2026-12-16T14:17:51+00:00",
+  "brief": "Country: South Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Juba, 16 December 2026 – The United Nations and humanitarian partners today launched South Sudan's 2027 Humanitarian Needs and Response Plan (HNRP) and Country…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan: Humanitarian Needs and Response Plan 2027 (Issued: December 2026)",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-issued-december-2026",
+  "time": "2026-12-16T14:16:15+00:00",
+  "brief": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights An estimated 11.7 million people in South Sudan, including 652,000 refugees, will need humanitarian assistance and protection in 2027 , up…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Mozambique: Linha Verde 1458 Novembro | November 2026 [PT]",
+  "url": "https://reliefweb.int/report/mozambique/linha-verde-1458-novembro-november-2026-pt",
+  "time": "2026-12-16T14:13:07+00:00",
+  "brief": "Country: Mozambique Source: World Food Programme Please refer to the attached Infographic. Em Novembro, a Linha Verde 1458 recebeu 13,729 chamadas, das quais 878 foram casos relevantes, isto é, relacionados com assistência humanitária e de desenvolvimento. As chamadas foram…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mozambique",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "IOM Libya: Migrant report round 64, July – September 2026",
+  "url": "https://reliefweb.int/report/libya/iom-libya-migrant-report-round-64-july-september-2026",
+  "time": "2026-12-16T13:51:22+00:00",
+  "brief": "Country: Libya Source: International Organization for Migration Please refer to the attached file. During the July–September 2026 reporting period (Round 64), the International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) identified 962,920 migrants…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Libya",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan Humanitarian Fund (SHF) US Award Second Tranche",
+  "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-us-award-second-tranche",
+  "time": "2026-12-16T13:45:35+00:00",
+  "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. The Sudan Humanitarian Fund thanks the United States for its generous contribution to the Fund. This dashboard shows how the US$175.0 million Second US Award…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
   "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
@@ -1735,6 +1917,34 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Lebanon Response Plan: Storm Response Situation Update - December 2026",
+  "url": "https://reliefweb.int/report/lebanon/lebanon-response-plan-storm-response-situation-update-december-2026",
+  "time": "2026-12-16T13:03:22+00:00",
+  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. GENERAL SITURATION Unlike previous winter seasons, which were marked by a delayed onset of rainfall, the 2026–2027 season witnessed its first significant storm in early December.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Strengthening Lebanon’s Child Protection Sub-Sector Resilience (2026)",
+  "url": "https://reliefweb.int/report/lebanon/strengthening-lebanons-child-protection-sub-sector-resilience-2026",
+  "time": "2026-12-16T13:03:13+00:00",
+  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. Introduction Child Protection system maturity depends not only on national income but also on governance, institutional capacity, coordination, financing and policy choices. For low-…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
  },
  {
   "feed": "bleeping",
@@ -1776,6 +1986,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Benin Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
+  "time": "2026-12-16T12:29:35+00:00",
+  "brief": "Country: Benin Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • The ongoing Quelea birds infestation is worsening crop losses and increasing pressure on preparedness, targeting and resource mobilization. As humanitarian needs continue to rise, the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Benin",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Police rule two deaths in Lawrenceville a murder- suicide involving father and 12-year-old son",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D2WpXzCXgCXc&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3tJPOvGySPTBzQYTPLoevW",
@@ -1789,18 +2013,32 @@
   "region": "Global"
  },
  {
-  "feed": "cisa",
-  "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-  "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-  "time": "2026-12-16T12:00:00+00:00",
-  "brief": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write…",
+  "feed": "reliefweb",
+  "title": "DR Congo: Bulletin d’information-T3: Cluster Nutrition _Période de juillet - septembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/bulletin-dinformation-t3-cluster-nutrition-periode-de-juillet-septembre-2026",
+  "time": "2026-12-16T12:08:29+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: Nutrition Cluster, UN Children's Fund Please refer to the attached Infographic. Appel Le troisième trimestre a été marqué par le processus HNRP 2027 avec la priorisation sectorielle et le calcul des personnes dans le besoin sur…",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CYBER"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "United States",
-  "region": "North America"
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Route-Based Approach Newsletter: From Strategy to Action - October 2026",
+  "url": "https://reliefweb.int/report/world/route-based-approach-newsletter-strategy-action-october-2026",
+  "time": "2026-12-16T12:03:12+00:00",
+  "brief": "Countries: World, Burundi, Kenya, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached file. This UNHCR update shares selected highlights from October 2026 on the operationalization of the route-based approach, illustrating how…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burundi",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -1829,6 +2067,48 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "Jamaica: WFP Caribbean Multi Country Office Country Brief December 2026",
+  "url": "https://reliefweb.int/report/jamaica/wfp-caribbean-multi-country-office-country-brief-december-2026",
+  "time": "2026-12-16T11:44:12+00:00",
+  "brief": "Countries: Jamaica, Barbados, Belize, Saint Lucia Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP’s 2027–2031 Caribbean Multi-Country Strategic Plan was approved, prioritizing nationally led preparedness, response and resilience systems. •…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Jamaica",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Defending humanity in war: turning commitments to international humanitarian law into accountability",
+  "url": "https://reliefweb.int/report/world/defending-humanity-war-turning-commitments-international-humanitarian-law-accountability",
+  "time": "2026-12-16T11:33:08+00:00",
+  "brief": "Country: World Sources: ACT Alliance, Caritas Caritas Internationalis issued the following joint statement with Act Alliance on 11th December 2026 We welcome the renewed commitment of 133 states at the Humanity in War conference to uphold the rules of war and defend…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine Health Cluster: Household Health Analysis - Rapid Health Cluster Analysis - Report by Oblast, Dec 2026",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-household-health-analysis-rapid-health-cluster-analysis-report-oblast-dec-2026",
+  "time": "2026-12-16T11:30:22+00:00",
+  "brief": "Country: Ukraine Sources: Health Cluster, World Health Organization Please refer to the attached file. Ongoing hostilities, population displacement and repeated disruptions to critical infrastructure continue to undermine access to essential health services across…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "thn",
   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
@@ -1840,6 +2120,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 30, Data as of 6 December 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
+  "time": "2026-12-16T11:03:17+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Please refer to the attached file. Event description The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues at a high and sustained level of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -2268,19 +2562,6 @@
   "region": "Africa"
  },
  {
-  "feed": "bbc-world",
-  "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-  "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T17:42:03+00:00",
-  "brief": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-  "ai_summary": "Around 1,000 prisoners were exchanged between Ukraine and Russia on Tuesday, as crowds gathered at the border for the major swap. More prisoner exchanges are expected in the coming days.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "8 dead in Christmas suicide bomb attack in DRC - NewsDay Zimbabwe",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://newsday.co.zw/article/8-dead-in-christmas-suicide-bomb-attack-in-drc&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3PkapaV4cMgvZRTEexyOWr",
@@ -2333,34 +2614,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034489",
-  "time": "2026-12-15T16:06:44+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 12/12/2026 and was reported to continue until 16/12/2026. The notification is labeled \"Green,\" but the provided text does not explain what this designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034487",
-  "time": "2026-12-15T16:04:42+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
@@ -2398,6 +2651,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
+  "time": "2026-12-15T12:05:45+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and was active until 16/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "cisa",
@@ -2745,6 +3012,20 @@
   "region": "South America"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034480",
+  "time": "2026-12-15T04:03:37+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and lasted until 16/12/2026. The notification is categorized as \"green,\" but the excerpt provides no further details about its size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "How India became the world's 'protest capital'",
   "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
@@ -2769,20 +3050,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034466",
-  "time": "2026-12-15T00:02:02+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 12/12/2026 and continued until 16/12/2026. The notification was categorized as \"green,\" but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -2964,6 +3231,20 @@
   "time": "2026-12-11T12:00:00+00:00",
   "brief": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious…",
   "ai_summary": "CISA has added one vulnerability, CVE-2026-140097, a Vite improper encoding or escaping of output flaw, to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation. The excerpt notes that this type of vulnerability is a frequent attack vector for malicious actors.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+  "time": "2026-12-10T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis /…",
+  "ai_summary": "",
   "tags": [
    "SURGE",
    "CYBER"
