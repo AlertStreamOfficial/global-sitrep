@@ -1,5 +1,32 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+  "time": "2026-12-16T04:54:05+00:00",
+  "brief": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
+  "ai_summary": "Colombia's navy, backed by US forces, seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean. The excerpt gives no further details about the operation.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Colombia",
+  "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+  "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+  "time": "2026-12-16T04:49:01+00:00",
+  "brief": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
+  "ai_summary": "Three Salvadoran soldiers were killed in Haiti during an anti-gang offensive. The UN has expressed concern over the high death toll in the ongoing offensive in Carrefour, west of Port-au-Prince.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
@@ -13,6 +40,19 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+  "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+  "time": "2026-12-16T04:44:00+00:00",
+  "brief": "Police seek extradition of unnamed suspect arrested abroad on Tuesday.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "New Zealand",
+  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -773,7 +813,7 @@
   "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
   "time": "2026-12-16T00:00:00+00:00",
-  "brief": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
+  "brief": "Iran's security chief says steps to break the US naval blockade are under way alongside efforts to neutralise it.",
   "ai_summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway, alongside efforts to neutralise it. The live coverage headline reports that Tehran is moving to \"break\" the blockade as orders go out.",
   "tags": [
    "SURGE",
@@ -1006,33 +1046,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
-  "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
-  "time": "2026-12-15T22:03:24+00:00",
-  "brief": "Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents.",
-  "ai_summary": "Jesus Ochoa, 44, a US immigration agent, has been charged with second-degree murder in the shooting of Alex Pretti, a nurse who was observing immigration agents. He is accused of firing eight times at Pretti.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Residents return to wrecked homes after deadly Serbia factory blast",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
-  "time": "2026-12-15T22:00:42+00:00",
-  "brief": "Residents of Baric, Serbia returned to shattered homes after a factory explosion killed at least 14 people.",
-  "ai_summary": "Residents of Baric, Serbia, returned to shattered homes after a factory explosion there killed at least 14 people. The blast's effects were severe enough to wreck houses in the area.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "Haiti: Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince (Flash Update n° 2, au 15 décembre 2026)",
   "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-flash-update-ndeg-2-au-15-decembre-2026",
@@ -1071,20 +1084,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-  "time": "2026-12-15T21:45:45+00:00",
-  "brief": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
-  "ai_summary": "German Chancellor Friedrich Merz said the EU will keep \"pressure\" on Russia during Ukraine peace talks. He sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
