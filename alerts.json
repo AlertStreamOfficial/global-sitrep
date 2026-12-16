@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+  "time": "2026-12-16T15:28:51+00:00",
+  "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+  "ai_summary": "CISA warns that attackers are actively exploiting two critical vulnerabilities, one in VMware vCenter Server and one in ONLYOFFICE Workspace, to gain unauthenticated access and execute arbitrary commands. The excerpt names these two flaws as the subject of the warning but does not provide further technical details.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
@@ -2856,19 +2869,6 @@
   "time": "2026-12-15T08:55:30+00:00",
   "brief": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
   "ai_summary": "New attacks use self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems affected by the critical NemesIIS vulnerability, tracked as CVE-2026-142748. The headline states that hackers are automating exploitation of this vulnerability with the malware.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-  "time": "2026-12-15T08:47:51+00:00",
-  "brief": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
-  "ai_summary": "Microsoft is rolling out emergency hotpatch updates to fix Windows startup failures on devices that have the December 2026 hot",
   "tags": [
    "CYBER"
   ],
