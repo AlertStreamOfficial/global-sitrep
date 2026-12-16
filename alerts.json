@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Microsoft fixes Windows Hello issues caused by December updates",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+  "time": "2026-12-16T10:54:04+00:00",
+  "brief": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "CORE Sudan: Influx from South Sudan - 30 November 2026",
   "url": "https://reliefweb.int/report/sudan/core-sudan-influx-south-sudan-30-november-2026",
@@ -200,7 +213,7 @@
   "url": "https://reliefweb.int/report/south-sudan/latest-ipc-report",
   "time": "2026-12-16T09:22:48+00:00",
   "brief": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file. Overview Conflict and displacement, a prolonged El Niño-induced dry spell, a protracted economic crisis, and declining humanitarian assistance are driving a sharp deterioration in acute food…",
-  "ai_summary": "",
+  "ai_summary": "South Sudan's latest IPC report, sourced from the Nutrition Cluster, attributes a sharp deterioration in acute food insecurity to conflict and displacement, a prolonged El Niño-induced dry spell, a protracted economic crisis, and declining humanitarian assistance. The excerpt is truncated and refers to an attached file for the full report.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -214,7 +227,7 @@
   "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-98-15-december-2026",
   "time": "2026-12-16T09:22:27+00:00",
   "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Humanitarian partners strengthen preparedness and response to the risk of Ebola importation. Access to health care compromised for more…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -242,7 +255,7 @@
   "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-rapport-de-situation-ndeg-98-au-15-decembre-2026",
   "time": "2026-12-16T09:18:15+00:00",
   "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS Les partenaires humanitaires renforcent la préparation et la riposte face au risque d’importation d’Ebola. L’accès aux soins…",
-  "ai_summary": "",
+  "ai_summary": "OCHA's",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2930,19 +2943,6 @@
   "time": "2026-12-14T21:56:54+00:00",
   "brief": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
   "ai_summary": "Hackers abused the official notification feed of the Popup Maker WordPress plugin in a supply-chain attack. The attack was used to distribute malicious JavaScript that backdoors WordPress websites.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Official Windows Mailbird installer compromised to push malware",
-  "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-  "time": "2026-12-14T20:59:49+00:00",
-  "brief": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-  "ai_summary": "The official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware. The malware gave attackers access to Windows systems.",
   "tags": [
    "CYBER"
   ],
