@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+  "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T00:25:42+00:00",
+  "brief": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+  "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T00:23:55+00:00",
+  "brief": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034507",
@@ -342,6 +368,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "One in four Israeli terror victims has disability rating above 20% since Oct. 7",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/israel-news/article-918223&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1Gw6kR81XPVBcTeDlLuJsh",
+  "time": "2026-12-15T22:09:14+00:00",
+  "brief": "Some 103,448 victims of terrorism currently live in Israel, 88,688 of whom – approximately 86% – have been recognized since the October 7 massacre ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Suspect in attempted bombing at MacDill Air Force Base back in U.S. - UPI.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.upi.com/Top_News/US/2026/12/15/macdill-air-base-bombing/4921797370305/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw00Fx2pC5G_46xM_sh7_PuS",
   "time": "2026-12-15T22:05:51+00:00",
@@ -432,6 +471,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Terrorism Update Details - at-least-10-persons-including-six- terrorists -two-civilians-and-two ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.satp.org/terrorism-update/at-least-10-persons-including-six-terrorists-two-civilians-and-two-policemen-killed-in-separate-incidents-in-khyber-pakhtunkhwa&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2Ef_3LPYPrdCyMMSUKGMGP",
+  "time": "2026-12-15T21:41:32+00:00",
+  "brief": "Security Forces (SFs) killed two terrorists and injured several others during intelligence-based operations (IBO) targeting terrorist hideouts in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1592,32 +1644,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "When does a hate crime become terrorism ? | News - Al Jazeera",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2pkvYuJ8_Mysbe95JlYJ70",
-  "time": "2026-12-15T15:16:07+00:00",
-  "brief": "After the deadly Milwaukee shooting, how does the US distinguish hate crimes from terrorism , and why does it matter?",
-  "ai_summary": "An Al Jazeera article asks how the United States distinguishes hate crimes from terrorism following a deadly shooting in Milwaukee. It also addresses why that distinction matters.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "The public's access to spy and terrorism court cases is changing - The Independent",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.independent.co.uk/bulletin/news/spy-terrorism-court-cases-tv-b3103176.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2qww6M8WiIGX7CUNtsG-CG",
-  "time": "2026-12-15T15:05:15+00:00",
-  "brief": "The UK government expanded judicial broadcasting rules on Tuesday, making spy and terrorism cases eligible for television broadcast for the first time ...",
-  "ai_summary": "The UK government has expanded judicial broadcasting rules so that spy and terrorism cases are eligible for television broadcast for the first time. The change, announced on a Tuesday, is part of a broader shift in how the public can access these court proceedings.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "bleeping",
