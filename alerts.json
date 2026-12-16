@@ -97,20 +97,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Jamaica: WFP Caribbean Multi Country Office Country Brief December 2026",
-  "url": "https://reliefweb.int/report/jamaica/wfp-caribbean-multi-country-office-country-brief-december-2026",
-  "time": "2026-12-16T11:44:12+00:00",
-  "brief": "Country: Jamaica Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "The World Food Programme (WFP) Caribbean Multi-Country Office has published a country brief",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Jamaica",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "bbc-world",
   "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
@@ -125,20 +111,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine Health Cluster: Household Health Analysis - Rapid Health Cluster Analysis - Report by Oblast, Dec 2026",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-household-health-analysis-rapid-health-cluster-analysis-report-oblast-dec-2026",
-  "time": "2026-12-16T11:30:22+00:00",
-  "brief": "Country: Ukraine Source: Health Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
@@ -150,34 +122,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan Humanitarian Response: WASH Cluster Updates - Cluster Achievements - November 2026",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-response-wash-cluster-updates-cluster-achievements-november-2026",
-  "time": "2026-12-16T10:58:34+00:00",
-  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan Sources: Danish Committee for Aid to Afghan Refugees, UN Children's Fund, WASH Cluster Please refer to the attached Infographic. Key updates WASH Cluster and its partners continued delivering essential WASH assistance…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Health Cluster Ukraine: 2026 Cluster Coordination Performance Monitoring Workshop Report, December 2026",
-  "url": "https://reliefweb.int/report/ukraine/health-cluster-ukraine-2026-cluster-coordination-performance-monitoring-workshop-report-december-2026",
-  "time": "2026-12-16T10:56:29+00:00",
-  "brief": "Country: Ukraine Source: Health Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -219,20 +163,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Malawi Country Brief December 2026",
-  "url": "https://reliefweb.int/report/malawi/wfp-malawi-country-brief-december-2026",
-  "time": "2026-12-16T10:37:03+00:00",
-  "brief": "Country: Malawi Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Malawi",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
@@ -244,76 +174,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "CORE Sudan: Influx from South Sudan - 30 November 2026",
-  "url": "https://reliefweb.int/report/sudan/core-sudan-influx-south-sudan-30-november-2026",
-  "time": "2026-12-16T10:03:52+00:00",
-  "brief": "Countries: Sudan, South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "CORE Sudan: Sudanese Returns from Abroad - 30 November 2026",
-  "url": "https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026",
-  "time": "2026-12-16T10:03:42+00:00",
-  "brief": "Countries: Sudan, Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya, Mauritania, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Overview of Intended Districts of Return for Assisted Returnees, 01 January to 30 November 2026",
-  "url": "https://reliefweb.int/map/afghanistan/overview-intended-districts-return-assisted-returnees-01-january-30-november-2026",
-  "time": "2026-12-16T10:03:32+00:00",
-  "brief": "Country: Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR Sudan - Ethiopian Refugees in Sudan Dashboard as of 30 November 2026",
-  "url": "https://reliefweb.int/report/sudan/unhcr-sudan-ethiopian-refugees-sudan-dashboard-30-november-2026",
-  "time": "2026-12-16T10:03:21+00:00",
-  "brief": "Countries: Sudan, Ethiopia Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: Eritrean Refugees Overview in Sudan (as of 30 November 2026)",
-  "url": "https://reliefweb.int/report/sudan/sudan-eritrean-refugees-overview-sudan-30-november-2026",
-  "time": "2026-12-16T10:03:10+00:00",
-  "brief": "Countries: Sudan, Eritrea Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -372,20 +232,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine: Public Health Situation Analysis (PHSA) (October 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-public-health-situation-analysis-phsa-october-2026",
-  "time": "2026-12-16T09:54:22+00:00",
-  "brief": "Country: Ukraine Sources: Health Cluster, World Health Organization Please refer to the attached file. The terminology, designations and presentation of information in this publication do not constitute or imply any position by Health Cluster Ukraine or the World Health…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
   "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
@@ -441,20 +287,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Al-Hasakeh Governorate - Syria Acute Needs Analysis",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/al-hasakeh-governorate-syria-acute-needs-analysis",
-  "time": "2026-12-16T09:33:08+00:00",
-  "brief": "Country: Syrian Arab Republic Source: REACH Initiative Please refer to the attached file. WHAT IS THE ACUTE NEEDS ANALYSIS? The 2026 Acute Needs Analysis (ANA) seeks to support needs-based prioritisation by identifying populations facing the most acute, life-threatening needs.…",
-  "ai_summary": "The REACH Initiative has published an Acute Needs Analysis for Al-Hasakeh Governorate in the Syrian Arab Republic, with the full document",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
   "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
@@ -468,76 +300,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "South Sudan: Latest IPC Report",
-  "url": "https://reliefweb.int/report/south-sudan/latest-ipc-report",
-  "time": "2026-12-16T09:22:48+00:00",
-  "brief": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file. Overview Conflict and displacement, a prolonged El Niño-induced dry spell, a protracted economic crisis, and declining humanitarian assistance are driving a sharp deterioration in acute food…",
-  "ai_summary": "South Sudan's latest IPC report, sourced from the Nutrition Cluster, attributes a sharp deterioration in acute food insecurity to conflict and displacement, a prolonged El Niño-induced dry spell, a protracted economic crisis, and declining humanitarian assistance. The excerpt is truncated and the full details are contained in an attached file that was not provided.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Central African Republic: Situation Report No. 98, as of 15 December 2026",
-  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-98-15-december-2026",
-  "time": "2026-12-16T09:22:27+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Humanitarian partners strengthen preparedness and response to the risk of Ebola importation. Access to health care compromised for more…",
-  "ai_summary": "The U",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Haiti Humanitarian Flash Update No. 1 (Displacement Following Armed Confrontations in Carrefour and Port-au-Prince), 30 November – 15 December 2026",
-  "url": "https://reliefweb.int/report/haiti/unicef-haiti-humanitarian-flash-update-no-1-displacement-following-armed-confrontations-carrefour-and-port-au-prince-30-november-15-december-2026",
-  "time": "2026-12-16T09:19:29+00:00",
-  "brief": "Country: Haiti Source: UN Children's Fund Please refer to the attached file. Highlights • Since 30 November, armed confrontations in the communes of Carrefour and Port-au-Prince, Ouest Department, have displaced an estimated 30,421 people (8,006 households), 70 per cent of whom…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "CAR: République centrafricaine : Rapport de situation N° 98 au 15 décembre 2026",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-rapport-de-situation-ndeg-98-au-15-decembre-2026",
-  "time": "2026-12-16T09:18:15+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS Les partenaires humanitaires renforcent la préparation et la riposte face au risque d’importation d’Ebola. L’accès aux soins…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "South Sudan Nutrition Cluster - Cluster Coordination Performance Monitoring (December 2026)",
-  "url": "https://reliefweb.int/report/south-sudan/south-sudan-nutrition-cluster-cluster-coordination-performance-monitoring-december-2026",
-  "time": "2026-12-16T09:16:32+00:00",
-  "brief": "Country: South Sudan Sources: Nutrition Cluster, UN Children's Fund Please refer to the attached file. This report provides the findings of the Cluster Performance Monitoring and allows the reporting of good practices, constraints and action points that will be identified and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
   "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
@@ -549,48 +311,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR Sudan - South Sudanese Refugees in Sudan Dashboard, as of 30 November 2026",
-  "url": "https://reliefweb.int/report/sudan/unhcr-sudan-south-sudanese-refugees-sudan-dashboard-30-november-2026",
-  "time": "2026-12-16T09:04:12+00:00",
-  "brief": "Countries: Sudan, South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: Population Dashboard - Overview of Refugees and IDPs in Sudan Dashboard (as of 30 November 2026)",
-  "url": "https://reliefweb.int/report/sudan/sudan-population-dashboard-overview-refugees-and-idps-sudan-dashboard-30-november-2026",
-  "time": "2026-12-16T09:04:00+00:00",
-  "brief": "Country: Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR Sudan - Overview of Refugees and Asylum-seekers in Sudan Dashboard, as of 30 November 2026",
-  "url": "https://reliefweb.int/report/sudan/unhcr-sudan-overview-refugees-and-asylum-seekers-sudan-dashboard-30-november-2026",
-  "time": "2026-12-16T09:03:48+00:00",
-  "brief": "Countries: Sudan, Central African Republic, Chad, Eritrea, Ethiopia, South Sudan, Syrian Arab Republic, Yemen Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
