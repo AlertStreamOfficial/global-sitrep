@@ -343,6 +343,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "Al-Hasakeh Governorate - Syria Acute Needs Analysis",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/al-hasakeh-governorate-syria-acute-needs-analysis",
+  "time": "2026-12-16T09:33:08+00:00",
+  "brief": "Country: Syrian Arab Republic Source: REACH Initiative Please refer to the attached file. WHAT IS THE ACUTE NEEDS ANALYSIS? The 2026 Acute Needs Analysis (ANA) seeks to support needs-based prioritisation by identifying populations facing the most acute, life-threatening needs.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
   "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
@@ -479,20 +493,6 @@
   ],
   "country": "Sudan",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Assisted Afghan Returnees from Pakistan, Iran and other countries (from 06 December to 12 December 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-assisted-afghan-returnees-pakistan-iran-and-other-countries-06-december-12-december-2026",
-  "time": "2026-12-16T09:03:39+00:00",
-  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan, Tajikistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -3191,7 +3191,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034455",
   "time": "2026-12-14T00:02:17+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and continued until 14/12/2026. The headline describes it as a \"Green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
