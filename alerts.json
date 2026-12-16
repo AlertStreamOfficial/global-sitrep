@@ -1,5 +1,47 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T13:16:43+00:00",
+  "brief": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+  "ai_summary": "US envoys Jared Kushner and Steve Witkoff are reported to be attending a Russia-Ukraine prisoner swap. The exch",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034526",
+  "time": "2026-12-16T13:10:06+00:00",
+  "brief": "On 11/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 16/12/2026, and the headline describes it as a \"green\" forest fire notification, though the excerpt does not explain what \"green\" means in this context.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034504",
+  "time": "2026-12-16T13:05:43+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, South Sudan, Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic, South",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034502",
@@ -125,20 +167,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "bbc-world",
-  "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
-  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T12:45:48+00:00",
-  "brief": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-  "ai_summary": "US envoys Jared Kushner and Steve Witkoff are reported to be attending a Russia-Ukraine prisoner swap. The exch",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "aj-all",
   "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
   "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
@@ -165,6 +193,32 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "Poland plans bomb shelter construction drive amid fears of Russian attack | Reuters",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/poland-plans-bomb-shelter-construction-drive-amid-fears-russian-attack-2026-12-16/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3o_tmbkq-VRU70xZS5N3LK",
+  "time": "2026-12-16T12:26:20+00:00",
+  "brief": "Poland is planning to spend around 17 billion zlotys ($4.11 billion) over ​five years to increase the number of bomb shelters for a population ...",
+  "ai_summary": "Poland plans to spend about 17 billion zlotys ($4.11 billion) over five years to increase the number of bomb shelters for its population. The plan comes amid fears of a Russian attack, according to a Reuters report.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Poland",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Car bombing in Odesa injures 1, SBU says - The Kyiv Independent",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://kyivindependent.com/car-bombing-in-odesa-injures-1-sbu-says/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3NIDmqR9hNgJfEOQIUuNdG",
+  "time": "2026-12-16T12:16:45+00:00",
+  "brief": "The incident came days after a car bombing in Kyiv on Dec. 11 that killed four Ukrainian servicemen. Law enforcement classified both car ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
   "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
@@ -175,20 +229,6 @@
    "SURGE"
   ],
   "country": "Tunisia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034504",
-  "time": "2026-12-16T12:08:23+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, South Sudan, Sudan, until 15/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic, South",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
   "region": "Africa"
  },
  {
@@ -282,6 +322,19 @@
    "SURGE"
   ],
   "country": "Taiwan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ndtv.com/world-news/baloch-separatists-say-they-killed-46-pakistani-troops-days-after-reko-diq-bombing-12470505&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw388kpWy9pkJtkJB0eTjjZY",
+  "time": "2026-12-16T10:31:25+00:00",
+  "brief": "The Balochistan Liberation Front (BLF), which claimed responsibility for bombing and hostage killings at the Barrick-operated Reko Diq copper-gold ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
   "region": "Asia"
  },
  {
@@ -485,20 +538,6 @@
   ],
   "country": "Argentina",
   "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034526",
-  "time": "2026-12-16T08:08:37+00:00",
-  "brief": "On 11/12/2026, a forest fire started in Australia, until 16/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 11/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 16/12/2026, and the headline describes it as a \"green\" forest fire notification, though the excerpt does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -1206,19 +1245,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Suspect in attempted bombing at MacDill Air Force Base back in U.S. - UPI.com",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.upi.com/Top_News/US/2026/12/15/macdill-air-base-bombing/4921797370305/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw00Fx2pC5G_46xM_sh7_PuS",
-  "time": "2026-12-15T22:05:51+00:00",
-  "brief": "A Florida man accused of attempting to detonate an explosive device at MacDill Air Force Base in Tampa earlier this year is in federal custody.",
-  "ai_summary": "A",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
   "title": "US Fends off Iran Strike on American Forces in Kuwait at Dawn After Hengam Island Attack",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unitedagainstnucleariran.com/news/us-fends-off-iran-strike-on-american-forces-kuwait-at-dawn-after-hengam-island-attack&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Sov46NGK2f5Mqh5Sm8zh7",
   "time": "2026-12-15T21:48:51+00:00",
@@ -1284,19 +1310,6 @@
   "region": "Europe"
  },
  {
-  "feed": "ga-terror",
-  "title": "Car bomb kills at least 8 in Kabul - The Media Line",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://themedialine.org/breaking-news/car-bomb-kills-at-least-8-in-kabul/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw02TdPc7MwJJ6lDGfbY4X7J",
-  "time": "2026-12-15T21:27:49+00:00",
-  "brief": "A car bomb that exploded on Sunday morning in the Afghan capital Kabul killed at least eight people, including women and children.",
-  "ai_summary": "A car bomb exploded on a Sunday morning in Kabul, Afghanistan, killing at least eight people, including women and children. The report, published by The Media Line, provides no further details about the attack.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
@@ -1347,19 +1360,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Former student arrested after Florida high school bomb threat lockdown | Bradenton Herald",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bradenton.com/news/state/florida/article318571752.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3jOCpZ13UWsdbNGKD1j3P0",
-  "time": "2026-12-15T20:42:35+00:00",
-  "brief": "... student accused of trespassing at Vero Beach High School on Dec. 14 was related to a bomb threat that led to a campus lockdown.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2672,7 +2672,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034467",
   "time": "2026-12-15T00:03:13+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A for",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2927,7 +2927,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034438",
   "time": "2026-12-13T16:01:24+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 14/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in South Sudan, Central African Republic, on 12/12/2026, according to the notification. The fire was reported to last until 14/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
