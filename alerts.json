@@ -15,6 +15,21 @@
  },
  {
   "feed": "aj-all",
+  "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+  "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+  "time": "2026-12-16T09:48:44+00:00",
+  "brief": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "CYBER"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
   "title": "Japan’s yen continues slide, nearing low that triggered intervention",
   "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
   "time": "2026-12-16T09:44:09+00:00",
@@ -179,10 +194,38 @@
  },
  {
   "feed": "reliefweb",
+  "title": "UNHCR Sudan - Overview of Refugees and Asylum-seekers in Sudan Dashboard as of 30 November 2026",
+  "url": "https://reliefweb.int/report/sudan/unhcr-sudan-overview-refugees-and-asylum-seekers-sudan-dashboard-30-november-2026",
+  "time": "2026-12-16T09:03:48+00:00",
+  "brief": "Countries: Sudan, Central African Republic, Chad, Eritrea, Ethiopia, South Sudan, Syrian Arab Republic, Yemen Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "South Sudan 2027 People in Need (PIN) and Targets",
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-2027-people-need-pin-and-targets",
   "time": "2026-12-16T09:03:28+00:00",
   "brief": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan Country Refugee Response Plan (At a glance 2027)",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-country-refugee-response-plan-glance-2027",
+  "time": "2026-12-16T09:03:22+00:00",
+  "brief": "Country: South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -578,34 +621,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen: Sa'dah Governorate Humanitarian Presence (4Ws) October 2026",
-  "url": "https://reliefweb.int/report/yemen/yemen-sadah-governorate-humanitarian-presence-4ws-october-2026",
-  "time": "2026-12-16T07:22:15+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Raymah Governorate Humanitarian Presence (4Ws) October 2026",
-  "url": "https://reliefweb.int/report/yemen/yemen-raymah-governorate-humanitarian-presence-4ws-october-2026",
-  "time": "2026-12-16T07:21:51+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
@@ -896,19 +911,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "IPL auction 2027 live: Player signings, late withdrawals, PSL announcements",
-  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss",
-  "time": "2026-12-16T03:45:00+00:00",
-  "brief": "Live updates on the 2027 IPL player auction, PSL player announcements, withdrawals, salaries and teams.",
-  "ai_summary": "The live coverage covers the 2027 IPL player auction and PSL player announcements, including withdrawals, signings, salaries, and teams. The excerpt provides no further details on specific players, figures, or outcomes.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
