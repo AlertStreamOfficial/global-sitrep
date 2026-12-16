@@ -1,11 +1,25 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+  "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T21:25:11+00:00",
+  "brief": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+  "ai_summary": "The US Supreme Court has agreed to hear Donald Trump's appeal in the E. Jean Carroll case. The excerpt notes that Trump was ordered in 2024 to pay $83.3 million (£65.6 million) to Carroll, a writer, for defaming her.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.7M, Depth:171.3km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
   "time": "2026-12-16T21:22:30+00:00",
   "brief": "On 12/16/2026 9:13:02 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.7M, Depth:171.3km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 struck the Rat Islands in the Aleutian Islands on December 16, 2026, at 21:13 UTC, at a depth of 171.3 km. The alert is classified as green, and the potentially affected population is listed as unknown.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -32,7 +46,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
   "time": "2026-12-16T21:04:10+00:00",
   "brief": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-  "ai_summary": "",
+  "ai_summary": "The Pentagon has approved the first conscientious objector discharge related to the Iran war, according to the headline. The Center on Conscience and War says it has advised more than 200 service members since the war began.",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -1247,20 +1261,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-  "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T16:54:50+00:00",
-  "brief": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-  "ai_summary": "The US Supreme Court has agreed to hear Donald Trump's appeal in the E. Jean Carroll case. The excerpt notes that Trump was ordered in 2024 to pay $83.3 million (£65.6 million) to Carroll, a writer, for defaming her.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Poland plans bomb shelter construction drive amid fears of Russian attack",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.straitstimes.com/world/europe/poland-plans-bomb-shelter-construction-drive-amid-fears-of-russian-attack&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0i3UWsXPJOsN9PME_HSGEN",
@@ -1991,7 +1991,7 @@
   "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
   "time": "2026-12-16T12:29:35+00:00",
   "brief": "Country: Benin Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • The ongoing Quelea birds infestation is worsening crop losses and increasing pressure on preparedness, targeting and resource mobilization. As humanitarian needs continue to rise, the…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3177,7 +3177,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Russia on December 14, 2026, at 10:08 UTC, potentially affecting about 3,000 people at MMI IV or higher. The event was rated green on the alert scale.",
   "tags": [
    "SURGE",
    "REGIONAL"
