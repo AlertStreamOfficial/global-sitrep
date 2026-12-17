@@ -1,5 +1,74 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Booking.com warns of third-party breach exposing ID verification data",
+  "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+  "time": "2026-12-17T20:19:23+00:00",
+  "brief": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+  "ai_summary": "Booking.com is warning customers that a breach at a third-party identity verification provider has exposed potentially sensitive personal information, including identification document data. The excerpt does not provide further details about the scope of the breach or the number of affected users.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034590",
+  "time": "2026-12-17T20:14:37+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Australia, until 17/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 13 December 2026 and was active until 17 December 2026. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034577",
+  "time": "2026-12-17T20:12:49+00:00",
+  "brief": "On 13/12/2026, a forest fire started in South Sudan, until 17/12/2026.",
+  "ai_summary": "A forest fire in South Sudan was reported starting on 13 December 2026 and lasting until 17 December 2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034589",
+  "time": "2026-12-17T20:12:09+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Australia, until 17/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 13 December 2026 and was set to last until 17 December 2026, according to a notification. The headline describes it as a green forest fire notification, but the excerpt provides no further details about the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034500",
+  "time": "2026-12-17T20:11:29+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Ethiopia, South Sudan, until 15/12/2026.",
+  "ai_summary": "A forest fire in Ethiopia and South Sudan was reported as starting on 13 December 2026 and lasting until 15 December 2026. The headline identifies this as a green forest fire notification, but the excerpt provides no further details on its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Senegal, Gambia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034588",
@@ -68,6 +137,19 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Lawyers for Hamas claim terror group poses 'no specific threat' to UK, commission hears",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jewishnews.co.uk/lawyers-for-hamas-claim-terror-group-poses-no-specific-threat-to-uk-commission-hears/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2HiexfPdE93V0sYXq-_1TQ",
+  "time": "2026-12-17T19:32:36+00:00",
+  "brief": "Hamas ... attack outside of Israel and the occupied Palestinian territories.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -294,6 +376,19 @@
   ],
   "country": "Ethiopia",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Maha: MGM Hospital Dean commits suicide in Nagpur amid Winter Session, probe ordered",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehawk.in/news/states-and-uts/maharashtra/maha-mgm-hospital-dean-commits-suicide-in-nagpur-amid-winter-session-probe-ordered&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1yBvwRGU8njNV8ECdBeudX",
+  "time": "2026-12-17T18:12:59+00:00",
+  "brief": "... attack ISL 2026/27: Perović brace helps Bengaluru secure draw in six ... In short. Dean of Mumbai's MGM Hospital, Dr Balaji Phalke, dies by suicide in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -854,20 +949,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034577",
-  "time": "2026-12-17T16:04:52+00:00",
-  "brief": "On 13/12/2026, a forest fire started in South Sudan, until 17/12/2026.",
-  "ai_summary": "A forest fire in South Sudan was reported starting on 13 December 2026 and lasting until 17 December 2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Nigeria",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034556",
   "time": "2026-12-17T16:04:49+00:00",
@@ -893,20 +974,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034500",
-  "time": "2026-12-17T16:03:48+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Ethiopia, South Sudan, until 15/12/2026.",
-  "ai_summary": "A forest fire in Ethiopia and South Sudan was reported as starting on 13 December 2026 and lasting until 15 December 2026. The headline identifies this as a green forest fire notification, but the excerpt provides no further details on its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2393,6 +2460,19 @@
   "region": "Asia"
  },
  {
+  "feed": "ga-terror",
+  "title": "Iraq journalists killed in suicide assault: Police - Inshorts",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://inshorts.com/en/tags/violence&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3skKPR18pymnlvJuTGOA0V",
+  "time": "2026-12-17T06:06:45+00:00",
+  "brief": "Iraq police have reported that two journalists were killed on Monday, after four suicide bombers attacked a television station headquarters in Baghdad ...",
+  "ai_summary": "Iraqi police reported that two journalists were killed on Monday when four suicide bombers attacked a television station headquarters in Baghdad. The excerpt is cut off, so further details about the attack are not available.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Former fighter pilot extradited from Australia to face charges in US",
   "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
@@ -2456,34 +2536,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034534",
-  "time": "2026-12-17T04:04:42+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 13/12/2026 and lasted until 16/12/2026. The notification was labeled \"green,\" but the headline and excerpt provide no further details about the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034533",
-  "time": "2026-12-17T04:02:03+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 13/12/2026 and lasted until 16/12/2026. The information is presented as a \"green\" notification, but no further details about its size, cause, or impact are provided.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2760,19 +2812,6 @@
   "region": "Global"
  },
  {
-  "feed": "bleeping",
-  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-  "time": "2026-12-16T20:42:34+00:00",
-  "brief": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-  "ai_summary": "Hackers are exploiting a critical authentication bypass vulnerability in Fortinet FortiWeb to create backdoor administrator accounts, steal device configurations, and access internal applications. The campaign uses this flaw to create rogue admin accounts on affected devices.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532",
@@ -2959,19 +2998,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Suicide bomber kills six at church in Nigeria - NewsDay Zimbabwe",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://newsday.co.zw/article/suicide-bomber-kills-six-at-church-in-nigeria-2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1djY0NsRSwwYu2xqqz9fWx",
-  "time": "2026-12-16T08:45:56+00:00",
-  "brief": "Suicide bomber kills six at church in Nigeria. A suicide bomber killed ... The blast in Potiskum in Yobe state on Sunday came after an attack ...",
-  "ai_summary": "A suicide bomber killed six people at a church in Nigeria, according to a NewsDay Zimbabwe",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "gdacs",
   "title": "Volcanic eruption is on going for Kanlaon in Philippines",
   "url": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
@@ -3078,19 +3104,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "ga-terror",
-  "title": "Yemen : Al-Qaeda Claims Suicide Attack on Southern Forces in Abyan",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://yemenonline.info/index.php/politics/10537&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw36wwnAAnKzuu-cwzmcZyUT",
-  "time": "2026-12-15T21:07:41+00:00",
-  "brief": "The attack began with a suicide car bomb detonated at the entrance of the brigade's compound, followed by armed clashes between AQAP militants and ...",
-  "ai_summary": "Al-Qaeda (AQAP) claimed responsibility for a suicide attack on southern forces in Abyan, Yemen. The attack opened with a suicide car bomb at the entrance of a brigade's compound, followed by armed clashes between the militants and forces.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "thn",
