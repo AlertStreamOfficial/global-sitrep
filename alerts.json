@@ -14,6 +14,19 @@
  },
  {
   "feed": "aj-all",
+  "title": "Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF",
+  "url": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss",
+  "time": "2026-12-17T09:59:35+00:00",
+  "brief": "CAF faces an urgent race to secure a credible host and restore confidence in its tournament planning.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
   "title": "Philippines votes to impeach Vice President Sara Duterte",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
   "time": "2026-12-17T09:35:43+00:00",
@@ -38,6 +51,19 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Trump prosecutors invoke 9/11 anti- terrorism law over NYC subway attacks",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.the-independent.com/news/world/americas/crime/nyc-subway-federal-terrorism-liang-b3104320.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3nhliMsbBmbJ3h8Px7h02i",
+  "time": "2026-12-17T09:31:57+00:00",
+  "brief": "U.S. prosecutors have used an anti- terrorism law passed after the 9/11 attacks to bring charges this week against two people accused of violent ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -96,16 +122,15 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israel’s new cabinet promises change. What have members said on Palestine?",
+  "title": "‘No innocent people in Gaza’: Israel’s new ministers, in their own words",
   "url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
   "time": "2026-12-17T09:07:21+00:00",
   "brief": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "POLITICS"
+   "SURGE"
   ],
-  "country": "Israel",
+  "country": "Palestine",
   "region": "Middle East"
  },
  {
@@ -113,7 +138,7 @@
   "title": "Philippine Senate votes to impeach VP Sarah Duterte",
   "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
   "time": "2026-12-17T09:04:16+00:00",
-  "brief": "Fifteen of the 20 senators present vote to remove Duterte from office.",
+  "brief": "Fifteen of 20 senators vote to remove Vice President Duterte from office.",
   "ai_summary": "The Philippine Senate voted to impeach Vice President",
   "tags": [
    "SURGE",
@@ -123,32 +148,17 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Health Sector Syria update biweekly national and sub-national health sector coordination 1 - 15 December 2026",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/health-sector-syria-update-biweekly-national-and-sub-national-health-sector-coordination-1-15-december-2026",
-  "time": "2026-12-17T08:53:10+00:00",
-  "brief": "Country: Syrian Arab Republic Source: Health Cluster Please refer to the attached file.",
+  "feed": "ga-terror",
+  "title": "\"Lone wolf\" who plotted to behead King Charles, fly Islamic flag over Buckingham Palace ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/uk-terror-plot-king-charles-behead-ilyas-akhtar-lone-wolf-islamic-terrorism/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1_CSpyQCwcaFXZVLl5KKKy",
+  "time": "2026-12-17T08:49:24+00:00",
+  "brief": "Ilyas Akhtar was convicted of multiple terrorism offenses after setting fires at public sites and plotting to kill members of the royal family.",
   "ai_summary": "",
   "tags": [
-   "CONFLICT",
-   "REGIONAL"
+   "TERRORISM"
   ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Saudi Arabia protecting displaced families from malaria in Aden: from prevention to care",
-  "url": "https://reliefweb.int/report/yemen/saudi-arabia-protecting-displaced-families-malaria-aden-prevention-care-0",
-  "time": "2026-12-17T08:47:37+00:00",
-  "brief": "Countries: Yemen, Saudi Arabia Source: World Health Organization 16 December 2026, Aden, Yemen – The World Health Organization (WHO) is supporting the distribution of long-lasting insecticidal nets to displaced families in Al-Ferdos camp in Aden as part of a wider response…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "thn",
@@ -205,62 +215,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Before a dispute becomes a crisis: How early warning committees help prevent conflict in Somalia",
-  "url": "https://reliefweb.int/report/somalia/dispute-becomes-crisis-how-early-warning-committees-help-prevent-conflict-somalia",
-  "time": "2026-12-17T08:34:47+00:00",
-  "brief": "Country: Somalia Source: Danish Refugee Council In Balad-Hawa, Somalia, community-led Early Warning Committees are helping residents address disagreements through dialogue and prevent tensions from escalating. Through the AHEAD project, supported by the Dutch Ministry of Foreign…",
-  "ai_summary": "Community-led Early Warning Committees in Balad-Hawa, Somalia, are helping residents resolve disagreements through dialogue before they escalate into crises. The work is part of the AHEAD project, which is supported by the Dutch Ministry of Foreign Affairs and reported by the Danish Refugee Council.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Colombia: Una empanada psicosocial: los pequeños gestos que devuelven la dignidad a las personas migrantes | IFRC",
-  "url": "https://reliefweb.int/report/colombia/una-empanada-psicosocial-los-pequenos-gestos-que-devuelven-la-dignidad-las-personas-migrantes-ifrc",
-  "time": "2026-12-17T08:33:10+00:00",
-  "brief": "Countries: Colombia, Benin, Bosnia and Herzegovina, France, Italy, Moldova, Niger, Norway, Türkiye Source: International Federation of Red Cross and Red Crescent Societies Una empanada caliente en la puerta de llegada de un aeropuerto en Colombia. Un voluntario local de…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Colombia",
-  "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Colombia: A psychosocial empanada: the small gestures that restore dignity for migrants | IFRC",
-  "url": "https://reliefweb.int/report/colombia/psychosocial-empanada-small-gestures-restore-dignity-migrants-ifrc",
-  "time": "2026-12-17T08:33:07+00:00",
-  "brief": "Countries: Colombia, Benin, Bosnia and Herzegovina, France, Italy, Mexico, Moldova, Niger, Norway, Türkiye, United States of America Source: International Federation of Red Cross and Red Crescent Societies A warm empanada at an airport arrival gate in Colombia. A trusted local…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Colombia",
-  "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine: CRSV Context and Response Brief – December 2026",
-  "url": "https://reliefweb.int/report/ukraine/crsv-context-and-response-brief-december-2026",
-  "time": "2026-12-17T08:31:06+00:00",
-  "brief": "Country: Ukraine Source: Gender Based Violence Area of Responsibility Please refer to the attached files. This brief provides an overview of conflict-related sexual violence (CRSV) in Ukraine, including the national legal and policy framework, key response and coordination…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
@@ -288,48 +242,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: Protecting children from violence: Eastern Mediterranean countries strengthen commitments to prevention and care",
-  "url": "https://reliefweb.int/report/world/protecting-children-violence-eastern-mediterranean-countries-strengthen-commitments-prevention-and-care",
-  "time": "2026-12-17T08:25:02+00:00",
-  "brief": "Country: World Source: World Health Organization 15 December 2026 – Countries in the World Health Organization (WHO) Eastern Mediterranean Region made 25 new pledges to prevent and respond to violence against children at the Second Global Ministerial Conference on Ending…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 14 Dec 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-14-dec-2026",
-  "time": "2026-12-17T08:20:35+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Uganda Source: Africa Centres for Disease Control and Prevention Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Insecurity hampers Democratic Republic of the Congo’s Ebola response",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/insecurity-hampers-democratic-republic-congos-ebola-response",
-  "time": "2026-12-17T08:20:25+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: World Health Organization **Mabalako, Democratic Republic of the Congo—**Like his colleagues, nurse Augustin Kakule works day and night shifts at Mabalako General Referral Hospital in North Kivu, a province in eastern Democratic…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
   "url": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
@@ -341,34 +253,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 12 Dec 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-12-dec-2026",
-  "time": "2026-12-17T08:18:19+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Uganda Source: Africa Centres for Disease Control and Prevention Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Angola Steps Up the Fight Against Tuberculosis",
-  "url": "https://reliefweb.int/report/angola/angola-steps-fight-against-tuberculosis",
-  "time": "2026-12-17T08:17:30+00:00",
-  "brief": "Country: Angola Source: World Health Organization Angola plans to intensify the fight against tuberculosis by expanding early diagnosis, adopting shorter treatment regimens, and strengthening community-based follow-up to reduce treatment dropout rates and improve cure rates.…",
-  "ai_summary": "Angola plans to intensify its fight against tuberculosis by expanding early diagnosis, adopting shorter treatment regimens, and strengthening community-based follow-up. The goal is to reduce treatment dropout rates and improve cure rates, according to the World Health Organization.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Angola",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -453,20 +337,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Door to door, safeguarding the future of children in Angola",
-  "url": "https://reliefweb.int/report/angola/door-door-safeguarding-future-children-angola",
-  "time": "2026-12-17T08:06:02+00:00",
-  "brief": "Country: Angola Source: World Health Organization At the end of a long day’s work, when the heat begins to ease and many families are getting ready to return home, Nelma Guerra still has many doors to knock on. Some mothers welcome the vaccination teams with confidence. Others…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Angola",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "10 civilians, 6 terrorists killed in Pakistan's Balochistan - Facebook",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/XinhuaNewsAgency/videos/10-civilians-6-terrorists-killed-in-pakistans-balochistan/2158034001486201/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1IvDW2_xQIrGUpbZSa-o0o",
@@ -546,6 +416,19 @@
   ],
   "country": "Argentina",
   "region": "South America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Judge grills DOJ on why it's just now trying to deport alleged terrorist who's lived in Kentucky ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnn.com/2026/12/16/politics/judge-grills-doj-iraq-war-terrorist-deportation&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2obF8E_q_0KIHWQdB_BtRI",
+  "time": "2026-12-17T08:02:15+00:00",
+  "brief": "Schneider said that only this year could the DOJ use the Alien Terrorist Removal Court, which imposes special procedures allowing the government to ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -657,20 +540,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: DRC: As fastest-growing Ebola outbreak on record spreads, nearly 45% of IRC-surveyed households delay or avoid care out of fear",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/drc-fastest-growing-ebola-outbreak-record-spreads-nearly-45-irc-surveyed-households-delay-or-avoid-care-out-fear",
-  "time": "2026-12-17T07:33:06+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: International Rescue Committee The outbreak has passed 6,600 deaths and is already the second largest on record. Almost 1 in 2 households surveyed in five Beni health areas delayed or avoided seeking healthcare out of fear of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Death toll rises to 33 in India coal mine explosion",
   "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
@@ -723,34 +592,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: UN80 Initiative Final Progress Report | 15 December 2026",
-  "url": "https://reliefweb.int/report/world/un80-initiative-final-progress-report-15-december-2026",
-  "time": "2026-12-17T07:09:11+00:00",
-  "brief": "Country: World Sources: UN Secretary-General, United Nations Please refer to the attached files. UN80 reforms deliver a leaner Secretariat, stronger mandate discipline and new ways for the UN system to work together Secretary-General’s final progress report takes stock of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Joint UNICEF-WHO-Ministry of Health Situation Report No. 4 (Syria Polio Outbreak Response), 13 December 2026",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-4-syria-polio-outbreak-response-13-december-2026",
-  "time": "2026-12-17T07:01:29+00:00",
-  "brief": "Country: Syrian Arab Republic Sources: Government of the Syrian Arab Republic, UN Children's Fund, World Health Organization Please refer to the attached file. SITUATION OVERVIEW As of 13 December 2026, Syria has reported three confirmed cases of variant poliovirus type 1…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "Massive fire engulfs Texas petrochemical plant",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
@@ -790,20 +631,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Humanitarian Action for Children 2027 - Sudan",
-  "url": "https://reliefweb.int/report/sudan/humanitarian-action-children-2027-sudan",
-  "time": "2026-12-17T06:39:05+00:00",
-  "brief": "Country: Sudan Source: UN Children's Fund Please refer to the attached file. Highlights After nearly four years of conflict, the Sudan is home to an entire generation of children at risk. Children have experienced repeated displacement, hunger, disease and disrupted essential…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month | Reuters",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3mPTqy8hKwOeHjZkiOVHfB",
@@ -814,48 +641,6 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "OPT Protection Cluster | Civilian Self Protection in the West Bank, including East Jerusalem | Research Report (December 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-protection-cluster-civilian-self-protection-west-bank-including-east-jerusalem-research-report-december-2026",
-  "time": "2026-12-17T06:35:33+00:00",
-  "brief": "Country: occupied Palestinian territory Sources: Protection Cluster, UN Office of the High Commissioner for Human Rights Please refer to the attached file. Introduction Intensive state-backed Israeli settler violence and dispossession are rapidly expanding in the occupied West…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Humanitarian Action for Children 2027 - South Sudan",
-  "url": "https://reliefweb.int/report/south-sudan/humanitarian-action-children-2027-south-sudan",
-  "time": "2026-12-17T06:30:16+00:00",
-  "brief": "Country: South Sudan Source: UN Children's Fund Please refer to the attached file. Highlights South Sudan faces critical humanitarian needs heading into 2027, brought about by conflict, displacement, climate shocks, economic fragility, disease outbreaks and the crisis in the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Humanitarian Action for Children 2027 - Afghanistan",
-  "url": "https://reliefweb.int/report/afghanistan/humanitarian-action-children-2027-afghanistan",
-  "time": "2026-12-17T06:26:15+00:00",
-  "brief": "Country: Afghanistan Source: UN Children's Fund Please refer to the attached file. Highlights The humanitarian crisis in Afghanistan is becoming more concentrated and severe. As shocks compound structural vulnerabilities, the population facing the most acute needs has increased…",
-  "ai_summary": "UNICEF's *Humanitarian Action",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
   "region": "Asia"
  },
  {
@@ -906,20 +691,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Gaza: Israeli Forces Kill, Wound Children [EN/AR]",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-kill-wound-children-enar",
-  "time": "2026-12-17T06:12:55+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Human Rights Watch Please refer to the attached file. Targeted Shooting, Stray Bullets Put Civilians at Risk (Beirut) – The Israeli military is killing and wounding Palestinian civilians in Gaza, including children, near the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
   ],
   "country": "Palestine",
   "region": "Middle East"
@@ -1133,19 +904,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Arabs bear the brunt of anti-govt protests in Israel",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
-  "time": "2026-12-17T04:17:18+00:00",
-  "brief": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
-  "ai_summary": "Arab citizens in Israel are reportedly facing attacks and racist abuse during ongoing right-wing demonstrations against Gadi Eisenkot. The headline characterizes Arabs as bearing the brunt of anti-government protests in Israel.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -2187,32 +1945,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Kodiak's Declination: $1100 a Month to a “Union” and a Terrorism Financing Case",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jdsupra.com/legalnews/kodiak-s-declination-1-100-a-month-to-a-2251917/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0VcwkV1vs5XexRVaw_7ME2",
-  "time": "2026-12-16T20:06:03+00:00",
-  "brief": "Kodiak's Declination: $1,100 a Month to a “Union” and a Terrorism Financing Case ... Terrorist Organization and a Specially Designated Global Terrorist .",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Would-be lone wolf terrorist who wanted to 'behead' royal family jailed | ITV News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.itv.com/news/2026-12-16/would-be-lone-wolf-terrorist-who-wanted-to-behead-royal-family-jailed&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0EwEhlDKZXwHKwWliuLgo3",
-  "time": "2026-12-16T20:04:29+00:00",
-  "brief": "A would-be “lone wolf” terrorist who wrote that he would “behead” the Royal Family as he readied himself for a mass casualty attack has been ...",
-  "ai_summary": "A would-be \"lone wolf\" terrorist who wrote that he would \"behead\" the Royal Family while preparing a mass casualty attack has been jailed, according to ITV News. The excerpt is truncated, so the sentence length, the offender's name, and other details of the case are not stated.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532",
@@ -2239,19 +1971,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "ga-terror",
-  "title": "Middle District of Florida | MacDill Air Force Base Bomber Arrested - Department of Justice",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.justice.gov/usao-mdfl/pr/macdill-air-force-base-bomber-arrested&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0S_B5HsRQzUzlNk3Mdk_0N",
-  "time": "2026-12-16T20:01:39+00:00",
-  "brief": "“I commend the members of the FBI's Joint Terrorism Task Force for their swift investigation and capture of this fugitive.” “You can run, but you ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
