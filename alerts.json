@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+  "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "time": "2026-12-17T18:55:47+00:00",
+  "brief": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "From the \"Three No's\" to the Abraham Accords: How Terrorist Attacks on Two - Stanford University",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://fsi.stanford.edu/events/three-nos-abraham-accords-how-terrorist-attacks-two-american-embassies-put-sudan-and-israel&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw13vKukf4LuamI8d35_7B3q",
@@ -3111,19 +3124,6 @@
   "time": "2026-12-15T12:40:00+00:00",
   "brief": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did…",
   "ai_summary": "By Q4 2026",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-  "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-  "time": "2026-12-15T12:35:00+00:00",
-  "brief": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to…",
-  "ai_summary": "According to Defused Cyber, a suspected AI agent",
   "tags": [
    "CYBER"
   ],
