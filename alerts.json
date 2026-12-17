@@ -18,7 +18,7 @@
   "url": "https://reliefweb.int/report/sudan/essential-commodities-prices-availability-and-market-actors-perceptions-november-2026",
   "time": "2026-12-17T11:13:08+00:00",
   "brief": "Country: Sudan Source: International Food Policy Research Institute Please refer to the attached file. Key Takeaways | November 2026 Food and agricultural input prices rose across Sudan’s monitored markets in November 2026. Wheat grain, sorghum, millet, wheat flour, rice,…",
-  "ai_summary": "",
+  "ai_summary": "The International Food Policy",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -38,6 +38,19 @@
    "POLITICS"
   ],
   "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+  "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
+  "time": "2026-12-17T10:58:02+00:00",
+  "brief": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
   "region": "Europe"
  },
  {
@@ -66,6 +79,20 @@
    "REGIONAL"
   ],
   "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
+  "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
+  "time": "2026-12-17T10:49:08+00:00",
+  "brief": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
+  "ai_summary": "The Democratic Republic of Congo has responded to a Belgian investigation into the family of President Tshisekedi. Kinshasa has also suspended the French broadcaster TV5Monde for 78 days over its coverage of that investigation.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Democratic Republic of the Congo",
   "region": "Africa"
  },
  {
@@ -541,7 +568,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/uk-terror-plot-king-charles-behead-ilyas-akhtar-lone-wolf-islamic-terrorism/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1_CSpyQCwcaFXZVLl5KKKy",
   "time": "2026-12-17T08:49:24+00:00",
   "brief": "Ilyas Akhtar was convicted of multiple terrorism offenses after setting fires at public sites and plotting to kill members of the royal family.",
-  "ai_summary": "",
+  "ai_summary": "Ilyas Akhtar, described in the headline as a \"lone wol",
   "tags": [
    "TERRORISM"
   ],
@@ -1058,19 +1085,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Tunisia is in revolt again, but this time it is different",
-  "url": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
-  "time": "2026-12-17T06:25:33+00:00",
-  "brief": "Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Tunisia",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
@@ -1108,19 +1122,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
-  "url": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
-  "time": "2026-12-17T05:59:54+00:00",
-  "brief": "Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1697,7 +1698,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kwch.com/2026/12/16/man-charged-correspondents-dinner-case-pleads-not-guilty/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1P_cxfj89EkfMGra9ezu_k",
   "time": "2026-12-17T00:12:37+00:00",
   "brief": "Prosecutors added a charge of “ terrorism while armed” ahead of a September trial for Cole Allen. The API failed to deliver the resource. A man ...",
-  "ai_summary": "",
+  "ai_summary": "A man charged in the Corresp",
   "tags": [
    "TERRORISM"
   ],
