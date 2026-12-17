@@ -15,20 +15,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israel’s new cabinet promises change. What have members said on Palestine?",
-  "url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
-  "time": "2026-12-17T09:07:21+00:00",
-  "brief": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
   "title": "Philippine Senate votes to impeach VP Sarah Duterte",
   "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
   "time": "2026-12-17T09:04:16+00:00",
@@ -97,6 +83,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "thn",
+  "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+  "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+  "time": "2026-12-17T08:47:35+00:00",
+  "brief": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's…",
+  "ai_summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump vetoes Epstein files bill minutes before deadline",
   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
@@ -123,6 +122,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "thn",
+  "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+  "time": "2026-12-17T08:36:28+00:00",
+  "brief": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a…",
+  "ai_summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway appliances to gain root access, install persistent malicious files, and delete log entries, according to Barracuda. The appliances filter organizations' email, and the company has released a fix.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -179,6 +191,19 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "thn",
+  "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+  "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+  "time": "2026-12-17T08:30:11+00:00",
+  "brief": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United Arab Emirates",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -617,6 +642,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "A 'lone wolf' who plotted to behead King Charles III sentenced to 20 years - reflector.com",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reflector.com/news/national/a-lone-wolf-who-plotted-to-behead-king-charles-iii-sentenced-to-20-years/article_270deda7-0c3a-5505-bf44-2feb7af7b022.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3qjzR7tU6Aajia8oNbyl1P",
+  "time": "2026-12-17T07:18:47+00:00",
+  "brief": "... terrorist attack . “As a certain consequence, fear would have spread ... What motivated Ilyas Akhtar to plan terrorist attacks ? How did ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "thn",
   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
@@ -649,7 +687,7 @@
   "url": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-4-syria-polio-outbreak-response-13-december-2026",
   "time": "2026-12-17T07:01:29+00:00",
   "brief": "Country: Syrian Arab Republic Sources: Government of the Syrian Arab Republic, UN Children's Fund, World Health Organization Please refer to the attached file. SITUATION OVERVIEW As of 13 December 2026, Syria has reported three confirmed cases of variant poliovirus type 1…",
-  "ai_summary": "",
+  "ai_summary": "Situation Report No. 4 from UNICEF",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -709,6 +747,19 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month | Reuters",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3mPTqy8hKwOeHjZkiOVHfB",
+  "time": "2026-12-17T06:37:43+00:00",
+  "brief": "The military said it repulsed the insurgents after they tried to launch \" terrorist activities\" on ​a coastal highway. \"The terrorists resorted to ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -779,6 +830,19 @@
   "region": "Africa"
  },
  {
+  "feed": "bbc-world",
+  "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+  "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T06:22:05+00:00",
+  "brief": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+  "ai_summary": "India and the EU have signed a landmark trade deal, described as the \"mother of all deals,\" that aims to open markets and reshape their ties. The agreement comes amid U.S. President Trump's global tariff wars, which are reshaping international trade.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Kan's Blanket Ban on Calling MKs 'Terror Supporters' Ignores Reality - Opinion - Haaretz",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.haaretz.com/opinion/2026-12-17/ty-article-opinion/.premium/kans-blanket-ban-on-calling-mks-terror-supporters-ignores-reality/000001a2-80a4-d3e4-adb3-f5ed24c80000&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0kKSnK6QNrQb-WuAStUdpY",
@@ -838,7 +902,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wflx.com/2026/12/16/man-charged-correspondents-dinner-case-pleads-not-guilty/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1r3aIeuPWI4nfOTcr8e6Rh",
   "time": "2026-12-17T05:46:52+00:00",
   "brief": "Prosecutors added a charge of “ terrorism while armed” ahead of a September trial for Cole Allen. A man charged in the April White House ...",
-  "ai_summary": "",
+  "ai_summary": "Cole Allen, the man charged in the case invol",
   "tags": [
    "TERRORISM"
   ],
@@ -857,6 +921,19 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Colombia: 1400 attacks this year, half the country at extreme risk, and a growing explosive ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.escudodigital.com/en/world/latin-america/colombia-1400-attacks-this-year-half-the-country-at-extreme-risk-and-a-growing-explosive-drone-threat.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1H9Ie6MbW3q9bbEgvnQDBO",
+  "time": "2026-12-17T05:34:38+00:00",
+  "brief": "... attacks increased by 17%, according to the Ministry of Defense of that country. And as an annual reference, more than 1,400 terrorist acts are ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Colombia",
+  "region": "South America"
  },
  {
   "feed": "aj-all",
@@ -1192,6 +1269,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "'NAZA' examines civilian casualties of Israel's war in Gaza | Season 2026 - PBS",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pbs.org/video/naza-1797458986/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw27AJ2D4Ky1Ej0c1HEy2Vu-",
+  "time": "2026-12-17T03:29:28+00:00",
+  "brief": "It's also the title of a documentary examining how the Israeli military has carried out its campaign in Gaza since the Hamas terrorist attack of Oct.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "BBC to be funded by 150-pound fee for all UK households",
   "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
@@ -1229,6 +1319,19 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+  "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+  "time": "2026-12-17T02:50:50+00:00",
+  "brief": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1771,7 +1874,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fdd.org/podcasts/the-un-at-a-crossroads-terrorism-great-power-politics-and-reform/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2lx85Dhl8rH4ISPo0TRZ_j",
   "time": "2026-12-16T22:21:00+00:00",
   "brief": "... terrorism . Bill Roggio is joined by FDD Senior Fellow and former ... terrorism have complicated the team's work. Bill and Edmund discuss ...",
-  "ai_summary": "",
+  "ai_summary": "The FDD piece \"The UN",
   "tags": [
    "TERRORISM"
   ],
@@ -2028,19 +2131,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "In lesson from flydubai attack , Israel's Civil Aviation Authority to vet foreign airlines",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/in-lesson-from-flydubai-attack-israels-civil-aviation-authority-to-vet-foreign-airlines/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3pnKT2KvvVniAdlkAJmbe4",
-  "time": "2026-12-16T20:44:08+00:00",
-  "brief": "New Transportation Minister Terner makes decision after discussing foiled terrorist ... terror attack aboard flydubai Flight 1073 on September 30. The ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
@@ -2052,45 +2142,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pasni Attack Videos Emerge As Pakistan Launches Security Operation In Balochistan | World News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DAfImmRShYVw&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3jaapncCCt-nm6pixyYUHg",
-  "time": "2026-12-16T20:37:21+00:00",
-  "brief": "Pakistan Army In Terror As TTP Blows Up War Vehicles Like Toys In KPK, Munir's Men Bleed ... Terror Attack | IGR. India Global Review•2.5M views.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "India, Belgium condemn Pahalgam terror attack , call for global action against terrorism",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://newsonair.gov.in/india-belgium-condemn-pahalgam-terror-attack-call-for-global-action-against-terrorism/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1VNys30sup7CtdemMsN1Mf",
-  "time": "2026-12-16T20:34:21+00:00",
-  "brief": "India, Belgium condemn Pahalgam terror attack , call for global action against terrorism ... act together against terrorist networks, their safe ...",
-  "ai_summary": "India and Belgium have condemned the Pahalgam terror attack and called for global action against terrorism. The excerpt also indicates that they urged countries to act together against terrorist networks and their safe havens.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "British man jailed over plot to attack soldiers and behead royal family members | Euronews",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.euronews.com/2026/12/16/british-man-jailed-over-plot-to-attack-soldiers-and-behead-royal-family-members&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1NdKLArm-WFkbK_DIz9vHA",
-  "time": "2026-12-16T20:33:47+00:00",
-  "brief": "A British court has sentenced a 22-year-old man to 20 years in prison for plotting to commit terrorist attacks , including beheading members of the ...",
-  "ai_summary": "A British court sentenced a 22-year-old man to 20 years in prison for plotting terrorist attacks, including beheading members of the royal family. The excerpt is cut off, so the details of the plot, such as the targets of the planned attack on soldiers, are not specified.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2150,7 +2201,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532",
   "time": "2026-12-16T20:02:55+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, beginning on 15 December 2026 and lasting until 17 December 2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2794,19 +2845,6 @@
   "region": "Asia"
  },
  {
-  "feed": "bbc-world",
-  "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-  "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T00:23:55+00:00",
-  "brief": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-  "ai_summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business, which the headline describes as a $200 million migrant bail empire. The headline characterizes the business's founders as facing \"disturbing allegations of abuse,\" though the excerpt does not provide further details about the claims or their outcome.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034522",
@@ -3270,19 +3308,6 @@
   "region": "North America"
  },
  {
-  "feed": "thn",
-  "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-  "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-  "time": "2026-12-14T13:16:08+00:00",
-  "brief": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly…",
-  "ai_summary": "Threat actors compromised the \"zotero-mcp-server\" Python package, which connects AI assistants to Zotero, and used it to deliver a malware loader targeting Windows and macOS systems. The excerpt describes the package as allowing AI assistants to directly interact with Zotero, but it is cut off and provides no further details on the attack.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "cisa",
   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
   "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
@@ -3295,32 +3320,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "thn",
-  "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-  "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-  "time": "2026-12-14T11:40:03+00:00",
-  "brief": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might…",
-  "ai_summary": "CI/CD pipeline security depends on controlling who can modify workflows, which production systems jobs can access, and how deployment credentials are used. The excerpt states that CI/CD workflows with production access should be governed like any other privileged identity.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-  "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-  "time": "2026-12-14T10:59:08+00:00",
-  "brief": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company…",
-  "ai_summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, according to the company. The malware gave a potential attacker a way into affected computers.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
