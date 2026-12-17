@@ -125,7 +125,7 @@
   "url": "https://reliefweb.int/report/sudan/humanitarian-action-children-2027-sudan",
   "time": "2026-12-17T06:39:05+00:00",
   "brief": "Country: Sudan Source: UN Children's Fund Please refer to the attached file. Highlights After nearly four years of conflict, the Sudan is home to an entire generation of children at risk. Children have experienced repeated displacement, hunger, disease and disrupted essential…",
-  "ai_summary": "",
+  "ai_summary": "UNICEF's *Humanitarian Action for Children 2027* report on",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -262,7 +262,7 @@
   "url": "https://reliefweb.int/report/chile/chile-wildfires-2026-dref-operational-review-mdrcl018-mdrcl019",
   "time": "2026-12-17T06:07:02+00:00",
   "brief": "Country: Chile Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Snapshot of Findings The two operations drew on existing Chilean Red Cross capacities, especially at HQ level, and supported the delivery of assistance,…",
-  "ai_summary": "",
+  "ai_summary": "This operational",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -379,6 +379,20 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+  "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T05:13:55+00:00",
+  "brief": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+  "ai_summary": "Ukrainian President Zelensky called Trump's remark that Ukraine does not want a peace deal \"nonsense.\" He said Trump's",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 16.12.2026 midnight)",
   "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-16122026-midnight",
@@ -450,7 +464,7 @@
   "url": "https://reliefweb.int/report/fiji/fiji-neoc-situation-report-13-national-drought-response-2026",
   "time": "2026-12-17T04:46:11+00:00",
   "brief": "Country: Fiji Source: Government of Fiji Please refer to the attached file. National response and actions Day 28 of 30. The State of National Disaster runs from 18 November to 17 December 2026. NEOC remains at RED. The operational period covers 7–15 December. National water…",
-  "ai_summary": "",
+  "ai_summary": "Fiji's Government issued",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1328,6 +1342,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+  "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T00:18:13+00:00",
+  "brief": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
