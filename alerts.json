@@ -1,6 +1,34 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034578",
+  "time": "2026-12-17T16:07:33+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Central African Republic, South Sudan, until 17/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ghana",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034563",
+  "time": "2026-12-17T16:05:38+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Ghana, until 17/12/2026.",
+  "ai_summary": "A forest fire in Ghana started on 13/12/2026 and was reported as lasting until 17/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ghana",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034577",
   "time": "2026-12-17T16:04:52+00:00",
@@ -103,7 +131,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573",
   "time": "2026-12-17T16:02:59+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, beginning on 15 December 2026 and lasting until 17 December 2026. The notification is categorized as \"green,\" but the excerpt provides no further details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -398,7 +426,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.law.com/newyorklawjournal/2026/12/17/terrorism-forfeiture-and-the-cartel-supply-chain/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3EACkcUpwhT5M_FfsRG1N9",
   "time": "2026-12-17T14:43:59+00:00",
   "brief": "Pryor Cashman attorneys Sid Kamaraju, David Abramowicz and Daniel Pohlman discuss how the government is using terrorism forfeiture law to seize ...",
-  "ai_summary": "",
+  "ai_summary": "The article, by Pryor Cashman attorneys Sid Kamaraju, David Abramowicz, and Daniel Pohlman, discusses how the government is using terrorism forfeiture law to seize assets. The excerpt is cut off before it identifies what those assets are or how the law conn",
   "tags": [
    "TERRORISM"
   ],
@@ -1130,20 +1158,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ghana",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034563",
-  "time": "2026-12-17T12:12:57+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Ghana, until 17/12/2026.",
-  "ai_summary": "A forest fire in Ghana started on 13/12/2026 and was reported as lasting until 17/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ghana",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2660,20 +2674,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034530",
-  "time": "2026-12-16T16:01:34+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Australia, until 16/12/2026.",
-  "ai_summary": "A forest fire in Australia started on 13/12/2026 and continued until 16/12/2026. The headline describes it as a green forest fire notification, but no further details about its size, cause, or impact are provided.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
