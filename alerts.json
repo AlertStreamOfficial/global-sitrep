@@ -133,7 +133,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Five countries to receive first ever payouts from UN climate fund",
+  "title": "Five countries to receive first loss and damage payouts from UN climate fund",
   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T16:38:34+00:00",
   "brief": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
@@ -662,7 +662,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://thehill.com/opinion/national-security/6285268-isis-online-propaganda-us-convictions/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0ae-Oa9qnbzgGwn9YN9JNd",
   "time": "2026-12-17T14:58:38+00:00",
   "brief": "Among Khattab's online publications were ones that celebrated terrorist attacks and mass shootings inside the U.S. ... attack and ISIS as their defender ...",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "TERRORISM"
   ],
@@ -1600,7 +1600,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected:…",
-  "ai_summary": "",
+  "ai_summary": "A vulnerability in the Lantronix Inc. EDS5000 could allow an unauthenticated attacker to make a root-privileged service create or over",
   "tags": [
    "SURGE",
    "CYBER"
