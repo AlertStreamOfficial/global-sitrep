@@ -28,6 +28,34 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Trump defends decision to veto Epstein bill",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+  "time": "2026-12-17T08:37:10+00:00",
+  "brief": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+  "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+  "time": "2026-12-17T08:35:06+00:00",
+  "brief": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Nepal",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "Before a dispute becomes a crisis: How early warning committees help prevent conflict in Somalia",
   "url": "https://reliefweb.int/report/somalia/dispute-becomes-crisis-how-early-warning-committees-help-prevent-conflict-somalia",
@@ -54,6 +82,20 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US House rejects $1.15 trillion defence bill for third time",
+  "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+  "time": "2026-12-17T08:28:33+00:00",
+  "brief": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -96,6 +138,19 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
+  "url": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
+  "time": "2026-12-17T08:19:51+00:00",
+  "brief": "Some claim that AI may already surpass human intelligence. What does that mean for us all?",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -321,7 +376,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034499",
   "time": "2026-12-17T08:01:58+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan on 15/12/2026, according to a notification titled \"Green forest fire notification in South Sudan.\" The excerpt gives no further details, such as the fire's size, cause, location within the country, or when it ended beyond the same date.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1174,19 +1229,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Far-right Tommy Robinson avoids jail for harassing journalists",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
-  "time": "2026-12-17T02:20:35+00:00",
-  "brief": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
-  "ai_summary": "British anti-Islam activist",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "MacDill Air Force Base attempted bombing defendant wanted to attack 'Epstein pedophiles'",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DJV979c-syZI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3cVGYa_eRnVnWY3xJyS3rm",
@@ -1252,19 +1294,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Security Council fails to break deadlock over next UN secretary-general",
-  "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-  "time": "2026-12-17T01:48:50+00:00",
-  "brief": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
-  "ai_summary": "The UN Security Council failed to break its deadlock over selecting the next UN secretary-general. A Wednesday straw poll reflected divisions among the Council's five permanent members",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "British terrorist jailed over attack plot against Royal Family | 9 News Australia - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/QpRrlCszPxg&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1GJkwVZlAld-oogKF0d1TQ",
@@ -1315,33 +1344,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
-  "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
-  "time": "2026-12-17T01:24:52+00:00",
-  "brief": "Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.",
-  "ai_summary": "Argentina has susp",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Argentina",
-  "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-  "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-  "time": "2026-12-17T01:02:48+00:00",
-  "brief": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-  "ai_summary": "Iraq is strengthening economic ties with the United States while working to curb the influence of Iran-backed armed groups, according to the report. The headline also indicates that Baghdad is courting major US oil companies as part of this balancing act.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
