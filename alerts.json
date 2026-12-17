@@ -1,5 +1,89 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Humanitarian Operational Presence (3W) - North-eastern Region (July–September 2026)",
+  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-north-eastern-region-july-september-2026",
+  "time": "2026-12-17T14:09:57+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Kenya Country Brief, November 2026",
+  "url": "https://reliefweb.int/report/kenya/wfp-kenya-country-brief-november-2026-0",
+  "time": "2026-12-17T14:09:51+00:00",
+  "brief": "Country: Kenya Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Kenya",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Northern Region (July–September 2026)",
+  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-northern-region-july-september-2026",
+  "time": "2026-12-17T14:08:28+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Highlands (July–September 2026)",
+  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-highlands-july-september-2026",
+  "time": "2026-12-17T14:07:09+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Region (July–September 2026)",
+  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-region-july-september-2026",
+  "time": "2026-12-17T14:05:25+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T14:05:07+00:00",
+  "brief": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+  "ai_summary": "Trump vetoed a bill that would have required his administration to release more files connected to the late sex offender Jeffrey Epstein, according to the headline and excerpt. The veto was reportedly issued minutes before the deadline.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
@@ -410,20 +494,6 @@
   "region": "Africa"
  },
  {
-  "feed": "bbc-world",
-  "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T12:13:04+00:00",
-  "brief": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-  "ai_summary": "Trump vetoed a bill that would have required his administration to release more files connected to the late sex offender Jeffrey Epstein, according to the headline and excerpt. The veto was reportedly issued minutes before the deadline.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ghana",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034563",
@@ -494,20 +564,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "Joint Government of Bangladesh - SPN breakdown Bhasan Char as of November 2026",
-  "url": "https://reliefweb.int/report/bangladesh/joint-government-bangladesh-spn-breakdown-bhasan-char-november-2026",
-  "time": "2026-12-17T12:04:33+00:00",
-  "brief": "Countries: Bangladesh, Myanmar Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Senegal, Gambia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034560",
@@ -520,20 +576,6 @@
   ],
   "country": "Senegal",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Children in Ukraine experienced twice as many drone strikes near their homes in 2026",
-  "url": "https://reliefweb.int/report/ukraine/children-ukraine-experienced-twice-many-drone-strikes-near-their-homes-2026",
-  "time": "2026-12-17T12:04:27+00:00",
-  "brief": "Country: Ukraine Source: Save the Children Children in Ukraine were near drone attacks more than twice as often in 2026 compared to 2025, new Save the Children analysis shows. KYIV, 16 December 2026 — Children in Ukraine were near drone attacks more than twice as often in 2026…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -550,20 +592,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Joint Government of Bangladesh - Age Gender breakdown Bhasan Char as of November 2026",
-  "url": "https://reliefweb.int/report/bangladesh/joint-government-bangladesh-age-gender-breakdown-bhasan-char-november-2026",
-  "time": "2026-12-17T12:04:20+00:00",
-  "brief": "Countries: Bangladesh, Myanmar Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034570",
@@ -578,20 +606,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "Joint Government of Bangladesh - UNHCR Population Dashboard Bhasan Char as of November 2026",
-  "url": "https://reliefweb.int/report/bangladesh/joint-government-bangladesh-unhcr-population-dashboard-bhasan-char-november-2026",
-  "time": "2026-12-17T12:04:12+00:00",
-  "brief": "Countries: Bangladesh, Myanmar Sources: Government of Bangladesh, UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Nick's Eyewitness Account of the Bridge | BONDI: 7 Minutes That Changed Australia",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DFT41k6R-N4c&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3UkEpIrF_X663pUBm-E2S2",
@@ -603,20 +617,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "reliefweb",
-  "title": "DTM Pakistan: Bi-Weekly Flow Monitoring of Afghan Nationals (16 – 30 November 2026)",
-  "url": "https://reliefweb.int/report/pakistan/dtm-pakistan-bi-weekly-flow-monitoring-afghan-nationals-16-30-november-2026",
-  "time": "2026-12-17T12:03:08+00:00",
-  "brief": "Countries: Pakistan, Afghanistan Source: International Organization for Migration Please refer to the attached file. The International Organization for Migration (IOM) Pakistan’s FM provides key insights into cross-border migration trends and Afghan nationals returning to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -669,6 +669,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Slough man who plotted terror attacks jailed - BBC News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.co.uk/news/videos/cqy0eewpgzr6o&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3hpN9k1MKhq5VeO_tnTEYm",
+  "time": "2026-12-17T11:43:16+00:00",
+  "brief": "Slough man who plotted terror attacks jailed. · Up Next. · BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. · ' ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1493,6 +1506,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Saudi Arabia: Jeddah's fuel transport ship was targeted by a terrorist attack",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kuna.net.kw/en/News%3FnewsId%3D2945677&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1GHm4ZLTkoiC7d7qNCYnAi",
+  "time": "2026-12-17T04:45:36+00:00",
+  "brief": "Saudi Arabia: Jeddah's fuel transport ship was targeted by a terrorist attack ... These acts of terrorism and vandalism, directed against vital ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D2pgGG2HNCM0&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2a-DxDY8eQdtQiiiceiITI",
   "time": "2026-12-17T04:40:03+00:00",
@@ -1733,32 +1759,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "A 22-year-old British terrorist who plotted an attack and threatened to \"behead\" the Royal ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/9NewsSydney/posts/a-22-year-old-british-terrorist-who-plotted-an-attack-and-threatened-to-behead-t/1595660855943965/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1KfnQoBiYmc65fAkY4rvJX",
-  "time": "2026-12-17T02:53:53+00:00",
-  "brief": "... terrorist attack on British police officers or soldiers. King, a ... ACT (Action Counters Terrorism) website gov.uk/ACT. Aerial shots of ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Revisiting the sites of the 26/11 Mumbai terrorist attacks - Asia News Network",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://asianews.network/revisiting-the-sites-of-the-26-11-mumbai-terrorist-attacks/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1P2cgvKEdUUFNRU3JF6s5Z",
-  "time": "2026-12-17T02:40:37+00:00",
-  "brief": "KATHMANDU – Eighteen years ago, Mumbai witnessed one of the deadliest terrorist attacks in its history. ... attack. The site has preserved traces ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2367,7 +2367,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
   "time": "2026-12-16T21:19:55+00:00",
   "brief": "On 12/16/2026 9:13:03 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.7M, Depth:146km.",
-  "ai_summary": "",
+  "ai_summary": "A magn",
   "tags": [
    "SURGE",
    "REGIONAL"
