@@ -1,31 +1,87 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-  "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-  "time": "2026-12-17T10:10:11+00:00",
-  "brief": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
-  "ai_summary": "US lawmakers are scrutinizing Commerce Secretary Lutnick's role in Nvidia chip export controls amid concerns over national security risks. The headline asks why Lutnick is testifying on AI chip exports, but the excerpt does not state the reason for his testimony.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-  "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-  "time": "2026-12-17T10:07:29+00:00",
-  "brief": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+  "feed": "reliefweb",
+  "title": "World: European Civil Protection Pool - Offered and registered response capacities - DG ECHO Daily Map | 08/12/2026",
+  "url": "https://reliefweb.int/map/world/european-civil-protection-pool-offered-and-registered-response-capacities-dg-echo-daily-map-08122026",
+  "time": "2026-12-17T10:18:43+00:00",
+  "brief": "Country: World Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "Israel",
-  "region": "Middle East"
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Central and South America | Drought conditions - DG ECHO Daily Map | 07/12/2026",
+  "url": "https://reliefweb.int/map/world/central-and-south-america-drought-conditions-dg-echo-daily-map-07122026",
+  "time": "2026-12-17T10:18:11+00:00",
+  "brief": "Country: World Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ecuador | Mid-term and seasonal precipitation forecast - DG ECHO Daily Map | 04/12/2026",
+  "url": "https://reliefweb.int/map/ecuador/ecuador-mid-term-and-seasonal-precipitation-forecast-dg-echo-daily-map-04122026",
+  "time": "2026-12-17T10:18:00+00:00",
+  "brief": "Country: Ecuador Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Cuba | DG ECHO funded activities - DG ECHO Daily Map | 03/12/2026",
+  "url": "https://reliefweb.int/map/cuba/cuba-dg-echo-funded-activities-dg-echo-daily-map-03122026",
+  "time": "2026-12-17T10:17:51+00:00",
+  "brief": "Country: Cuba Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "The document is a DG ECHO Daily Map on Cuba, titled \"DG ECHO funded activities,\" dated 03/12/2026, and published by the European Comm",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan | Conflict and population displacement (November 2026) - DG ECHO Daily Map | 02/12/2026",
+  "url": "https://reliefweb.int/map/sudan/sudan-conflict-and-population-displacement-november-2026-dg-echo-daily-map-02122026",
+  "time": "2026-12-17T10:17:42+00:00",
+  "brief": "Country: Sudan Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Two thirds of UK public say overseas aid is important for improving children’s lives – Right to Childhood",
+  "url": "https://reliefweb.int/report/world/two-thirds-uk-public-say-overseas-aid-important-improving-childrens-lives-right-childhood",
+  "time": "2026-12-17T10:15:58+00:00",
+  "brief": "Countries: World, United Kingdom of Great Britain and Northern Ireland Source: Right to Childhood Only 1 in 5 (20%) said international aid is ‘not important’ for improving children’s lives According to polling released today (17 December) by Right to Childhood, a UK-based…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "bleeping",
@@ -764,20 +820,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: DRC: As fastest-growing Ebola outbreak on record spreads, nearly 45% of IRC-surveyed households delay or avoid care out of fear",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/drc-fastest-growing-ebola-outbreak-record-spreads-nearly-45-irc-surveyed-households-delay-or-avoid-care-out-fear",
-  "time": "2026-12-17T07:33:06+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: International Rescue Committee The outbreak has passed 6,600 deaths and is already the second largest on record. Almost 1 in 2 households surveyed in five Beni health areas delayed or avoided seeking healthcare out of fear of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Death toll rises to 33 in India coal mine explosion",
   "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
@@ -830,34 +872,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: UN80 Initiative Final Progress Report | 15 December 2026",
-  "url": "https://reliefweb.int/report/world/un80-initiative-final-progress-report-15-december-2026",
-  "time": "2026-12-17T07:09:11+00:00",
-  "brief": "Country: World Sources: UN Secretary-General, United Nations Please refer to the attached files. UN80 reforms deliver a leaner Secretariat, stronger mandate discipline and new ways for the UN system to work together Secretary-General’s final progress report takes stock of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Joint UNICEF-WHO-Ministry of Health Situation Report No. 4 (Syria Polio Outbreak Response), 13 December 2026",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-4-syria-polio-outbreak-response-13-december-2026",
-  "time": "2026-12-17T07:01:29+00:00",
-  "brief": "Country: Syrian Arab Republic Sources: Government of the Syrian Arab Republic, UN Children's Fund, World Health Organization Please refer to the attached file. SITUATION OVERVIEW As of 13 December 2026, Syria has reported three confirmed cases of variant poliovirus type 1…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "Massive fire engulfs Texas petrochemical plant",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
@@ -897,20 +911,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Humanitarian Action for Children 2027 - Sudan",
-  "url": "https://reliefweb.int/report/sudan/humanitarian-action-children-2027-sudan",
-  "time": "2026-12-17T06:39:05+00:00",
-  "brief": "Country: Sudan Source: UN Children's Fund Please refer to the attached file. Highlights After nearly four years of conflict, the Sudan is home to an entire generation of children at risk. Children have experienced repeated displacement, hunger, disease and disrupted essential…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month | Reuters",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3mPTqy8hKwOeHjZkiOVHfB",
@@ -922,34 +922,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "OPT Protection Cluster | Civilian Self Protection in the West Bank, including East Jerusalem | Research Report (December 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-protection-cluster-civilian-self-protection-west-bank-including-east-jerusalem-research-report-december-2026",
-  "time": "2026-12-17T06:35:33+00:00",
-  "brief": "Country: occupied Palestinian territory Sources: Protection Cluster, UN Office of the High Commissioner for Human Rights Please refer to the attached file. Introduction Intensive state-backed Israeli settler violence and dispossession are rapidly expanding in the occupied West…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Humanitarian Action for Children 2027 - South Sudan",
-  "url": "https://reliefweb.int/report/south-sudan/humanitarian-action-children-2027-south-sudan",
-  "time": "2026-12-17T06:30:16+00:00",
-  "brief": "Country: South Sudan Source: UN Children's Fund Please refer to the attached file. Highlights South Sudan faces critical humanitarian needs heading into 2027, brought about by conflict, displacement, climate shocks, economic fragility, disease outbreaks and the crisis in the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1135,6 +1107,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Former marine extradited to US over China pilot training allegations",
+  "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+  "time": "2026-12-17T04:47:38+00:00",
+  "brief": "Daniel Duggan has been held in custody in Australia for four years while fighting his extradition.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
@@ -1175,6 +1160,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+  "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+  "time": "2026-12-17T04:29:46+00:00",
+  "brief": "South Korea is offering its entire population free AI agents that can make calls, book train tickets and more.",
+  "ai_summary": "South Korea is offering its entire population free AI agents capable of making calls, booking train tickets, and performing other tasks, positioned as a free alternative to ChatGPT. The program is called \"AI for All.\"",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "South Korea",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Boy, 17, arrested in counter- terrorism operation in southern Tasmania - ABC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counter-terrorism-operation-tasmania/107512768&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3TQWLJPmCuV9PBqcpZ3Hmc",
@@ -1186,20 +1184,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034543",
-  "time": "2026-12-17T04:16:28+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
-  "ai_summary": "A forest fire in South Sudan started on 12/12/2026 and was reported as running until 16/12/2026. The source describes it as a green forest fire notification, but it provides no further details about its location, size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2901,6 +2885,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034489",
+  "time": "2026-12-15T16:06:44+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 17/12/2026.",
+  "ai_summary": "A forest fire in South Sudan was reported as starting on 12 December 2026 and continuing until 17 December 2026. The headline identifies it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "thn",
