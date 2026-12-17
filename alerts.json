@@ -125,20 +125,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T14:05:07+00:00",
-  "brief": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-  "ai_summary": "Trump vetoed a bill that would have required his administration to release more files connected to the late sex offender Jeffrey Epstein, according to the headline and excerpt. The veto was reportedly issued minutes before the deadline.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T14:03:48+00:00",
@@ -247,6 +233,20 @@
   ],
   "country": "Somalia",
   "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+  "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T13:27:38+00:00",
+  "brief": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+  "ai_summary": "Israel's new government has drawn condemnation for advancing plans for 3,000 settler homes, with Palestinians and Israeli peace groups criticising the new defence minister. The minister has said the government is \"committed to strengthening settlements.\"",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "bleeping",
@@ -387,7 +387,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/attacks-health-care-occupied-palestinian-territory-16-30-november-2026",
   "time": "2026-12-17T12:46:32+00:00",
   "brief": "Country: occupied Palestinian territory Source: Insecurity Insight Please refer to the attached file. The publicly reported incidents below are not a complete nor a representative list of all incidents that affected the provision of health care between 16-30 November 2026. The…",
-  "ai_summary": "",
+  "ai_summary": "Insecurity Insight reports on attacks on health care in the occupied Palestinian territ",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -428,7 +428,7 @@
   "url": "https://reliefweb.int/report/world/who-global-report-food-safety-progress-and-pathways-towards-stronger-food-safety-systems-and-global-cooperation",
   "time": "2026-12-17T12:36:37+00:00",
   "brief": "Country: World Source: World Health Organization Please refer to the attached file. WHO's first global report on food safety assesses progress towards global targets, identifies persistent gaps in national food safety systems and outlines practical pathways to accelerate action…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization's first global report on food safety assesses progress toward global targets and identifies persistent gaps in national food safety systems. It also outlines practical pathways to accelerate action and strengthen global cooperation on food safety.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2783,19 +2783,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-  "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T04:54:22+00:00",
-  "brief": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
