@@ -13,6 +13,47 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "‘Streets on fire’: Political violence grips Israel for another night",
+  "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
+  "time": "2026-12-17T12:27:16+00:00",
+  "brief": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+  "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
+  "time": "2026-12-17T12:25:37+00:00",
+  "brief": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+  "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+  "time": "2026-12-17T12:23:30+00:00",
+  "brief": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
   "feed": "bleeping",
   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
@@ -24,6 +65,21 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+  "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+  "time": "2026-12-17T12:20:40+00:00",
+  "brief": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal.",
+  "ai_summary": "UNITED KINGDOM lawyers reportedly warned then-Prime Minister Tony Blair that the war in Afghanistan could be unlawful, according to newly released official government documents. The documents indicate Blair was cautioned about the legality of the war against the Taliban following the September 11 attacks.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -308,6 +364,34 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "IOM Yemen | DTM Conflict displacement snapshot, Update #22 | Reporting period: 09–15 Dec 2026 | Published: 17 Dec 2026",
+  "url": "https://reliefweb.int/report/yemen/iom-yemen-dtm-conflict-displacement-snapshot-update-22-reporting-period-09-15-dec-2026-published-17-dec-2026",
+  "time": "2026-12-17T11:03:16+00:00",
+  "brief": "Country: Yemen Source: International Organization for Migration Please refer to the attached Infographic. Since the beginning of June 2026, IOM DTM recorded 412,606 individual displacements . Ta’iz remained the primary governorate of origin, accounting for 60 per cent of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Asia–Pacific — Mixed Migration Factsheet: South-West Asia (SWA) Route (April – June 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/asia-pacific-mixed-migration-factsheet-south-west-asia-swa-route-april-june-2026",
+  "time": "2026-12-17T11:03:07+00:00",
+  "brief": "Countries: Afghanistan, Albania, Algeria, Bangladesh, Bosnia and Herzegovina, Croatia, Egypt, Greece, India, Iran (Islamic Republic of), Iraq, Italy, Jordan, Kazakhstan, Kuwait, Lebanon, Libya, Moldova, Montenegro, Morocco, Nepal, Pakistan, Poland, Serbia, Slovakia, Slovenia,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -711,20 +795,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine Situation - Moldova: Moldova - Operational Update (October 2026)",
-  "url": "https://reliefweb.int/report/moldova/ukraine-situation-moldova-moldova-operational-update-october-2026",
-  "time": "2026-12-17T10:03:29+00:00",
-  "brief": "Countries: Moldova, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT As displacement becomes protracted, Moldova is increasingly shifting towards longer-term refugee inclusion through national systems and services. In…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "bleeping",
   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
@@ -789,20 +859,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "IOM Haiti situation report, November 2026",
-  "url": "https://reliefweb.int/report/haiti/iom-haiti-situation-report-november-2026",
-  "time": "2026-12-17T09:33:18+00:00",
-  "brief": "Country: Haiti Source: International Organization for Migration Please refer to the attached file. Haiti’s context remained marked by continued population movements and mounting humanitarian pressures in November 2026. Forced returns from neighboring and regional countries…",
-  "ai_summary": "The International Organization for Migration (I",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -1019,19 +1075,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "aj-all",
-  "title": "Lebanon: Restoring sovereignty and securing justice",
-  "url": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
-  "time": "2026-12-17T08:09:15+00:00",
-  "brief": "A UN report on Israeli violations must pave the way for accountability and the safe return of displaced Lebanese.",
-  "ai_summary": "A UN report documents Israeli violations in Lebanon, and its findings are expected to lead to accountability and the safe return of displaced Lebanese. The article's focus is on restoring Lebanese sovereignty and securing justice.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "10 civilians, 6 terrorists killed in Pakistan's Balochistan - Facebook",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/XinhuaNewsAgency/videos/10-civilians-6-terrorists-killed-in-pakistans-balochistan/2158034001486201/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1IvDW2_xQIrGUpbZSa-o0o",
@@ -1070,19 +1113,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
-  "url": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
-  "time": "2026-12-17T08:02:31+00:00",
-  "brief": "Argentina, Paraguay and Uruguay qualify despite hosting only one game each.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Argentina",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -1179,19 +1209,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
-  "time": "2026-12-17T07:49:26+00:00",
-  "brief": "Rough weather brings added misery to over 1.4 million Palestinians living in tents or makeshift shelters.",
-  "ai_summary": "Severe storms continue to batter Gaza amid an Israeli blockade, according to a live news report",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "MacDill Air Force Base Bomber Arrested | United States Department of Justice",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw21XxiyHfViIt1_6HZaoXOf",
@@ -1203,19 +1220,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Death toll rises to 33 in India coal mine explosion",
-  "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
-  "time": "2026-12-17T07:29:23+00:00",
-  "brief": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
-  "ai_summary": "The death toll from a coal mine explosion in India has risen to 33, according to the headline. Families of trapped miners are waiting anxiously near the site as rescue efforts face significant challenges.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
