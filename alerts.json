@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+  "time": "2026-12-17T14:27:54+00:00",
+  "brief": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+  "ai_summary": "Attackers are now actively exploiting a maximum-severity vulnerability in SAP NetWeaver. According to the excerpt, the flaw allows attackers to bypass authentication and impersonate other users.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Who Gets Labeled as a Domestic Terrorist ? - The Atlantic",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theatlantic.com/podcasts/2026/12/prairieland-ice-protest-daniel-sanchez/689787/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0fKpOeWkqhPY4s0AmLTkxE",
+  "time": "2026-12-17T14:19:57+00:00",
+  "brief": "Many of them received an additional charge: material support for terrorism . The trial took place several months after Donald Trump signed an executive ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Afghanistan: Humanitarian Operational Presence (3W) (July–September 2026)",
   "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026",
@@ -2138,19 +2164,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "Canada spy chief says threats rising from Russia, Iran and China, does not list India",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/china/canada-spy-chief-says-threats-rising-russia-iran-china-does-not-list-india-2026-12-16/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3jNA2bqIj7ENhZVlT_V_Gs",
-  "time": "2026-12-16T22:35:18+00:00",
-  "brief": "Canadian Security Intelligence Service Headquarters and Integrated Terrorism ... Terrorism Assessment Centre sign in Ottawa, Ontario, Canada February 26 ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
   "feed": "bleeping",
   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -2498,7 +2511,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
   "time": "2026-12-16T16:03:27+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and continued until 16/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2595,19 +2608,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-  "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-  "time": "2026-12-16T13:01:09+00:00",
-  "brief": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-  "ai_summary": "A live webinar hosted by BleepingComputer and Nord Security will examine how browser-based attacks bypass traditional EDR and SSE defenses. It will also cover how organizations can better protect users, sessions, and credentials.",
-  "tags": [
-   "CYBER"
   ],
   "country": null,
   "region": "Global"
