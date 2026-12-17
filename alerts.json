@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Trump vetoes Epstein files bill minutes before deadline",
+  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T07:32:21+00:00",
+  "brief": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+  "ai_summary": "Trump vetoed a bill that would have required his administration to release more files connected to the late sex offender Jeffrey Epstein, according to the headline and excerpt. The veto was reportedly issued minutes before the deadline.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "thn",
   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
@@ -32,7 +45,7 @@
   "url": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-4-syria-polio-outbreak-response-13-december-2026",
   "time": "2026-12-17T07:01:29+00:00",
   "brief": "Country: Syrian Arab Republic Sources: Government of the Syrian Arab Republic, UN Children's Fund, World Health Organization Please refer to the attached file. SITUATION OVERVIEW As of 13 December 2026, Syria has reported three confirmed cases of variant poliovirus type 1…",
-  "ai_summary": "",
+  "ai_summary": "Joint UNICEF",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -187,19 +200,6 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump vetoes Epstein files bill minutes before deadline",
-  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T06:10:50+00:00",
-  "brief": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
-  "ai_summary": "Trump vetoed a bill that would have required his administration to release more files connected to the late sex offender Jeffrey Epstein, according to the headline and excerpt. The veto was reportedly issued minutes before the deadline.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "reliefweb",
