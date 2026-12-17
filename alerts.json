@@ -525,7 +525,7 @@
   "url": "https://reliefweb.int/report/sudan/statement-uscri-opposes-termination-temporary-protected-status-sudan",
   "time": "2026-12-17T02:26:28+00:00",
   "brief": "Countries: Sudan, United States of America Source: US Committee for Refugees and Immigrants The U.S. Committee for Refugees and Immigrants (USCRI) strongly opposes the Administration’s decision to end Temporary Protected Status (TPS) for Sudan, due to be effective February 16,…",
-  "ai_summary": "",
+  "ai_summary": "The U.S. Committee for Refugees",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2782,20 +2782,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034479",
-  "time": "2026-12-15T12:05:45+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and lasted until 16/12/2026. The notification is categorized as \"green,\" but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "cisa",
   "title": "Siemens Polarion",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
@@ -3113,6 +3099,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034460",
+  "time": "2026-12-14T20:03:07+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026 and lasted until 16/12/2026. The headline describes it as a green forest fire notification, but the provided information does not specify the fire's size, cause, location within Australia, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "thn",
