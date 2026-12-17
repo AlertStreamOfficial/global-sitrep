@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+  "time": "2026-12-17T11:19:46+00:00",
+  "brief": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+  "ai_summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw in the Windows HTTP.sys kernel driver, which was recently patched. The flaw is referred to as \"IIS2Bleed,\" according to the headline.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Sudan: Essential Commodities Prices, Availability, and Market Actors’ Perceptions, November 2026",
   "url": "https://reliefweb.int/report/sudan/essential-commodities-prices-availability-and-market-actors-perceptions-november-2026",
@@ -28,19 +41,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-  "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-  "time": "2026-12-17T10:58:02+00:00",
-  "brief": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Spain",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
   "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
@@ -66,20 +66,6 @@
    "REGIONAL"
   ],
   "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-  "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-  "time": "2026-12-17T10:49:08+00:00",
-  "brief": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-  "ai_summary": "The Democratic Republic of Congo has responded to a Belgian investigation into the family of President Tshisekedi. Kinshasa has also suspended the French broadcaster TV5Monde for 78 days over its coverage of that investigation.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Democratic Republic of the Congo",
   "region": "Africa"
  },
  {
@@ -143,7 +129,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
   "time": "2026-12-17T10:22:54+00:00",
   "brief": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
-  "ai_summary": "",
+  "ai_summary": "An eight-year-old Gaza girl named S",
   "tags": [
    "SURGE"
   ],
@@ -1072,6 +1058,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Tunisia is in revolt again, but this time it is different",
+  "url": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
+  "time": "2026-12-17T06:25:33+00:00",
+  "brief": "Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Tunisia",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
@@ -1109,6 +1108,19 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
+  "url": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
+  "time": "2026-12-17T05:59:54+00:00",
+  "brief": "Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2662,19 +2674,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "bleeping",
-  "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-  "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-  "time": "2026-12-16T08:29:14+00:00",
-  "brief": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-  "ai_summary": "Ransomware gangs are actively exploiting an authentication bypass flaw in VMware Tools, according to a warning issued by the US Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday. The excerpt is truncated, so no further details about the flaw or the attacks are available.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "gdacs",
