@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+  "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T14:42:20+00:00",
+  "brief": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+  "ai_summary": "A fire broke out on the tanker Lilac off Djibouti's coast, leaving seven people missing. Djibouti says the cause of the fire is unknown, while a British maritime agency reports that the vessel was hit by a projectile.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Djibouti",
+  "region": "Africa"
+ },
+ {
   "feed": "bleeping",
   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
@@ -11,6 +24,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+  "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+  "time": "2026-12-17T14:26:48+00:00",
+  "brief": "Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -38,6 +65,20 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+  "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+  "time": "2026-12-17T14:13:23+00:00",
+  "brief": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -180,10 +221,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills",
+  "title": "LIVE: Congress to vote as Trump pledges repeated vetoes of Epstein bills",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
   "time": "2026-12-17T14:00:16+00:00",
-  "brief": "Amid controversy, Trump opposes Epstein records bill, insisting it won't enhance public transparency as intended.",
+  "brief": "Amid controversy, Trump opposes Epstein records bill, saying it won't enhance public transparency as intended.",
   "ai_summary": "Congress is set to vote on Epstein-related bills, and President Trump has vowed repeated vetoes against them. According to the excerpt, Trump opposes an Epstein records bill, arguing that it will not enhance public transparency as intended.",
   "tags": [
    "SURGE",
@@ -320,7 +361,7 @@
   "title": "A Model Predator",
   "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
   "time": "2026-12-17T13:00:00+00:00",
-  "brief": "Fault Lines investigates Jeffrey Epstein's links to the modelling industry and its role in his trafficking network.",
+  "brief": "Jeffrey Epstein's modelling industry ties and powerful figures accused of exploiting young women and girls.",
   "ai_summary": "Fault Lines, a documentary investigation, examines Jeffrey Epstein's connections to the modelling industry. According to the excerpt, the investigation looks at the role that industry played in Epstein's trafficking network.",
   "tags": [
    "SURGE"
@@ -764,19 +805,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-  "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T11:22:57+00:00",
-  "brief": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-  "ai_summary": "A fire broke out on the tanker Lilac off Djibouti's coast, leaving seven people missing. Djibouti says the cause of the fire is unknown, while a British maritime agency reports that the vessel was hit by a projectile.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Djibouti",
-  "region": "Africa"
- },
- {
-  "feed": "bbc-world",
   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T11:20:14+00:00",
@@ -1092,33 +1120,6 @@
   "ai_summary": "A man has been sentenced to prison for plan",
   "tags": [
    "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump vetoes Epstein files bill: What happens next?",
-  "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-  "time": "2026-12-17T09:22:55+00:00",
-  "brief": "If Congress can overturn Trump's veto, the bill will become law without the president's signature.",
-  "ai_summary": "President Trump has vetoed a bill concerning the Epstein files",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
-  "time": "2026-12-17T09:20:46+00:00",
-  "brief": "Police in California recovered more than $200m worth of Nvidia chips following a high-speed chase.",
-  "ai_summary": "Police in California recovered more than $200 million worth of Nvidia chips after a high-speed chase. The headline describes the chase as uncovering the chips, which were reported as stolen.",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
