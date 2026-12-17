@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T21:51:52+00:00",
+  "brief": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+  "ai_summary": "Congress overrode President Trump's veto of a bill related to the Epstein files, making it law. Trump had vetoed the measure, arguing it put victims' privacy at risk and exposed officials to legal \"attack,\" and the override came hours later as a rare rebuke of him.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T21:20:29+00:00",
@@ -2238,7 +2252,7 @@
   "title": "Oxford Instruments Imaris Viewer",
   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
   "time": "2026-12-17T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS…",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS…",
   "ai_summary": "Oxford Instruments Imaris Viewer versions",
   "tags": [
    "SURGE",
