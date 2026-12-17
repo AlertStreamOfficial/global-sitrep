@@ -1,16 +1,157 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Another miserable night in Gaza",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-  "time": "2026-12-17T00:07:52+00:00",
-  "brief": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+  "feed": "reliefweb",
+  "title": "GIEWS Country Brief: Malawi 16-December-2026",
+  "url": "https://reliefweb.int/report/malawi/giews-country-brief-malawi-16-december-2026",
+  "time": "2026-12-17T00:16:53+00:00",
+  "brief": "Country: Malawi Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. FOOD SECURITY SNAPSHOT Strong El Niño raises risk of below‑average 2027 cereal harvest Maize prices increased seasonally, with further gains likely in 2027 Cereal…",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "Palestine",
-  "region": "Middle East"
+  "country": "Malawi",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: État de la migration dans le monde 2026",
+  "url": "https://reliefweb.int/report/world/etat-de-la-migration-dans-le-monde-2026-0",
+  "time": "2026-12-17T00:14:57+00:00",
+  "brief": "Country: World Source: International Organization for Migration Please refer to the attached file. Depuis plus de 25 ans, l’OIM compile ses rapports phares sur l’état de la migration dans le monde. Le Rapport État de la migration dans le monde 2026 , treizième de la série, a…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034540",
+  "time": "2026-12-17T00:13:09+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and continued until 16/12/2026. The notification was labeled \"green,\" but the excerpt does not explain what that designation means or provide further details about the fire.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034544",
+  "time": "2026-12-17T00:12:51+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 12 December 2026 and was reported as lasting until 16 December 2026. The notification is categorized as \"green,\" but the headline and excerpt provide no further details about the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Informe sobre las Migraciones en el Mundo 2026",
+  "url": "https://reliefweb.int/report/world/informe-sobre-las-migraciones-en-el-mundo-2026",
+  "time": "2026-12-17T00:11:15+00:00",
+  "brief": "Country: World Source: International Organization for Migration Please refer to the attached file. La OIM viene publicando sus emblemáticos informes sobre las migraciones en el mundo desde hace más de 25 años. El Informe sobre las Migraciones en el Mundo 2026 , la decimotercera…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034557",
+  "time": "2026-12-17T00:10:55+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 12/12/2026 and continued until 16/12/2026, according to a notification headlined \"Green forest fire notification.\" The source provides no further details about the fire's cause, size, location within the country, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034545",
+  "time": "2026-12-17T00:10:37+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, Chad, until 16/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, starting on 12/12/2026 and lasting until 16/12/2026. The notification is labeled \"green,\" and the excerpt provides no further details about the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034541",
+  "time": "2026-12-17T00:09:30+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, South Sudan, until 16/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic and South Sudan, beginning on 12 December 2026. The excerpt states the fire lasted until 16 December 2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034543",
+  "time": "2026-12-17T00:08:58+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 12/12/2026 and continued until 16/12/2026, according to a notification with the headline \"Green forest fire notification in South Sudan.\" The excerpt does not provide any further details about the fire's cause, location, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034542",
+  "time": "2026-12-17T00:06:53+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 16/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034534",
+  "time": "2026-12-17T00:05:14+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 13/12/2026 and lasted until 16/12/2026. The notification was labeled \"green,\" but the headline and excerpt do not explain what that designation means or provide further details about the fire.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -935,90 +1076,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034545",
-  "time": "2026-12-16T20:16:45+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, Chad, until 16/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, starting on 12/12/2026 and lasting until 16/12/2026. The notification is labeled \"green,\" and the excerpt provides no further details about the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034544",
-  "time": "2026-12-16T20:15:13+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 12 December 2026 and was reported as lasting until 16 December 2026. The notification is categorized as \"green,\" but the headline and excerpt provide no further details about the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034543",
-  "time": "2026-12-16T20:13:45+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 12/12/2026 and continued until 16/12/2026, according to a notification with the headline \"Green forest fire notification in South Sudan.\" The excerpt does not provide any further details about the fire's cause, location, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034542",
-  "time": "2026-12-16T20:11:32+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034541",
-  "time": "2026-12-16T20:11:27+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, South Sudan, until 16/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic and South Sudan, beginning on 12 December 2026. The excerpt states the fire lasted until 16 December 2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034540",
-  "time": "2026-12-16T20:10:12+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and continued until 16/12/2026. The notification was labeled \"green,\" but the excerpt does not explain what that designation means or provide further details about the fire.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "PolitiFact names 'domestic terrorist ' accusation in ICE killings its 2026 Lie of the Year",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://bringmethenews.com/minnesota-news/politifact-names-domestic-terrorist-accusation-in-ice-killings-its-2026-lie-of-the-year&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2RzekMtab9wCCGkFF_Ka7I",
@@ -1097,20 +1154,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034534",
-  "time": "2026-12-16T20:04:00+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 13/12/2026 and lasted until 16/12/2026. The notification was labeled \"green,\" but the headline and excerpt do not explain what that designation means or provide further details about the fire.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1769,6 +1812,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "International coalition appeals to church leaders to act on Palestine",
+  "url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+  "time": "2026-12-16T16:14:11+00:00",
+  "brief": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
+  "ai_summary": "An international coalition that",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
@@ -2083,34 +2140,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "reliefweb",
-  "title": "Lebanon Response Plan: Storm Response Situation Update - December 2026",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-response-plan-storm-response-situation-update-december-2026",
-  "time": "2026-12-16T13:03:22+00:00",
-  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. GENERAL SITURATION Unlike previous winter seasons, which were marked by a delayed onset of rainfall, the 2026–2027 season witnessed its first significant storm in early December.…",
-  "ai_summary": "A UNHCR situation update for Lebanon, dated December 2026, reports on the",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Strengthening Lebanon’s Child Protection Sub-Sector Resilience (2026)",
-  "url": "https://reliefweb.int/report/lebanon/strengthening-lebanons-child-protection-sub-sector-resilience-2026",
-  "time": "2026-12-16T13:03:13+00:00",
-  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. Introduction Child Protection system maturity depends not only on national income but also on governance, institutional capacity, coordination, financing and policy choices. For low-…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
@@ -2148,20 +2177,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Benin Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/benin/wfp-benin-country-brief-december-2026",
-  "time": "2026-12-16T12:29:35+00:00",
-  "brief": "Country: Benin Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • The ongoing Quelea birds infestation is worsening crop losses and increasing pressure on preparedness, targeting and resource mobilization. As humanitarian needs continue to rise, the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Benin",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -3051,20 +3066,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034480",
-  "time": "2026-12-15T04:03:37+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and lasted until 16/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
