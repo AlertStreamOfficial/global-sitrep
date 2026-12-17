@@ -40,19 +40,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-  "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-  "time": "2026-12-17T19:22:09+00:00",
-  "brief": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
-  "ai_summary": "Israeli settlers reportedly attacked a mosque in the village of Kour in Tulkarem governorate in the occupied West Bank, according to the report. The attackers also set fire to a truck near the mosque.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
   "title": "US House votes to approve Chinese car ban, sends to Trump",
   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
   "time": "2026-12-17T19:16:08+00:00",
@@ -203,7 +190,7 @@
   "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-tigrigna",
   "time": "2026-12-17T18:15:04+00:00",
   "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "This document is a PSEA (protection from sexual",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1810,6 +1797,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+  "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+  "time": "2026-12-17T12:30:24+00:00",
+  "brief": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
