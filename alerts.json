@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Ukraine Cash Working Group, 2 December 2026 [Meeting Minutes] [EN/UK]",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk",
+  "time": "2026-12-17T14:49:21+00:00",
+  "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
@@ -11,6 +25,19 @@
   ],
   "country": "Djibouti",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Kataib Hezbollah fighters leave central Iraq after order",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
+  "time": "2026-12-17T14:31:47+00:00",
+  "brief": "Kataib Hezbollah fighters leave central Iraq after order",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
  },
  {
   "feed": "bleeping",
@@ -58,7 +85,7 @@
   "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026",
   "time": "2026-12-17T14:13:50+00:00",
   "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The document is a UN Office for the Coordination of Humanitarian",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -476,20 +503,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "UN Special Envoy for Yemen concludes visit to Iran | United Nations Peace Operations",
-  "url": "https://reliefweb.int/report/yemen/un-special-envoy-yemen-concludes-visit-iran-united-nations-peace-operations",
-  "time": "2026-12-17T12:33:06+00:00",
-  "brief": "Countries: Yemen, Iran (Islamic Republic of) Source: UN Office of the Special Envoy of the Secretary-General for Yemen Amman, 17 December 2026 - The UN Special Envoy for Yemen, Hans Grundberg, concluded today a visit to Tehran, where he met with Iran’s Minister of Foreign…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -1070,20 +1083,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Philippines votes to impeach Vice President Sara Duterte",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
-  "time": "2026-12-17T09:35:43+00:00",
-  "brief": "The Philippine Senate voted to impeach Vice President Sara Duterte, with 14 of the 20 senators present backing the move.",
-  "ai_summary": "The Philippine Senate voted to impeach Vice President Sara Duterte. Fourteen of the 20 senators present backed the move.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
