@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Redis suffers security breach exposing customer database backups",
+  "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "time": "2026-12-17T19:24:00+00:00",
+  "brief": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "US House votes to approve Chinese car ban, sends to Trump",
   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
@@ -63,6 +76,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Islamic State Khorasan Province has been weakened, not destroyed",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.longwarjournal.org/archives/2026/12/islamic-state-khorasan-province-has-been-weakened-not-destroyed.php&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3UzXmKCQE2YXg3UxOOEP0l",
+  "time": "2026-12-17T18:30:13+00:00",
+  "brief": "Notably, in January, the group attacked Chinese nationals in a suicide bombing at a restaurant in Kabul. ... attack against a senior government ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1179,7 +1205,7 @@
   "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk",
   "time": "2026-12-17T14:49:21+00:00",
   "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Ukraine Cash Working Group has published meeting minutes dated 2 December 2026, available in English and Ukrainian. The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2781,19 +2807,6 @@
   "time": "2026-12-16T19:26:51+00:00",
   "brief": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as…",
   "ai_summary": "A newly disclosed Linux kernel flaw called Dirty Wrap allows an unprivileged local user to gain root on affected systems across major distributions. According to the excerpt, a security researcher also reported using it to escape Docker containers to the host under certain conditions.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-  "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-  "time": "2026-12-16T19:04:36+00:00",
-  "brief": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-  "ai_summary": "Cisco has warned of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited. The flaw could allow attackers to take complete control of affected devices.",
   "tags": [
    "CYBER"
   ],
