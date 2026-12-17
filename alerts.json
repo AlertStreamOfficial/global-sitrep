@@ -539,7 +539,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pressherald.com/2026/12/17/bomb-threat-reported-at-umaine-2/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1zTu6YhZ8_xGxwQ4ELrPNF",
   "time": "2026-12-17T19:07:00+00:00",
   "brief": "... bomb threat on the Orono campus. School officials alerted the community of an active bomb threat just after 6 a.m. All facilities at the ...",
-  "ai_summary": "",
+  "ai_summary": "The University of Maine's Orono campus was evacuated amid a bomb threat, and a",
   "tags": [
    "TERRORISM"
   ],
@@ -1200,7 +1200,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.israelhayom.com/2026/12/17/israel-foils-hamas-plot-for-october-7-style-attack-in-judea-and-samaria/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1HNwusQT-qOtOYuCmaM_jR",
   "time": "2026-12-17T16:36:01+00:00",
   "brief": "The investigation uncovered preparations for terrorist attacks and led to the seizure of 13 weapons. ... terrorist attack in the southern Hebron Hills ...",
-  "ai_summary": "",
+  "ai_summary": "Israeli authorities reportedly foiled a Hamas plot to carry out an October 7-style attack in Judea and Samaria, uncovering preparations for terrorist attacks and seizing 13 weapons. The investigation also involved a planned terrorist attack in the southern Hebron Hills.",
   "tags": [
    "TERRORISM"
   ],
@@ -2238,7 +2238,7 @@
   "title": "Oxford Instruments Imaris Viewer",
   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
   "time": "2026-12-17T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS…",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS…",
   "ai_summary": "Oxford Instruments Imaris Viewer versions",
   "tags": [
    "SURGE",
