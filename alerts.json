@@ -14,6 +14,19 @@
   "region": "Europe"
  },
  {
+  "feed": "ga-terror",
+  "title": "The Evolution of Jihadist Terrorism in France: An Analysis of Six Attacks | Hudson Institute",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hudson.org/national-security-defense/evolution-jihadist-terrorism-france-analysis-six-attacks&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw07WvGGsmIzil09f_WYMKQb",
+  "time": "2026-12-17T22:07:24+00:00",
+  "brief": "While no major jihadist attack occurred on French soil in the 2000s, the 2010s heralded a new era of transnational jihadi terrorism affecting the ...",
+  "ai_summary": "A Hudson Institute analysis examines the evolution of jihadist terrorism in",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
@@ -26,19 +39,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
-  "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
-  "time": "2026-12-17T21:46:18+00:00",
-  "brief": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
-  "ai_summary": "Newsweek has sued OpenAI, alleging that the company violated copyright in training its models. The excerpt notes that Newsweek is one of several publishers filing copyright lawsuits against OpenAI, which faces escalating legal challenges.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -227,6 +227,20 @@
  },
  {
   "feed": "aj-all",
+  "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+  "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+  "time": "2026-12-17T20:26:51+00:00",
+  "brief": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
   "title": "India and the EU sign landmark free trade agreement",
   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
   "time": "2026-12-17T20:26:51+00:00",
@@ -239,18 +253,17 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-  "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-  "time": "2026-12-17T20:26:51+00:00",
-  "brief": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+  "feed": "ga-terror",
+  "title": "Teenager charged over alleged violent extremist material offences",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.gov.au/news-centre/media-release/teenager-charged-over-alleged-violent-extremist-material-offences&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0_81Fsrt2tXoHp34kVPgm6",
+  "time": "2026-12-17T20:22:58+00:00",
+  "brief": "A male youth, 17, has been charged by the Tasmania Joint Counter Terrorism Team (TAS JCTT) for alleged terrorism -related offences, ...",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "POLITICS"
+   "TERRORISM"
   ],
-  "country": "United States",
-  "region": "North America"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1381,6 +1394,20 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+  "time": "2026-12-17T16:16:57+00:00",
+  "brief": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
+  "ai_summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a parliamentary session. The excerpt does not provide further details about the incident, such as the cause or any consequences.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Kosovo",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Foreign Ministry Spokeswoman Maria Zakharova's answer to a media question about the ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://mid.ru/ar/2165287/%3Flang%3Den&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2ssbQX5swJ-jUg7_cdCY2a",
@@ -1766,32 +1793,6 @@
   "ai_summary": "Cybersecurity researchers have disclosed a new software supply chain attack vector that could let attackers deliver malicious code into Fortune 500 companies through their AI agents, without compromising a single system. The headline indicates that AI agents at Fortune 500 firms downloaded researcher-planted packages in a supply chain experiment.",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "India and Belgium condemn terrorism in all forms, including cross-border terrorism",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://newsonair.gov.in/india-belgiumindia-and-belgium-condemn-terrorism-in-all-forms-including-cross-border-terrorism/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1EWnuz4xSaKSMG2hcpbAch",
-  "time": "2026-12-17T14:45:29+00:00",
-  "brief": "The two leaders also called for concerted international action against terrorists and terrorist entities, including those listed by the UN Security ...",
-  "ai_summary": "India and Belgium have condemned terrorism in all its forms, including cross-border terrorism. The two leaders also called for concerted international action against terrorists and terrorist entities, including those listed by the UN Security Council.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Terrorism Forfeiture and the Cartel Supply Chain - Law.com",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.law.com/newyorklawjournal/2026/12/17/terrorism-forfeiture-and-the-cartel-supply-chain/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3EACkcUpwhT5M_FfsRG1N9",
-  "time": "2026-12-17T14:43:59+00:00",
-  "brief": "Pryor Cashman attorneys Sid Kamaraju, David Abramowicz and Daniel Pohlman discuss how the government is using terrorism forfeiture law to seize ...",
-  "ai_summary": "The article, by Pryor Cashman attorneys Sid Kamaraju, David Abramowicz, and Daniel Pohlman, discusses how the government is using terrorism forfeiture law to seize assets. The excerpt is cut off before it identifies what those assets are or how the law conn",
-  "tags": [
-   "TERRORISM"
   ],
   "country": null,
   "region": "Global"
@@ -2965,7 +2966,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034530",
   "time": "2026-12-16T16:01:34+00:00",
   "brief": "On 13/12/2026, a forest fire started in Australia, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 13/12/2026 and continued until 16/12/2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
