@@ -14,6 +14,47 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Israeli attack on UN troops raises questions over Syria mission",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+  "time": "2026-12-17T00:24:27+00:00",
+  "brief": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+  "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+  "time": "2026-12-17T00:24:05+00:00",
+  "brief": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
+  "ai_summary": "The U.S. Supreme Court has agreed to review New Jersey's 10-round magazine limit after an appeals court struck it down. The case is viewed as a major test of gun rights.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+  "time": "2026-12-17T00:21:08+00:00",
+  "brief": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "reliefweb",
   "title": "GIEWS Country Brief: Malawi 16-December-2026",
   "url": "https://reliefweb.int/report/malawi/giews-country-brief-malawi-16-december-2026",
@@ -322,7 +363,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
+  "title": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
   "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
   "time": "2026-12-16T23:58:38+00:00",
   "brief": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
@@ -462,7 +503,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/dr-congo-humanitarian-key-figures-30-november-2026",
   "time": "2026-12-16T23:03:46+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) has published a humanitarian key figures document for the Democratic Republic of the Congo",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1681,19 +1722,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-  "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-  "time": "2026-12-16T17:52:13+00:00",
-  "brief": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
-  "ai_summary": "Palestinian conjoined twins died in Gaza amid a shortage of medical supplies, according to the headline. Doctors at al-Shifa hospital had earlier called for the twins to be transferred immediately to a facility outside Gaza.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Would-be lone wolf terrorist who wanted to 'behead' royal family jailed | ITV News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.itv.com/news/2026-12-16/would-be-lone-wolf-terrorist-who-wanted-to-behead-royal-family-jailed&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0EwEhlDKZXwHKwWliuLgo3",
@@ -1807,33 +1835,6 @@
   "ai_summary": "RandReaper is a Rust-based UEFI wiper that was used in a destructive attack against an Israeli company, erasing data on fixed and removable drives. The malware disguised its activity as a legitimate Windows CHKDSK operation.",
   "tags": [
    "CYBER"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-  "time": "2026-12-16T16:20:50+00:00",
-  "brief": "The UN says it is investigating the incident described by Israel as 'inadvertent'.",
-  "ai_summary": "Israeli shelling of a UN position in Syria killed and",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-  "time": "2026-12-16T16:15:23+00:00",
-  "brief": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
-  "ai_summary": "An Israeli strike hit a charity kitchen located directly outside a girls' school in Gaza, according to the Jerusalem Daily. The report's headline describes the incident as a strike near a Gaza girls' school, but it provides no further details on casualties, causes, or responsibility.",
-  "tags": [
-   "SURGE"
   ],
   "country": "Israel",
   "region": "Middle East"
