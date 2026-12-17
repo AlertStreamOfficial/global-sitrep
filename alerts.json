@@ -1,5 +1,32 @@
 [
  {
+  "feed": "aj-all",
+  "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+  "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+  "time": "2026-12-17T20:44:18+00:00",
+  "brief": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+  "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+  "time": "2026-12-17T20:39:15+00:00",
+  "brief": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+  "ai_summary": "UN envoys have called for Israeli forces to withdraw from Syria following the killing of",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Terror at Berlin's Breitscheidplatz: 10 years on, trauma remains - DW News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/terror-at-berlins-breitscheidplatz-10-years-on-trauma-remains/video-80256581&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0ZdBmBQ33QV9ehsPwsNvnH",
@@ -41,19 +68,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "India and the EU sign landmark free trade agreement",
-  "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-  "time": "2026-12-17T20:26:51+00:00",
-  "brief": "Deal will eventually affect billions of dollars in goods.",
-  "ai_summary": "India and the European Union have signed a landmark free trade agreement. The deal is expected to eventually affect billions of dollars in goods.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
   "time": "2026-12-17T20:26:51+00:00",
@@ -65,6 +79,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "India and the EU sign landmark free trade agreement",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+  "time": "2026-12-17T20:26:51+00:00",
+  "brief": "Deal will eventually affect billions of dollars in goods.",
+  "ai_summary": "India and the European Union have signed a landmark free trade agreement. The deal is expected to eventually affect billions of dollars in goods.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -512,7 +539,7 @@
   "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-17122026",
   "time": "2026-12-17T18:17:24+00:00",
   "brief": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "An",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -880,7 +907,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+  "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
   "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
   "time": "2026-12-17T16:51:48+00:00",
   "brief": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
@@ -1388,19 +1415,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-  "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-  "time": "2026-12-17T15:30:49+00:00",
-  "brief": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
-  "ai_summary": "Commerce Sec",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "reliefweb",
   "title": "WFP Libya Country Brief, November 2026",
   "url": "https://reliefweb.int/report/libya/wfp-libya-country-brief-november-2026",
@@ -1515,19 +1529,6 @@
   "ai_summary": "NemesIIS attacks have progressed from reconnaissance to ransomware deployment, according to ThreatLocker, which warns of the risks of returning compromised IIS servers to service. The excerpt indicates that ThreatLocker outlines how organizations can investigate potential compromises, verify patches, and limit the impact of attacks.",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-  "time": "2026-12-17T14:57:21+00:00",
-  "brief": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
-  "ai_summary": "The European Commission has fined TikTok a record 1.9 billion euros ($2.1 billion) over its \"addictive\" features. The headline frames the penalty as being over TikTok's \"harmful impact\" on users.",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
