@@ -337,7 +337,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539",
   "time": "2026-12-17T00:03:48+00:00",
   "brief": "On 13/12/2026, a forest fire started in Chad, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in Chad on 13/12/2026 and continued until 16/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -407,7 +407,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034499",
   "time": "2026-12-17T00:02:04+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan, beginning on 15/12/2026 according to the excerpt. The excerpt gives no end date beyond 15/12/2026, and no details on the fire's size, cause, or impact are provided.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -431,10 +431,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
+  "title": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
   "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
   "time": "2026-12-16T23:58:38+00:00",
-  "brief": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
+  "brief": "The vice president is accused of amassing unexplained wealth, and a conviction could end her presidential ambitions.",
   "ai_summary": "The Philippine Senate is preparing to vote on impeaching Vice President Sara Duterte, who is accused of amassing unexplained wealth. A conviction would end her prospects of becoming president.",
   "tags": [
    "SURGE",
@@ -936,10 +936,10 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:158.592km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, No people affected in 100km.",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, No people affected in 100km.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
   "time": "2026-12-16T21:19:55+00:00",
-  "brief": "On 12/16/2026 9:13:03 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:158.592km.",
+  "brief": "On 12/16/2026 9:13:03 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:146km.",
   "ai_summary": "A magnitude 5.7 earthquake occurred at a depth of 158.592 km in the Rat Islands, Aleutian Islands, on December 16, 2026, at 21:13 UTC. The alert reports that no people were affected within 100 km of the epicenter.",
   "tags": [
    "SURGE",
@@ -2370,7 +2370,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
   "time": "2026-12-16T07:27:18+00:00",
   "brief": "Volcano Kanlaon is emitting ash clouds according to the regional VAAC. The aviation alert level is Green.",
-  "ai_summary": "",
+  "ai_summary": "Mount Kanlaon in the Philippines is currently erupting, according to the headline. The regional VAAC reports that the volcano is emitting ash clouds, and the aviation alert level is Green.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3206,7 +3206,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Russia on December 14, 2026, at 10:08 UTC (10:08:23 AM local reference time as stated in the excerpt). It potentially affected about 3,000 people at Modified Mercalli Intensity (MMI) IV or higher.",
   "tags": [
    "SURGE",
    "REGIONAL"
