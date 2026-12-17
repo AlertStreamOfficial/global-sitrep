@@ -126,6 +126,19 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Another miserable night in Gaza",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+  "time": "2026-12-17T00:07:52+00:00",
+  "brief": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034542",
@@ -421,7 +434,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-chiffres-humanitaires-cles-au-30-novembre-2026",
   "time": "2026-12-16T23:05:33+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The headline",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1050,16 +1063,16 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
+  "title": "Green forest fire notification in Ghana",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034546",
   "time": "2026-12-16T20:19:04+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
+  "brief": "On 12/12/2026, a forest fire started in Ghana, until 16/12/2026.",
   "ai_summary": "A forest fire began in South Sudan on 12/12/2026 and was reported as lasting until 16/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
-  "country": "South Sudan",
+  "country": "Ghana",
   "region": "Africa"
  },
  {
@@ -1809,20 +1822,6 @@
    "SURGE"
   ],
   "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "International coalition appeals to church leaders to act on Palestine",
-  "url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-  "time": "2026-12-16T16:14:11+00:00",
-  "brief": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
-  "ai_summary": "An international coalition that",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Palestine",
   "region": "Middle East"
  },
  {
@@ -2590,19 +2589,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "A Dozen Officers Chosen as Jurors in USS Cole Trial - Just Security",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.justsecurity.org/178981/dozen-officers-jury-uss-cole-trial/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1SoS9hn-ZdFDM58nuxXnLv",
-  "time": "2026-12-15T21:44:01+00:00",
-  "brief": "Seventeen U.S. sailors were killed when al-Qaeda suicide bombers attacked ... attack and the media sit to witness the proceedings. (Photo by Joe ...",
-  "ai_summary": "A dozen officers have been chosen as jurors in the USS C",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
