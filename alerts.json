@@ -1,19 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "France’s top court rejects Marine Le Pen’s graft case challenge",
-  "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
-  "time": "2026-12-17T02:30:51+00:00",
-  "brief": "Presidential candidate says she is willing to campaign with a 'ball and chain' around her ankle.",
-  "ai_summary": "France's top court has rejected Marine Le Pen's challenge to her graft case. The presidential candidate says she is willing to campaign with a \"ball and chain\" around her ankle.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
   "title": "Far-right Tommy Robinson avoids jail for harassing journalists",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
   "time": "2026-12-17T02:20:35+00:00",
@@ -264,6 +251,19 @@
   ],
   "country": "Somalia",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Accused in Imambargah suicide attack case indicted - Pakistan - Business Recorder",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.brecorder.com/news/40453978/accused-in-imambargah-suicide-attack-case-indicted&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2l3ufFRlvNQ59GMcxz7ZmD",
+  "time": "2026-12-17T00:25:53+00:00",
+  "brief": "ISLAMABAD: An Anti-Terrorism Court (ATC) on Wednesday indicted the accused in the Imambargah suicide attack case and...",
+  "ai_summary": "An Anti-Terrorism Court in Islamabad on Wednesday indicted the accused in an Imambargah suicide attack case, according to Business Recorder. The excerpt is truncated, so no further details about the charges, the attack, or the proceedings are available.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -604,7 +604,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034499",
   "time": "2026-12-17T00:02:04+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan on 15/12/2026, according to a notification with the headline \"Green forest fire notification.\" The excerpt states only that the fire started on that date and lasted until 15/12/2026, with no further details provided.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -841,12 +841,25 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "A British soldier keeps watch at the site of a bomb attack in Kabul | Reuters Connect",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/a-british-soldier-keeps-watch-at-the-site-of-a-bomb-attack-in-kabul/dGFnOnJldXRlcnMuY29tLDIwMDg6bmV3c21sX0dNMUU0M0QxQTZBMDE%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMDg6bmV3c21sX0dNMUU0M0QxQTZBMDE%26position%3D1&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3v4h5a6uXuR0Zc57if7YTf",
+  "time": "2026-12-16T23:08:52+00:00",
+  "brief": "A British soldier keeps watch at the site of a bomb attack in Kabul March 13, 2008. A suicide car bomber killed six Afghan civilians in an attack ...",
+  "ai_summary": "A British soldier was photographed keeping watch at the site of a bomb attack in Kabul on March 13, 2008. According to the excerpt, a suicide car bomber killed six Afghan civilians in the attack.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "DR Congo: RD Congo : Chiffres humanitaires clés (au 30 novembre 2026)",
   "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-chiffres-humanitaires-cles-au-30-novembre-2026",
   "time": "2026-12-16T23:05:33+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The document presents key humanitarian figures for the Democratic Republic of the",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -908,6 +921,19 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "US man accused of planting bomb at Florida air base pleads not guilty after China kicks him out",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eastbaytimes.com/2026/12/16/fbi-florida-air-force-base-arraignment/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw077m6R3ItzixZsjxJEHSRH",
+  "time": "2026-12-16T22:55:15+00:00",
+  "brief": "... bomb at Florida air base pleads not guilty after China kicks him out. During the 911 call, Alen Zheng described it as an “ attack against the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1804,6 +1830,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+  "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+  "time": "2026-12-16T18:46:44+00:00",
+  "brief": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
+  "ai_summary": "Trump faces a deadline to veto, sign, or take no action on new Epstein legislation. The bill could compel the release of more Epstein documents and will automatically become law if he does not act.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Terrorist Attack Foiled in Pasni, Six Terrorists Including a Woman Killed; 10 Civilians and ... - Tapmad",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tapmad.com/watch/terrorist-attack-foiled-in-pasni-six-terrorists-including-a-woman-killed-10-civilians-and-soldier/13435820&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Xzj1X4fy5PIV6fFp8FEjK",
@@ -2073,7 +2112,7 @@
   "title": "South Sudan Humanitarian Needs and Response Plan 2027 – At a Glance",
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-glance",
   "time": "2026-12-16T15:09:14+00:00",
-  "brief": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights An estimated 11.7 million people in South Sudan, including 652,000 refugees, will need humanitarian assistance and protection in 2027, a 17…",
+  "brief": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Highlights An estimated 11.7 million people in South Sudan, including 652,000 refugees, will need humanitarian assistance and protection in…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
