@@ -1,6 +1,33 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Nigeria hit by nationwide blackout after power grid collapse",
+  "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T09:33:39+00:00",
+  "brief": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+  "ai_summary": "Nigeria experienced a nationwide blackout after its power grid collapsed. The collapse has exposed long-stand",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Trump vetoes Epstein files bill minutes before deadline",
+  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T09:31:08+00:00",
+  "brief": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+  "ai_summary": "Trump vetoed a bill that would have required his administration to release more files connected to the late sex offender Jeffrey Epstein, according to the headline and excerpt. The veto was reportedly issued minutes before the deadline.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
   "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T09:14:43+00:00",
@@ -35,20 +62,6 @@
   "ai_summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump vetoes Epstein files bill minutes before deadline",
-  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T08:39:29+00:00",
-  "brief": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
-  "ai_summary": "Trump vetoed a bill that would have required his administration to release more files connected to the late sex offender Jeffrey Epstein, according to the headline and excerpt. The veto was reportedly issued minutes before the deadline.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
   ],
   "country": null,
   "region": "Global"
@@ -133,19 +146,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Nigeria hit by nationwide blackout after power grid collapse",
-  "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T08:13:32+00:00",
-  "brief": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-  "ai_summary": "Nigeria experienced a nationwide blackout after its power grid collapsed. The collapse has exposed long-stand",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -780,7 +780,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
   "time": "2026-12-17T02:50:50+00:00",
   "brief": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
-  "ai_summary": "",
+  "ai_summary": "A Venezuelan delivery driver who was shot by ICE has been sentenced to time served, according to the headline. An immigration lawyer says he will likely be transferred imminently into US immigration custody and faces deportation.",
   "tags": [
    "SURGE"
   ],
