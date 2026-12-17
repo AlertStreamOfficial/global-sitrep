@@ -1,6 +1,34 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034543",
+  "time": "2026-12-17T04:16:28+00:00",
+  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 12/12/2026 and was set to last until 16/12/2026, according to a notification labeled \"Green.\" The excerpt does not provide details on the fire's location within South Sudan, its size, its cause, or its impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034545",
+  "time": "2026-12-17T04:15:41+00:00",
+  "brief": "On 12/12/2026, a forest fire started in Central African Republic, Chad, until 16/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 12/12/2026 and running until 16/12/2026. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034542",
   "time": "2026-12-17T04:13:49+00:00",
@@ -275,20 +303,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Papua New Guinea launches US$33.4 million Joint Sector Drought Response Plan as El Niño pushes 2 million into urgent need",
-  "url": "https://reliefweb.int/report/papua-new-guinea/papua-new-guinea-launches-us334-million-joint-sector-drought-response-plan-el-nino-pushes-2-million-urgent-need",
-  "time": "2026-12-17T02:41:41+00:00",
-  "brief": "Country: Papua New Guinea Sources: Government of Papua New Guinea, UN Disaster Management Team FOR IMMEDIATE RELEASE 17 December 2026 Port Moresby, Papua New Guinea – While the global El Niño weather phenomenon has yet to reach its expected peak, it is already severely impacting…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Papua New Guinea",
-  "region": "Oceania"
- },
- {
   "feed": "ga-terror",
   "title": "Revisiting the sites of the 26/11 Mumbai terrorist attacks - Asia News Network",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://asianews.network/revisiting-the-sites-of-the-26-11-mumbai-terrorist-attacks/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1P2cgvKEdUUFNRU3JF6s5Z",
@@ -328,20 +342,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: From Community Voice to Operational Action: How community feedback uncovered a hidden driver of mistrust in the Ebola response in Ituri, DRC",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/community-voice-operational-action-how-community-feedback-uncovered-hidden-driver-mistrust-ebola-response-ituri-drc",
-  "time": "2026-12-17T02:17:47+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. 1. Introduction: When life-saving measures become a source of mistrust In Ituri Province, in north-eastern Democratic Republic of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "MacDill Air Force Base attempted bombing defendant wanted to attack 'Epstein pedophiles'",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DJV979c-syZI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3cVGYa_eRnVnWY3xJyS3rm",
@@ -366,20 +366,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "reliefweb",
-  "title": "Lebanon Weekly Report (9 to 15 December 2026)",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-weekly-report-9-15-december-2026",
-  "time": "2026-12-17T01:59:04+00:00",
-  "brief": "Country: Lebanon Source: SARI Global Please refer to the attached file. A general closure on 9 December, 88 incidents in a single day, street pressure narrowing to targeted sit-ins at institutions, and Israeli airstrikes returning after a week with none. IN FOCUS - STRATEGIC…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -541,20 +527,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: The Model Humanitarian: Ensuring AI Has Humanitarian Values (December 2026)",
-  "url": "https://reliefweb.int/report/world/model-humanitarian-ensuring-ai-has-humanitarian-values-december-2026",
-  "time": "2026-12-17T00:49:20+00:00",
-  "brief": "Country: World Source: Digital Humanitarian Network Please refer to the attached file. KEY FINDINGS 01 THE LAW IS MISSING International humanitarian law, the Geneva Conventions and the term humanitarian do not appear in any of the documents where leading labs outline what their…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "MacDill bomb suspect returned from China, now faces federal prosecution in Tampa - WTSP",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wtsp.com/article/news/crime/macdill-bomb-suspect-returned-from-china-in-custody/67-8a289c5e-4496-45ee-b524-f415b339c499&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1HAbaYjBOTv9g-5MIvm8k0",
@@ -566,34 +538,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: Digitalization of nature-based solutions for fragile, and conflict-affected settings - From static interventions to adaptive, anticipatory and learning systems (December 2026)",
-  "url": "https://reliefweb.int/report/sudan/sudan-digitalization-nature-based-solutions-fragile-and-conflict-affected-settings-static-interventions-adaptive-anticipatory-and-learning-systems-december-2026",
-  "time": "2026-12-17T00:41:42+00:00",
-  "brief": "Countries: Sudan, South Sudan Source: CGIAR Please refer to the attached file. Muhammad Khalifa, Wolde Mekuria, Richard Bowd, and Sandra Ruckstuhl Key messages Digitalization can help nature-based water solutions respond to changing displacement patterns, environmental…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "World Bank Group Supports Critical Railway Services in Ukraine [EN/UK]",
-  "url": "https://reliefweb.int/report/ukraine/world-bank-group-supports-critical-railway-services-ukraine-enuk",
-  "time": "2026-12-17T00:34:09+00:00",
-  "brief": "Country: Ukraine Source: World Bank Please refer to the attached file. WASHINGTON, December 15, 2026 —The World Bank Group is helping Ukraine modernize its railway sector and improve its governance and financial sustainability while transforming it to align with the European…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -635,20 +579,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Somalia Weekly Weather Forecast - Valid From 16 - 22 Dec 2026",
-  "url": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-16-22-dec-2026",
-  "time": "2026-12-17T00:26:11+00:00",
-  "brief": "Country: Somalia Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Review Summary: • A mostly dry week across the country. During 8–14 December only four stations, all in the south, reported rain, and all of it was light: Qansax…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Accused in Imambargah suicide attack case indicted - Pakistan - Business Recorder",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.brecorder.com/news/40453978/accused-in-imambargah-suicide-attack-case-indicted&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2l3ufFRlvNQ59GMcxz7ZmD",
@@ -659,20 +589,6 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 15.12.2026 midnight)",
-  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-15122026-midnight",
-  "time": "2026-12-17T00:25:09+00:00",
-  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sri Lanka",
   "region": "Asia"
  },
  {
@@ -743,76 +659,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "GIEWS Country Brief: Malawi 16-December-2026",
-  "url": "https://reliefweb.int/report/malawi/giews-country-brief-malawi-16-december-2026",
-  "time": "2026-12-17T00:16:53+00:00",
-  "brief": "Country: Malawi Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. FOOD SECURITY SNAPSHOT Strong El Niño raises risk of below‑average 2027 cereal harvest Maize prices increased seasonally, with further gains likely in 2027 Cereal…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Malawi",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: État de la migration dans le monde 2026",
-  "url": "https://reliefweb.int/report/world/etat-de-la-migration-dans-le-monde-2026-0",
-  "time": "2026-12-17T00:14:57+00:00",
-  "brief": "Country: World Source: International Organization for Migration Please refer to the attached file. Depuis plus de 25 ans, l’OIM compile ses rapports phares sur l’état de la migration dans le monde. Le Rapport État de la migration dans le monde 2026 , treizième de la série, a…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Informe sobre las Migraciones en el Mundo 2026",
-  "url": "https://reliefweb.int/report/world/informe-sobre-las-migraciones-en-el-mundo-2026",
-  "time": "2026-12-17T00:11:15+00:00",
-  "brief": "Country: World Source: International Organization for Migration Please refer to the attached file. La OIM viene publicando sus emblemáticos informes sobre las migraciones en el mundo desde hace más de 25 años. El Informe sobre las Migraciones en el Mundo 2026 , la decimotercera…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034545",
-  "time": "2026-12-17T00:10:37+00:00",
-  "brief": "On 12/12/2026, a forest fire started in Central African Republic, Chad, until 16/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 12/12/2026 and running until 16/12/2026. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034543",
-  "time": "2026-12-17T00:08:58+00:00",
-  "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 12/12/2026 and was set to last until 16/12/2026, according to a notification labeled \"Green.\" The excerpt does not provide details on the fire's location within South Sudan, its size, its cause, or its impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Another miserable night in Gaza",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
@@ -866,34 +712,6 @@
   ],
   "country": "Djibouti",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: UN Secretary-General expresses condolences for Nepalese peacekeepers killed in the Golan on 16 December - Remarks at Press Conference",
-  "url": "https://reliefweb.int/report/world/un-secretary-general-expresses-condolences-nepalese-peacekeepers-killed-golan-16-december-remarks-press-conference",
-  "time": "2026-12-16T23:56:38+00:00",
-  "brief": "Countries: World, South Sudan, Syrian Arab Republic Source: UN Interim Force in Lebanon THE SECRETARY-GENERAL REMARKS AT PRESS CONFERENCE New York, 16 December 2026 [opening remarks; Q&A to follow] Before I start, I want to express my profound sorrow and my deep condolences to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Tonga | NEOC Situation Report 12: National Drought Response 2026",
-  "url": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-12-national-drought-response-2026",
-  "time": "2026-12-16T23:55:29+00:00",
-  "brief": "Country: Tonga Source: Government of Tonga Please refer to the attached file. Response Highlights Tongatapu Water Distribution NDRMO continues to provide free water trucking services to communities and households, with the cost of water borne by the recipients. The ADV Reliant…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Tonga",
-  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -988,20 +806,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "US ends protection from deportation for Sudanese nationals as world's largest humanitarian crisis deepens",
-  "url": "https://reliefweb.int/report/sudan/us-ends-protection-deportation-sudanese-nationals-worlds-largest-humanitarian-crisis-deepens",
-  "time": "2026-12-16T23:33:07+00:00",
-  "brief": "Countries: Sudan, United States of America Source: International Rescue Committee New York, NY, December 16, 2026 — The US Department of Homeland Security (DHS) announced today that it is ending Temporary Protected Status (TPS) for Sudan, the country at the top of the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Suspect in Air Force base bombing attempt expelled from China, arrested by FBI",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.washingtonpost.com/national-security/2026/12/16/suspect-air-force-base-bombing-attempt-expelled-china-arrested-by-fbi/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1mlX4pQ08bD--hX2i1XYlK",
@@ -1067,48 +871,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: RD Congo : Chiffres humanitaires clés (au 30 novembre 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-chiffres-humanitaires-cles-au-30-novembre-2026",
-  "time": "2026-12-16T23:05:33+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Humanitarian Key Figures (as of 30 November 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/dr-congo-humanitarian-key-figures-30-november-2026",
-  "time": "2026-12-16T23:03:46+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo : Tableau de bord humanitaire (Période de rapportage : septembre 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-tableau-de-bord-humanitaire-periode-de-rapportage-septembre-2026",
-  "time": "2026-12-16T23:00:45+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Authorities move man accused of trying to set off bomb at MacDill Air Force Base back to Florida",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Djewsvl_AJKc&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1h0aYg0ExvEWGewRt7glUJ",
@@ -1120,20 +882,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Democratic Republic of the Congo: Humanitarian Dashboard (September 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-humanitarian-dashboard-september-2026",
-  "time": "2026-12-16T22:58:48+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1502,34 +1250,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Global Weather Hazards Summary, December 17, 2026 – December 23, 2026",
-  "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-17-2026-december-23-2026",
-  "time": "2026-12-16T21:03:09+00:00",
-  "brief": "Country: World Source: Famine Early Warning System Network Please refer to the attached file. El Niño is present. Rainfall deficits and abnormally high temperatures persist across parts of Africa, Central America, Hispaniola and northern South America, while abnormally cold…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: From policy coherence to practical action: Bonn Technical Forum 2026 advances the use of disaster data for climate resilience",
-  "url": "https://reliefweb.int/report/world/policy-coherence-practical-action-bonn-technical-forum-2026-advances-use-disaster-data-climate-resilience",
-  "time": "2026-12-16T21:03:07+00:00",
-  "brief": "Country: World Source: UN Office for Disaster Risk Reduction Disaster data can help bridge the gap between global commitments and national action, informing decisions on where to invest, when to act, and how to recover from disasters. Held from 8 to 10 December 2026 at the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Germany",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
