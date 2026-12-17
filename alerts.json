@@ -1,13 +1,27 @@
 [
  {
-  "feed": "aj-all",
-  "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-  "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-  "time": "2026-12-17T13:20:28+00:00",
-  "brief": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
-  "ai_summary": "The European Union has announced a record $2 billion fine against TikTok over its \"addictive design.\" The EU describes the decision as a \"landmark\" that sends a \"very, very strong signal to all online platforms.\"",
+  "feed": "reliefweb",
+  "title": "Mozambique: Minuta do Encontro do Cluster Subnacional de Nutrição 12 de Novembro de 2026, das 10h00 às 12h00 (online)",
+  "url": "https://reliefweb.int/report/mozambique/minuta-do-encontro-do-cluster-subnacional-de-nutricao-12-de-novembro-de-2026-das-10h00-12h00-online",
+  "time": "2026-12-17T13:29:16+00:00",
+  "brief": "Country: Mozambique Source: Nutrition Cluster Please refer to the attached file.",
+  "ai_summary": "",
   "tags": [
-   "SURGE"
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mozambique",
+  "region": "Africa"
+ },
+ {
+  "feed": "bleeping",
+  "title": "TikTok fined $2 bilion in Europe over addictive design",
+  "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+  "time": "2026-12-17T13:24:48+00:00",
+  "brief": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+  "ai_summary": "The European Commission has fined TikTok a record €1.91 billion (about $2 billion) for breaching the EU's Digital Services Act by failing to address how its addictive design affects users' well-being. The fine is described as a record, and it concerns TikTok's failure to address the effects of its addictive design.",
+  "tags": [
+   "CYBER"
   ],
   "country": null,
   "region": "Global"
@@ -140,7 +154,7 @@
   "url": "https://reliefweb.int/report/yemen/un-special-envoy-yemen-concludes-visit-iran-united-nations-peace-operations",
   "time": "2026-12-17T12:33:06+00:00",
   "brief": "Countries: Yemen, Iran (Islamic Republic of) Source: UN Office of the Special Envoy of the Secretary-General for Yemen Amman, 17 December 2026 - The UN Special Envoy for Yemen, Hans Grundberg, concluded today a visit to Tehran, where he met with Iran’s Minister of Foreign…",
-  "ai_summary": "",
+  "ai_summary": "On 17 December 2026, UN Special Envoy for Yemen",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -194,7 +208,7 @@
   "url": "https://reliefweb.int/report/south-sudan/unmiss-documents-increase-civilian-harm-south-sudan",
   "time": "2026-12-17T12:26:31+00:00",
   "brief": "Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a…",
-  "ai_summary": "",
+  "ai_summary": "The UN Mission in",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -832,20 +846,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "China | 5.4 M earthquake of 13 December - DG ECHO Daily Map | 14/12/2026",
-  "url": "https://reliefweb.int/map/china/china-54-m-earthquake-13-december-dg-echo-daily-map-14122026",
-  "time": "2026-12-17T10:20:02+00:00",
-  "brief": "Country: China Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
   "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
@@ -1017,6 +1017,20 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
+  "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+  "time": "2026-12-17T09:04:16+00:00",
+  "brief": "Fifteen of 20 senators vote to remove Vice President Duterte from office.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2632,19 +2646,6 @@
   "time": "2026-12-16T11:24:34+00:00",
   "brief": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool…",
   "ai_summary": "GitLab has released security updates for its Community Edition and Enterprise Edition to fix a critical flaw in the Image::ExifTool library that could be explo",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Microsoft fixes Windows Hello issues caused by December updates",
-  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-  "time": "2026-12-16T10:54:04+00:00",
-  "brief": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-  "ai_summary": "Microsoft has fixed a known issue that caused Windows Hello sign-in problems after users installed the December 2026 Windows security updates. The headline indicates that the fix addresses problems that originated with the December updates.",
   "tags": [
    "CYBER"
   ],
