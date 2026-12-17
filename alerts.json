@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+  "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T01:42:43+00:00",
+  "brief": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "bleeping",
   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
@@ -915,7 +928,7 @@
   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-16T21:30:21+00:00",
   "brief": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-  "ai_summary": "",
+  "ai_summary": "BBC Verify has broken down CCTV footage showing",
   "tags": [
    "SURGE"
   ],
@@ -1925,7 +1938,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
   "time": "2026-12-16T16:03:27+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and lasted until 16/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3079,19 +3092,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "How India became the world's 'protest capital'",
-  "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-15T00:31:52+00:00",
-  "brief": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-  "ai_summary": "According to the article, India recorded more protests than any other country in 2026. The excerpt attributes this to economic woes, political grievances, and a new generation of activists.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "thn",
