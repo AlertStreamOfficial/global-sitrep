@@ -14,6 +14,45 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
+  "time": "2026-12-17T13:07:40+00:00",
+  "brief": "Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest.",
+  "ai_summary": "Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest. The headline and excerpt report this burial but provide no further details about the circumstances or date.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "A Model Predator",
+  "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
+  "time": "2026-12-17T13:00:00+00:00",
+  "brief": "Fault Lines investigates Jeffrey Epstein's links to the modelling industry and its role in his trafficking network.",
+  "ai_summary": "Fault Lines, a documentary investigation, examines Jeffrey Epstein's connections to the modelling industry. According to the excerpt, the investigation looks at the role that industry played in Epstein's trafficking network.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+  "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T12:55:51+00:00",
+  "brief": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Package of Essential NonCommunicable Diseases Interventions for Disaster Settings in Nepal (PEN-D)",
   "url": "https://reliefweb.int/report/nepal/package-essential-noncommunicable-diseases-interventions-disaster-settings-nepal-pen-d",
@@ -1007,20 +1046,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Trump defends decision to veto Epstein bill",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
-  "time": "2026-12-17T08:37:10+00:00",
-  "brief": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
-  "ai_summary": "President Donald Trump has vetoed a bill that would have required the release of additional Jeffrey Epstein files. He has also defended that decision.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "thn",
   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
@@ -1032,20 +1057,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-  "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-  "time": "2026-12-17T08:35:06+00:00",
-  "brief": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Nepal",
-  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -1415,20 +1426,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-  "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T04:43:02+00:00",
-  "brief": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-  "ai_summary": "Two UN peacek",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2366,19 +2363,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-  "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T19:26:16+00:00",
-  "brief": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-  "ai_summary": "A nationwide arrest",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bleeping",
   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -2416,19 +2400,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-  "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T17:45:34+00:00",
-  "brief": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-  "ai_summary": "Cuba has announced the release of more than 700 prisoners ahead of Christmas. According to opposition media, only a handful have been freed so far, including some political prisoners.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "thn",
