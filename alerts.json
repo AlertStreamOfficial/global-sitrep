@@ -1,6 +1,19 @@
 [
  {
   "feed": "aj-all",
+  "title": "BBC to be funded by all UK households under reduced TV licence fee",
+  "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+  "time": "2026-12-17T03:20:44+00:00",
+  "brief": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
+  "ai_summary": "The BBC will be funded by all UK households through a reduced fee, the National Media Licence. The lic",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
   "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
   "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
   "time": "2026-12-17T02:50:50+00:00",
@@ -342,6 +355,20 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 15.12.2026 midnight)",
+  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-15122026-midnight",
+  "time": "2026-12-17T00:25:09+00:00",
+  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sri Lanka",
   "region": "Asia"
  },
  {
@@ -1872,19 +1899,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "New York AG probes Nvidia board on CEO’s affair",
-  "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-  "time": "2026-12-16T19:24:52+00:00",
-  "brief": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
-  "ai_summary": "New York Attorney General Letitia James is investigating what Nvid",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mea.gov.in/bilateral-documents%3Fdtl/42074/IndiaBelgium_Joint_Statement_on_the_visit_of_the_Prime_Minister_of_India_to_Belgium&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2l2-03QEoJw--H1DGG95C2",
@@ -2175,20 +2189,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Guatemala Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/guatemala/wfp-guatemala-country-brief-december-2026",
-  "time": "2026-12-16T15:02:21+00:00",
-  "brief": "Country: Guatemala Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • In November, WFP supported 82,369 people (52 percent women) through a combination of emergency assistance, food systems, and malnutrition prevention activities. • From January to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Guatemala",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bleeping",
