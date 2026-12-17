@@ -1,13 +1,40 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+  "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T18:36:14+00:00",
+  "brief": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
+  "ai_summary": "US Commerce Secretary Howard Lutnick defended his department in Senate testimony against claims that it failed to stop the smuggling of Nvidia AI chips to China. The testimony was described as a key moment in which he was grilled by senators on the issue.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "University of Maine evacuated for bomb threat, 'device of concern' found - Boston 25 News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.boston25news.com/news/university-maine-evacuated-bomb-threat-device-concern-found/319b90b5-1ff4-486d-9ba1-b2f72a89a1c1/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1r48swWSPIyCHBzXq74IW9",
+  "time": "2026-12-17T18:32:31+00:00",
+  "brief": "2025 Cox Media Group. This station is part of Cox Media Group Television. Learn about careers at Cox Media Group. By using this website, ...",
+  "ai_summary": "According to a Boston 25 News headline, the University of Maine was evacuated over a bomb threat after a \"device of concern\" was found.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T18:26:09+00:00",
-  "brief": "Donald Trump may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+  "brief": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
   "ai_summary": "Trump faces renewed anger from Republicans over the Epstein files, according to a BBC analysis by Anthony Zurcher. The article's excerpt suggests that although Trump may want to move on from the matter, the Epstein files continue to create problems for him.",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "POLITICS"
   ],
   "country": null,
   "region": "Global"
@@ -18,7 +45,7 @@
   "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-17122026",
   "time": "2026-12-17T18:17:24+00:00",
   "brief": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "On 17 December 2026, the European Commission's Directorate-General",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -107,6 +134,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Dublin-Monaghan bombing files named 30 suspects who may have been informers",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.breakingnews.ie/ireland/dublin-monaghan-bombing-files-named-30-suspects-who-may-have-been-informers-1487010989.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0MX6n9F2CmVdbUz4b-F37Q",
+  "time": "2026-12-17T18:08:14+00:00",
+  "brief": "The British government refused to show military intelligence files to the Irish inquiry into the 1974 Dublin-Monaghan bombings because they ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -369,6 +409,19 @@
   "ai_summary": "The PHP development team has released security updates fixing multiple vulnerabilities, including two critical flaws. These flaws could allow unauthenticated attackers to remotely execute code on Apache web servers.",
   "tags": [
    "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Bomb threat at Astec in Chattanooga prompts emergency response; no injuries reported",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.local3news.com/local-news/bomb-threat-at-astec-in-chattanooga-prompts-emergency-response-no-injuries-reported/article_5025bfb2-feb3-4559-bd92-b34511e3529b.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2CY-tO999mKnMnVCH9uVp9",
+  "time": "2026-12-17T16:36:08+00:00",
+  "brief": "Authorities responded Thursday morning after a bomb threat was reported at Astec Industries in Chattanooga. Firefighters and Chattanooga police ...",
+  "ai_summary": "Authorities responded Thursday morning to a reported bomb threat at Astec Industries in Chattanooga, with firefighters and Chattanooga police involved in the emergency response. The headline reports that no injuries were involved.",
+  "tags": [
+   "TERRORISM"
   ],
   "country": null,
   "region": "Global"
@@ -703,6 +756,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "'Device of concern' identified following bomb threat at UMaine - WGME",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://wgme.com/news/local/bomb-threat-prompts-evacuation-at-university-of-maine&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1igTWaGXlvHakLYuuVMGgH",
+  "time": "2026-12-17T15:51:01+00:00",
+  "brief": "University of Maine officials say a “device of concern” was found after an active bomb threat in Orono. Memorial Union was evacuated, ...",
+  "ai_summary": "University of Maine officials reported finding a \"device of concern\" after an active bomb threat in Orono, and the Memorial Union was evacuated. The excerpt is cut off, so no further details about the device, the threat, or the response are available.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Terror at Berlin's Breitscheidplatz: Ten years on, the trauma remains - DW News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/terror-at-berlins-breitscheidplatz-ten-years-on-the-trauma-remains/video-80256581&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw28-GABe18vlynViWotWFPP",
   "time": "2026-12-17T15:43:47+00:00",
@@ -858,6 +924,19 @@
   ],
   "country": "Saudi Arabia",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Bombs on Russian command posts and troop concentrations: Ghost of Kyiv brigade shows ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://armyinform.com.ua/en/2026/12/17/bombs-on-russian-command-posts-and-troop-concentrations-ghost-of-kyiv-brigade-shows-mig-29-in-action/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3ZRCMmM1Q6ugmuBY1eAKSz",
+  "time": "2026-12-17T15:20:23+00:00",
+  "brief": "... bomb Russian command posts and troop concentrations. Pilots of the 40th Brigade carried out bombing strikes on Russian positions in MiG-29 fighters.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1944,37 +2023,11 @@
  },
  {
   "feed": "ga-terror",
-  "title": "'Birthright baby' arrested by FBI in connection with bombing plot against U.S. military base",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.washingtontimes.com/news/2026/dec/16/birthright-baby-arrested-fbi-connection-bombing-plot-us-military-base/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0HZP6Awr-oSicBYEOicjxJ",
-  "time": "2026-12-17T11:19:09+00:00",
-  "brief": "... an attempted bombing at Florida's MacDill Air Force Base, federal prosecutors said Wednesday.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
   "title": "'He's probably the world's most influential far-right terrorist ' - POLITICO",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.politico.com/news/2026/12/17/hes-probably-the-worlds-most-influential-far-right-terrorist-01217499&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3elaT9R2hzFJU0fZfC8pJ6",
   "time": "2026-12-17T11:07:08+00:00",
   "brief": "Last week, we had a far-right terrorist livestream a shooting at a mosque in Milwaukee. How do these terrorists use propaganda? Dziwulski: He clearly ...",
   "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "MacDill bomb plot suspect captured after extradition - FOX 13 Tampa Bay",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fox13news.com/video/fmc-vlj8zau2ly5acin8&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2mL4YdPaVYr0Qx_Yj8ujPu",
-  "time": "2026-12-17T10:58:21+00:00",
-  "brief": "MacDill bomb plot suspect captured after extradition. A 20-year-old Land O' Lakes man accused of planting a homemade explosive device near MacDill ...",
-  "ai_summary": "A 20-year-old man from Land O' Lakes, Florida, has been captured and extradited in connection with a bom",
   "tags": [
    "TERRORISM"
   ],
@@ -2048,19 +2101,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Man accused of MacDill Air Force Base attempted bombing returned from China - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D7mQxrVrLhw8&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1YunpR2F90H0D2hpJQBIbp",
-  "time": "2026-12-17T08:51:09+00:00",
-  "brief": "A man accused of planting an improvised explosive device outside the visitor center at MacDill Air Force Base in Tampa has been returned from ...",
-  "ai_summary": "A man accused of planting an improvised explosive device outside the visitor center at MacDill Air Force Base in",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
   "title": "\"Lone wolf\" who plotted to behead King Charles, fly Islamic flag over Buckingham Palace ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/uk-terror-plot-king-charles-behead-ilyas-akhtar-lone-wolf-islamic-terrorism/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1_CSpyQCwcaFXZVLl5KKKy",
   "time": "2026-12-17T08:49:24+00:00",
@@ -2110,19 +2150,6 @@
   ],
   "country": "United Arab Emirates",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "US Sends 40000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon? | WION",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D7ks62WzDLpc&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0aTEncAgSdU2YPqW01fjTo",
-  "time": "2026-12-17T08:15:34+00:00",
-  "brief": "US-Iran War LIVE: US Sends 40000 Heavy Bombs To Israel, Massive Joint Strike On Iran Soon? | WION Israel is set to receive a massive US weapons ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2255,19 +2282,6 @@
   "tags": [
    "SURGE",
    "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Jury awards veterinarian $6M in LA County sheriff's cover-up of bomb -sniffing dog's death",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxla.com/news/jury-awards-veterinarian-6m-la-county-sheriffs-cover-up-bomb-sniffing-dogs-death&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw15nATTsXLp9slzW5x6Nu31",
-  "time": "2026-12-17T07:47:10+00:00",
-  "brief": "The lawsuit alleged that command staff knowingly wrote a false memo claiming Cassidy had examined Spike, a bomb -sniffing dog who died after being left ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
   ],
   "country": null,
   "region": "Global"
