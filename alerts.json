@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T22:21:37+00:00",
+  "brief": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+  "ai_summary": "Congress overrode President Trump's veto of a bill related to the Epstein files, making it law. Trump had vetoed the measure, arguing it put victims' privacy at risk and exposed officials to legal \"attack,\" and the override came hours later as a rare rebuke of him.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
   "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T22:13:02+00:00",
@@ -27,18 +41,17 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T21:51:52+00:00",
-  "brief": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-  "ai_summary": "Congress overrode President Trump's veto of a bill related to the Epstein files, making it law. Trump had vetoed the measure, arguing it put victims' privacy at risk and exposed officials to legal \"attack,\" and the override came hours later as a rare rebuke of him.",
+  "feed": "aj-all",
+  "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+  "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+  "time": "2026-12-17T21:46:18+00:00",
+  "brief": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+  "ai_summary": "Newsweek has filed a lawsuit against OpenAI alleging that the company violated copyright law in training its models. The excerpt indicates this places Newsweek among a growing group of publishers pursuing similar copyright claims against OpenAI.",
   "tags": [
-   "SURGE",
-   "POLITICS"
+   "SURGE"
   ],
-  "country": "United States",
-  "region": "North America"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -52,6 +65,58 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Authorities investigating bomb threat at the University of Maine | newscentermaine.com",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newscentermaine.com/article/news/local/public-safety/authorities-investigating-bomb-threat-university-maine/97-b6013d31-59c1-452a-ac8f-f3bd46f8eecf&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2Bs4XaLk3U6eaJ0dGWgL-M",
+  "time": "2026-12-17T21:33:31+00:00",
+  "brief": "University police say the campus is closed, and residents are asked to shelter-in-place due to an \"active bomb threat.\" Author: NEWS CENTER Maine ...",
+  "ai_summary": "University police report that the University of Maine campus is closed and residents have been asked to shelter in place due to an \"active bomb threat.\" Authorities are investigating the threat, according to the headline.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Man accused of making bomb threat that led to street closures in Lancaster city: police",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://lancasteronline.com/news/local/man-accused-of-making-bomb-threat-that-led-to-street-closures-in-lancaster-city-police/article_bd262ba3-2515-4158-ba16-b5c99eebf5bd.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0j9wZcg5dEM65j1_IPFQwY",
+  "time": "2026-12-17T21:32:25+00:00",
+  "brief": "Police arrested a man Thursday they said made a bomb threat that led police to temporarily shut down a Lancaster city block.",
+  "ai_summary": "Police arrested a man on Thursday whom they accuse of making a bomb threat that led them to temporarily close a block in Lancaster city. The threat prompted the temporary shutdown of a city block, and the man has been accused, not convicted, of making it.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "UMaine police provide updates on bomb threat investigation - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D3Cvnk1X2XNY&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2td1hWejOAy1tXTo-2DbRc",
+  "time": "2026-12-17T21:26:57+00:00",
+  "brief": "UMaine police provide updates on bomb threat investigation. @NEWSCENTERMaine No likes 4 views 3 min ago. more. Subscribe ...",
+  "ai_summary": "UMaine police have released updates on an investigation into a bomb threat, according to a YouTube video posted by NEWS CENTER Maine. The video had 4 views and was posted 3 minutes before the excerpt was captured.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "UPDATE: No threat found during sweep for explosives at Astec Industries, Chattanooga PD says",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.local3news.com/local-news/update-no-threat-found-during-sweep-for-explosives-at-astec-industries-chattanooga-pd-says/article_5025bfb2-feb3-4559-bd92-b34511e3529b.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3HG6enGFi4NWkFfshnbsjb",
+  "time": "2026-12-17T21:24:22+00:00",
+  "brief": "Chattanooga police and fire crews responded to a bomb threat at Astec Industries on Jerome Avenue Thursday morning, with K9 and bomb squad units ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -91,6 +156,19 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Details emerge on bomb threat and evacuation at UMaine's Orono campus Thursday morning",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newscentermaine.com/video/news/local/details-emerge-on-bomb-threat-and-evacuation-at-umaines-orono-campus-thursday-morning/97-f069c281-be0a-4628-a4ad-1ae0f33969d7&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2nPqbSyHTAAKaIKx8h0jED",
+  "time": "2026-12-17T20:52:46+00:00",
+  "brief": "The UMaine campus is closed today, and students are being evacuated following reports from a school employee about a \"concerning device.\".",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -227,6 +305,19 @@
  },
  {
   "feed": "aj-all",
+  "title": "India and the EU sign landmark free trade agreement",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+  "time": "2026-12-17T20:26:51+00:00",
+  "brief": "Deal will eventually affect billions of dollars in goods.",
+  "ai_summary": "India and the European Union have signed a landmark free trade agreement. The deal is expected to eventually affect billions of dollars in goods.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
   "time": "2026-12-17T20:26:51+00:00",
@@ -240,25 +331,12 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "India and the EU sign landmark free trade agreement",
-  "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-  "time": "2026-12-17T20:26:51+00:00",
-  "brief": "Deal will eventually affect billions of dollars in goods.",
-  "ai_summary": "India and the European Union have signed a landmark free trade agreement. The deal is expected to eventually affect billions of dollars in goods.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Teenager charged over alleged violent extremist material offences",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.gov.au/news-centre/media-release/teenager-charged-over-alleged-violent-extremist-material-offences&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0_81Fsrt2tXoHp34kVPgm6",
   "time": "2026-12-17T20:22:58+00:00",
   "brief": "A male youth, 17, has been charged by the Tasmania Joint Counter Terrorism Team (TAS JCTT) for alleged terrorism -related offences, ...",
-  "ai_summary": "",
+  "ai_summary": "A 17-year-old male youth has been charged by the Tasmania Joint Counter Terrorism Team (TAS JCTT) over alleged terrorism-related offences. The headline indicates the charges relate to alleged violent extremist material offences, though the excerpt is truncated and provides no further details.",
   "tags": [
    "TERRORISM"
   ],
@@ -509,6 +587,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "Air Force officer granted conscientious objector discharge after Iran school strike",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.stripes.com/branches/air_force/2026-12-17/conscientious-objector%25C2%25A0alejandro-muniz-23785773.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1PI8wmAOdiy0aBbBH97Tuu",
+  "time": "2026-12-17T19:45:04+00:00",
+  "brief": "An Air Force officer who says the bombing of an Iranian elementary school and remarks by the service's top general convinced him he could no ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Iran attacks most tankers in single day since start of war",
   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
@@ -534,6 +625,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Bomb threats target mosques and Islamic schools across Britain - Tell MAMA",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://tellmamauk.org/bomb-threats-target-mosques-and-islamic-schools-across-britain/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2vXeyEt538B6rKXBcTmNIn",
+  "time": "2026-12-17T19:34:44+00:00",
+  "brief": "... and Muslim community organisations across Britain have received emails threatening bomb attacks and the mass murder of Muslims.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -642,6 +746,19 @@
  {
   "feed": "ga-terror",
   "title": "From the \"Three No's\" to the Abraham Accords: How Terrorist Attacks on Two - Stanford University",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://fsi.stanford.edu/events/three-nos-abraham-accords-how-terrorist-attacks-two-american-embassies-put-sudan-and-israel&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw13vKukf4LuamI8d35_7B3q",
+  "time": "2026-12-17T18:45:13+00:00",
+  "brief": "... bombings of the U.S. Embassies in Kenya and Tanzania. Representing ... bombing of UTA Flight 772, sometimes referred to as the “French Lockerbie.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "From the \"Three No's\" to the Abraham Accords: How Terrorist Attacks on Two - Stanford University",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://fsi.stanford.edu/events/three-nos-abraham-accords-how-terrorist-attacks-two-american-embassies-put-sudan-and-israel&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw13vKukf4LuamI8d35_7B3q",
   "time": "2026-12-17T18:45:13+00:00",
   "brief": "... terrorist attacks became intertwined with a decades-long diplomatic ... His first book, The Forgotten Flight: Terrorism , Diplomacy and the ...",
@@ -730,6 +847,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "US Air Force officer first to be discharged for opposing Iran war - Al Jazeera",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3m7NHJGWQg6_kxt1hPFwQA",
+  "time": "2026-12-17T18:25:43+00:00",
+  "brief": "Alejandro Muniz has said he sought a discharge in part over the US bombing of a. US Air Force officer first to be discharged for opposing Iran war ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -1040,6 +1170,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Israel Drops Bombs On UN Facility In Syria: 4 Peacekeepers Killed | India, Nepal Condemn Strike",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DGixjGsanJ5E&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw035rD-8Jq-ajWXw_-NbDNH",
+  "time": "2026-12-17T17:11:10+00:00",
+  "brief": "Four Nepalese UN peacekeepers killed in an Israeli artillery strike in southern Syria. Israel admits hitting the UN position but calls it ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "UK counter- terrorism police investigating threats sent to Muslim-linked venues | Reuters",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/uk/uk-counter-terrorism-police-investigating-threats-sent-muslim-linked-venues-2026-12-17/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1CmBxBiDDo8GjPw-_nJIFl",
   "time": "2026-12-17T17:09:46+00:00",
@@ -1198,19 +1341,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria? | Military News | Al Jazeera",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1vpE-bdcqSdV-scgBwm-2G",
-  "time": "2026-12-17T16:40:17+00:00",
-  "brief": "Israel bombs Lebanon · What is Lebanon's Beaufort Castle? Has ... Alejandro Muniz has said he sought a discharge in part over the US bombing of a ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "Boy, 17, charged after counterterrorism operation in southern Tasmania - ABC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counterterrorism-operation-tasmania/107512768&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1uBecZsnKBlsBJoAdiZPt5",
   "time": "2026-12-17T16:39:09+00:00",
@@ -1244,19 +1374,6 @@
   "ai_summary": "The PHP development team has released security updates fixing multiple vulnerabilities, including two critical flaws. These flaws could allow unauthenticated attackers to remotely execute code on Apache web servers.",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Bomb threat at Astec in Chattanooga prompts emergency response; no injuries reported",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.local3news.com/local-news/bomb-threat-at-astec-in-chattanooga-prompts-emergency-response-no-injuries-reported/article_5025bfb2-feb3-4559-bd92-b34511e3529b.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2CY-tO999mKnMnVCH9uVp9",
-  "time": "2026-12-17T16:36:08+00:00",
-  "brief": "Authorities responded Thursday morning after a bomb threat was reported at Astec Industries in Chattanooga. Firefighters and Chattanooga police ...",
-  "ai_summary": "Authorities responded Thursday morning to a reported bomb threat at Astec Industries in Chattanooga, with firefighters and Chattanooga police involved in the emergency response. The headline reports that no injuries were involved.",
-  "tags": [
-   "TERRORISM"
   ],
   "country": null,
   "region": "Global"
@@ -1313,19 +1430,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "EGYPT-BLAST/ITALY REAX Italian FM: Egypt bombing 'very serious terrorist attack'",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/collection/video/egypt-blastitaly-reax-italian-fm-egypt-bombing-very-serious-terrorist-attack/dGFnOnJldXRlcnMuY29tLDIwMTU6bmV3c21sX1ZBRDBHNzgzTjc2SzlIT1RTSjhURUhFN1Y3NA&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0qCFDJ2-uRCPe8ad8KyuG3",
-  "time": "2026-12-17T16:21:31+00:00",
-  "brief": "A bomb exploded in front of the Italian consulate in Cairo on Saturday (July 11), killing one person, officials said, raising the possibility that ...",
-  "ai_summary": "A bomb exploded in front of the Italian consulate in Cairo on Saturday, July 11, killing one person, according to officials. Italy's foreign minister described the attack as a \"very serious terrorist attack.\"",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1392,20 +1496,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-  "time": "2026-12-17T16:16:57+00:00",
-  "brief": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
-  "ai_summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a parliamentary session. The excerpt does not provide further details about the incident, such as the cause or any consequences.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Kosovo",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1505,19 +1595,6 @@
   "region": "Africa"
  },
  {
-  "feed": "ga-terror",
-  "title": "Device found on UMaine campus amid bomb threat | Maine Public",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mainepublic.org/2026-12-17/device-found-on-umaine-campus-amid-bomb-threat&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1pxEUOI2mqr94jN7Kp03QZ",
-  "time": "2026-12-17T16:03:02+00:00",
-  "brief": "A bomb threat has closed the University of Maine campus in Orono on Thursday. William Flagg, the chief of the UMaine Police Department, ...",
-  "ai_summary": "A bomb threat closed the University of Maine campus in Orono on Thursday. A",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573",
@@ -1574,19 +1651,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "'Device of concern' identified following bomb threat at UMaine - WGME",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://wgme.com/news/local/bomb-threat-prompts-evacuation-at-university-of-maine&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1igTWaGXlvHakLYuuVMGgH",
-  "time": "2026-12-17T15:51:01+00:00",
-  "brief": "University of Maine officials say a “device of concern” was found after an active bomb threat in Orono. Memorial Union was evacuated, ...",
-  "ai_summary": "University of Maine officials reported finding a \"device of concern\" after an active bomb threat in Orono, and the Memorial Union was evacuated. The excerpt is cut off, so no further details about the device, the threat, or the response are available.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Terror at Berlin's Breitscheidplatz: Ten years on, the trauma remains - DW News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/terror-at-berlins-breitscheidplatz-ten-years-on-the-trauma-remains/video-80256581&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw28-GABe18vlynViWotWFPP",
   "time": "2026-12-17T15:43:47+00:00",
@@ -1597,32 +1661,6 @@
   ],
   "country": "Germany",
   "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Turn yourself in, and ask forgiveness,' Boston bombing suspect's uncle urges - Vancouver Sun",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://vancouversun.com/news/turn-yourself-in-and-ask-forgiveness-boston-bombing-suspects-uncle-urges/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3XDpPfD49n54g2Ca3GC9HQ",
-  "time": "2026-12-17T15:42:55+00:00",
-  "brief": "The uncle of a Boston Marathon bombing suspect is urging his nephew to turn himself in.",
-  "ai_summary": "The uncle of a Boston Marathon bombing suspect has urged his nephew to turn himself in and ask for forgiveness, according to a Vancouver Sun headline. The excerpt confirms that the uncle is publicly calling on the suspect to surrender.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "UMaine as bomb threat closes campus, postpones finals - WMTW",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wmtw.com/article/umaine-reports-bomb-threat-people-told-to-avoid-campus/74730481&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1ckF4dySmxkbXduXa3LySm",
-  "time": "2026-12-17T15:31:13+00:00",
-  "brief": "Officials at the University of Maine in Orono warned people to evacuate the area of Memorial Union \"immediately\" due a reported bomb threat.",
-  "ai_summary": "Officials at the University of Maine in Orono told people to evacuate the Memorial",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -1690,45 +1728,6 @@
   ],
   "country": "Saudi Arabia",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Bombs on Russian command posts and troop concentrations: Ghost of Kyiv brigade shows ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://armyinform.com.ua/en/2026/12/17/bombs-on-russian-command-posts-and-troop-concentrations-ghost-of-kyiv-brigade-shows-mig-29-in-action/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3ZRCMmM1Q6ugmuBY1eAKSz",
-  "time": "2026-12-17T15:20:23+00:00",
-  "brief": "... bomb Russian command posts and troop concentrations. Pilots of the 40th Brigade carried out bombing strikes on Russian positions in MiG-29 fighters.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "FBI arrests Florida man accused of attempted bombing at MacDill Air Force Base after ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://flvoicenews.com/fbi-arrests-florida-man-accused-of-attempted-bombing-at-macdill-air-force-base-after-fleeing-to-china/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0x7RRHkS45IfUJPRiAad_1",
-  "time": "2026-12-17T15:18:52+00:00",
-  "brief": "The device failed to detonate. Prosecutors allege Zheng later acknowledged his involvement in the attempted bombing to his sister, Ann Mary Zheng, ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Dublin-Monaghan bombing files named 30 suspects who may have been informers",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.irishtimes.com/ireland/2026/12/17/dublin-monaghan-bombing-files-named-30-suspects-who-may-have-been-informers/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw34LEEjmrVDJPOf1iivKz0d",
-  "time": "2026-12-17T15:02:57+00:00",
-  "brief": "Documents released by UK National Archives also reveal Tony Blair 'turned a blind eye' to IRA crimes to keep the peace process on the road.",
-  "ai_summary": "Documents released by the UK National Archives name 30 suspects in the D",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "bleeping",
@@ -1953,7 +1952,7 @@
   "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-south-eastern-region-july-september-2026",
   "time": "2026-12-17T14:03:22+00:00",
   "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "This document from the UN Office for the Coordination of",
   "tags": [
    "CONFLICT",
    "REGIONAL"
