@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+  "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T17:46:04+00:00",
+  "brief": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+  "ai_summary": "Nigeria experienced a nationwide blackout after its power grid collapsed. The collapse has exposed long-stand",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+  "time": "2026-12-17T17:37:09+00:00",
+  "brief": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+  "ai_summary": "An Israeli strike killed four Nepalese UN peacekeepers in Syria, prompting questions about why Israeli troops are operating there. The excerpt does not provide further details on the circumstances of the strike or the reasons for the Israeli presence.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "bleeping",
   "title": "Germany sends Android device alerts to Keenadu malware victims",
   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
@@ -14,6 +41,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "UK counter- terrorism police investigating threats sent to Muslim-linked venues | Reuters",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/uk/uk-counter-terrorism-police-investigating-threats-sent-muslim-linked-venues-2026-12-17/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1CmBxBiDDo8GjPw-_nJIFl",
+  "time": "2026-12-17T17:09:46+00:00",
+  "brief": "British counter- terrorism police are investigating a ​series of email threats sent to ‌venues linked to the UK's Muslim community, according to a ...",
+  "ai_summary": "British counter-terrorism police are investigating a series of email threats sent to venues linked to the UK's Muslim community, according to a Reuters report. The excerpt is truncated, so no further details about the threats, targets, or suspects are available.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Florida man who fled to China arrested over alleged attempt to bomb US Air Force base",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jns.org/news/u-s-news/florida-man-who-fled-to-china-arrested-over-alleged-attempt-to-bomb-us-air-force-base&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0Zf7bAxsRImHU7U_njT4LP",
   "time": "2026-12-17T16:59:48+00:00",
@@ -24,6 +64,19 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "UK counter- terrorism police investigating threats sent to Muslim-linked venues - Arab News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.com/world/uk-counter-terrorism-police-investigating-threats-sent-to-muslim-linked-venues-3016873&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2Tv9q9Zt8DWbIzKosfKT-9",
+  "time": "2026-12-17T16:58:30+00:00",
+  "brief": "UK counter- terrorism police are investigating threats emailed to Muslim-linked venues. The emails, sent on Wednesday, targeted around 40 venues, ...",
+  "ai_summary": "UK counter-terrorism police are investigating threats emailed to Muslim-linked venues. The emails, sent on Wednesday, targeted around 40 venues.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -72,19 +125,6 @@
   "time": "2026-12-17T16:50:34+00:00",
   "brief": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
   "ai_summary": "Nigeria experienced a nationwide blackout after its power grid collapsed twice within 24 hours. Experts attribute the recurring outages to ageing infrastructure and under-investment.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Nigeria hit by nationwide blackout after power grid collapse",
-  "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T16:49:08+00:00",
-  "brief": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-  "ai_summary": "Nigeria experienced a nationwide blackout after its power grid collapsed. The collapse has exposed long-stand",
   "tags": [
    "SURGE"
   ],
@@ -1251,7 +1291,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-diem-monitoring-preliminary-results-november-2026",
   "time": "2026-12-17T13:12:36+00:00",
   "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Agricultural households in need of assistance In November, an estimated 821 104 agricultural households were in need of urgent food and livelihood support. This was…",
-  "ai_summary": "",
+  "ai_summary": "The FAO's preliminary DIEM-monitoring results for",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1298,6 +1338,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Referrals to Prevent anti-terror scheme continue to rise - BBC",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cm20vvn719gqo&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1QYWkYctbx7b1rzeHVxVTC",
+  "time": "2026-12-17T12:59:31+00:00",
+  "brief": "Prevent is a strand of the UK government's counter terrorism strategy. ... Assistant Chief Constable Dave Ferry, lead for Organised Crime and Counter ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -1759,19 +1812,6 @@
   ],
   "country": "Poland",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-  "url": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
-  "time": "2026-12-17T11:44:57+00:00",
-  "brief": "Gaurav Srivastava is accused of impersonating a CIA operative.",
-  "ai_summary": "Gaurav Srivastava is accused of impersonating a CI",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2263,19 +2303,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Kan's Blanket Ban on Calling MKs 'Terror Supporters' Ignores Reality - Opinion - Haaretz",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.haaretz.com/opinion/2026-12-17/ty-article-opinion/.premium/kans-blanket-ban-on-calling-mks-terror-supporters-ignores-reality/000001a2-80a4-d3e4-adb3-f5ed24c80000&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0kKSnK6QNrQb-WuAStUdpY",
-  "time": "2026-12-17T06:19:17+00:00",
-  "brief": "Arab MKs have voiced support for Palestinian terrorism , and Jewish MKs have voiced sympathy for Jewish terrorists . ... terrorism \" terrorism .\" The world ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "British man jailed for 20 years for planning mass-casualty attacks - Rock Hill Herald",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.heraldonline.com/news/nation-world/world/article318588815.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2Hfdgv69AhxofUrl5yUdb4",
   "time": "2026-12-17T06:05:32+00:00",
@@ -2299,19 +2326,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "ga-terror",
-  "title": "Man charged in Correspondents' Dinner case pleads not guilty - WFLX",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wflx.com/2026/12/16/man-charged-correspondents-dinner-case-pleads-not-guilty/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1r3aIeuPWI4nfOTcr8e6Rh",
-  "time": "2026-12-17T05:46:52+00:00",
-  "brief": "Prosecutors added a charge of “ terrorism while armed” ahead of a September trial for Cole Allen. A man charged in the April White House ...",
-  "ai_summary": "Cole Allen, the man charged in the case invol",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
@@ -2359,19 +2373,6 @@
   "time": "2026-12-17T04:33:54+00:00",
   "brief": "Addressing the Balochistan Assembly, Bugti recounted a recent assault in which attackers, accompanied by a suicide bomber , tried to storm a security ...",
   "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Boy, 17, arrested in counter- terrorism operation in southern Tasmania - ABC News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counter-terrorism-operation-tasmania/107512768&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3TQWLJPmCuV9PBqcpZ3Hmc",
-  "time": "2026-12-17T04:26:34+00:00",
-  "brief": "Tasmania Police and the Australian Federal Police say they expect to charge the 17-year-old boy with terrorism offences.",
-  "ai_summary": "A 17-year-old boy was arrested in a counter-terrorism operation in southern Tasmania, according to ABC News. Tasmania Police and the Australian Federal Police said they expect to charge him with terrorism offences.",
   "tags": [
    "TERRORISM"
   ],
