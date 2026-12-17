@@ -111,19 +111,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
-  "url": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
-  "time": "2026-12-17T05:59:54+00:00",
-  "brief": "Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "reliefweb",
   "title": "Algeria: Humanitarian Action for Children 2027 - Europe, Central Asia, Middle East and North Africa Region",
   "url": "https://reliefweb.int/report/algeria/humanitarian-action-children-2027-europe-central-asia-middle-east-and-north-africa-region",
@@ -796,7 +783,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
   "time": "2026-12-17T02:20:35+00:00",
   "brief": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
-  "ai_summary": "",
+  "ai_summary": "British anti-Islam activist",
   "tags": [
    "SURGE"
   ],
@@ -1409,6 +1396,20 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+  "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+  "time": "2026-12-16T22:38:57+00:00",
+  "brief": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
