@@ -26,6 +26,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+  "time": "2026-12-17T14:57:21+00:00",
+  "brief": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
+  "ai_summary": "The European Commission has fined TikTok a record 1.9 billion euros ($2.1 billion) over its \"addictive\" features. The headline frames the penalty as being over TikTok's \"harmful impact\" on users.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
@@ -40,6 +53,19 @@
   "region": "Europe"
  },
  {
+  "feed": "thn",
+  "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+  "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+  "time": "2026-12-17T14:55:00+00:00",
+  "brief": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Ukraine Cash Working Group, 2 December 2026 [Meeting Minutes] [EN/UK]",
   "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk",
@@ -52,6 +78,33 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "thn",
+  "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+  "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+  "time": "2026-12-17T14:49:19+00:00",
+  "brief": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US Air Force officer first to be discharged for opposing Iran war",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+  "time": "2026-12-17T14:47:50+00:00",
+  "brief": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
+  "ai_summary": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war, according to the report. The excerpt provides no further details about the circumstances of the discharge or the officer involved.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -98,7 +151,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw07AaRLjI13NgfYNrUNABvQ",
   "time": "2026-12-17T14:28:21+00:00",
   "brief": "Police to step up 'visible presence' after threatening messages claimed links to recent mass shooting attempt in US.",
-  "ai_summary": "",
+  "ai_summary": "UK mosques have been warned to stay vigilant after receiving emailed bomb threats, which the Guardian categorizes as a hate crime.",
   "tags": [
    "TERRORISM"
   ],
@@ -131,6 +184,19 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "thn",
+  "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+  "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+  "time": "2026-12-17T14:24:20+00:00",
+  "brief": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -192,7 +258,7 @@
   "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026",
   "time": "2026-12-17T14:11:29+00:00",
   "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "The document,",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -365,6 +431,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "thn",
+  "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+  "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+  "time": "2026-12-17T13:51:19+00:00",
+  "brief": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the…",
+  "ai_summary": "A friend request the recipient never accepted could allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app, according to researchers at the University of Toronto's Citizen Lab. The researchers reconstructed the attack and linked it to Candiru, the excerpt indicates, though the excerpt is cut off before describing the link in detail.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -614,7 +693,7 @@
   "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
   "time": "2026-12-17T12:40:00+00:00",
   "brief": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On…",
-  "ai_summary": "",
+  "ai_summary": "AI systems are increasingly able to find and exploit software flaws, a shift the author describes as the biggest change to cybersecurity in thirty years, bringing both serious concern and new opportunities. The article, titled \"When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027,\" presents predictions for the field, though the excerpt does not specify what those predictions are.",
   "tags": [
    "CYBER"
   ],
@@ -993,7 +1072,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.politico.com/news/2026/12/17/hes-probably-the-worlds-most-influential-far-right-terrorist-01217499&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3elaT9R2hzFJU0fZfC8pJ6",
   "time": "2026-12-17T11:07:08+00:00",
   "brief": "'He's probably the world's most influential far-right terrorist'. As Australia grapples with the deadliest terror attack on its soil, two extremism ...",
-  "ai_summary": "",
+  "ai_summary": "A POLITICO article quotes an unnamed speaker",
   "tags": [
    "TERRORISM"
   ],
@@ -1149,20 +1228,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-  "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-  "time": "2026-12-17T10:07:29+00:00",
-  "brief": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
@@ -1174,19 +1239,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF",
-  "url": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss",
-  "time": "2026-12-17T09:59:35+00:00",
-  "brief": "CAF faces an urgent race to secure a credible host and restore confidence in its tournament planning.",
-  "ai_summary": "Algeria has ruled out hosting the 2028 Africa Cup of Nations (AFCON)",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Algeria",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1589,7 +1641,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.heraldonline.com/news/nation-world/world/article318588815.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2Hfdgv69AhxofUrl5yUdb4",
   "time": "2026-12-17T06:05:32+00:00",
   "brief": "The judge said documents showed he had planned knife attacks as well as nail and chemical bomb attacks on soldiers, churches, schools, dance classes, ...",
-  "ai_summary": "",
+  "ai_summary": "A British man has been jailed for 20 years for plan",
   "tags": [
    "TERRORISM"
   ],
@@ -3196,58 +3248,6 @@
   ],
   "country": "Japan",
   "region": "Asia"
- },
- {
-  "feed": "thn",
-  "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-  "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-  "time": "2026-12-15T11:00:00+00:00",
-  "brief": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI…",
-  "ai_summary": "The article argues that developers need",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-  "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-  "time": "2026-12-15T09:27:30+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows…",
-  "ai_summary": "Cybersecurity researchers, according to ESET, have disclosed",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-  "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-  "time": "2026-12-15T08:46:42+00:00",
-  "brief": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into…",
-  "ai_summary": "Cybersec",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-  "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-  "time": "2026-12-14T17:01:55+00:00",
-  "brief": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in…",
-  "ai_summary": "A Microsoft 365 flaw was abused in an active campaign in which attackers impersonated more than 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS. The attackers used the flaw to bypass email authentication checks and get their messages into users' inboxes.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "cisa",
