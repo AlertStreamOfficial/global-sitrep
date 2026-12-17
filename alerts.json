@@ -1,11 +1,25 @@
 [
  {
-  "feed": "aj-all",
-  "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
-  "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-  "time": "2026-12-17T05:01:19+00:00",
-  "brief": "Police say they are investigating if cases of Nvidia chips going missing in California are related.",
+  "feed": "reliefweb",
+  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 16.12.2026 midnight)",
+  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-16122026-midnight",
+  "time": "2026-12-17T05:10:16+00:00",
+  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
   "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sri Lanka",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Trump vetoes Epstein files bill minutes before deadline",
+  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T05:07:15+00:00",
+  "brief": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+  "ai_summary": "Trump vetoed a bill that would have required his administration to release more files connected to the late sex offender Jeffrey Epstein, according to the headline and excerpt. The veto was reportedly issued minutes before the deadline.",
   "tags": [
    "SURGE"
   ],
@@ -1017,7 +1031,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
+  "title": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
   "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
   "time": "2026-12-16T23:58:38+00:00",
   "brief": "The vice president is accused of amassing unexplained wealth, and a conviction could end her presidential ambitions.",
@@ -1056,20 +1070,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Tonga | NEOC Situation Report 12: National Drought Response 2026",
-  "url": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-12-national-drought-response-2026",
-  "time": "2026-12-16T23:55:29+00:00",
-  "brief": "Country: Tonga Source: Government of Tonga Please refer to the attached file. Response Highlights Tongatapu Water Distribution NDRMO continues to provide free water trucking services to communities and households, with the cost of water borne by the recipients. The ADV Reliant…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Tonga",
-  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -1621,6 +1621,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+  "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+  "time": "2026-12-16T20:59:38+00:00",
+  "brief": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+  "ai_summary": "The US Supreme Court has agreed to hear a Justice Department bid to overturn an $83.3 million defamation ruling against Donald Trump in a case brought by E. Jean Carroll, who had alleged sexual assault. The headline characterizes the Justice Department's effort as an attempt to shield Trump from the verdict.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2438,20 +2451,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-  "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T10:02:36+00:00",
-  "brief": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-  "ai_summary": "President Trump closed the G20 summit",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "bleeping",
   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
@@ -2483,7 +2482,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://newsday.co.zw/article/suicide-bomber-kills-six-at-church-in-nigeria-2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1djY0NsRSwwYu2xqqz9fWx",
   "time": "2026-12-16T08:45:56+00:00",
   "brief": "Suicide bomber kills six at church in Nigeria. A suicide bomber killed ... The blast in Potiskum in Yobe state on Sunday came after an attack ...",
-  "ai_summary": "",
+  "ai_summary": "A suicide bomber killed six people at a church in Nigeria, according to a NewsDay Zimbabwe",
   "tags": [
    "TERRORISM"
   ],
