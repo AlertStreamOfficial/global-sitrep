@@ -1,5 +1,18 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Another miserable night in Gaza",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+  "time": "2026-12-17T00:07:52+00:00",
+  "brief": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ghana",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034537",
@@ -47,7 +60,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539",
   "time": "2026-12-17T00:03:48+00:00",
   "brief": "On 13/12/2026, a forest fire started in Chad, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Chad on 13/12/2026, according to the excerpt. The excerpt states that it lasted until 16/12/2026, and the headline identifies the item as a green forest fire notification.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -75,7 +88,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034533",
   "time": "2026-12-17T00:03:13+00:00",
   "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in the Central African Republic on 13/12/2026 and continued until 16/12/2026. The notification is labeled \"green,\" but the excerpt provides no further details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -123,6 +136,48 @@
    "REGIONAL"
   ],
   "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+  "time": "2026-12-17T00:00:00+00:00",
+  "brief": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+  "ai_summary": "A Houthi attack on a power plant in southern Saudi Arabia caused a limited outage, according to the report. No casualties were reported.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
+  "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+  "time": "2026-12-16T23:58:38+00:00",
+  "brief": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
+  "ai_summary": "The Philippine Senate is preparing to vote on impeaching Vice President Sara Duterte, who is accused of amassing unexplained wealth. A conviction would end her prospects of becoming president.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+  "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+  "time": "2026-12-16T23:57:32+00:00",
+  "brief": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
+  "ai_summary": "Four crew members are missing after an oil tanker was sunk in an attack off Djibouti, according to the headline. The UK maritime agency reported \"multiple casualties\" but did not say who was responsible for the attack in the key waterway.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Djibouti",
   "region": "Africa"
  },
  {
@@ -858,7 +913,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034546",
   "time": "2026-12-16T20:19:04+00:00",
   "brief": "On 12/12/2026, a forest fire started in South Sudan, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in South Sudan on 12/12/2026 and was reported as lasting until 16/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -955,7 +1010,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034540",
   "time": "2026-12-16T20:10:12+00:00",
   "brief": "On 12/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in the Central African Republic on 12/12/2026 and continued until 16/12/2026. The notification was labeled \"green,\" but the excerpt does not explain what that designation means or provide further details about the fire.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1714,33 +1769,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "International coalition appeals to church leaders to act on Palestine",
-  "url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-  "time": "2026-12-16T16:14:11+00:00",
-  "brief": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
-  "ai_summary": "An international coalition that includes more than 2,600 Catholic priests is urging church leaders to act on Palestine. The alliance has called for support of an arms embargo on Israel.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli forces raid school, detain students in occupied West Bank",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-  "time": "2026-12-16T16:07:43+00:00",
-  "brief": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
-  "ai_summary": "Israeli forces raided al-Mughayyir secondary school in the occupied West Bank. Several students and teachers were detained following the raid.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034524",
@@ -1795,33 +1823,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "US states seek moratorium on AI development without safeguards",
-  "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
-  "time": "2026-12-16T15:55:41+00:00",
-  "brief": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
-  "ai_summary": "Four US states have filed a lawsuit naming top AI companies and asking a judge to halt AI development until regulations are in place. The headline frames the request as a moratorium on AI development without safeguards.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Beyond politics: Viral moments from this year’s G20 summit",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-  "time": "2026-12-16T15:47:14+00:00",
-  "brief": "G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.",
-  "ai_summary": "The article highl",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -1963,7 +1964,7 @@
   "url": "https://reliefweb.int/report/bhutan/bhutan-certified-malaria-free-who",
   "time": "2026-12-16T14:28:51+00:00",
   "brief": "Country: Bhutan Source: World Health Organization The World Health Organization (WHO) has certified Bhutan as malaria-free, marking the culmination of six decades of sustained political commitment, effective public health measures and cross-border collaboration. The achievement…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization (WHO) has",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2004,7 +2005,7 @@
   "url": "https://reliefweb.int/report/south-sudan/humanitarian-needs-rise-south-sudan-117-million-people-require-assistance-2027",
   "time": "2026-12-16T14:17:51+00:00",
   "brief": "Country: South Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Juba, 16 December 2026 – The United Nations and humanitarian partners today launched South Sudan's 2027 Humanitarian Needs and Response Plan (HNRP) and Country…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs reports that humanitarian needs are rising in South",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2554,7 +2555,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034522",
   "time": "2026-12-16T00:02:27+00:00",
   "brief": "On 13/12/2026, a forest fire started in Australia, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 13 December 2026 and was expected to last until 15 December 2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about the fire's size, location, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3217,7 +3218,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579",
   "time": "2026-12-14T10:24:59+00:00",
   "brief": "On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Russia on 14 December 2026 at 10:08 UTC, potentially affecting about 3,000 people at MMI IV or higher. The event was labeled \"green\" in the alert headline.",
   "tags": [
    "SURGE",
    "REGIONAL"
