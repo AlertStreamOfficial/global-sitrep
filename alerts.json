@@ -42,19 +42,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
-  "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
-  "time": "2026-12-17T04:29:46+00:00",
-  "brief": "South Korea is offering its entire population free AI agents that can make calls, book train tickets and more.",
-  "ai_summary": "South Korea is offering its entire population free AI agents capable of making calls, booking train tickets, and performing other tasks, and the program is called \"AI for All.\" The headline frames it as a free alternative to ChatGPT, though the excerpt itself does not explain how the agents compare to ChatGPT.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "South Korea",
-  "region": "Asia"
- },
- {
   "feed": "reliefweb",
   "title": "Tonga Government Gazette - Renewal of Declaration of State of Emergency",
   "url": "https://reliefweb.int/report/tonga/tonga-government-gazette-renewal-declaration-state-emergency",
@@ -423,6 +410,20 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Statement: USCRI Opposes Termination of Temporary Protected Status for Sudan",
+  "url": "https://reliefweb.int/report/sudan/statement-uscri-opposes-termination-temporary-protected-status-sudan",
+  "time": "2026-12-17T02:26:28+00:00",
+  "brief": "Countries: Sudan, United States of America Source: US Committee for Refugees and Immigrants The U.S. Committee for Refugees and Immigrants (USCRI) strongly opposes the Administration’s decision to end Temporary Protected Status (TPS) for Sudan, due to be effective February 16,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1163,20 +1164,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo : Tableau de bord humanitaire (Période de rapportage : septembre 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-tableau-de-bord-humanitaire-periode-de-rapportage-septembre-2026",
-  "time": "2026-12-16T23:00:45+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Authorities move man accused of trying to set off bomb at MacDill Air Force Base back to Florida",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Djewsvl_AJKc&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1h0aYg0ExvEWGewRt7glUJ",
@@ -1647,6 +1634,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Alaska says no criminality in same-name US Senate race investigation",
+  "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+  "time": "2026-12-16T20:35:55+00:00",
+  "brief": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
