@@ -1,5 +1,32 @@
 [
  {
+  "feed": "thn",
+  "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+  "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+  "time": "2026-12-17T07:14:15+00:00",
+  "brief": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed…",
+  "ai_summary": "Drupal's security team warned that attackers are actively exploiting a critical flaw in the core JSON:API module that can expose restricted site data. Only sites with the module installed are affected, and the excerpt indicates a fix is available.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: UN80 Initiative Final Progress Report | 15 December 2026",
+  "url": "https://reliefweb.int/report/world/un80-initiative-final-progress-report-15-december-2026",
+  "time": "2026-12-17T07:09:11+00:00",
+  "brief": "Country: World Sources: UN Secretary-General, United Nations Please refer to the attached files. UN80 reforms deliver a leaner Secretariat, stronger mandate discipline and new ways for the UN system to work together Secretary-General’s final progress report takes stock of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Joint UNICEF-WHO-Ministry of Health Situation Report No. 4 (Syria Polio Outbreak Response), 13 December 2026",
   "url": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-4-syria-polio-outbreak-response-13-december-2026",
@@ -762,20 +789,6 @@
    "TERRORISM"
   ],
   "country": "Sri Lanka",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Action for Children 2027 - Asia and the Pacific Region",
-  "url": "https://reliefweb.int/report/afghanistan/humanitarian-action-children-2027-asia-and-pacific-region",
-  "time": "2026-12-17T03:28:55+00:00",
-  "brief": "Countries: Afghanistan, Bangladesh, Bhutan, Cambodia, China, Cook Islands, Fiji, India, Indonesia, Kiribati, Lao People's Democratic Republic (the), Marshall Islands, Micronesia (Federated States of), Mongolia, Myanmar, Nepal, Niue (New Zealand), Pakistan, Palau, Papua New…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
   "region": "Asia"
  },
  {
@@ -3265,19 +3278,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-  "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-  "time": "2026-12-14T09:28:23+00:00",
-  "brief": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with…",
-  "ai_summary": "The Indian government has ordered messaging apps such as WhatsApp, Telegram, and Signal to create new user accounts only with SIM binding, effective January 1, 2027. The excerpt is cut off mid-quotation, so no further details of the directive are available.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "cisa",
