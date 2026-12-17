@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T19:29:17+00:00",
+  "brief": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+  "ai_summary": "Commerce Secretary Howard Lutnick faces calls to resign after rejecting blame for Nvidia chip smuggling during a f",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Redis suffers security breach exposing customer database backups",
   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
@@ -63,19 +76,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-  "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T18:36:14+00:00",
-  "brief": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
-  "ai_summary": "US Commerce Secretary Howard Lutnick defended his department in Senate testimony against claims that it failed to stop the smuggling of Nvidia AI chips to China. The testimony was described as a key moment in which he was grilled by senators on the issue.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1232,7 +1232,7 @@
   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
   "time": "2026-12-17T14:49:19+00:00",
   "brief": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single…",
-  "ai_summary": "",
+  "ai_summary": "Cybersecurity researchers have disclosed a new software supply chain attack vector that could let attackers deliver malicious code into Fortune 500 companies through their AI agents, without compromising a single system. The headline indicates that AI agents at Fortune 500 firms downloaded researcher-planted packages in a supply chain experiment.",
   "tags": [
    "CYBER"
   ],
@@ -1511,7 +1511,7 @@
   "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-northern-region-july-september-2026",
   "time": "2026-12-17T14:08:28+00:00",
   "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "This document, sourced from the UN Office for the Coordination of Humanitar",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1539,7 +1539,7 @@
   "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-region-july-september-2026",
   "time": "2026-12-17T14:05:25+00:00",
   "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "This document, published by the UN Office for the Coordination of Humanitarian Affairs, covers humanit",
   "tags": [
    "CONFLICT",
    "REGIONAL"
