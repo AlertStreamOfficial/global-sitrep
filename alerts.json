@@ -68,6 +68,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "thn",
+  "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+  "time": "2026-12-17T05:16:22+00:00",
+  "brief": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote…",
+  "ai_summary": "A newly patched critical flaw in Fortinet FortiWeb, trac",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 16.12.2026 midnight)",
   "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-16122026-midnight",
@@ -686,7 +699,7 @@
   "url": "https://reliefweb.int/report/sudan/statement-uscri-opposes-termination-temporary-protected-status-sudan",
   "time": "2026-12-17T02:26:28+00:00",
   "brief": "Countries: Sudan, United States of America Source: US Committee for Refugees and Immigrants The U.S. Committee for Refugees and Immigrants (USCRI) strongly opposes the Administration’s decision to end Temporary Protected Status (TPS) for Sudan, due to be effective February 16,…",
-  "ai_summary": "",
+  "ai_summary": "The U.S. Committee for Refugees and Imm",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -713,7 +726,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/community-voice-operational-action-how-community-feedback-uncovered-hidden-driver-mistrust-ebola-response-ituri-drc",
   "time": "2026-12-17T02:17:47+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. 1. Introduction: When life-saving measures become a source of mistrust In Ituri Province, in north-eastern Democratic Republic of…",
-  "ai_summary": "",
+  "ai_summary": "The International Federation of Red Cross and Red",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3270,19 +3283,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "thn",
-  "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-  "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-  "time": "2026-12-14T07:57:25+00:00",
-  "brief": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.…",
-  "ai_summary": "Threat actors are exploiting a recently patched critical flaw in Vite to deliver a new implant that steals credentials and tokens associated with AI coding tools, including Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The excerpt indicates the campaign targets these AI coding tools specifically.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "cisa",
