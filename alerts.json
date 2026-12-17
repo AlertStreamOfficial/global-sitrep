@@ -1,6 +1,45 @@
 [
  {
   "feed": "aj-all",
+  "title": "India and EU sign trade deal covering 2 billion people",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+  "time": "2026-12-17T03:35:09+00:00",
+  "brief": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+  "ai_summary": "India and the European Union have signed a landmark free trade agreement. The deal covers a combined market of two billion people.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "BBC to be funded by all UK households under reduced TV licence fee",
+  "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+  "time": "2026-12-17T03:20:44+00:00",
+  "brief": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "A 22-year-old British terrorist who plotted an attack and threatened to \"behead\" the Royal ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/9NewsSydney/posts/a-22-year-old-british-terrorist-who-plotted-an-attack-and-threatened-to-behead-t/1595660855943965/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1KfnQoBiYmc65fAkY4rvJX",
+  "time": "2026-12-17T02:53:53+00:00",
+  "brief": "... terrorist attack on British police officers or soldiers. King, a ... ACT (Action Counters Terrorism) website gov.uk/ACT. Aerial shots of ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
   "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
   "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
   "time": "2026-12-17T02:50:50+00:00",
@@ -263,6 +302,20 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan: Digitalization of nature-based solutions for fragile, and conflict-affected settings - From static interventions to adaptive, anticipatory and learning systems (December 2026)",
+  "url": "https://reliefweb.int/report/sudan/sudan-digitalization-nature-based-solutions-fragile-and-conflict-affected-settings-static-interventions-adaptive-anticipatory-and-learning-systems-december-2026",
+  "time": "2026-12-17T00:41:42+00:00",
+  "brief": "Countries: Sudan, South Sudan Source: CGIAR Please refer to the attached file. Muhammad Khalifa, Wolde Mekuria, Richard Bowd, and Sandra Ruckstuhl Key messages Digitalization can help nature-based water solutions respond to changing displacement patterns, environmental…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -886,7 +939,7 @@
   "url": "https://reliefweb.int/report/sudan/us-ends-protection-deportation-sudanese-nationals-worlds-largest-humanitarian-crisis-deepens",
   "time": "2026-12-16T23:33:07+00:00",
   "brief": "Countries: Sudan, United States of America Source: International Rescue Committee New York, NY, December 16, 2026 — The US Department of Homeland Security (DHS) announced today that it is ending Temporary Protected Status (TPS) for Sudan, the country at the top of the…",
-  "ai_summary": "",
+  "ai_summary": "The U.S. Department of Homeland Security announced on December 16, 2026, that it",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1743,19 +1796,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-  "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
-  "time": "2026-12-16T19:53:55+00:00",
-  "brief": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.",
-  "ai_summary": "The film *Close Your Eyes H",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "British man jailed 20 years for planning Islamist extremist mass-casualty attacks",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog_entry/british-man-jailed-20-years-for-planning-islamist-extremist-mass-casualty-attacks/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1aaVgarUJ_EDhwy5AY7Us0",
@@ -1886,19 +1926,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "New York AG probes Nvidia board on CEO’s affair",
-  "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-  "time": "2026-12-16T19:24:52+00:00",
-  "brief": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mea.gov.in/bilateral-documents%3Fdtl/42074/IndiaBelgium_Joint_Statement_on_the_visit_of_the_Prime_Minister_of_India_to_Belgium&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2l2-03QEoJw--H1DGG95C2",
@@ -1920,19 +1947,6 @@
   "ai_summary": "Cisco has warned of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited. The flaw could allow attackers to take complete control of affected devices.",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "A 'Lone Wolf' Who Plotted to Behead King Charles III Sentenced to 20 Years - USNews.com",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.usnews.com/news/world/articles/2026-12-16/a-lone-wolf-who-plotted-to-behead-king-charles-iii-sentenced-to-20-years&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2su0jWCMLUMaW7pmKAv1Zl",
-  "time": "2026-12-16T18:56:14+00:00",
-  "brief": "Akhtar, 22, pleaded guilty in the Central Criminal Court in London to preparing acts of terrorism between July 2024 and June 2025, possessing ...",
-  "ai_summary": "Akhtar,",
-  "tags": [
-   "TERRORISM"
   ],
   "country": null,
   "region": "Global"
@@ -2175,20 +2189,6 @@
   ],
   "country": "Italy",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "South Sudan Humanitarian Needs and Response Plan 2027 – At a Glance",
-  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-glance",
-  "time": "2026-12-16T15:09:14+00:00",
-  "brief": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Highlights An estimated 11.7 million people in South Sudan, including 652,000 refugees, will need humanitarian assistance and protection in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
