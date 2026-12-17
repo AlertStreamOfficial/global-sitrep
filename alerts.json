@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Philippines votes to impeach Vice President Sara Duterte",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
-  "time": "2026-12-17T09:35:43+00:00",
-  "brief": "The Philippine Senate voted to impeach Vice President Sara Duterte, with 14 of the 20 senators present backing the move.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "Nigeria hit by nationwide blackout after power grid collapse",
   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
@@ -100,7 +86,7 @@
   "title": "Philippine Senate votes to impeach VP Sarah Duterte",
   "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
   "time": "2026-12-17T09:04:16+00:00",
-  "brief": "Fifteen of the 20 senators present vote to remove Duterte from office.",
+  "brief": "Fourteen of the 20 senators present vote to remove Duterte from office.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -540,7 +526,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034499",
   "time": "2026-12-17T08:01:58+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Sudan on 15/12/2026, according to a notification with the headline \"Green forest fire notification in South Sudan.\" The excerpt gives no further details, such as its size, cause, location within the country, or when it ended beyond the stated end date of 15/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -554,7 +540,7 @@
   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
   "time": "2026-12-17T08:01:26+00:00",
   "brief": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text…",
-  "ai_summary": "",
+  "ai_summary": "H",
   "tags": [
    "CYBER"
   ],
@@ -1271,6 +1257,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "PSG beat Sundowns to retain Intercontinental Cup title",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+  "time": "2026-12-17T03:48:46+00:00",
+  "brief": "Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
+  "ai_summary": "Paris Saint Germain defeated Sundowns in Doha to retain the Fifa Intercontinental Cup title. The excerpt confirms that PSG successfully defended their title in this match.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2733,7 +2732,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034525",
   "time": "2026-12-16T08:07:40+00:00",
   "brief": "On 12/12/2026, a forest fire started in Australia, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 12/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 16/12/2026, and the headline describes it as a green forest fire notification, but no further details are provided.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2747,7 +2746,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
   "time": "2026-12-16T07:27:18+00:00",
   "brief": "Volcano Kanlaon is emitting ash clouds according to the regional VAAC. The aviation alert level is Green.",
-  "ai_summary": "",
+  "ai_summary": "Kanlaon volcano in the Philippines is reportedly undergoing an ongoing eruption. According to the regional Volcanic Ash Advisory Center (VAAC), the volcano is",
   "tags": [
    "SURGE",
    "REGIONAL"
