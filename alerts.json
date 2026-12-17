@@ -1,5 +1,33 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Syria Health Sector Response Funding Update Jan-Oct 2026",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/syria-health-sector-response-funding-update-jan-oct-2026",
+  "time": "2026-12-17T08:50:06+00:00",
+  "brief": "Country: Syrian Arab Republic Source: Health Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: Saudi Arabia protecting displaced families from malaria in Aden: from prevention to care",
+  "url": "https://reliefweb.int/report/yemen/saudi-arabia-protecting-displaced-families-malaria-aden-prevention-care-0",
+  "time": "2026-12-17T08:47:37+00:00",
+  "brief": "Countries: Yemen, Saudi Arabia Source: World Health Organization 16 December 2026, Aden, Yemen – The World Health Organization (WHO) is supporting the distribution of long-lasting insecticidal nets to displaced families in Al-Ferdos camp in Aden as part of a wider response…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump vetoes Epstein files bill minutes before deadline",
   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
@@ -19,7 +47,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T08:37:35+00:00",
   "brief": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-  "ai_summary": "",
+  "ai_summary": "South Africa has criticised Nigeria and Kenya for remaining silent about its exclusion",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -75,7 +103,7 @@
   "url": "https://reliefweb.int/report/ukraine/crsv-context-and-response-brief-december-2026",
   "time": "2026-12-17T08:31:06+00:00",
   "brief": "Country: Ukraine Source: Gender Based Violence Area of Responsibility Please refer to the attached files. This brief provides an overview of conflict-related sexual violence (CRSV) in Ukraine, including the national legal and policy framework, key response and coordination…",
-  "ai_summary": "",
+  "ai_summary": "The Gender Based Violence Area of Responsibility has published a context and",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -751,20 +779,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Ituri: In Gina, MONUSCO Peacekeepers Mobilized Day and Night to Protect Nearly 3,000 Civilians",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/ituri-gina-monusco-peacekeepers-mobilized-day-and-night-protect-nearly-3000-civilians",
-  "time": "2026-12-17T06:00:00+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo In response to persistent security tensions in Ituri Province, Nepalese peacekeepers serving with the United Nations Organization Stabilization Mission…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
   "url": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
@@ -789,20 +803,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Algeria: Humanitarian Action for Children 2027 - Europe, Central Asia, Middle East and North Africa Region",
-  "url": "https://reliefweb.int/report/algeria/humanitarian-action-children-2027-europe-central-asia-middle-east-and-north-africa-region",
-  "time": "2026-12-17T05:44:31+00:00",
-  "brief": "Countries: Algeria, Armenia, Belarus, Bosnia and Herzegovina, Bulgaria, Egypt, Georgia, Iran (Islamic Republic of), Iraq, Italy, Jordan, Libya, Moldova, Morocco, occupied Palestinian territory, Romania, Serbia, Sudan, Tunisia, Türkiye, Turkmenistan, Western Sahara Source: UN…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Algeria",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -2135,7 +2135,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532",
   "time": "2026-12-16T20:02:55+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in South Sudan and the",
   "tags": [
    "SURGE",
    "REGIONAL"
