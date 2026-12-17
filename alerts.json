@@ -13,6 +13,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+  "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+  "time": "2026-12-17T21:18:33+00:00",
+  "brief": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "China expels MacDill AFB bombing suspect, advancing AFOSI, FBI investigation - Air Force",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.osi.af.mil/News/Article-Display/Article/4681120/china-expels-macdill-afb-bombing-suspect-advancing-afosi-fbi-investigation/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3bRloTPPtNyWICUy9LcvnP",
@@ -24,6 +37,20 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "At least 13 killed by mudslide in Peruvian Andes",
+  "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T20:51:07+00:00",
+  "brief": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+  "ai_summary": "At least 13 people were killed by a mudslide in the Peruvian Andes. According to the excerpt, excessive rain, exacerbated by El Niño, caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1519,19 +1546,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-  "time": "2026-12-17T15:43:36+00:00",
-  "brief": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-  "ai_summary": "The headline asks what Iran's \"new phase\" for the Strait of Hormuz could look like. The excerpt reports that this phase hints at a strategic shift in how I",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Turn yourself in, and ask forgiveness,' Boston bombing suspect's uncle urges - Vancouver Sun",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://vancouversun.com/news/turn-yourself-in-and-ask-forgiveness-boston-bombing-suspects-uncle-urges/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3XDpPfD49n54g2Ca3GC9HQ",
@@ -2224,7 +2238,7 @@
   "title": "Oxford Instruments Imaris Viewer",
   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
   "time": "2026-12-17T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS…",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS…",
   "ai_summary": "Oxford Instruments Imaris Viewer versions",
   "tags": [
    "SURGE",
@@ -2858,7 +2872,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532",
   "time": "2026-12-16T20:02:55+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, beginning on 15 December 2026 and lasting until 17 December 2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
