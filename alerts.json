@@ -498,27 +498,13 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034589",
   "time": "2026-12-17T20:12:09+00:00",
   "brief": "On 13/12/2026, a forest fire started in Australia, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 13 December 2026, according to the excerpt. The excerpt indicates the fire was active until 17 December 2026, and the headline describes it as a green forest fire notification.",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034500",
-  "time": "2026-12-17T20:11:29+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Ethiopia, South Sudan, until 15/12/2026.",
-  "ai_summary": "A forest fire in Ethiopia, South Sudan, began on 13/12/2026 and continued until 15/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -943,20 +929,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 17/12/2026",
-  "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-17122026",
-  "time": "2026-12-17T18:17:24+00:00",
-  "brief": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Qatar grant aims to ease Gaza’s fuel crisis",
   "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
@@ -970,48 +942,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Somali",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-somali",
-  "time": "2026-12-17T18:16:01+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Tigrigna",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-tigrigna",
-  "time": "2026-12-17T18:15:04+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Afaan Oromo",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-afaan-oromo",
-  "time": "2026-12-17T18:13:27+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Maha: MGM Hospital Dean commits suicide in Nagpur amid Winter Session, probe ordered",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehawk.in/news/states-and-uts/maharashtra/maha-mgm-hospital-dean-commits-suicide-in-nagpur-amid-winter-session-probe-ordered&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1yBvwRGU8njNV8ECdBeudX",
@@ -1023,20 +953,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Amharic",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-amharic",
-  "time": "2026-12-17T18:10:28+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1090,20 +1006,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern ENG",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-eng",
-  "time": "2026-12-17T18:03:16+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1498,20 +1400,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen Minimum Expenditure Basket (MEB) and Multipurpose Cash Assistance (MPCA) Transfer Value Update for Encircled Ta’iz - December 2026 Summary Note (Effective immediately; transition until 31 December 2026)",
-  "url": "https://reliefweb.int/report/yemen/yemen-minimum-expenditure-basket-meb-and-multipurpose-cash-assistance-mpca-transfer-value-update-encircled-taiz-december-2026-summary-note-effective-immediately-transition-until-31-december-2026",
-  "time": "2026-12-17T16:18:39+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Revealed: The FBI's sprawling domestic terrorism case against a trans woman",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/us-news/2026/dec/17/fbi-domestic-terrorism-case-trans-woman-louisiana&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2UXexY3H0JllHy8UUBEdmg",
@@ -1678,20 +1566,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Libya Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/libya/wfp-libya-country-brief-november-2026",
-  "time": "2026-12-17T15:30:21+00:00",
-  "brief": "Country: Libya Source: World Food Programme Please refer to the attached file. IN NUMBERS 53,516 people assisted in September 58,997 people assisted in October 446 mt food distributed in September 448.5 mt food distributed in October USD 100,983 cash transferred in September USD…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Libya",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
@@ -1703,20 +1577,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Ethiopia Situation Report No. 5 (September - October 2026)",
-  "url": "https://reliefweb.int/report/ethiopia/unicef-ethiopia-situation-report-no-5-september-october-2026",
-  "time": "2026-12-17T15:29:19+00:00",
-  "brief": "Country: Ethiopia Source: UN Children's Fund Please refer to the attached file. Highlights Hostilities escalated across northern Ethiopia from late September, and conflict around Moyale from mid-October displaced large numbers of people, restricting humanitarian access and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1785,20 +1645,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine Cash Working Group, 2 December 2026 [Meeting Minutes] [EN/UK]",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk",
-  "time": "2026-12-17T14:49:21+00:00",
-  "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
-  "ai_summary": "The Ukraine Cash Working Group published meeting minutes dated 2 December 2026, available in English and",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
@@ -1851,104 +1697,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) (July–September 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026",
-  "time": "2026-12-17T14:13:50+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:11:29+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - North-eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-north-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:09:57+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Kenya Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/kenya/wfp-kenya-country-brief-november-2026-0",
-  "time": "2026-12-17T14:09:51+00:00",
-  "brief": "Country: Kenya Source: World Food Programme Please refer to the attached file. • Food concerns grew in November as persistently below average rainfall and rising living costs put more pressure on vulnerable households. Earlier forecasts had projected above-average rainfall, but…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Northern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-northern-region-july-september-2026",
-  "time": "2026-12-17T14:08:28+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Highlands (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-highlands-july-september-2026",
-  "time": "2026-12-17T14:07:09+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-region-july-september-2026",
-  "time": "2026-12-17T14:05:25+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
@@ -1960,48 +1708,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - South–eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-south-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:03:22+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Palestine, conflict - Global LTC - Telecoms Partners Teleconference #50 | Date: 10/12/2026 Time: 13:00 UTC [Meeting Minutes]",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-conflict-global-ltc-telecoms-partners-teleconference-50-date-10122026-time-1300-utc-meeting-minutes",
-  "time": "2026-12-17T14:03:04+00:00",
-  "brief": "Country: occupied Palestinian territory Sources: Emergency Telecommunications Cluster, International Organization for Migration, Logistics Cluster Please refer to the attached file. Situation update • Humanitarian conditions across the occupied Palestinian territory (oPt) remain…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Southern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-southern-region-july-september-2026",
-  "time": "2026-12-17T14:01:19+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -2634,6 +2340,34 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034534",
+  "time": "2026-12-17T04:04:42+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034533",
+  "time": "2026-12-17T04:02:03+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 16/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 13/12/2026 and lasted until 16/12/2026, according to a notification labeled \"green.\" The headline and excerpt do not provide details on the fire's size, cause, location within the country, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Balochistan's War Reaches the Arabian Sea - Sri Lanka Guardian",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://slguardian.org/balochistans-war-reaches-the-arabian-sea/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw24zHmEO53SV20NFa4OynyE",
@@ -2977,6 +2711,20 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034530",
+  "time": "2026-12-16T16:01:34+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
   "time": "2026-12-16T16:00:47+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 17/12/2026.",
@@ -3068,20 +2816,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Volcanic eruption is on going for Kanlaon in Philippines",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
-  "time": "2026-12-16T07:27:18+00:00",
-  "brief": "Volcano Kanlaon is emitting ash clouds according to the regional VAAC. The aviation alert level is Green.",
-  "ai_summary": "Mount Kanlaon in the Philippines is reported to be undergoing an ongoing",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
- },
- {
   "feed": "thn",
   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
@@ -3160,20 +2894,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034522",
-  "time": "2026-12-16T00:02:27+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Australia, until 15/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 13 December 2026 and was expected to last until 15 December 2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about the fire's cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
