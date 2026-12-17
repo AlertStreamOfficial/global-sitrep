@@ -1,6 +1,90 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Maldives, Sri Lanka | Tropical cyclone KAANI - DG ECHO Daily Map | 16/12/2026",
+  "url": "https://reliefweb.int/map/sri-lanka/maldives-sri-lanka-tropical-cyclone-kaani-dg-echo-daily-map-16122026",
+  "time": "2026-12-17T10:20:23+00:00",
+  "brief": "Countries: Sri Lanka, Maldives Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Maldives",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Russia’s War on Ukraine | Generators and transformers donated to Ukraine - DG ECHO Daily Map | 15/12/2026",
+  "url": "https://reliefweb.int/map/ukraine/russias-war-ukraine-generators-and-transformers-donated-ukraine-dg-echo-daily-map-15122026",
+  "time": "2026-12-17T10:20:14+00:00",
+  "brief": "Country: Ukraine Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "China | 5.4 M earthquake of 13 December - DG ECHO Daily Map | 14/12/2026",
+  "url": "https://reliefweb.int/map/china/china-54-m-earthquake-13-december-dg-echo-daily-map-14122026",
+  "time": "2026-12-17T10:20:02+00:00",
+  "brief": "Country: China Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ecuador | Severe weather, floods and landslides - DG ECHO Daily Map | 11/12/2026",
+  "url": "https://reliefweb.int/map/ecuador/ecuador-severe-weather-floods-and-landslides-dg-echo-daily-map-11122026",
+  "time": "2026-12-17T10:19:53+00:00",
+  "brief": "Country: Ecuador Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Democratic Republic of the Congo, Kenya, Nigeria, Uganda | Ebola Bundibugyo virus disease outbreak and EU response - DG ECHO Daily Map | 10/12/2026",
+  "url": "https://reliefweb.int/map/democratic-republic-congo/democratic-republic-congo-kenya-nigeria-uganda-ebola-bundibugyo-virus-disease-outbreak-and-eu-response-dg-echo-daily-map-10122026",
+  "time": "2026-12-17T10:19:37+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, Kenya, Nigeria, Uganda Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen | Conflict-related population displacement update - DG ECHO Daily Map | 09/12/2026",
+  "url": "https://reliefweb.int/map/yemen/yemen-conflict-related-population-displacement-update-dg-echo-daily-map-09122026",
+  "time": "2026-12-17T10:19:19+00:00",
+  "brief": "Country: Yemen Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
   "title": "World: European Civil Protection Pool - Offered and registered response capacities - DG ECHO Daily Map | 08/12/2026",
   "url": "https://reliefweb.int/map/world/european-civil-protection-pool-offered-and-registered-response-capacities-dg-echo-daily-map-08122026",
   "time": "2026-12-17T10:18:43+00:00",
@@ -26,6 +110,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Anticipatory action where displaced families arrive - Evidence from Tougan, Burkina Faso, June 2026",
+  "url": "https://reliefweb.int/report/burkina-faso/anticipatory-action-where-displaced-families-arrive-evidence-tougan-burkina-faso-june-2026",
+  "time": "2026-12-17T10:18:07+00:00",
+  "brief": "Country: Burkina Faso Source: Danish Refugee Council Please refer to the attached file. In conflict, people often flee with little warning, so acting before they leave is not always possible. But their needs keep growing after they arrive, and so does the pressure on the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burkina Faso",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -61,7 +159,7 @@
   "url": "https://reliefweb.int/map/sudan/sudan-conflict-and-population-displacement-november-2026-dg-echo-daily-map-02122026",
   "time": "2026-12-17T10:17:42+00:00",
   "brief": "Country: Sudan Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "The European Commission's Directorate-General for European",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -397,20 +495,6 @@
   "region": "South America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine: CRSV Context and Response Brief – December 2026",
-  "url": "https://reliefweb.int/report/ukraine/crsv-context-and-response-brief-december-2026",
-  "time": "2026-12-17T08:31:06+00:00",
-  "brief": "Country: Ukraine Source: Gender Based Violence Area of Responsibility Please refer to the attached files. This brief provides an overview of conflict-related sexual violence (CRSV) in Ukraine, including the national legal and policy framework, key response and coordination…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
@@ -438,48 +522,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: Protecting children from violence: Eastern Mediterranean countries strengthen commitments to prevention and care",
-  "url": "https://reliefweb.int/report/world/protecting-children-violence-eastern-mediterranean-countries-strengthen-commitments-prevention-and-care",
-  "time": "2026-12-17T08:25:02+00:00",
-  "brief": "Country: World Source: World Health Organization 15 December 2026 – Countries in the World Health Organization (WHO) Eastern Mediterranean Region made 25 new pledges to prevent and respond to violence against children at the Second Global Ministerial Conference on Ending…",
-  "ai_summary": "On 15 December 2026, countries in the W",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 14 Dec 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-14-dec-2026",
-  "time": "2026-12-17T08:20:35+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Uganda Source: Africa Centres for Disease Control and Prevention Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Insecurity hampers Democratic Republic of the Congo’s Ebola response",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/insecurity-hampers-democratic-republic-congos-ebola-response",
-  "time": "2026-12-17T08:20:25+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: World Health Organization **Mabalako, Democratic Republic of the Congo—**Like his colleagues, nurse Augustin Kakule works day and night shifts at Mabalako General Referral Hospital in North Kivu, a province in eastern Democratic…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
   "url": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
@@ -491,34 +533,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 12 Dec 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-12-dec-2026",
-  "time": "2026-12-17T08:18:19+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Uganda Source: Africa Centres for Disease Control and Prevention Please refer to the attached Infographic.",
-  "ai_summary": "A situation update from the Africa Centres for Disease Control and Prevention, dated 12 December 2026, concerns the 2026 Ebola outbreak caused by the Bundibugyo virus.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Angola Steps Up the Fight Against Tuberculosis",
-  "url": "https://reliefweb.int/report/angola/angola-steps-fight-against-tuberculosis",
-  "time": "2026-12-17T08:17:30+00:00",
-  "brief": "Country: Angola Source: World Health Organization Angola plans to intensify the fight against tuberculosis by expanding early diagnosis, adopting shorter treatment regimens, and strengthening community-based follow-up to reduce treatment dropout rates and improve cure rates.…",
-  "ai_summary": "Angola plans to intensify its fight against tuberculosis by expanding early diagnosis, adopting shorter treatment regimens, and strengthening community-based follow-up. These measures aim to reduce treatment dropout rates and improve cure rates, according to the World Health Organization.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Angola",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -601,20 +615,6 @@
   ],
   "country": "Lebanon",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Door to door, safeguarding the future of children in Angola",
-  "url": "https://reliefweb.int/report/angola/door-door-safeguarding-future-children-angola",
-  "time": "2026-12-17T08:06:02+00:00",
-  "brief": "Country: Angola Source: World Health Organization At the end of a long day’s work, when the heat begins to ease and many families are getting ready to return home, Nelma Guerra still has many doors to knock on. Some mothers welcome the vaccination teams with confidence. Others…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Angola",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -976,6 +976,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "bbc-world",
+  "title": "Former fighter pilot extradited from Australia to face charges in US",
+  "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T06:05:08+00:00",
+  "brief": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+  "ai_summary": "A former fighter pilot has been extradited from Australia to face charges in the United States. He is accused of violating U.S. arms-control laws by training Chinese fighter pilots.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "aj-all",
   "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
   "url": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
@@ -1112,7 +1125,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
   "time": "2026-12-17T04:47:38+00:00",
   "brief": "Daniel Duggan has been held in custody in Australia for four years while fighting his extradition.",
-  "ai_summary": "",
+  "ai_summary": "Daniel Duggan, a former marine, is being extradited from Australia to the United States over allegations related to pilot training in China. He has been held in custody in Australia for four years while fighting the extradition.",
   "tags": [
    "SURGE"
   ],
@@ -1923,19 +1936,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Latvian security guard jailed for spying for Russia",
-  "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T22:15:30+00:00",
-  "brief": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-  "ai_summary": "A Latvian security guard, Igors Andrejevs, has been sentenced to eight years in prison for spying for Russia. According to the report, he gathered information on Ukraine supporters and border defences.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Middle Tennessee middle school receives 2nd bomb threat this month - WSMV",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wsmv.com/2026/12/16/middle-tennessee-middle-school-receives-2nd-bomb-threat-this-month/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0qkGVyF1ah6sFyB0YDyWQa",
@@ -2305,32 +2305,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-  "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T18:10:29+00:00",
-  "brief": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-  "ai_summary": "US prosecutors have re-filed child sex abuse charges against actor Timothy Busfield, according to the headline. The charges stem from accusations by child actors he worked with on the TV series The Cleaning Lady, and Busfield denies any wrongdoing.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Florida couple charged after pet raccoon kills baby at nursery",
-  "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T17:46:06+00:00",
-  "brief": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-  "ai_summary": "A Florida couple",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
   "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-16T17:45:34+00:00",
@@ -2396,20 +2370,6 @@
   "region": "Africa"
  },
  {
-  "feed": "bbc-world",
-  "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-  "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T16:02:12+00:00",
-  "brief": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034530",
@@ -2436,19 +2396,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-  "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T15:46:04+00:00",
-  "brief": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
-  "ai_summary": "A former Goldman S",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2541,19 +2488,6 @@
   ],
   "country": "France",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-  "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T13:27:46+00:00",
-  "brief": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-  "ai_summary": "Jeriah West, a 45-year-old former Ohio missionary, has been sentenced to 33 years in prison for child sexual abuse in Haiti. According to the excerpt, West told police he had molested more than 30 boys in Haiti over a 15-year period.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bleeping",
@@ -2794,16 +2728,16 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-  "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T05:41:11+00:00",
-  "brief": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-  "ai_summary": "Five people have died after eating meat from an anthrax-infected hippo in K",
+  "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+  "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T04:54:22+00:00",
+  "brief": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+  "ai_summary": "",
   "tags": [
    "SURGE"
   ],
-  "country": "Kenya",
-  "region": "Africa"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -2832,6 +2766,19 @@
   ],
   "country": "Japan",
   "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+  "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-16T00:23:55+00:00",
+  "brief": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+  "ai_summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business, which the headline describes as a $200 million migrant bail empire. The headline indicates the owners now face these disturbing allegations of abuse, but the excerpt provides no further details about the claims, the business, or any legal proceedings.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "gdacs",
