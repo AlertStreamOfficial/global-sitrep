@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Nigeria hit by nationwide blackout after power grid collapse",
+  "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T16:49:08+00:00",
+  "brief": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+  "ai_summary": "Nigeria experienced a nationwide blackout after its power grid collapsed. The collapse has exposed long-stand",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Boy, 17, charged after counterterrorism operation in southern Tasmania - ABC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counterterrorism-operation-tasmania/107512768&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1uBecZsnKBlsBJoAdiZPt5",
@@ -18,7 +31,7 @@
   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T16:38:34+00:00",
   "brief": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-  "ai_summary": "",
+  "ai_summary": "The first climate loss and damage funds have been handed out to five countries: Armenia, Ivory Coast, Jamaica, Somalia",
   "tags": [
    "SURGE"
   ],
@@ -50,20 +63,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen Minimum Expenditure Basket (MEB) and Multipurpose Cash Assistance (MPCA) Transfer Value Update for Encircled Ta’iz - December 2026 Summary Note (Effective immediately; transition until 31 December 2026)",
-  "url": "https://reliefweb.int/report/yemen/yemen-minimum-expenditure-basket-meb-and-multipurpose-cash-assistance-mpca-transfer-value-update-encircled-taiz-december-2026-summary-note-effective-immediately-transition-until-31-december-2026",
-  "time": "2026-12-17T16:18:39+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -238,7 +237,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034499",
   "time": "2026-12-17T16:02:55+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Sudan on 15/12/2026, according to a notification with that headline. The excerpt gives no further details about the fire's size, cause, or impact, and it states only that the fire started on that date and continued until 15/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -327,20 +326,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Libya Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/libya/wfp-libya-country-brief-november-2026",
-  "time": "2026-12-17T15:30:21+00:00",
-  "brief": "Country: Libya Source: World Food Programme Please refer to the attached file. IN NUMBERS 53,516 people assisted in September 58,997 people assisted in October 446 mt food distributed in September 448.5 mt food distributed in October USD 100,983 cash transferred in September USD…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Libya",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
@@ -352,20 +337,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Ethiopia Situation Report No. 5 (September - October 2026)",
-  "url": "https://reliefweb.int/report/ethiopia/unicef-ethiopia-situation-report-no-5-september-october-2026",
-  "time": "2026-12-17T15:29:19+00:00",
-  "brief": "Country: Ethiopia Source: UN Children's Fund Please refer to the attached file. Highlights Hostilities escalated across northern Ethiopia from late September, and conflict around Moyale from mid-October displaced large numbers of people, restricting humanitarian access and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -471,20 +442,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine Cash Working Group, 2 December 2026 [Meeting Minutes] [EN/UK]",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk",
-  "time": "2026-12-17T14:49:21+00:00",
-  "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
-  "ai_summary": "The Ukraine Cash Working Group published meeting minutes dated 2",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -671,20 +628,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) (July–September 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026",
-  "time": "2026-12-17T14:13:50+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
   "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
@@ -697,90 +640,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:11:29+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - North-eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-north-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:09:57+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Kenya Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/kenya/wfp-kenya-country-brief-november-2026-0",
-  "time": "2026-12-17T14:09:51+00:00",
-  "brief": "Country: Kenya Source: World Food Programme Please refer to the attached file. • Food concerns grew in November as persistently below average rainfall and rising living costs put more pressure on vulnerable households. Earlier forecasts had projected above-average rainfall, but…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Northern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-northern-region-july-september-2026",
-  "time": "2026-12-17T14:08:28+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Highlands (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-highlands-july-september-2026",
-  "time": "2026-12-17T14:07:09+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-region-july-september-2026",
-  "time": "2026-12-17T14:05:25+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -796,34 +655,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - South–eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-south-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:03:22+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Palestine, conflict - Global LTC - Telecoms Partners Teleconference #50 | Date: 10/12/2026 Time: 13:00 UTC [Meeting Minutes]",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-conflict-global-ltc-telecoms-partners-teleconference-50-date-10122026-time-1300-utc-meeting-minutes",
-  "time": "2026-12-17T14:03:04+00:00",
-  "brief": "Country: occupied Palestinian territory Sources: Emergency Telecommunications Cluster, International Organization for Migration, Logistics Cluster Please refer to the attached file. Situation update • Humanitarian conditions across the occupied Palestinian territory (oPt) remain…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Russia-Ukraine War, Cyberattacks, and Middle East Conflict Are Top U.S. Security Concerns ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cfr.org/articles/russia-ukraine-war-cyberattacks-and-middle-east-conflict-are-top-u-s-security-concerns-for-2027-cfr-report-finds&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2EPWWeUevxoPdPQIfsxtyE",
@@ -837,20 +668,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Southern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-southern-region-july-september-2026",
-  "time": "2026-12-17T14:01:19+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "LIVE: US House overwhelmingly votes to override Trump veto of Epstein bill",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
@@ -862,20 +679,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Western Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-western-region-july-september-2026",
-  "time": "2026-12-17T13:57:36+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -902,34 +705,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 50 - à la date du 13 décembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-50-la-date-du-13-decembre-2026",
-  "time": "2026-12-17T13:42:09+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "With historic new funding, Somalia will build its own response to climate loss and damage",
-  "url": "https://reliefweb.int/report/somalia/historic-new-funding-somalia-will-build-its-own-response-climate-loss-and-damage",
-  "time": "2026-12-17T13:33:08+00:00",
-  "brief": "Country: Somalia Source: Agency for Technical Cooperation and Development For the first time, the Fund for responding to Loss and Damage (FRLD) has approved funding for countries hit hardest by climate change, and Somalia is part of this first wave. With USD 20 million, Acted…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -984,34 +759,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen DIEM-Monitoring Preliminary Results, November 2026,",
-  "url": "https://reliefweb.int/report/yemen/yemen-diem-monitoring-preliminary-results-november-2026",
-  "time": "2026-12-17T13:12:36+00:00",
-  "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Agricultural households in need of assistance In November, an estimated 821 104 agricultural households were in need of urgent food and livelihood support. This was…",
-  "ai_summary": "The FAO's preliminary DIEM-monitoring results for",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Kenya: Humanitarian situation of displaced people in Moyale, Marsabit County Flash Update No. 3 (17 December 2026)",
-  "url": "https://reliefweb.int/report/kenya/kenya-humanitarian-situation-displaced-people-moyale-marsabit-county-flash-update-no-3-17-december-2026",
-  "time": "2026-12-17T13:10:44+00:00",
-  "brief": "Countries: Kenya, Ethiopia Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Intercommunal fighting that began on 18 October persisted and continued to have cross-border impacts, with reported casualties and injuries in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
@@ -1062,20 +809,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Package of Essential NonCommunicable Diseases Interventions for Disaster Settings in Nepal (PEN-D)",
-  "url": "https://reliefweb.int/report/nepal/package-essential-noncommunicable-diseases-interventions-disaster-settings-nepal-pen-d",
-  "time": "2026-12-17T12:53:03+00:00",
-  "brief": "Country: Nepal Source: Danish Red Cross Please refer to the attached file. Summary The question is no longer whether disasters will disrupt the lives and care of people living with non-communicable diseases (NCDs), but whether health and disaster risk management (DRM) systems…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nepal",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1635,19 +1368,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Nigeria hit by nationwide blackout after power grid collapse",
-  "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T09:33:39+00:00",
-  "brief": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-  "ai_summary": "Nigeria experienced a nationwide blackout after its power grid collapsed. The collapse has exposed long-stand",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
