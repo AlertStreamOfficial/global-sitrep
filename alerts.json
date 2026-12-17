@@ -1,5 +1,18 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+  "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
+  "time": "2026-12-17T11:56:50+00:00",
+  "brief": "Some trade analysts remain sceptical about whether the agreement will meaningfully strengthen EU-India ties.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
@@ -11,6 +24,32 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
+  "url": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
+  "time": "2026-12-17T11:44:57+00:00",
+  "brief": "Gaurav Srivastava is accused of impersonating a CIA operative.",
+  "ai_summary": "Gaurav Srivastava is accused of impersonating a CI",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
+  "url": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
+  "time": "2026-12-17T11:42:25+00:00",
+  "brief": "Al Jazeera, which co-produced Close Your Eyes Hind, lauds short film commended by Academy Awards.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -85,7 +124,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T10:59:20+00:00",
   "brief": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-  "ai_summary": "",
+  "ai_summary": "US",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -1113,45 +1152,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Massive fire engulfs Texas petrochemical plant",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
-  "time": "2026-12-17T06:56:22+00:00",
-  "brief": "Thick black smoke billowed over Channelview, Texas, after a fire broke out at a petrochemical plant.",
-  "ai_summary": "A fire broke out at a petrochemical plant in Channelview, Texas, producing thick black smoke that billowed over the area. The headline describes the blaze as massive, but the excerpt does not provide further details on its scale, cause, or damage.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Pre-schooler tempts fate with 100 kilogram pet python",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
-  "time": "2026-12-17T06:43:21+00:00",
-  "brief": "A six-metre-long python named Abo has become an unlikely attraction in a village in Indonesia.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Asian stock markets climb amid renewed faith in AI boom",
-  "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
-  "time": "2026-12-17T06:40:48+00:00",
-  "brief": "Taiwan leads rally as Asian markets follow gains on Wall Street.",
-  "ai_summary": "Asian stock markets rose amid renewed investor confidence in the AI boom, with Taiwan leading the rally. The gains followed similar moves on Wall Street.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Taiwan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month | Reuters",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3mPTqy8hKwOeHjZkiOVHfB",
@@ -1555,7 +1555,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T02:00:49+00:00",
   "brief": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
-  "ai_summary": "",
+  "ai_summary": "Former *",
   "tags": [
    "SURGE"
   ],
