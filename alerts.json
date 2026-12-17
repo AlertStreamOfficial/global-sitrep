@@ -1,19 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-  "time": "2026-12-17T15:43:36+00:00",
-  "brief": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-  "ai_summary": "The headline asks what Iran's \"new phase\" for the Strait of Hormuz could look like. The excerpt reports that this phase hints at a strateg",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
   "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
   "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
   "time": "2026-12-17T15:30:49+00:00",
@@ -960,7 +947,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034556",
   "time": "2026-12-17T12:11:07+00:00",
   "brief": "On 13/12/2026, a forest fire started in Nigeria, until 16/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in Nigeria started on 13 December 2026 and continued until 16 December 2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about its cause, location, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1073,6 +1060,48 @@
   "ai_summary": "The Home Office published a Prevent Programme factsheet dated December 2026, which its headline identifies as Home",
   "tags": [
    "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Crebri Technologies ERP",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+  "time": "2026-12-17T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "cisa",
+  "title": "OFFIS DCMTK",
+  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+  "time": "2026-12-17T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031,…",
+  "ai_summary": "Successful exploitation of vulnerabilities in OFFIS DCMTK could allow an attacker to cause a memory leak or a denial-of-service condition. The excerpt states that Toolkit versions earlier than 3.6.9 and 3.7.1 are affected, and it references CVE-2026-125131 and CVE-2026-44031, among others.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Oxford Instruments Imaris Viewer",
+  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+  "time": "2026-12-17T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS…",
+  "ai_summary": "A CSAF advisory reports that Oxford Instruments Imaris Viewer versions",
+  "tags": [
+   "SURGE",
+   "CYBER"
   ],
   "country": "United Kingdom",
   "region": "Europe"
@@ -1328,6 +1357,19 @@
   ],
   "country": "Philippines",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+  "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+  "time": "2026-12-17T10:20:38+00:00",
+  "brief": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2995,17 +3037,31 @@
  },
  {
   "feed": "cisa",
-  "title": "Siemens Polarion",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+  "title": "Siemens debsbom",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
   "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.…",
-  "ai_summary": "Siemens reports that Polarion versions before V2512 are affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service, or execute arbitrary code. The company has released a new version for Polarion V2506 and recommends updating to the latest version.",
+  "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
+  "ai_summary": "Siemens reported a vulnerability in its debsbom product, where improper checksum verification in the download functionality could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source files.",
   "tags": [
    "SURGE",
    "CYBER"
   ],
   "country": "Germany",
   "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
+  "ai_summary": "CISA added two v",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "cisa",
@@ -3065,20 +3121,6 @@
  },
  {
   "feed": "cisa",
-  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-  "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
-  "ai_summary": "CISA added two v",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "cisa",
   "title": "Siemens SIMATIC S7 PLCs Web Server",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
   "time": "2026-12-15T12:00:00+00:00",
@@ -3135,11 +3177,11 @@
  },
  {
   "feed": "cisa",
-  "title": "Siemens debsbom",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+  "title": "Siemens Polarion",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
   "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
-  "ai_summary": "Siemens reported a vulnerability in its debsbom product, where improper checksum verification in the download functionality could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source files.",
+  "brief": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.…",
+  "ai_summary": "Siemens reports that Polarion versions before V2512 are affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service, or execute arbitrary code. The company has released a new version for Polarion V2506 and recommends updating to the latest version.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3331,20 +3373,6 @@
  },
  {
   "feed": "cisa",
-  "title": "Sunhillo Sureline",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-  "time": "2026-12-10T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819,…",
-  "ai_summary": "Sunhillo Sureline versions earlier than 9.1.5 are affected by vulnerabilities",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "cisa",
   "title": "Dynon SkyView HDX EFIS",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
   "time": "2026-12-10T12:00:00+00:00",
@@ -3359,20 +3387,6 @@
  },
  {
   "feed": "cisa",
-  "title": "Sungrow Logger1000A",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-  "time": "2026-12-10T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A…",
-  "ai_summary": "Sungrow Logger1000A is affected by vulnerabilities that, if successfully exploited, could allow an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The excerpt indicates that specific versions of the Logger1000A are affected, though the list of versions is truncated in the provided text.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "cisa",
   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
   "time": "2026-12-10T12:00:00+00:00",
@@ -3384,20 +3398,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "cisa",
-  "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-  "time": "2026-12-10T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected:…",
-  "ai_summary": "Mindray TE5, TE7, and TE7 Max ultrasound machines are affected by vulnerabilities that could allow an attacker to exploit an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The excerpt indicates that specific versions of these devices are affected, but it is cut off before listing them.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "cisa",
