@@ -1,6 +1,34 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Afghanistan: Humanitarian Operational Presence (3W) (July–September 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026",
+  "time": "2026-12-17T14:13:50+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Eastern Region (July–September 2026)",
+  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026",
+  "time": "2026-12-17T14:11:29+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Afghanistan: Humanitarian Operational Presence (3W) - North-eastern Region (July–September 2026)",
   "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-north-eastern-region-july-september-2026",
   "time": "2026-12-17T14:09:57+00:00",
@@ -125,6 +153,20 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+  "time": "2026-12-17T14:00:16+00:00",
+  "brief": "Amid controversy, Trump opposes Epstein records bill, insisting it won't enhance public transparency as intended.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Afghanistan: Humanitarian Operational Presence (3W) - Western Region (July–September 2026)",
   "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-western-region-july-september-2026",
@@ -158,20 +200,6 @@
   "url": "https://reliefweb.int/report/mozambique/minuta-do-encontro-do-cluster-nacional-de-nutricao-17-de-dezembro-de-2026-das-11-1300-online",
   "time": "2026-12-17T13:35:36+00:00",
   "brief": "Country: Mozambique Source: Nutrition Cluster Please refer to the attached file. meeting with Nutrition cluster partners",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Mozambique: Minuta do Encontro do Cluster Subnacional de Nutrição 12 de Novembro de 2026, das 10h00 às 12h00 (online)",
-  "url": "https://reliefweb.int/report/mozambique/minuta-do-encontro-do-cluster-subnacional-de-nutricao-12-de-novembro-de-2026-das-10h00-12h00-online",
-  "time": "2026-12-17T13:29:16+00:00",
-  "brief": "Country: Mozambique Source: Nutrition Cluster Please refer to the attached file.",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -478,20 +506,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 15 Dec 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-15-dec-2026",
-  "time": "2026-12-17T12:19:45+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Uganda Source: Africa Centres for Disease Control and Prevention Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -983,7 +997,7 @@
   "url": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss",
   "time": "2026-12-17T09:59:35+00:00",
   "brief": "CAF faces an urgent race to secure a credible host and restore confidence in its tournament planning.",
-  "ai_summary": "",
+  "ai_summary": "Algeria has ruled out hosting the 2028 Africa Cup of Nations (AFCON)",
   "tags": [
    "SURGE"
   ],
@@ -1082,19 +1096,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "‘No innocent people in Gaza’: Israel’s new ministers, in their own words",
-  "url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
-  "time": "2026-12-17T09:07:21+00:00",
-  "brief": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
-  "ai_summary": "The article compiles statements",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1510,7 +1511,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kuna.net.kw/en/News%3FnewsId%3D2945677&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1GHm4ZLTkoiC7d7qNCYnAi",
   "time": "2026-12-17T04:45:36+00:00",
   "brief": "Saudi Arabia: Jeddah's fuel transport ship was targeted by a terrorist attack ... These acts of terrorism and vandalism, directed against vital ...",
-  "ai_summary": "",
+  "ai_summary": "A fuel transport ship in Je",
   "tags": [
    "TERRORISM"
   ],
