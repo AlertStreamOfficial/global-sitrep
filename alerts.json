@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Burkina Faso: Note d'alerte FSNWG : 49,5 millions de personnes projetées en insécurité alimentaire aiguë en Afrique de l'Ouest et au Sahel en 2027 (décembre. 2026)",
+  "url": "https://reliefweb.int/report/burkina-faso/note-dalerte-fsnwg-495-millions-de-personnes-projetees-en-insecurite-alimentaire-aigue-en-afrique-de-louest-et-au-sahel-en-2027-decembre-2026",
+  "time": "2026-12-17T10:40:14+00:00",
+  "brief": "Countries: Burkina Faso, Cabo Verde, Chad, Niger, Senegal Sources: Action contre la Faim France, Food Security and Nutrition Working Group Please refer to the attached file. Points clés L'Afrique de l'Ouest et le Sahel font face à une crise alimentaire et nutritionnelle…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burkina Faso",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Burkina Faso: FSNWG Alert Note: 49.5 million people projected to face acute food insecurity in West Africa and the Sahel in 2027 (December 2026)",
   "url": "https://reliefweb.int/report/burkina-faso/fsnwg-alert-note-495-million-people-projected-face-acute-food-insecurity-west-africa-and-sahel-2027-december-2026",
   "time": "2026-12-17T10:35:46+00:00",
@@ -59,7 +73,7 @@
   "url": "https://reliefweb.int/map/sri-lanka/maldives-sri-lanka-tropical-cyclone-kaani-dg-echo-daily-map-16122026",
   "time": "2026-12-17T10:20:23+00:00",
   "brief": "Countries: Sri Lanka, Maldives Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "A European Commission Directorate-General for European Civil Protection and Humanitarian Aid Operations (DG",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -390,7 +404,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
   "time": "2026-12-17T09:07:21+00:00",
   "brief": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
-  "ai_summary": "",
+  "ai_summary": "The article compiles statements",
   "tags": [
    "SURGE"
   ],
@@ -547,20 +561,6 @@
   ],
   "country": "Somalia",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Colombia: Una empanada psicosocial: los pequeños gestos que devuelven la dignidad a las personas migrantes",
-  "url": "https://reliefweb.int/report/colombia/una-empanada-psicosocial-los-pequenos-gestos-que-devuelven-la-dignidad-las-personas-migrantes",
-  "time": "2026-12-17T08:33:10+00:00",
-  "brief": "Countries: Colombia, Benin, Bosnia and Herzegovina, France, Italy, Moldova, Niger, Norway, Türkiye Source: International Federation of Red Cross and Red Crescent Societies Una empanada caliente en la puerta de llegada de un aeropuerto en Colombia. Un voluntario local de…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Colombia",
-  "region": "South America"
  },
  {
   "feed": "thn",
@@ -859,6 +859,19 @@
   ],
   "country": "New Zealand",
   "region": "Oceania"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Countering Swarm Attacks by High-Speed Suicide USVs, POSTECH's 'Loonshot' Named Top Project",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.fnnews.com/news/202612170950486229&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2rLQCWCEui0oNvoC5VyuNH",
+  "time": "2026-12-17T07:56:12+00:00",
+  "brief": "Countering Swarm Attacks by High-Speed Suicide USVs, POSTECH's 'Loonshot' Named Top Project ... attack from non-swarm targets, such as ordinary ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -1435,7 +1448,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DgFS5Q_D9X8g&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1n7Ee0s7wLLU-XiHrk7SH5",
   "time": "2026-12-17T01:51:59+00:00",
   "brief": "... attack has been jailed for 20 years. Extreme Islamist Ilyas ... 'Lone wolf' terrorist sentenced to 20 years after plotting attacks across the UK.",
-  "ai_summary": "",
+  "ai_summary": "A \"l",
   "tags": [
    "TERRORISM"
   ],
