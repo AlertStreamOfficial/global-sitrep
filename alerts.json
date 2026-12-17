@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Germany sends Android device alerts to Keenadu malware victims",
+  "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+  "time": "2026-12-17T17:32:37+00:00",
+  "brief": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+  "ai_summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the communications of the Keenadu Android backdoor. The BSI is using the malware itself to display pop-up warnings to users whose devices are infected.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Florida man who fled to China arrested over alleged attempt to bomb US Air Force base",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jns.org/news/u-s-news/florida-man-who-fled-to-china-arrested-over-alleged-attempt-to-bomb-us-air-force-base&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0Zf7bAxsRImHU7U_njT4LP",
@@ -859,11 +872,10 @@
   "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
   "time": "2026-12-17T14:26:48+00:00",
-  "brief": "Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities.",
+  "brief": "In a rare intervention, Buckingham Palace issued a statement that appeared to raise concerns over the plan.",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "POLITICS"
+   "SURGE"
   ],
   "country": "United Kingdom",
   "region": "Europe"
@@ -2270,20 +2282,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Ghana",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034537",
-  "time": "2026-12-17T04:04:38+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Ghana, until 16/12/2026.",
-  "ai_summary": "A forest fire started in Ghana on 13/12/2026 and continued until 16/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ghana",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Benin, Nigeria",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034536",
   "time": "2026-12-17T04:02:18+00:00",
@@ -2665,19 +2663,6 @@
   "region": "Global"
  },
  {
-  "feed": "bleeping",
-  "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-  "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-  "time": "2026-12-16T18:15:05+00:00",
-  "brief": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-  "ai_summary": "A critical pre-authentication remote code execution vulnerability, dubbed Oracle24Shell, has reportedly been present for 24 years in the default configuration of Oracle Database. According to the excerpt, it could allow remote attackers to execute commands with system privileges.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "thn",
   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
@@ -2702,6 +2687,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034530",
+  "time": "2026-12-16T16:01:34+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Australia, until 16/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 13 December 2026 and was set to continue until 16 December 2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -2736,7 +2735,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.straitstimes.com/videos/6364856767112&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1dmJy-UYtW5lKG7KwgvPAi",
   "time": "2026-12-16T14:31:35+00:00",
   "brief": "... attack which included a suicide bomber , hostile vehicle incursion by armed terrorists, and a rescue operation.",
-  "ai_summary": "",
+  "ai_summary": "Ex",
   "tags": [
    "TERRORISM"
   ],
