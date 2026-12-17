@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+  "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T11:22:57+00:00",
+  "brief": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+  "ai_summary": "A fire broke out on the tanker Lilac off Djibouti's coast, leaving seven people missing. Djibouti says the cause of the fire is unknown, while a British maritime agency reports that the vessel was hit by a projectile.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Djibouti",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Sara Duterte ousted as Philippines Vice-President and banned from politics",
+  "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T11:20:14+00:00",
+  "brief": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
+ },
+ {
   "feed": "bleeping",
   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
@@ -14,6 +41,20 @@
  },
  {
   "feed": "bbc-world",
+  "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+  "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T10:59:20+00:00",
+  "brief": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T10:58:14+00:00",
@@ -24,6 +65,19 @@
    "POLITICS"
   ],
   "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+  "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
+  "time": "2026-12-17T10:58:02+00:00",
+  "brief": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
+  "ai_summary": "Police have searched the offices of Spain's far-right Vox",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
   "region": "Europe"
  },
  {
@@ -790,19 +844,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Tunisia is in revolt again, but this time it is different",
-  "url": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
-  "time": "2026-12-17T06:25:33+00:00",
-  "brief": "Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Tunisia",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -2211,33 +2252,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T14:22:58+00:00",
-  "brief": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-  "ai_summary": "US envoys Jared Kushner and Steve Witkoff are reported to be attending a Russia-Ukraine prisoner swap. The exch",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-  "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T14:21:56+00:00",
-  "brief": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-  "ai_summary": "France's National Rally has faced criticism over its plan to attend a national tribute to Auschwitz survivor Ginette Kolinka. Marine Le Pen responded that the tribute belongs to the whole country, after Kolinka's family urged the party not to take part.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "bleeping",
