@@ -1,32 +1,16 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-  "time": "2026-12-18T20:06:49+00:00",
-  "brief": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
-  "ai_summary": "",
+  "feed": "bleeping",
+  "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+  "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "time": "2026-12-18T20:12:09+00:00",
+  "brief": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+  "ai_summary": "Two major Polish energy companies, Orlen and Tauron, have been hit by cyberattacks that disrupted their operations and may have compromised data. The attacks reportedly disrupted gas station sales.",
   "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
+   "CYBER"
   ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-  "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-  "time": "2026-12-18T20:06:01+00:00",
-  "brief": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -34,7 +18,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
   "time": "2026-12-18T20:02:09+00:00",
   "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Ethiopia, South Sudan, on 16/12/2026, according to a notification with the headline \"Green forest fire notification.\" The excerpt indicates the fire lasted until 18/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -219,6 +203,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "U.S. designates neo-Nazi \"Maniac Murder Cult\" a foreign terrorist group - CBS News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/us-designates-maniac-murder-cult-terrorist-group/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2xWeYJN8WD8tJX4OBlDW9A",
+  "time": "2026-12-18T18:59:40+00:00",
+  "brief": "The Maniac Murder Cult, a neo-Nazi group responsible for inspiring several violent attacks in the U.S., was designated as a foreign terrorist ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
   "title": "It's been ten years since the attack on the Christmas market at Berlin's Breitscheidplatz. DW ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/deutschewellenews/videos/its-been-ten-years-since-the-attack-on-the-christmas-market-at-berlins-breitsche/1722476889433060/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0R9nLLLzR5CsyUiTOfWXzl",
   "time": "2026-12-18T18:57:40+00:00",
@@ -228,6 +225,19 @@
    "TERRORISM"
   ],
   "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "AP reconstructs Russian attack on Komyshuvakha: 3-tonne aerial bomb was fitted with ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/18/8068419/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0CO0-Se88WQOczlbVuAARM",
+  "time": "2026-12-18T18:55:10+00:00",
+  "brief": "AP reconstructs Russian attack on Komyshuvakha: 3-tonne ... Ukrainian military confirms identities of those killed in Kyiv terrorist attack .",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
   "region": "Europe"
  },
  {
@@ -1023,7 +1033,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034607",
   "time": "2026-12-18T16:01:56+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 16/12/2026 and lasted until 18/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1311,32 +1321,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Royal Commission on antisemitism finds Bondi attack not preventable with better intelligence",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://theconversation.com/royal-commission-on-antisemitism-finds-bondi-attack-not-preventable-with-better-intelligence-298499&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3F5m_fY1vkDVCeaFXB7r1I",
-  "time": "2026-12-18T15:07:35+00:00",
-  "brief": "... terrorism, the Bondi Chanukah attack might have been detected and prevented. ... Bondi terror attack · Royal commission on antisemitism. Michelle ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Berlin Christmas market terror attack ten years on: Lessons learned - DW.com",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/berlin-christmas-market-terror-attack-ten-years-on-lessons-learned/a-80261988&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1vm3yZnjtCFgA09SbODhxS",
-  "time": "2026-12-18T15:04:21+00:00",
-  "brief": "... terrorist attack in Germany. In an interview with DW, Leuschner, a ... In light of the persistent threat of terrorist attacks , Leuschner says ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Germany",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1753,6 +1737,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Israeli forces fire stun grenades at Al Jazeera crew",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
+  "time": "2026-12-18T13:27:16+00:00",
+  "brief": "Israeli forces fire stun grenades at Al Jazeera crew",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "A- bomb survivors demand Japan uphold nonnuclear policy after strategy review",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.kyodonews.net/articles/-/95028&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3MyGiEHUf37gYx2FdMM0Kt",
@@ -1817,6 +1814,19 @@
   ],
   "country": "Tanzania",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
+  "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
+  "time": "2026-12-18T12:31:23+00:00",
+  "brief": "United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -2156,7 +2166,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.9 with a depth of 104.467 km struck Indonesia on December 18, 2026, at 07:06 UTC, and was rated green by the alert system. It potentially affected about 510 thousand people at Modified Mercalli Intensity (MMI) IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2676,19 +2686,6 @@
   "region": "Global"
  },
  {
-  "feed": "bleeping",
-  "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-  "time": "2026-12-17T12:21:42+00:00",
-  "brief": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-  "ai_summary": "Microsoft says some users may need to reinstall Windows to fix a known issue that causes the December 2026 security update to fail during installation. The excerpt does not provide further details about the cause or affected versions.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "cisa",
   "title": "Inductive Automation Ignition",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
@@ -2927,7 +2924,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034559",
   "time": "2026-12-17T08:01:21+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 16/12/2026 and lasted until 18/12/2026. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
