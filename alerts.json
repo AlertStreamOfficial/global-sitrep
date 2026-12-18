@@ -1,5 +1,47 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+  "time": "2026-12-18T22:59:22+00:00",
+  "brief": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+  "ai_summary": "Mourners gathered at a Brooklyn funeral home to remember Liang Jie Cai, a Chinese chef known as \"Jacky\" who was killed in a subway assault. The gathering was held to honour him as a victim of the attack at a Brooklyn subway station.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
+  "time": "2026-12-18T22:44:32+00:00",
+  "brief": "On 12/18/2026 10:28:12 PM, an earthquake occurred in Mariana Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:112.588km.",
+  "ai_summary": "An earthquake of magnitude 5.6 with a depth of 112.588 km struck the Mariana Islands on December 18, 2026, at 22:28 UTC. The excerpt states the quake was \"potentially affecting\" an area that is listed as unknown, and no further impact information is provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+  "time": "2026-12-18T22:43:57+00:00",
+  "brief": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bbc-world",
   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
@@ -21,6 +63,32 @@
   "ai_summary": "Quest Diagnostics, a clinical laboratory company, has confirmed that a data breach first disclosed in October exposed the personal and medical information of approximately 2.45 million people. The excerpt does not provide further details about the breach's cause, timing of discovery, or the specific types of data involved.",
   "tags": [
    "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "DeSantis Signs Order to Combat Terrorism , Foreign Influence - Mirage News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.miragenews.com/desantis-signs-order-to-combat-terrorism-1797795/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2YnQ0p6BKg4wZsm0I-yjal",
+  "time": "2026-12-18T22:40:56+00:00",
+  "brief": "Florida law establishes restrictions on scholarship schools owned, operated, or funded by designated terrorist organizations or foreign countries of ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Judge says UnitedHealthcare CEO's killing was assassination, not terrorism - Yahoo",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.yahoo.com/news/us/articles/judge-says-unitedhealthcare-ceos-killing-221306023.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1NnMLLUhAD9DBpLkZFk8a0",
+  "time": "2026-12-18T22:34:04+00:00",
+  "brief": "Garnett ultimately sentenced him to 425 months in prison, saying that while she didn't feel that the crime was an \"act of terrorism ,\" she did classify ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
   ],
   "country": null,
   "region": "Global"
@@ -172,6 +240,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "US targets international neo-Nazi group linked to attacks and antisemitic plots - Ynet News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/article/hyxn00bmw7l&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3CSTWNubNjYDkXUOsxrpCr",
+  "time": "2026-12-18T21:02:29+00:00",
+  "brief": "... terrorism .\" The foreign terrorist organization designation will take effect upon publication in the Federal Register, the State Department said. A ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
   "title": "US Hits Online Extremist Group Maniac Murder Cult With Foreign Terrorist Designation",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.usnews.com/news/politics/articles/2026-12-18/us-hits-online-extremist-group-maniac-murder-cult-with-foreign-terrorist-designation&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2X6qGQ5Fr8-k8lvizEo7h6",
   "time": "2026-12-18T21:00:44+00:00",
@@ -195,6 +276,32 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Watchdog report finds $452M went to entities linked to alleged extremist rhetoric - KATU",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://katu.com/news/nation-world/watchdog-report-finds-452m-went-to-entities-linked-to-alleged-extremist-rhetoric-trump-administration-open-the-books-government-spending-taxpayer-dollars-funding-schools-houses-of-worship-cultural-centers-foreign-aid-partners%3FteaserSource%3Dtrending&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1ma5lnQ3GFkh-gdflEhnha",
+  "time": "2026-12-18T20:52:57+00:00",
+  "brief": "7, 2023, terrorist attacks against Israel. The investigation extended beyond religious and advocacy organizations, identifying a painting and ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Bukele, CECOT, and Mass Trials: Lessons from History and Implications for Human Rights ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://smallwarsjournal.com/2026/12/18/bukele-cecot-and-mass-trials-lessons-from-history-and-implications-for-human-rights-and-democracy/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0ABLL8d606SMqjK6rCKMoG",
+  "time": "2026-12-18T20:52:51+00:00",
+  "brief": "... Terrorism Confinement Center – CECOT), to government officials around the region, including the current president of Costa Rica. Bukele has touted ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Costa Rica",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -255,6 +362,19 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.daytondailynews.com/nation-world/us-hits-online-extremist-group-maniac-murder-cult-with-foreign-terrorist-designation/article_ad887330-b499-510a-bb54-31efd796a9b2.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw22202EESvM40fhMXxffiGT",
   "time": "2026-12-18T20:37:55+00:00",
   "brief": "Maniac Murder Cult Foreign Terrorist Organization Designation · Violence · General News · Crime · Radicalism · Terrorism · U.s. News · World News ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization | Kansas City Star",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kansascity.com/news/nation-world/world/article318623518.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1CbkBE96_18DVNBbockMDh",
+  "time": "2026-12-18T20:31:31+00:00",
+  "brief": "WASHINGTON, Dec 18 (Reuters) - The US State Department designated the neo-Nazi Maniac Murder Cult a foreign terrorist organization on Friday, ...",
   "ai_summary": "",
   "tags": [
    "TERRORISM"
@@ -520,6 +640,19 @@
   ],
   "country": "Ethiopia",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Berlin Christmas market attack reshaped how Germany tackles terror - DW.com",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-tackles-terror/a-80261988&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1tSWQfLdXzWF8-bJqpUGQm",
+  "time": "2026-12-18T19:58:11+00:00",
+  "brief": "In light of the persistent threat of terrorist attacks, Leuschner said Germany faces the difficult challenge of striking a balance between security ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -945,19 +1078,6 @@
   "region": "Europe"
  },
  {
-  "feed": "ga-terror",
-  "title": "US designates neo-Nazi Maniac Murder Cult as foreign terrorist organisation - TRT World",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.trtworld.com/article/3e94587c382f&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3w6nqS07LP4eP6Hq5IQh0r",
-  "time": "2026-12-18T18:25:54+00:00",
-  "brief": "The US State Department designated the neo-Nazi Maniac Murder Cult a foreign terrorist organisation on Friday, calling the nihilist group a growing ...",
-  "ai_summary": "The US State Department designated the neo-Nazi Maniac Murder",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "aj-all",
   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
   "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
@@ -999,19 +1119,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "ga-terror",
-  "title": "India: documentary filmmaker Vishal Singh dies in detention, another victim of abusive ... - RSF",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://rsf.org/en/india-documentary-filmmaker-vishal-singh-dies-detention-another-victim-abusive-terrorism-charges&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1nfYKSDvTIXgpQodZtEj3o",
-  "time": "2026-12-18T18:12:08+00:00",
-  "brief": "... terrorism charges. Although his health had seriously deteriorated in prison, his application for bail on medical grounds had been rejected. He ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -1066,19 +1173,6 @@
   ],
   "country": "Ecuador",
   "region": "South America"
- },
- {
-  "feed": "ga-terror",
-  "title": "US designates nihilist group Maniac Murder Cult a foreign terrorist organisation - RNZ",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.rnz.co.nz/news/world/3269788/us-designates-nihilist-group-maniac-murder-cult-a-foreign-terrorist-organisation&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2SNwEcpE5o5PaTxN3otgBl",
-  "time": "2026-12-18T17:57:04+00:00",
-  "brief": "The US State Department designated the neo-Nazi Maniac Murder Cult a foreign terrorist organisation on Friday (local time), calling the nihilist ...",
-  "ai_summary": "The US State Department designated the Maniac Murder Cult",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1160,19 +1254,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "DHS failed to vet Afghan parolee with terrorism record, IG report finds | Fox News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0mk1ezLiVrA2fM642SkCec",
-  "time": "2026-12-18T17:23:28+00:00",
-  "brief": "DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG. Nearly 94,000 derogatory information indicators ...",
-  "ai_summary": "The Fox News article reports that a Department of Homeland Security inspector general report found DHS failed to review more than 740 flagged Afghans admitted under a Biden-era parole program, and that one parolee had a terrorism record. The excerpt also states that nearly 94,000 derogatory information indicators were identified, though it does not provide further detail on those indicators.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
   "title": "Following the terrorist attack in Odesa, a 17-year-old boy was detained in the capital",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://intent.press/en/news/crime/2026/following-the-terrorist-attack-in-odesa-a-17-year-old-boy-was-detained-in-the-capital/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3cELBYnn1vxXPaLG5fdS09",
   "time": "2026-12-18T17:20:05+00:00",
@@ -1211,19 +1292,6 @@
   "region": "North America"
  },
  {
-  "feed": "ga-terror",
-  "title": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization - Reuters",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3HmUSdg-H4zOEV5W2Ijixl",
-  "time": "2026-12-18T17:10:17+00:00",
-  "brief": "The US State Department designated the neo-Nazi Maniac Murder Cult a foreign terrorist organization on Friday, calling the nihilist ​group a ...",
-  "ai_summary": "The US State Department designated the neo-Nazi Maniac Murder Cult, which it",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "aj-all",
   "title": "Belgian forgery investigators seize thousands of artworks",
   "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
@@ -1235,19 +1303,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Inside Colombia's 'Spiralling' Narco- Terrorism Crisis | Jon Bonfiglio - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DmS0eTQz3y2E&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2q5vlWjr3TYRct3LIS0-QM",
-  "time": "2026-12-18T17:01:51+00:00",
-  "brief": "2026 to date … has seen 121 massacres registered in Colombia.” Colombian president Abelardo de la Espriella's 'iron fist' approach to narco- terrorism ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Colombia",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -1274,19 +1329,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO - ABC News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story%3Fid%3D139006090&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2jPyX27g30T7uylAyylvbJ",
-  "time": "2026-12-18T16:53:46+00:00",
-  "brief": "... terrorism . \"The defendant committed a heinous act of violence to make a political point. His crime is more akin to a crime of terrorism than the ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1436,19 +1478,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Russian strike sets wooden Ukrainian church ablaze",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-  "time": "2026-12-18T16:17:39+00:00",
-  "brief": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
-  "ai_summary": "A Russian strike reportedly set a wooden, Cossack-style church on fire in Zaporizhzhia, Ukraine, according to footage. The video shows the church engulfed in flames following the strike.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Why I Became a Conscientious Objector: Air Force 2nd Lt. Alejandro Muniz on Iran War ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.democracynow.org/2026/12/18/alejandro_muniz&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3oJrviMCUJ3aIytyRJkLUp",
@@ -1513,20 +1542,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034613",
-  "time": "2026-12-18T16:02:51+00:00",
-  "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1606,21 +1621,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "Argentine lawmaker tears UK flag during Falklands debate",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-  "time": "2026-12-18T15:38:16+00:00",
-  "brief": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-  "ai_summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament. The incident occurred during a debate on the Falklands, according to the headline.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
