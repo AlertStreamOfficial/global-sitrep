@@ -41,6 +41,19 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+  "time": "2026-12-18T10:56:28+00:00",
+  "brief": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
+ },
+ {
   "feed": "reliefweb",
   "title": "DR Congo: Compte rendu de la réunion nationale du Cluster ATCS/SLSC du 10 décembre 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/compte-rendu-de-la-reunion-nationale-du-cluster-atcsslsc-du-10-decembre-2026",
@@ -114,7 +127,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
   "time": "2026-12-18T10:34:43+00:00",
   "brief": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
-  "ai_summary": "",
+  "ai_summary": "The Kerch Bridge, which connects Russia with Crimea, was reportedly hit again in an attack attributed to Ukraine. According to Russia, its air defences intercepted 341 Ukrainian drones overnight.",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -925,19 +938,6 @@
   "ai_summary": "1Password reported that an attacker who began with a fake job interview used a stol",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Beyond the journey: Why migrants matter for MENA’s development",
-  "url": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
-  "time": "2026-12-18T06:04:55+00:00",
-  "brief": "On International Migrants Day, we must recognise migrants’ contributions to development.",
-  "ai_summary": "Migrants make important contributions to development in the Middle East and North Africa (MENA), according to an article published on International Migrants Day. The piece argues that these contributions deserve recognition beyond the journey migrants undertake.",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
