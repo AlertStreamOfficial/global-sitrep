@@ -5,7 +5,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-18T20:23:54+00:00",
   "brief": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-  "ai_summary": "",
+  "ai_summary": "In newly unsealed court testimony,",
   "tags": [
    "SURGE"
   ],
@@ -53,6 +53,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "How tricky will it be to scrap the House of Lords?",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+  "time": "2026-12-18T20:08:53+00:00",
+  "brief": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Senegal",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034628",
@@ -65,6 +78,21 @@
   ],
   "country": "Senegal",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+  "time": "2026-12-18T20:06:49+00:00",
+  "brief": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -92,6 +120,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+  "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+  "time": "2026-12-18T20:06:01+00:00",
+  "brief": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+  "ai_summary": "Lebanon has cautiously welcomed a UN resolution calling for a phased withdrawal of peacekeepers. The Lebanese prime minister said the deal will help avert a security vacuum but lamented that Israel has not agreed to a permanent ceasefire.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -323,20 +365,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Tchad - Rapport de situation Lac n°3 (30 novembre 2026)",
-  "url": "https://reliefweb.int/report/chad/tchad-rapport-de-situation-lac-ndeg3-30-novembre-2026",
-  "time": "2026-12-18T19:05:55+00:00",
-  "brief": "Country: Chad Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS Choléra : Aucun nouveau cas ni décès signalé depuis le 18 novembre. Malgré cette accalmie, la surveillance communautaire, la prévention et l’accès…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "U.S. designates neo-Nazi \"Maniac Murder Cult\" a foreign terrorist group - CBS News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/us-designates-maniac-murder-cult-terrorist-group/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2xWeYJN8WD8tJX4OBlDW9A",
@@ -483,20 +511,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Honduras: América Latina y el Caribe: Análisis regional El Niño-Oscilación del Sur (ENOS) – a noviembre 2026",
-  "url": "https://reliefweb.int/report/honduras/america-latina-y-el-caribe-analisis-regional-el-nino-oscilacion-del-sur-enos-noviembre-2026",
-  "time": "2026-12-18T18:33:55+00:00",
-  "brief": "Countries: Honduras, Antigua and Barbuda, Barbados, Bolivia (Plurinational State of), Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Jamaica, Nicaragua, Peru, Saint Lucia, Venezuela (Bolivarian Republic of) Source: UN Office for…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Honduras",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "ga-terror",
   "title": "Smithfield man who sold gun to Old Dominion shooter sentenced to over nine years in prison",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.justice.gov/usao-edva/pr/smithfield-man-who-sold-gun-old-dominion-shooter-sentenced-over-nine-years-prison&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2iPbSYpPNDioKpFfgk2l5K",
@@ -551,34 +565,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Haiti: Déclaration sur Haïti par M. Tom Fletcher, Secrétaire général adjoint aux affaires humanitaires et Coordonnateur des secours d’urgence",
-  "url": "https://reliefweb.int/report/haiti/declaration-sur-haiti-par-m-tom-fletcher-secretaire-general-adjoint-aux-affaires-humanitaires-et-coordonnateur-des-secours-durgence",
-  "time": "2026-12-18T18:21:54+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, le 18 décembre 2026 L’étau de la violence se resserre sursur Carrefour, aux portes de Port-au-Prince. L’escalade de la violence fait des morts et des…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Statement on Haiti by Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator",
-  "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
-  "time": "2026-12-18T18:16:21+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "In a statement dated 18 December 2026",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "ga-terror",
   "title": "India: documentary filmmaker Vishal Singh dies in detention, another victim of abusive ... - RSF",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://rsf.org/en/india-documentary-filmmaker-vishal-singh-dies-detention-another-victim-abusive-terrorism-charges&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1nfYKSDvTIXgpQodZtEj3o",
@@ -590,20 +576,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ecuador: Latin America & The Caribbean Weekly Situation Update as of 18 December 2026",
-  "url": "https://reliefweb.int/report/ecuador/latin-america-caribbean-weekly-situation-update-18-december-2026",
-  "time": "2026-12-18T18:08:02+00:00",
-  "brief": "Countries: Ecuador, Aruba (The Netherlands), Barbados, Bonaire, Saint Eustatius and Saba (The Netherlands), Curaçao (The Netherlands), Dominica, Haiti, Paraguay, Peru, Saint Lucia, Trinidad and Tobago Source: UN Office for the Coordination of Humanitarian Affairs Please refer to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ecuador",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -630,20 +602,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ecuador: Latinoamérica y El Caribe Resumen de Situación Semanal al 18 de diciembre 2026",
-  "url": "https://reliefweb.int/report/ecuador/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-18-de-diciembre-2026",
-  "time": "2026-12-18T17:57:45+00:00",
-  "brief": "Countries: Ecuador, Aruba (The Netherlands), Barbados, Bonaire, Saint Eustatius and Saba (The Netherlands), Curaçao (The Netherlands), Dominica, Haiti, Paraguay, Peru, Saint Lucia, Trinidad and Tobago Source: UN Office for the Coordination of Humanitarian Affairs Please refer to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ecuador",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -972,20 +930,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Haiti: Haïti - ETT 116 : Suivi des réponses humanitaires suite aux déplacements liés aux violences armées à Port-au-Prince (Département de l'Ouest)",
-  "url": "https://reliefweb.int/report/haiti/haiti-ett-116-suivi-des-reponses-humanitaires-suite-aux-deplacements-lies-aux-violences-armees-port-au-prince-departement-de-louest",
-  "time": "2026-12-18T16:30:24+00:00",
-  "brief": "Country: Haiti Sources: CCCM Cluster, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Ce rapport donne un aperçu des interventions humanitaires planifiées et en cours en réponse aux déplacements provoqués par les violences armées survenues depuis…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "bbc-world",
   "title": "We have never seen this many cyber-attacks. This is why they're happening",
   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -1011,20 +955,6 @@
   ],
   "country": "Germany",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Haïti - ETT 117.2 : Suivi des réponses humanitaires suite aux déplacements liés aux violences armées à Carrefour et Port-au-Prince (Département de l'Ouest)",
-  "url": "https://reliefweb.int/report/haiti/haiti-ett-1172-suivi-des-reponses-humanitaires-suite-aux-deplacements-lies-aux-violences-armees-carrefour-et-port-au-prince-departement-de-louest",
-  "time": "2026-12-18T16:25:09+00:00",
-  "brief": "Country: Haiti Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Ce rapport donne un aperçu des interventions humanitaires planifiées et en cours en réponse aux déplacements provoqués par les violences armées…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -1346,20 +1276,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: IOM Multi-Country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 31 (7 - 13 December 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-13-december-2026",
-  "time": "2026-12-18T15:26:46+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: International Organization for Migration Please refer to the attached file. Across affected and priority preparedness countries, IOM has supported 292 points of entry (PoEs) and points of control (PoCs) as part of its regional…",
-  "ai_summary": "IOM's",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Dutch terror threat remains substantial amid youth radicalization, right-wing violence",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://nltimes.nl/2026/12/18/dutch-terror-threat-remains-substantial-amid-youth-radicalization-right-wing-violence&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0d4_ygY_T1vx4qxKCK-7GE",
@@ -1413,20 +1329,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Crisis Analysis Team - Monthly Displacement Report - Eastern DRC | November 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-monthly-displacement-report-eastern-drc-november-2026",
-  "time": "2026-12-18T15:19:13+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Key trend highlights for November : Armed conflict and the deteriorating security situation remain the main drivers of displacement in eastern DRC. Clashes between the FRN and the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Royal commission's protest camp ban attacked as crackdown on free speech - ABC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-18/antisemitism-royal-commission-universities-findings/107518792&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2EssxJY9DWhO7pYw_F0aE1",
@@ -1438,20 +1340,6 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Paraguay | Recent floods - DG ECHO Daily Map | 18/12/2026",
-  "url": "https://reliefweb.int/map/paraguay/paraguay-recent-floods-dg-echo-daily-map-18122026",
-  "time": "2026-12-18T15:17:26+00:00",
-  "brief": "Country: Paraguay Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Paraguay",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -1519,20 +1407,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Crisis Analysis Team - Rapport mensuel sur les déplacements – Est de la RDC | Novembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-rapport-mensuel-sur-les-deplacements-est-de-la-rdc-novembre-2026",
-  "time": "2026-12-18T14:53:50+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Points saillants des tendances pour le mois de novembre Les conflits armés et la dégradation de la situation sécuritaire demeurent les principaux facteurs de déplacement dans l’Est…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Paramilitary soldiers keep guard around the perimeters of the Crime Investigation ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/paramilitary-soldiers-keep-guard-around-the-perimeters-of-the-crime-investigation-department-building-the-morning-after-it-was-destroyed-by-a-suicide-bomb-attack-in-karachi-pakistan/dGFnOnJldXRlcnMuY29tLDIwMTA6bmV3c21sX0dNMUU2QkMxQVlZMDE%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMTA6bmV3c21sX0dNMUU2QkMxOTFYMDE%26position%3D2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1oKVkOCaRtS6S39XBP7c6d",
@@ -1572,20 +1446,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "South Sudan: Multi-cluster advocacy: Saving lives in 2027 means doing things differently",
-  "url": "https://reliefweb.int/report/south-sudan/multi-cluster-advocacy-saving-lives-2027-means-doing-things-differently",
-  "time": "2026-12-18T14:44:23+00:00",
-  "brief": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file. KEY MESSAGES Needs are rising as funding falls. In 2027, 8.7 million people will need food security and livelihoods assistance, 9.2 million health assistance, 9.08 million WASH assistance and 5.9…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "US man who faced nine execution dates told by judge he can walk free from court",
   "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
@@ -1597,34 +1457,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Nearly 400,000 people displaced as Yemen crisis deepens, with families sleeping in the open and children going hungry, warns action for humanity",
-  "url": "https://reliefweb.int/report/yemen/nearly-400000-people-displaced-yemen-crisis-deepens-families-sleeping-open-and-children-going-hungry-warns-action-humanity",
-  "time": "2026-12-18T14:43:17+00:00",
-  "brief": "Country: Yemen Source: Action for Humanity Action For Humanity, one of the leading agencies operating and a Humanitarian Country Team member in Yemen, warns that displacement has risen sharply as its teams uncover worsening conditions in camps, with families lacking shelter,…",
-  "ai_summary": "Action for Humanity, a humanitarian agency and Humanitarian Country Team member in Yemen, warns that displacement there has risen sharply, with nearly 400,000 people displaced and worsening conditions in camps where families lack shelter. The excerpt is cut off, so the headline's further claims about families sleeping in the open and children going hungry cannot be confirmed from the text provided.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Johanniter launch humanitarian assistance project in Mozambique’s Cabo Delgado as El Niño intensifies risks",
-  "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
-  "time": "2026-12-18T14:32:14+00:00",
-  "brief": "Country: Mozambique Source: Johanniter-Unfall-Hilfe Please refer to the attached file. Together with Associação h2n and Ayuda en Acción, Johanniter deliver integrated lifesaving assistance and strengthen community resilience. El Niño is increasing the risk of heavy rainfall and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1652,20 +1484,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Cluster Éducation Mali - Situation des Écoles, novembre 2026",
-  "url": "https://reliefweb.int/report/mali/cluster-education-mali-situation-des-ecoles-novembre-2026",
-  "time": "2026-12-18T14:21:03+00:00",
-  "brief": "Country: Mali Sources: Education Cluster, Save the Children, UN Children's Fund Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mali",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1707,62 +1525,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Mali: Compte-Rendu Cluster Éducation, décembre 2026 [Meeting Minutes]",
-  "url": "https://reliefweb.int/report/mali/mali-compte-rendu-cluster-education-decembre-2026-meeting-minutes",
-  "time": "2026-12-18T14:10:29+00:00",
-  "brief": "Country: Mali Sources: Education Cluster, Government of the Republic of Mali, Save the Children, UN Children's Fund Please refer to the attached file. Agenda 1. Suivi des recommandations de la dernière réunion ; 2. Présentation des données sur la fonctionnalité des écoles : mise…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mali",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "South Sudan: 3Ws Mapping - Refugee-Led and Civil Society Organizations in Maban - October 2026",
-  "url": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-refugee-led-and-civil-society-organizations-maban-october-2026",
-  "time": "2026-12-18T14:03:32+00:00",
-  "brief": "Country: South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "South Sudan - 3Ws Mapping - Humanitarian Presence in Maban - September 2026",
-  "url": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-humanitarian-presence-maban-september-2026",
-  "time": "2026-12-18T14:03:22+00:00",
-  "brief": "Country: South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "This 3",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine war situation update | 5 – 11 December 2026",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-war-situation-update-5-11-december-2026",
-  "time": "2026-12-18T14:03:08+00:00",
-  "brief": "Country: Ukraine Source: Armed Conflict Location & Event Data Ukraine Conflict Monitor Update Russia strikes energy infrastructure and heat and power generation facilities across Ukraine, while Ukraine carries out strikes on Russia’s oil infrastructure. 1,566 conflict events 10%…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
@@ -1802,20 +1564,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-  "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-  "time": "2026-12-18T13:38:16+00:00",
-  "brief": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "How Countries Donald Trump Has Bombed Are Celebrating Christmas - Newsweek",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newsweek.com/how-countries-donald-trump-has-bombed-are-celebrating-christmas-12804620&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0o4gNSUpPOGvvbkx6FKXL-",
@@ -1826,19 +1574,6 @@
    "TERRORISM"
   ],
   "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli forces fire stun grenades at Al Jazeera crew",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
-  "time": "2026-12-18T13:27:16+00:00",
-  "brief": "Israeli forces fire stun grenades at Al Jazeera crew",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -1906,19 +1641,6 @@
   ],
   "country": "Tanzania",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
-  "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
-  "time": "2026-12-18T12:31:23+00:00",
-  "brief": "United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
