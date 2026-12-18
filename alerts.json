@@ -1,16 +1,16 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
-  "time": "2026-12-18T08:59:27+00:00",
-  "brief": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
-  "ai_summary": "Former Philippine Vice President Sara Duterte said her impeachment came as no surpr",
+  "feed": "bleeping",
+  "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+  "time": "2026-12-18T09:16:32+00:00",
+  "brief": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+  "ai_summary": "SonicWall has warned customers that attackers are actively targeting a critical authentication bypass vulnerability in its SMA1000 products. The flaw was patched on Thursday.",
   "tags": [
-   "SURGE"
+   "CYBER"
   ],
-  "country": "Philippines",
-  "region": "Asia"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "thn",
@@ -280,7 +280,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+  "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
   "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-18T07:05:36+00:00",
   "brief": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
@@ -770,6 +770,20 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "aj-all",
+  "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+  "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+  "time": "2026-12-18T03:39:16+00:00",
+  "brief": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
+  "ai_summary": "Romania's Defence Ministry says it foiled multiple sabotage attempts linked to Russia. According to the ministry, the targets included a key NATO airbase, drone and explosives manufacturers, and energy sites.",
+  "tags": [
+   "SURGE",
+   "TERRORISM"
+  ],
+  "country": "Romania",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Counter-terror police investigate email threats to mosques and Islamic schools - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/c6gree49gg9ro&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw36jqFGQpHpqD9Kmohlp3XJ",
@@ -1162,7 +1176,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "We've never seen this many cyber-attacks. This is why they're happening",
+  "title": "We have never seen this many cyber-attacks. This is why they're happening",
   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-18T00:32:48+00:00",
   "brief": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
@@ -2183,19 +2197,6 @@
   "time": "2026-12-16T22:32:21+00:00",
   "brief": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
   "ai_summary": "Luxury Swiss watchmaker OMEGA has disclosed a data breach affecting its customers. According to the disclosure, hackers exploited a vulnerability in a third-party component to access customers' personal data.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Hostelworld data breach exposes guest bookings, contact details",
-  "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-  "time": "2026-12-16T21:37:40+00:00",
-  "brief": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-  "ai_summary": "Online booking platform Hostelworld is notifying customers of a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. The headline adds that contact details were also exposed.",
   "tags": [
    "CYBER"
   ],
