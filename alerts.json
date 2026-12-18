@@ -1,5 +1,32 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Paraguay | Recent floods - DG ECHO Daily Map | 18/12/2026",
+  "url": "https://reliefweb.int/map/paraguay/paraguay-recent-floods-dg-echo-daily-map-18122026",
+  "time": "2026-12-18T15:17:26+00:00",
+  "brief": "Country: Paraguay Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Paraguay",
+  "region": "South America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T15:16:26+00:00",
+  "brief": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "bleeping",
   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
@@ -11,6 +38,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
+  "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+  "time": "2026-12-18T14:55:45+00:00",
+  "brief": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+  "ai_summary": "A shipwreck off the Italian island of Lampedusa has killed at least 15 migrants. The dinghy, carrying 49 people, set off from Libya before hitting rocks near the island.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Italy",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -53,19 +93,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T14:44:23+00:00",
-  "brief": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "South Sudan: Multi-cluster advocacy: Saving lives in 2027 means doing things differently",
   "url": "https://reliefweb.int/report/south-sudan/multi-cluster-advocacy-saving-lives-2027-means-doing-things-differently",
@@ -78,6 +105,19 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "US man who faced nine execution dates told by judge he can walk free from court",
+  "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T14:43:54+00:00",
+  "brief": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -414,7 +454,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
   "time": "2026-12-18T13:07:07+00:00",
   "brief": "On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 7 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.",
-  "ai_summary": "",
+  "ai_summary": "On December",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -451,17 +491,17 @@
  },
  {
   "feed": "reliefweb",
-  "title": "World: What brings people back? Reflections on trust and humanitarian action | The Chronicles of Displacement",
-  "url": "https://reliefweb.int/report/world/what-brings-people-back-reflections-trust-and-humanitarian-action-chronicles-displacement",
+  "title": "Lebanon: What brings people back? Reflections on trust and humanitarian action | The Chronicles of Displacement",
+  "url": "https://reliefweb.int/report/lebanon/what-brings-people-back-reflections-trust-and-humanitarian-action-chronicles-displacement",
   "time": "2026-12-18T12:39:40+00:00",
-  "brief": "Country: World Source: ODI - Humanitarian Practice Network By Roy Gebrayel Accountability in humanitarian action is a curious concept. It is everywhere in some circles, barely mentioned in others, and almost non-existent in a few. Its importance seems to shift depending on where…",
+  "brief": "Country: Lebanon Source: ODI - Humanitarian Practice Network By Roy Gebrayel Accountability in humanitarian action is a curious concept. It is everywhere in some circles, barely mentioned in others, and almost non-existent in a few. Its importance seems to shift depending on…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Lebanon",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -474,20 +514,6 @@
    "SURGE"
   ],
   "country": "Tanzania",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Northern Mozambique: 10,000s of people flee escalating violence",
-  "url": "https://reliefweb.int/report/mozambique/northern-mozambique-10000s-people-flee-escalating-violence",
-  "time": "2026-12-18T12:33:05+00:00",
-  "brief": "Country: Mozambique Source: Norwegian Refugee Council Northern Mozambique: 10,000s of people flee escalating violence Nearly 68,000 people have been forced to flee their homes in northern Mozambique in less than three weeks due to escalating violence, abductions and destruction…",
-  "ai_summary": "Nearly 68,000 people have fled their homes in northern Mozambique in less than three weeks due to escalating violence, abductions, and destruction, according to the Norwegian Refugee Council. The displacement is part of a rapidly worsening situation in the region.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mozambique",
   "region": "Africa"
  },
  {
@@ -846,19 +872,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Kanye West settles lawsuit over house music sample on Donda 2",
-  "url": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T11:17:04+00:00",
-  "brief": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
-  "ai_summary": "Kanye West, now known as Ye, has settled a lawsuit over allegedly using a 1980s house track without permission on his album Donda 2. The excerpt states that he had been accused of the unauthorized sample, but it does not provide details of the settlement terms.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "aj-all",
   "title": "1-month-old baby dies from extreme cold in Gaza",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
@@ -962,19 +975,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "India mine blast exposes safety lapses as death toll climbs",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-  "time": "2026-12-18T09:45:03+00:00",
-  "brief": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1101,7 +1101,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034602",
   "time": "2026-12-18T08:03:53+00:00",
   "brief": "On 14/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 14/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 18/12/2026, and the headline describes it as a \"green\" forest fire notification, though the excerpt provides no further detail on what \"green\" means.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2750,7 +2750,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034559",
   "time": "2026-12-17T08:01:21+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in Australia on 16/12/2026 and continued until 18/12/2026, according to the notification. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
