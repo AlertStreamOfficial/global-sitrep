@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "WFP Niger Country Brief December 2026",
+  "url": "https://reliefweb.int/report/niger/wfp-niger-country-brief-december-2026",
+  "time": "2026-12-18T13:18:12+00:00",
+  "brief": "Country: Niger Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Niger",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -271,6 +285,20 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: UNHCR: Route-Based Approach: At a Glance - (December 2026)",
+  "url": "https://reliefweb.int/report/world/unhcr-route-based-approach-glance-december-2026",
+  "time": "2026-12-18T12:03:11+00:00",
+  "brief": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. Route-based approach reflects UNHCR's recognition that strengthening protection and solutions response of those with international protection needs in the context of mixed and onward…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -634,7 +662,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
   "time": "2026-12-18T10:56:28+00:00",
   "brief": "Iraqi forces take control of former Kataib Hezbollah stronghold",
-  "ai_summary": "",
+  "ai_summary": "Iraqi for",
   "tags": [
    "SURGE"
   ],
@@ -776,34 +804,6 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Les migrants restent bien plus près de chez eux qu’on ne le pense à travers le monde, affirme la Directrice générale de l’OIM",
-  "url": "https://reliefweb.int/report/world/les-migrants-restent-bien-plus-pres-de-chez-eux-quon-ne-le-pense-travers-le-monde-affirme-la-directrice-generale-de-loim",
-  "time": "2026-12-18T10:03:17+00:00",
-  "brief": "Country: World Source: International Organization for Migration Genève, le 18 décembre 2026 – Près de la moitié des migrants internationaux dans le monde vivent dans leur région d’origine, alors que le discours public sur la migration reste largement axé sur les franchissements…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Migration Is Closer to Home Than World Thinks, IOM Chief Says",
-  "url": "https://reliefweb.int/report/world/migration-closer-home-world-thinks-iom-chief-says",
-  "time": "2026-12-18T10:03:12+00:00",
-  "brief": "Country: World Source: International Organization for Migration Geneva, 18 December 2026 – Nearly half of the world’s international migrants live within their region of origin, yet public discourse on migration continues to focus largely on border crossings, crises and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "aj-all",
