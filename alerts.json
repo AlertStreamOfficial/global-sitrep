@@ -14,6 +14,21 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+  "time": "2026-12-18T05:37:03+00:00",
+  "brief": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
+  "ai_summary": "Heavy rains in Tanzania's largest city, Dar es Salaam, have killed people and left hundreds homeless. The flooding has been described as deadly, though the excerpt does not specify the number of deaths or the affected areas.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Tanzania",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
@@ -126,7 +141,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://abc7chicago.com/videoClip/20173969/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw12sVNQtx01l-CcokCWTEZP",
   "time": "2026-12-18T04:48:37+00:00",
   "brief": "FBI Chicago's Joint Terrorism Task Force shared to the ABC7 I-Team how it maintains a 45-year-old mission to protect the public from violent ...",
-  "ai_summary": "",
+  "ai_summary": "The FBI Chicago",
   "tags": [
    "TERRORISM"
   ],
@@ -212,6 +227,20 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen | Population Movement - Operation Update (MDRYE018)",
+  "url": "https://reliefweb.int/report/yemen/yemen-population-movement-operation-update-mdrye018",
+  "time": "2026-12-18T04:03:23+00:00",
+  "brief": "Country: Yemen Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. A. SITUATION ANALYSIS Description of the crisis Renewed hostilities across Yemen have sharply worsened an already severe humanitarian crisis. Escalations…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -884,20 +913,6 @@
    "SURGE"
   ],
   "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Mali | Complex Emergency - Emergency Appeal (MDRML022)",
-  "url": "https://reliefweb.int/report/mali/mali-complex-emergency-emergency-appeal-mdrml022",
-  "time": "2026-12-18T00:12:42+00:00",
-  "brief": "Country: Mali Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. SITUATION OVERVIEW Mali continues to face one of the most complex humanitarian crises in the Sahel, driven by the cumulative and reinforcing impacts of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mali",
   "region": "Africa"
  },
  {
@@ -1654,20 +1669,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-  "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-  "time": "2026-12-17T20:27:04+00:00",
-  "brief": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
