@@ -1,6 +1,20 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034577",
+  "time": "2026-12-18T00:09:55+00:00",
+  "brief": "On 13/12/2026, a forest fire started in South Sudan, until 17/12/2026.",
+  "ai_summary": "A forest fire in South Sudan was reported beginning on 13 December 2026 and lasting until 17 December 2026. The headline identifies the event as a green forest fire notification, but the excerpt provides no further details on its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Cameroon",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034587",
   "time": "2026-12-18T00:03:01+00:00",
@@ -54,6 +68,46 @@
   ],
   "country": "Côte d'Ivoire",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+  "time": "2026-12-18T00:00:00+00:00",
+  "brief": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "New climate fund approves first tranche of $84m for five countries",
+  "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+  "time": "2026-12-17T23:59:52+00:00",
+  "brief": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+  "ai_summary": "A new climate fund has approved its first tranche of $84 million for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu. Campaigners say the funding meets less than 3 percent of demand.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Armenia",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Ministry submits IHC reply in suicide attack case | The Express Tribune",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://tribune.com.pk/story/2646115/ministry-submits-ihc-reply-in-suicide-attack-case&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1-6qc5lj-fvZIptg0OJOyi",
+  "time": "2026-12-17T23:57:24+00:00",
+  "brief": "During the hearing of a case regarding compensation for victims of the suicide attack on the Islamabad Judicial Complex, the ministry submitted a ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -276,7 +330,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://shafaq.com/en/society/Courts-record-391-human-trafficking-cases-in-November&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw32b1zsB7IuFaUBwg4OSulS",
   "time": "2026-12-17T21:46:05+00:00",
   "brief": "Iraqi security forces thwart a suicide attack in Dhi Qar governorate Iraq. Iraqi security forces thwart a suicide attack in Dhi Qar governorate.",
-  "ai_summary": "",
+  "ai_summary": "Shafaq News reports that",
   "tags": [
    "TERRORISM"
   ],
@@ -665,20 +719,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034577",
-  "time": "2026-12-17T20:12:49+00:00",
-  "brief": "On 13/12/2026, a forest fire started in South Sudan, until 17/12/2026.",
-  "ai_summary": "A forest fire in South Sudan was reported beginning on 13 December 2026 and lasting until 17 December 2026. The headline identifies the event as a green forest fire notification, but the excerpt provides no further details on its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1289,20 +1329,6 @@
   "region": "South America"
  },
  {
-  "feed": "aj-all",
-  "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-  "time": "2026-12-17T17:37:09+00:00",
-  "brief": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-  "ai_summary": "An Israeli strike killed four Nepalese UN peacekeepers in Syria, prompting questions about why Israeli troops are present there. The excerpt does not provide further details on the circumstances of the strike or the reasons for the Israeli deployment.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Germany sends Android device alerts to Keenadu malware victims",
   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
@@ -1392,20 +1418,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
-  "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-  "time": "2026-12-17T16:51:48+00:00",
-  "brief": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-  "ai_summary": "The International Criminal Court has revealed arrest warr",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2816,19 +2828,6 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Kabul Shi'ite mosque suicide bombing kills at least 27 people | Daily Mail Online",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailymail.com/video/news/video-1362281/Kabul-Shi-ite-mosque-suicide-bombing-kills-27-people.html%3Fpage&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3tFwVF5WP8SvQPrNtrBBen",
-  "time": "2026-12-16T23:24:33+00:00",
-  "brief": "A suicide bomb killed at least 27 people and injured dozens at the Shi'ite Baqir ul Olum mosque in Kabul, Afghanistan.",
-  "ai_summary": "A suicide bomb at the Shi'ite Baqir ul Olum mosque in Kabul, Afghanistan, killed at least 27 people. The attack also injured dozens of others.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
   "region": "Asia"
  },
  {
