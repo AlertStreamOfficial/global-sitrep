@@ -1,6 +1,47 @@
 [
  {
   "feed": "aj-all",
+  "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+  "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
+  "time": "2026-12-18T07:31:21+00:00",
+  "brief": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+  "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+  "time": "2026-12-18T07:30:34+00:00",
+  "brief": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
+  "time": "2026-12-18T07:26:33+00:00",
+  "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
   "title": "US military strike on boat in the Caribbean kills three people",
   "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
   "time": "2026-12-18T07:23:53+00:00",
@@ -14,12 +55,26 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Sites de personnes déplacées dans les zones affectées par la maladie à virus Ebola (Au 13 décembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-sites-de-personnes-deplacees-dans-les-zones-affectees-par-la-maladie-virus-ebola-au-13-decembre-2026",
+  "time": "2026-12-18T07:22:31+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
   "time": "2026-12-18T07:20:47+00:00",
   "brief": "Islamabad points to foreign interference, but questions remain over the evidence behind its claims.",
-  "ai_summary": "",
+  "ai_summary": "Pakistan's government claims that India and Afghanistan are supporting Balo",
   "tags": [
    "SURGE"
   ],
@@ -653,7 +708,7 @@
   "url": "https://reliefweb.int/report/haiti/haiti-key-message-update-food-insecurity-persists-despite-improvements-insecurity-november-2026-may-2027",
   "time": "2026-12-18T04:19:37+00:00",
   "brief": "Country: Haiti Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Emergency (IPC Phase 4) outcomes are expected to persist in Cité Soleil and Port-au-Prince, while Crisis (IPC Phase 3) outcomes are expected to remain widespread across the…",
-  "ai_summary": "",
+  "ai_summary": "Per the FEWS NET update for Haiti covering November 2026 to May 2027, food insecurity is expected to persist despite improvements in insecurity. Emergency (IPC Phase 4) outcomes are expected to continue in Cité Soleil and Port-au-Prince, while Crisis (IPC Phase 3) outcomes are expected to remain widespread across the country.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -824,20 +879,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Lebanon: MSF transitions activities to support sustainable care in Baalbek-Hermel",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-msf-transitions-activities-support-sustainable-care-baalbek-hermel",
-  "time": "2026-12-18T03:21:52+00:00",
-  "brief": "Countries: Lebanon, Syrian Arab Republic Source: Médecins Sans Frontières Médecins Sans Frontières’ (MSF’s) commitment to healthcare in the Baalbek-Hermel governorate, Lebanon , will continue through a new approach focused on integration and capacity-building within existing…",
-  "ai_summary": "Médecins Sans Frontières (MSF) will continue its healthcare commitment in the Baalbek-Hermel governorate of Lebanon through a new approach centered on integration and capacity-building within existing local structures. The announcement lists Lebanon and the Syrian Arab Republic as the countries involved.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -1261,19 +1302,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "aj-all",
-  "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-  "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-  "time": "2026-12-18T00:21:30+00:00",
-  "brief": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
-  "ai_summary": "The US House Ethics",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
   "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
@@ -1298,19 +1326,6 @@
    "REGIONAL"
   ],
   "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-  "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-  "time": "2026-12-18T00:07:56+00:00",
-  "brief": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
-  "ai_summary": "Egypt has signed an agreement with the Board of Peace, a Gaza-related body, to provide police training. According to The New York Times, nearly 400 Palestinians are expected to take part in the training programme in Egypt.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Egypt",
   "region": "Africa"
  },
  {
@@ -2699,20 +2714,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034534",
-  "time": "2026-12-17T04:04:42+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 17/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 13/12/2026 and was reported as active through 17/12/2026. The notification is categorized as \"green,\" as indicated by the headline.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
