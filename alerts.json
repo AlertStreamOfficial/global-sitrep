@@ -1,5 +1,46 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T14:44:23+00:00",
+  "brief": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Nearly 400,000 people displaced as Yemen crisis deepens, with families sleeping in the open and children going hungry, warns action for humanity",
+  "url": "https://reliefweb.int/report/yemen/nearly-400000-people-displaced-yemen-crisis-deepens-families-sleeping-open-and-children-going-hungry-warns-action-humanity",
+  "time": "2026-12-18T14:43:17+00:00",
+  "brief": "Country: Yemen Source: Action for Humanity Action For Humanity, one of the leading agencies operating and a Humanitarian Country Team member in Yemen, warns that displacement has risen sharply as its teams uncover worsening conditions in camps, with families lacking shelter,…",
+  "ai_summary": "Action for Humanity, a humanitarian agency and member of the Humanitarian Country Team in Yemen, warns that displacement there has risen sharply, with nearly 400,000 people displaced as its teams find worsening conditions in camps, including families lacking shelter. The headline also states that families are sleeping in the open and children are going hungry.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan: 2027 People in Need and Targets",
+  "url": "https://reliefweb.int/report/south-sudan/2027-people-need-and-targets",
+  "time": "2026-12-18T14:40:47+00:00",
+  "brief": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "Johanniter launch humanitarian assistance project in Mozambique’s Cabo Delgado as El Niño intensifies risks",
   "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
@@ -67,19 +108,6 @@
   ],
   "country": "Mali",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T14:08:20+00:00",
-  "brief": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -535,20 +563,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-preparedness-future-outbreaks",
-  "time": "2026-12-18T12:03:05+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations The European Commission is providing an additional €3.4 million to the World Health Organization (WHO) to support the ongoing…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034608",
@@ -642,20 +656,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Care in conflict: The care dimensions of the full-scale war in Ukraine",
-  "url": "https://reliefweb.int/report/ukraine/care-conflict-care-dimensions-full-scale-war-ukraine",
-  "time": "2026-12-18T11:50:38+00:00",
-  "brief": "Country: Ukraine Sources: REACH Initiative, UN Women Please refer to the attached file. Unpaid care work is the invisible backbone of households and communities. In Ukraine, the full-scale war is making it heavier, costlier, riskier and harder to sustain. Attacks on civilian…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -1077,7 +1077,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034602",
   "time": "2026-12-18T08:03:53+00:00",
   "brief": "On 14/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 14/12/2026 and continued until 18/12/2026, according to the excerpt. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2966,7 +2966,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
   "time": "2026-12-16T16:00:47+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 16/12/2026 and lasted until 18/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
