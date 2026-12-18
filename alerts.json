@@ -1,5 +1,45 @@
 [
  {
+  "feed": "aj-all",
+  "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+  "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+  "time": "2026-12-18T10:35:35+00:00",
+  "brief": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+  "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+  "time": "2026-12-18T10:34:43+00:00",
+  "brief": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
+  "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+  "time": "2026-12-18T10:32:27+00:00",
+  "brief": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "bleeping",
   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
@@ -11,6 +51,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (août 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-aout-2026",
+  "time": "2026-12-18T10:15:13+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -53,6 +107,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "Thailand: Beyond the journey: From mountain highlands to coastal communities, making migration a choice",
+  "url": "https://reliefweb.int/report/thailand/beyond-journey-mountain-highlands-coastal-communities-making-migration-choice",
+  "time": "2026-12-18T09:39:33+00:00",
+  "brief": "Country: Thailand Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Marking International Migrants Day, under the theme “Beyond the Journey”, the Food and Agriculture Organization of the United Nations (FAO) is calling for greater…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Thailand",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Takeaways from AP investigation on Russia's bombing of a civilian Ukrainian shelter",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bastillepost.com/global/article/6470394-takeaways-from-ap-investigation-on-russias-bombing-of-a-civilian-ukrainian-shelter&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3nRRDLoUc2sm_W6l0IajQy",
@@ -77,6 +145,34 @@
   ],
   "country": "Uruguay",
   "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Los migrantes permanecen más cerca de sus hogares de lo que se cree en todo el mundo, señala la Directora General de la OIM",
+  "url": "https://reliefweb.int/report/world/los-migrantes-permanecen-mas-cerca-de-sus-hogares-de-lo-que-se-cree-en-todo-el-mundo-senala-la-directora-general-de-la-oim",
+  "time": "2026-12-18T09:33:09+00:00",
+  "brief": "Country: World Source: International Organization for Migration Ginebra, 18 de diciembre de 2026 – Cerca de la mitad de los migrantes internacionales de todo el mundo viven en su región de origen. Aun así, el discurso público sobre la migración se centra en gran medida en los…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Norway provides US$8.2 million to WFP as millions face worsening hunger in South Sudan",
+  "url": "https://reliefweb.int/report/south-sudan/norway-provides-us82-million-wfp-millions-face-worsening-hunger-south-sudan",
+  "time": "2026-12-18T09:32:27+00:00",
+  "brief": "Country: South Sudan Source: World Food Programme Please refer to the attached file. JUBA, South Sudan – The United Nations World Food Programme (WFP) welcomes a vital contribution of NOK 80 million (US$8.2 million) from the Government of Norway to deliver life-saving food and…",
+  "ai_summary": "Norway has contributed NOK 80 million (US$8.2 million) to the World Food Programme (WFP), which welcomed the funding to deliver life-saving food and related assistance in South Sudan. The headline notes that this support comes as millions of people in the country face worsening hunger.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Norway",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -118,6 +214,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Août 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-aout-2026",
+  "time": "2026-12-18T09:17:29+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "bleeping",
   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
@@ -143,6 +253,48 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: Cluster Protection RDC : Points saillants de la situation de protection en République démocratique du Congo du mois de novembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/cluster-protection-rdc-points-saillants-de-la-situation-de-protection-en-republique-democratique-du-congo-du-mois-de-novembre-2026",
+  "time": "2026-12-18T09:05:18+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: Protection Cluster Please refer to the attached file. En novembre 2026, l’environnement de protection en République démocratique du Congo (RDC) est demeuré extrêmement volatile, marqué par la persistance des violences armées dans…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Understanding Intraregional Migration: Mapping Routes and Mobility Within Regions",
+  "url": "https://reliefweb.int/report/world/understanding-intraregional-migration-mapping-routes-and-mobility-within-regions",
+  "time": "2026-12-18T09:03:16+00:00",
+  "brief": "Country: World Source: International Organization for Migration Please refer to the attached file. Understanding Intraregional Migration: Mapping Routes and Mobility Within Regions examines key intraregional migration routes and mobility dynamics across selected regions…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Global Overview of Migration Routes (May - August 2026)",
+  "url": "https://reliefweb.int/report/world/global-overview-migration-routes-may-august-2026",
+  "time": "2026-12-18T09:03:07+00:00",
+  "brief": "Country: World Source: International Organization for Migration Please refer to the attached file. The Global Overview of Migration Routes is a regular publication examining emerging trends, recent developments, policies and practices shaping migration dynamics across seven…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -195,6 +347,20 @@
   ],
   "country": "Japan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: DTM Insight September 2026",
+  "url": "https://reliefweb.int/report/world/dtm-insight-september-2026",
+  "time": "2026-12-18T08:33:06+00:00",
+  "brief": "Country: World Source: International Organization for Migration Please refer to the attached file. INTRODUCTION The International Organization for Migration (IOM) is part of the United Nations System and stands as the leading intergovernmental organization in the field of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -292,6 +458,20 @@
   "region": "Africa"
  },
  {
+  "feed": "reliefweb",
+  "title": "UNHCR Lebanon- Operational Update (November 2026)",
+  "url": "https://reliefweb.int/report/lebanon/unhcr-lebanon-operational-update-november-2026",
+  "time": "2026-12-18T08:03:11+00:00",
+  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. Context Diplomatic engagement on southern Lebanon’s future security arrangements remained prominent in November, alongside efforts to advance recovery and restore essential services in…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Senegal, Gambia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034588",
@@ -303,6 +483,20 @@
    "REGIONAL"
   ],
   "country": "Senegal",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Une empanada qui réconforte : les petits gestes qui rendent leur dignité aux personnes migrantes",
+  "url": "https://reliefweb.int/report/world/une-empanada-qui-reconforte-les-petits-gestes-qui-rendent-leur-dignite-aux-personnes-migrantes",
+  "time": "2026-12-18T08:03:05+00:00",
+  "brief": "Countries: World, Benin, Bosnia and Herzegovina, Colombia, Italy, Mexico, Moldova, Niger, Norway, Türkiye Source: International Federation of Red Cross and Red Crescent Societies Une empanada chaude à la porte d’arrivées dans un aéroport colombien. Un volontaire local de…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Benin",
   "region": "Africa"
  },
  {
@@ -482,6 +676,34 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "oPt: “The dismantling of a generation’s future”: As child marriage rates rise in Gaza, calls mount to ensure girls’ rights and choices",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/dismantling-generations-future-child-marriage-rates-rise-gaza-calls-mount-ensure-girls-rights-and-choices",
+  "time": "2026-12-18T07:40:27+00:00",
+  "brief": "Country: occupied Palestinian territory Source: United Nations Population Fund GAZA STRIP, State of Palestine – Before October 2023, Shaimaa* was determined to finish school, go to university and travel. But the war upended her life, with repeated forced displacements leading…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Gender and Power in a Time of Crisis - An Analysis for LIBERATE OXFAM Lebanon",
+  "url": "https://reliefweb.int/report/lebanon/gender-and-power-time-crisis-analysis-liberate-oxfam-lebanon",
+  "time": "2026-12-18T07:33:09+00:00",
+  "brief": "Country: Lebanon Source: Oxfam Please refer to the attached file. Lebanon enters Oxfam’s LIBERATE programme after years of overlapping crises. Since 2019, economic and financial collapse, the COVID-19 pandemic, the Beirut port explosion, institutional deterioration, conflict and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
   "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
@@ -537,6 +759,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Sites de personnes déplacées dans les zones affectées par la maladie à virus Ebola (Au 13 décembre 2026)",
+  "url": "https://reliefweb.int/map/democratic-republic-congo/republique-democratique-du-congo-sites-de-personnes-deplacees-dans-les-zones-affectees-par-la-maladie-virus-ebola-au-13-decembre-2026",
+  "time": "2026-12-18T07:22:31+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
@@ -550,6 +786,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Personnes déplacées internes dans les zones affectées par la maladie à virus Ebola (Au 13 décembre 2026)",
+  "url": "https://reliefweb.int/map/democratic-republic-congo/republique-democratique-du-congo-personnes-deplacees-internes-dans-les-zones-affectees-par-la-maladie-virus-ebola-au-13-decembre-2026",
+  "time": "2026-12-18T07:20:40+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Russian forces drop aerial bomb on central Sloviansk in morning attack, injuring 77-year-old woman",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/18/8068305/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw36lXarWiH08nDLkvQOTnvg",
@@ -561,6 +811,20 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Myanmar: Gender Data Capacity in Humanitarian Action",
+  "url": "https://reliefweb.int/report/myanmar/gender-data-capacity-humanitarian-action",
+  "time": "2026-12-18T07:06:33+00:00",
+  "brief": "Country: Myanmar Source: UN Women Please refer to the attached file. This training needs assessment examines the capacity of local humanitarian actors in Myanmar to collect, manage, analyse and use gender data to inform humanitarian action. Undertaken by the Myanmar Gender in…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Myanmar",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -588,6 +852,62 @@
   ],
   "country": "Philippines",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine : près de 4 millions de personnes contraintes de quitter leur foyer sous l'effet de la guerre et du froid, avertit l'OIM",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-pres-de-4-millions-de-personnes-contraintes-de-quitter-leur-foyer-sous-leffet-de-la-guerre-et-du-froid-avertit-loim",
+  "time": "2026-12-18T07:04:36+00:00",
+  "brief": "Country: Ukraine Source: International Organization for Migration Kyiv, 16 décembre 2026 – Près de 4 millions de personnes en Ukraine ont été contraintes de quitter leur domicile au cours de l'année écoulée et, faute de mesures urgentes, des millions d'autres pourraient être…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: Plus de 400 000 personnes contraintes de fuir au Yémen, tandis que l'accès humanitaire se complique",
+  "url": "https://reliefweb.int/report/yemen/plus-de-400-000-personnes-contraintes-de-fuir-au-yemen-tandis-que-lacces-humanitaire-se-complique",
+  "time": "2026-12-18T07:04:33+00:00",
+  "brief": "Country: Yemen Source: International Organization for Migration Genève/Aden, 11 décembre 2026 – Plus de 400 000 personnes ont été déplacées depuis l'escalade des hostilités dans l'ouest du Yémen. La poursuite des combats et les restrictions croissantes entravant l'accès…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Une nouvelle plateforme mondiale de l’OIM renforce la participation des migrants aux processus décisionnels",
+  "url": "https://reliefweb.int/report/world/une-nouvelle-plateforme-mondiale-de-loim-renforce-la-participation-des-migrants-aux-processus-decisionnels",
+  "time": "2026-12-18T07:04:30+00:00",
+  "brief": "Country: World Source: International Organization for Migration Genève, 9 décembre 2026 – Forte de son engagement auprès des migrants et des communautés du monde entier, l’Organisation internationale pour les migrations (OIM) a lancé aujourd’hui une nouvelle Plateforme…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan: Plus de 257 000 personnes déplacées dans l'État du Nil Bleu au Soudan alors que les familles fuient l'insécurité",
+  "url": "https://reliefweb.int/report/sudan/plus-de-257-000-personnes-deplacees-dans-letat-du-nil-bleu-au-soudan-alors-que-les-familles-fuient-linsecurite",
+  "time": "2026-12-18T07:04:28+00:00",
+  "brief": "Country: Sudan Source: International Organization for Migration Khartoum, 8 décembre 2026 – Plus de 257 000 personnes ont été contraintes de quitter leur foyer dans l'État du Nil Bleu au Soudan depuis le début de l'année, un chiffre qui a plus que doublé par rapport aux quelque…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -749,19 +1069,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Can AI Break the Locks Protecting Your Data?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
-  "time": "2026-12-18T05:57:59+00:00",
-  "brief": "AI labs say they've found weaknesses in some of the cryptography that protects the internet.",
-  "ai_summary": "The headline asks whether AI can break the locks that protect people's data. The excerpt reports that AI labs say they have found weaknesses in some of the cryptography",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Extra counter- terror resources could not have prevented Bondi attack , antisemitism inquiry says",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cqdj11emnmpno&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0wi1tKi39mjOfupJiBKCod",
@@ -799,34 +1106,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "How much can a stadium change in 50 years?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
-  "time": "2026-12-18T05:49:56+00:00",
-  "brief": "Khalifa International Stadium, Qatar’s first international sports venue, began with 20,000-seats in the 70s.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Qatar",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
-  "time": "2026-12-18T05:37:03+00:00",
-  "brief": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
-  "ai_summary": "Heavy rains in Tanzania's largest city, Dar es Salaam, have killed people and left hundreds homeless. The flooding has been described as deadly, though the excerpt does not specify the number of deaths or the affected areas.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Tanzania",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
