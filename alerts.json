@@ -1,6 +1,34 @@
 [
  {
   "feed": "bbc-world",
+  "title": "We have never seen this many cyber-attacks. This is why they're happening",
+  "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T16:25:48+00:00",
+  "brief": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+  "ai_summary": "A recent article reports an explosion in hacking over the past two months, with attacks hitting services and major brands alike. Its headline states that a cyber security \"chaos phase\" has arrived and that one AI tool",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: Haïti - ETT 117.2 : Suivi des réponses humanitaires suite aux déplacements liés aux violences armées à Carrefour et Port-au-Prince (Département de l'Ouest)",
+  "url": "https://reliefweb.int/report/haiti/haiti-ett-1172-suivi-des-reponses-humanitaires-suite-aux-deplacements-lies-aux-violences-armees-carrefour-et-port-au-prince-departement-de-louest",
+  "time": "2026-12-18T16:25:09+00:00",
+  "brief": "Country: Haiti Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Ce rapport donne un aperçu des interventions humanitaires planifiées et en cours en réponse aux déplacements provoqués par les violences armées…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "bbc-world",
   "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
   "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-18T16:24:32+00:00",
@@ -638,7 +666,7 @@
   "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
   "time": "2026-12-18T14:32:14+00:00",
   "brief": "Country: Mozambique Source: Johanniter-Unfall-Hilfe Please refer to the attached file. Together with Associação h2n and Ayuda en Acción, Johanniter deliver integrated lifesaving assistance and strengthen community resilience. El Niño is increasing the risk of heavy rainfall and…",
-  "ai_summary": "",
+  "ai_summary": "Johanniter-Unfall-Hilfe, together with Associação h2n and Ayuda en Acción, has launched a humanitarian assistance project in Mozambique's Cabo Delgado province to deliver integrated lifesaving aid and strengthen community resilience. The excerpt states that El Niño is increasing the risk of heavy rainfall, though the rest of that sentence is cut off.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1064,20 +1092,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "High-Resolution Panel Regression Framework for Estimating Drought-Related Economic Losses: Evidence from Maharashtra, India",
-  "url": "https://reliefweb.int/report/india/high-resolution-panel-regression-framework-estimating-drought-related-economic-losses-evidence-maharashtra-india",
-  "time": "2026-12-18T13:07:33+00:00",
-  "brief": "Country: India Sources: CGIAR, International Water Management Institute Please refer to the attached file. Citation Rajkhowa, Pallavi, and Giriraj Amarnath. 2026. High-Resolution Panel Regression Framework for Estimating Drought-Related Economic Losses: Evidence from…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 7 thousand in MMI VI.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
@@ -1097,7 +1111,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://hromadske.ua/en/viyskovi/276181-lviv-bids-farewell-to-ukrainian-army-major-killed-in-kyiv-terrorist-attack&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3nCZerma-l4VdC775XB294",
   "time": "2026-12-18T12:53:12+00:00",
   "brief": "The suspect had left Ukraine by the time of the attack. More about: Lviv · Lviv region · terrorist attacks · burial · farewell. Share:.",
-  "ai_summary": "",
+  "ai_summary": "Lviv held a farewell for a Ukrainian army major who was killed in a terrorist attack in Kyiv, according to a Hromadske report. The excerpt notes that the suspect had left Ukraine by the time of the attack.",
   "tags": [
    "TERRORISM"
   ],
@@ -1277,20 +1291,6 @@
   ],
   "country": "Ethiopia",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "We have never seen this many cyber-attacks. This is why they're happening",
-  "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T11:56:13+00:00",
-  "brief": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-  "ai_summary": "A recent article reports an explosion in hacking over the past two months, with attacks hitting services and major brands alike. Its headline states that a cyber security \"chaos phase\" has arrived and that one AI tool",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
