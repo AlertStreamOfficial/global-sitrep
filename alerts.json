@@ -112,7 +112,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034602",
   "time": "2026-12-18T08:03:53+00:00",
   "brief": "On 14/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 14/12/2026 and lasted until 18/12/2026, according to the notification. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -372,7 +372,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "On December 18, 2026, at 07:06 UTC, a magnitude 5.9 earthquake with a depth of 104.467 km struck Indonesia, potentially affecting about 510 thousand people at Modified Mercalli Intensity (MMI) IV. The alert was classified as green.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -520,11 +520,39 @@
  },
  {
   "feed": "reliefweb",
+  "title": "Sudan: Plus de 257 000 personnes déplacées dans l'État du Nil Bleu au Soudan alors que les familles fuient l'insécurité",
+  "url": "https://reliefweb.int/report/sudan/plus-de-257-000-personnes-deplacees-dans-letat-du-nil-bleu-au-soudan-alors-que-les-familles-fuient-linsecurite",
+  "time": "2026-12-18T07:04:28+00:00",
+  "brief": "Country: Sudan Source: International Organization for Migration Khartoum, 8 décembre 2026 – Plus de 257 000 personnes ont été contraintes de quitter leur foyer dans l'État du Nil Bleu au Soudan depuis le début de l'année, un chiffre qui a plus que doublé par rapport aux quelque…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: L’Union africaine et l’OIM renforcent leur coopération en matière de mobilité, de commerce et de croissance économique",
+  "url": "https://reliefweb.int/report/world/lunion-africaine-et-loim-renforcent-leur-cooperation-en-matiere-de-mobilite-de-commerce-et-de-croissance-economique",
+  "time": "2026-12-18T07:04:24+00:00",
+  "brief": "Country: World Source: International Organization for Migration Genève, 7 décembre 2026 – Alors qu’environ 25 millions de migrants africains vivent dans un autre pays du continent, l’Organisation internationale pour les migrations (OIM) et l’Union africaine (UA) ont convenu…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Mozambique Nutrition Cluster Calls for US$23 Million to Protect Vulnerable Children and Women Ahead of El Niño [EN/PT]",
   "url": "https://reliefweb.int/report/mozambique/mozambique-nutrition-cluster-calls-us23-million-protect-vulnerable-children-and-women-ahead-el-nino-enpt",
   "time": "2026-12-18T07:02:11+00:00",
   "brief": "Country: Mozambique Sources: Nutrition Cluster, UN Children's Fund, World Food Programme Please refer to the attached files. Mozambique Nutrition Cluster Calls for US$23 Million to Protect Vulnerable Children and Women Ahead of El Niño Maputo, 16 December 2026 | The Mozambique…",
-  "ai_summary": "",
+  "ai_summary": "The Mozambique N",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -941,7 +969,7 @@
   "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-weekly-dengue-update-week-50-07th-13th-december-2026",
   "time": "2026-12-18T05:08:20+00:00",
   "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached file. DENGUE CASE REPORTING During the 50th week, 2767 suspected dengue cases were reported across 25 districts/regions, compared to 2697 cases in the previous week, reflecting 2.6% increase. The…",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -961,34 +989,6 @@
   ],
   "country": "Italy",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR - Pakistan Overview of Refugee and Afghans of other status in Pakistan (as of 30 November 2026)",
-  "url": "https://reliefweb.int/report/pakistan/unhcr-pakistan-overview-refugee-and-afghans-other-status-pakistan-30-november-2026",
-  "time": "2026-12-18T05:03:20+00:00",
-  "brief": "Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR - Pakistan Voluntary Repatriation of Afghan Refugees (1 January to 30 November 2026)",
-  "url": "https://reliefweb.int/report/pakistan/unhcr-pakistan-voluntary-repatriation-afghan-refugees-1-january-30-november-2026",
-  "time": "2026-12-18T05:03:10+00:00",
-  "brief": "Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2284,7 +2284,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034571",
   "time": "2026-12-17T12:05:41+00:00",
   "brief": "On 14/12/2026, a forest fire started in Australia, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 14/12/2026 and lasted until 17/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2612,7 +2612,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034558",
   "time": "2026-12-17T08:01:12+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in Australia on 16 December 2026 and lasted until 17 December 2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
