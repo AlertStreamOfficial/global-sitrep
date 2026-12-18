@@ -1,5 +1,45 @@
 [
  {
+  "feed": "aj-all",
+  "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+  "time": "2026-12-18T07:49:13+00:00",
+  "brief": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+  "ai_summary": "UN envoys are calling for accountability after an Israeli attack on a UN facility in Syria killed four Nepalese peacekeepers. The headline and excerpt do not provide further details about the attack or any investigation.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
+  "url": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
+  "time": "2026-12-18T07:47:21+00:00",
+  "brief": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
+  "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
+  "time": "2026-12-18T07:41:40+00:00",
+  "brief": "The greenback still has no serious challenger, despite the efforts of Washington's rivals.",
+  "ai_summary": "US Treasury Secretary Scott Bessent has said the dollar's domin",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "reliefweb",
   "title": "oPt: “The dismantling of a generation’s future”: As child marriage rates rise in Gaza, calls mount to ensure girls’ rights and choices",
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/dismantling-generations-future-child-marriage-rates-rise-gaza-calls-mount-ensure-girls-rights-and-choices",
@@ -11,6 +51,33 @@
    "REGIONAL"
   ],
   "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+  "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
+  "time": "2026-12-18T07:31:21+00:00",
+  "brief": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+  "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+  "time": "2026-12-18T07:30:34+00:00",
+  "brief": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -454,7 +521,7 @@
   "url": "https://reliefweb.int/report/world/outcome-document-facilitation-group-meetings-24-november-and-8-december-2026",
   "time": "2026-12-18T05:33:26+00:00",
   "brief": "Country: World Source: Inter-Agency Standing Committee Please refer to the attached file. Following the launch of the Collective Action Platform for the Grand Bargain (CAP4GB) at the Annual Meeting in October, the Facilitation Group (FG) met online on 24 November 2026 to prepare…",
-  "ai_summary": "",
+  "ai_summary": "The Inter-",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -507,7 +574,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-18T05:18:13+00:00",
   "brief": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-  "ai_summary": "",
+  "ai_summary": "An antisemitism roy",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -736,7 +803,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-population-movement-operation-update-mdrye018",
   "time": "2026-12-18T04:03:23+00:00",
   "brief": "Country: Yemen Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. A. SITUATION ANALYSIS Description of the crisis Renewed hostilities across Yemen have sharply worsened an already severe humanitarian crisis. Escalations…",
-  "ai_summary": "",
+  "ai_summary": "This is an IFRC operation update (MDRYE018) on population movement in Yemen. It reports that renewed hostilities across the country have sharply worsened an already severe human",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1091,19 +1158,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Canada suggests Iran link to Toronto shootings, offers few details",
-  "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-  "time": "2026-12-18T01:28:51+00:00",
-  "brief": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
-  "ai_summary": "Canada's spy chief said attacks in Toronto bear \"hallmarks of Iranian tradecraft\" but stopped short of directly blaming Tehran. Canada has suggested a possible Iran link to the shootings but has offered few details.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Bondi Terror Attack Report Urges New Push to Tackle Antisemitism - Bloomberg",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-18/bondi-terror-attack-report-urges-new-push-to-tackle-antisemitism&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Um9zHLZIESBoqN2NlnAMF",
@@ -1130,19 +1184,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
-  "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
-  "time": "2026-12-18T01:20:38+00:00",
-  "brief": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
-  "ai_summary": "Venezuelan leader Nicolás Maduro and his wife have asked a U.S. court to dismiss the charges against them, arguing they have sovereign immunity. The judge has not yet ruled on their immunity claims, and the couple faces drug trafficking and torture charges.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Venezuela",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "Australian Jews face 'significant and continuing threat ' after Bondi shooting, antisemitism probe finds",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog-december-18-2026/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3gB17hoxgaUzSDxn_270xz",
@@ -1164,20 +1205,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Republicans defy Trump and override veto to release Epstein files",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-  "time": "2026-12-18T01:01:40+00:00",
-  "brief": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
-  "ai_summary": "Republican lawmakers joined Democrats to override President Trump's veto of a law requiring the release of additional Epstein files. The excerpt describes this as a break from Trump's position, but it does not provide further details about the law or the vote.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
   ],
   "country": null,
   "region": "Global"
@@ -1275,19 +1302,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "aj-all",
-  "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-  "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-  "time": "2026-12-18T00:21:30+00:00",
-  "brief": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
-  "ai_summary": "The US House Ethics",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
   "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
@@ -1312,19 +1326,6 @@
    "REGIONAL"
   ],
   "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-  "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-  "time": "2026-12-18T00:07:56+00:00",
-  "brief": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
-  "ai_summary": "Egypt has signed an agreement with the Board of Peace, a Gaza-related body, to provide police training. According to The New York Times, nearly 400 Palestinians are expected to take part in the training programme in Egypt.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Egypt",
   "region": "Africa"
  },
  {
