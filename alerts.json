@@ -1,32 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Death toll from India coal mine explosion rises to 42",
-  "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-  "time": "2026-12-18T06:40:21+00:00",
-  "brief": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
-  "ai_summary": "A coal mine explosion in India has raised the death toll to 42, according to the headline. Carbon monoxide levels in parts of the mine have reportedly exceeded 40 times the permissible limit.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Former Kosovo PM released after supporters violently confront police",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
-  "time": "2026-12-18T06:38:02+00:00",
-  "brief": "Former Kosovo prime minister Ramush Haradinaj has been released after he slapped a ruling party lawmaker in the face.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Kosovo",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "India: Proceedings of SukhaRakshak AI Workshop-cum-Training at UAS, GKVK Campus, Bengaluru, Karnataka (December 2026)",
   "url": "https://reliefweb.int/report/india/proceedings-sukharakshak-ai-workshop-cum-training-uas-gkvk-campus-bengaluru-karnataka-december-2026",
@@ -39,20 +12,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
-  "url": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
-  "time": "2026-12-18T06:21:35+00:00",
-  "brief": "Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.",
-  "ai_summary": "Everton beat Fleetwood Town to reach the League",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -95,6 +54,19 @@
   "region": "Europe"
  },
  {
+  "feed": "thn",
+  "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+  "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "time": "2026-12-18T06:04:58+00:00",
+  "brief": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Beyond the journey: Why migrants matter for MENA’s development",
   "url": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
@@ -120,6 +92,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+  "time": "2026-12-18T06:00:54+00:00",
+  "brief": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a…",
+  "ai_summary": "Acronis said this week that attackers have used two additional high-severity privilege escalation flaws in its Acronis Backup plugin for cPanel & WHM in limited, targeted attacks. The excerpt notes that such flaws let an attacker who already holds a foothold on the system gain higher privileges.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -1237,6 +1222,21 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+  "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+  "time": "2026-12-17T23:28:08+00:00",
+  "brief": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+  "ai_summary": "Canadian Prime Minister Mark Carney urged preparedness for AI-driven cyberattacks during an onstage interview. He warned that it was possible to see \"urban centres and others being shut off.\"",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "CYBER"
+  ],
+  "country": "Canada",
+  "region": "North America"
+ },
+ {
   "feed": "bbc-world",
   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
@@ -1302,6 +1302,20 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+  "time": "2026-12-17T22:40:03+00:00",
+  "brief": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+  "ai_summary": "Tunisians marched against President Kais Saied on the 16th anniversary of the Arab Spring. Protests in central Tunis were over worsening living conditions and curbed freedoms under Saied's rule.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Device found on UMaine campus resembled dynamite, was not explosive, police say - WMUR",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wmur.com/article/university-maine-bomb-threat/74731136&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2jRy2MotGZi7H5-TwHT85V",
@@ -1313,6 +1327,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+  "time": "2026-12-17T22:31:11+00:00",
+  "brief": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2916,7 +2944,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532",
   "time": "2026-12-16T20:02:55+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification was issued for South Sudan",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3109,32 +3137,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "thn",
-  "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-  "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-  "time": "2026-12-16T06:26:32+00:00",
-  "brief": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that…",
-  "ai_summary": "A flaw in Oracle Database, nicknamed Oracle24Shell and reported to be 24 years old, allows an attacker with network access to the database but no database account to run operating-system commands on the host server. Oracle fixed the flaw in its monthly security update, and the security firm Xint is credited with discovering it.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-  "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-  "time": "2026-12-16T05:46:48+00:00",
-  "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are…",
-  "ai_summary": "CISA added two critical flaws in VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog on Tuesday, citing evidence of active exploitation. The excerpt is cut off, so the specific details of the vulnerabilities are not available.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "bbc-world",
