@@ -54,6 +54,20 @@
   "region": "Asia"
  },
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 7 thousand in MMI VI.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
+  "time": "2026-12-18T13:07:07+00:00",
+  "brief": "On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 7 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "WFP Ukraine Country Brief, December 2026 [EN/UK]",
   "url": "https://reliefweb.int/report/ukraine/wfp-ukraine-country-brief-december-2026-enuk",
@@ -96,7 +110,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Eight people die as floods hit Tanzanian capital",
+  "title": "Eight people die as floods hit Tanzania's main city",
   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-18T12:34:50+00:00",
   "brief": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
@@ -104,8 +118,8 @@
   "tags": [
    "SURGE"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Tanzania",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -648,7 +662,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/presentation-de-la-reunion-nationale-du-cluster-atcsslsc-du-10-decembre-2026",
   "time": "2026-12-18T11:00:02+00:00",
   "brief": "Country: Democratic Republic of the Congo Sources: International Organization for Migration, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Agenda • Revue des points d’action de la précédente réunion. • Aperçu de la réponse et des réalisations…",
-  "ai_summary": "",
+  "ai_summary": "A presentation for",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2103,20 +2117,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034590",
-  "time": "2026-12-17T20:14:37+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 13 December 2026 and was set to continue until 18 December 2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
