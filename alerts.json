@@ -1,5 +1,32 @@
 [
  {
+  "feed": "thn",
+  "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+  "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "time": "2026-12-18T11:13:35+00:00",
+  "brief": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan Emergency: Population movements from Sudan (14 December 2026)",
+  "url": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-14-december-2026",
+  "time": "2026-12-18T11:03:09+00:00",
+  "brief": "Countries: Sudan, Central African Republic, Chad, Egypt, Ethiopia, Libya, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached Infographic. There are now 11.4 million forcibly displaced due to the outbreak of conflict in Sudan since April…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "DR Congo: Présentation de la réunion nationale du Cluster ATCS/SLSC du 10 décembre 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/presentation-de-la-reunion-nationale-du-cluster-atcsslsc-du-10-decembre-2026",
@@ -182,7 +209,7 @@
   "url": "https://reliefweb.int/report/mauritania/mauritanie-rapport-sur-le-profil-des-migrants-bassikounou-mars-2026",
   "time": "2026-12-18T10:03:07+00:00",
   "brief": "Country: Mauritania Source: International Organization for Migration Please refer to the attached file. La présente étude couvre la ville de Bassikounou, située dans le sud-est de la Mauritanie, dans la wilaya du Hodh El Chargui, à proximité de la frontière avec le Mali. Cette…",
-  "ai_summary": "",
+  "ai_summary": "The International",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -262,7 +289,7 @@
   "title": "Norway provides US$8.2 million to WFP as millions face worsening hunger in South Sudan",
   "url": "https://reliefweb.int/report/south-sudan/norway-provides-us82-million-wfp-millions-face-worsening-hunger-south-sudan",
   "time": "2026-12-18T09:32:27+00:00",
-  "brief": "Country: South Sudan Source: World Food Programme Please refer to the attached file. JUBA, South Sudan – The United Nations World Food Programme (WFP) welcomes a vital contribution of NOK 80 million (US$8.2 million) from the Government of Norway to deliver life-saving food and…",
+  "brief": "Countries: South Sudan, Norway Source: World Food Programme Please refer to the attached file. JUBA, South Sudan – The United Nations World Food Programme (WFP) welcomes a vital contribution of NOK 80 million (US$8.2 million) from the Government of Norway to deliver life-saving…",
   "ai_summary": "Norway has contributed NOK 80 million (US$8.2 million) to the World Food Programme, which welcomed the funding to deliver life-saving food and related assistance in South Sudan. The headline notes that this support comes as millions of people in the country face worsening hunger.",
   "tags": [
    "CONFLICT",
@@ -343,7 +370,7 @@
   "title": "DR Congo: Cluster Protection RDC : Points saillants de la situation de protection en République démocratique du Congo du mois de novembre 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/cluster-protection-rdc-points-saillants-de-la-situation-de-protection-en-republique-democratique-du-congo-du-mois-de-novembre-2026",
   "time": "2026-12-18T09:05:18+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Protection Cluster Please refer to the attached file. En novembre 2026, l’environnement de protection en République démocratique du Congo (RDC) est demeuré extrêmement volatile, marqué par la persistance des violences armées dans…",
+  "brief": "Country: Democratic Republic of the Congo Source: Protection Cluster Please refer to the attached Infographic. En novembre 2026, l’environnement de protection en République démocratique du Congo (RDC) est demeuré extrêmement volatile, marqué par la persistance des violences…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -717,20 +744,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo : Sites de personnes déplacées dans les zones affectées par la maladie à virus Ebola (Au 13 décembre 2026)",
-  "url": "https://reliefweb.int/map/democratic-republic-congo/republique-democratique-du-congo-sites-de-personnes-deplacees-dans-les-zones-affectees-par-la-maladie-virus-ebola-au-13-decembre-2026",
-  "time": "2026-12-18T07:22:31+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
@@ -1061,10 +1074,10 @@
  },
  {
   "feed": "thn",
-  "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+  "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
   "time": "2026-12-18T05:18:19+00:00",
-  "brief": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed…",
+  "brief": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are…",
   "ai_summary": "Broadcom released updates on Thursday to fix 13 security vulnerabilities across VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical flaws that could allow arbitrary code execution on the system. The headline adds that these critical flaws could enable VM escape on hosts.",
   "tags": [
    "CYBER"
@@ -2604,19 +2617,6 @@
   "time": "2026-12-16T11:24:34+00:00",
   "brief": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool…",
   "ai_summary": "GitLab has released security updates for its Community Edition and Enterprise Edition to fix a critical flaw in the Image::ExifTool library that could be explo",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-  "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-  "time": "2026-12-16T10:24:02+00:00",
-  "brief": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication…",
-  "ai_summary": "Threat actors are actively exploiting CVE-2026-120017, a now-patched SAP NetWeaver AS ABAP and ABAP Platform vulnerability with a CVSS score of 10.0 caused by missing authentication, according to Onapsis. The attacks are reportedly targeting privileged accounts.",
   "tags": [
    "CYBER"
   ],
