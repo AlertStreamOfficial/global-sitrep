@@ -1,16 +1,17 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
-  "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
-  "time": "2026-12-18T04:54:09+00:00",
-  "brief": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
-  "ai_summary": "Luigi Mangione is set to be sentenced for killing US health chief Brian Thompson, the CEO of UnitedHealthcare. Prosecutors are seeking a life sentence for Mangione, who has admitted to the killing.",
+  "feed": "reliefweb",
+  "title": "UNHCR - Pakistan Overview of Refugee and Afghans of other status in Pakistan (as of 30 November 2026)",
+  "url": "https://reliefweb.int/report/pakistan/unhcr-pakistan-overview-refugee-and-afghans-other-status-pakistan-30-november-2026",
+  "time": "2026-12-18T05:03:20+00:00",
+  "brief": "Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
   "tags": [
-   "SURGE"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "United States",
-  "region": "North America"
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1311,6 +1312,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "World: Latin America and the Caribbean prepare for drought and floods as El Niño strengthens",
+  "url": "https://reliefweb.int/report/world/latin-america-and-caribbean-prepare-drought-and-floods-el-nino-strengthens",
+  "time": "2026-12-17T21:03:08+00:00",
+  "brief": "Countries: World, Colombia, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Peru Source: UN Office for Disaster Risk Reduction Hurricane Genevieve stayed 800 to 900 kilometres off Mexico's Pacific coast, yet the Category 5 storm still disrupted…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Colombia",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
   "title": "World: EU–LAC partners review disaster cooperation and priorities for the MoU’s third year",
   "url": "https://reliefweb.int/report/world/eu-lac-partners-review-disaster-cooperation-and-priorities-mous-third-year",
   "time": "2026-12-17T21:03:06+00:00",
@@ -1515,13 +1530,26 @@
   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
   "time": "2026-12-17T20:26:51+00:00",
   "brief": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
-  "ai_summary": "",
+  "ai_summary": "Congress has voted to override President Trump's veto of legislation concerning the Epstein files, according to the article's excerpt. The excerpt describes the override as a rare check on the White House's power.",
   "tags": [
    "SURGE",
    "POLITICS"
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "India and the EU sign landmark free trade agreement",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+  "time": "2026-12-17T20:26:51+00:00",
+  "brief": "Deal will eventually affect billions of dollars in goods.",
+  "ai_summary": "India and the European Union have signed a landmark free trade agreement. The deal is expected to eventually affect billions of dollars in goods.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1762,20 +1790,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "oPt: Remarks by the Assistant Secretary-General at the Security Council on the Middle East [as delivered] (17 December 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/remarks-assistant-secretary-general-security-council-middle-east-delivered-17-december-2026",
-  "time": "2026-12-17T17:33:07+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Department of Political and Peacebuilding Affairs New York, UN Khaled Khiari, Assistant Secretary-General for the Middle East, Europe, the Americas, Asia and the Pacific Mister President, Members of the Security Council, Today’s…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Germany sends Android device alerts to Keenadu malware victims",
   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
@@ -1787,20 +1801,6 @@
   ],
   "country": "Germany",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Colombia: Análisis de Protección | Norte de Santander (Diciembre de 2026)",
-  "url": "https://reliefweb.int/report/colombia/colombia-analisis-de-proteccion-norte-de-santander-diciembre-de-2026",
-  "time": "2026-12-17T17:03:09+00:00",
-  "brief": "Country: Colombia Sources: Protection Cluster, UN High Commissioner for Refugees Please refer to the attached file. RESUMEN EJECUTIVO En 2026, Norte de Santander sigue enfrentando una crisis de protección de alta gravedad. La confrontación entre grupos armados no estatales…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Colombia",
-  "region": "South America"
  },
  {
   "feed": "bbc-world",
@@ -2690,19 +2690,6 @@
   "region": "North America"
  },
  {
-  "feed": "ga-terror",
-  "title": "Bugti urges end to ethnic terror labels | The Express Tribune",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://tribune.com.pk/story/2645991/bugti-urges-end-to-ethnic-terror-labels&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2rk9GhZQQnbH_ROzBzhz1_",
-  "time": "2026-12-17T04:33:54+00:00",
-  "brief": "Addressing the Balochistan Assembly, Bugti recounted a recent assault in which attackers, accompanied by a suicide bomber , tried to storm a security ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034534",
@@ -2820,32 +2807,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Accused in Imambargah suicide attack case indicted - Pakistan - Business Recorder",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.brecorder.com/news/40453978&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2UNYIzBYkZlUMaZruOyDCG",
-  "time": "2026-12-17T00:27:52+00:00",
-  "brief": "... suicide attack case and summoned additional prosecution witnesses to record their statements in the District Court Complex suicide attack case.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Kabul Shi'ite mosque suicide bombing kills at least 27 people | Daily Mail Online",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailymail.com/video/news/video-1362281/Kabul-Shi-ite-mosque-suicide-bombing-kills-27-people.html%3Fpage&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3tFwVF5WP8SvQPrNtrBBen",
-  "time": "2026-12-16T23:24:33+00:00",
-  "brief": "A suicide bomb killed at least 27 people and injured dozens at the Shi'ite Baqir ul Olum mosque in Kabul, Afghanistan.",
-  "ai_summary": "A suicide bomb at the Shi'ite Baqir ul Olum mosque in Kabul, Afghanistan, killed at least 27 people. The attack also injured dozens of others.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "bleeping",
