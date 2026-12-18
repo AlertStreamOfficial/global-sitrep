@@ -1,5 +1,33 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Peru",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+  "time": "2026-12-18T11:36:17+00:00",
+  "brief": "On 16/12/2026, a flood started in Peru, lasting until 18/12/2026 (last update). The flood caused 5 deaths and 0 displaced .",
+  "ai_summary": "A flood in Peru began on 16/12/2026 and lasted until 18/12/2026, according to the last update. It caused 5 deaths and no displaced people, and the alert was classified as green.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Peru",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Ecuador, Indonesia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
+  "time": "2026-12-18T11:35:45+00:00",
+  "brief": "On 16/12/2026, a flood started in Ecuador, Indonesia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
+ },
+ {
   "feed": "aj-all",
   "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
   "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
@@ -167,7 +195,7 @@
   "title": "WFP Central African Republic Country Brief, December 2026",
   "url": "https://reliefweb.int/report/central-african-republic/wfp-central-african-republic-country-brief-december-2026",
   "time": "2026-12-18T10:50:38+00:00",
-  "brief": "Country: Central African Republic Source: World Food Programme Please refer to the attached file.",
+  "brief": "Country: Central African Republic Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP continued providing food, cash-based assistance, school feeding and resilience support to refugees, internally displaced persons and vulnerable host communities…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -2746,34 +2774,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034534",
-  "time": "2026-12-17T04:04:42+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 18/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 13/12/2026 and continued until 18/12/2026. The notification was labeled \"green,\" but the headline and excerpt provide no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034533",
-  "time": "2026-12-17T04:02:03+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 18/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 13/12/2026 and lasted until 18/12/2026. The notification is labeled \"green,\" but the headline and excerpt provide no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
