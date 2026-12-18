@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+  "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T19:09:26+00:00",
+  "brief": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+  "ai_summary": "The Supreme Court of Canada struck down part of Quebec's highway safety law that permitted random traffic stops, ruling that it enabled racial profiling. The case was won by a Black man who had been stopped by police nearly a dozen times.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Canada",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
   "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
@@ -110,19 +123,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "bbc-world",
-  "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-  "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T18:08:12+00:00",
-  "brief": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-  "ai_summary": "The Supreme Court of Canada struck down part of Quebec's highway safety law that permitted random traffic stops, ruling that it enabled racial profiling. The case was won by a Black man who had been stopped by police nearly a dozen times.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Canada",
-  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -2509,7 +2509,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573",
   "time": "2026-12-17T16:02:59+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire",
   "tags": [
    "SURGE",
    "REGIONAL"
