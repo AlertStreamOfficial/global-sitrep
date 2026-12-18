@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+  "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T20:23:54+00:00",
+  "brief": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
@@ -27,16 +40,16 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "How tricky will it be to scrap the House of Lords?",
-  "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-  "time": "2026-12-18T20:08:53+00:00",
-  "brief": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
+  "feed": "ga-terror",
+  "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thecanadianpressnews.ca/national/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/article_07a9965f-57f7-5dba-b225-c26bf3f78f82.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2N1O_uhNTIb0XImY29jTlz",
+  "time": "2026-12-18T20:09:51+00:00",
+  "brief": "... three years after the Ottawa man was found guilty of a 1980 bombing .",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "TERRORISM"
   ],
-  "country": "United Kingdom",
+  "country": "France",
   "region": "Europe"
  },
  {
@@ -52,21 +65,6 @@
   ],
   "country": "Senegal",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-  "time": "2026-12-18T20:06:49+00:00",
-  "brief": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -94,20 +92,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-  "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-  "time": "2026-12-18T20:06:01+00:00",
-  "brief": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-  "ai_summary": "Lebanon has cautiously welcomed a UN resolution calling for a phased withdrawal of peacekeepers. The Lebanese prime minister said the deal will help avert a security vacuum but lamented the lack of a permanent ceasefire agreement from Israel.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -207,6 +191,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "bbc-world",
+  "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+  "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T19:55:02+00:00",
+  "brief": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+  "ai_summary": "Chinese chef",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "bleeping",
   "title": "Side-channel attack could leak 1Password vault data to any site",
   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
@@ -244,6 +242,19 @@
    "REGIONAL"
   ],
   "country": "Serbia",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.castanet.net/news/Canada/641629/France-says-Canada-declined-extradition-request-for-Hassan-Diab-over-1980-bombing&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3mry29K6J4UJW_H4Brj4Y7",
+  "time": "2026-12-18T19:28:10+00:00",
+  "brief": "... Canada has refused an extradition request for Hassan Diab, three years after the Ottawa man was found guilty of a 1980 bombing in Paris.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "France",
   "region": "Europe"
  },
  {
@@ -378,6 +389,19 @@
   "region": "Europe"
  },
  {
+  "feed": "ga-terror",
+  "title": "Former student ruled out in Florida high school bomb threat case | Bradenton Herald",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bradenton.com/news/state/florida/article318626563.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1ZfONukTVh8n1q5N06lGOm",
+  "time": "2026-12-18T18:52:50+00:00",
+  "brief": "The former student charged with trespassing at Vero Beach High School has been ruled out in the investigation into a bomb threat that led to a ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
   "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
@@ -486,6 +510,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "Journalists identify two Russian influencer pilots who hit Ukraine with guided aerial bombs",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/18/8068418/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3RiXpIwpEVK0zbg9pOXJUo",
+  "time": "2026-12-18T18:27:06+00:00",
+  "brief": "On his Telegram channel and Instagram, Polevoi boasts about dropping aerial bombs on frontline and border settlements in Ukraine and romanticises his ...",
+  "ai_summary": "Journalists have identified two Russian influencer pilots",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
   "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
@@ -533,7 +570,7 @@
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "In a statement dated 18 December 2026",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -667,6 +704,19 @@
   "time": "2026-12-18T17:34:47+00:00",
   "brief": "... attack. ... Detectives arrested Allen on Thursday on charges of written or electronic threats of a mass shooting or terrorist act and felon in ...",
   "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Man indicted for bomb threat to Hagerstown courthouse - Daily Record - Maryland",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://thedailyrecord.com/2026/12/18/hagerstown-courthouse-bomb-threat/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1g-GspGtNjMq7BOAfCdEyz",
+  "time": "2026-12-18T17:33:31+00:00",
+  "brief": "A federal grand jury handed down an indictment against a Baltimore man accused of calling in a bomb threat to a Western Maryland courthouse.",
+  "ai_summary": "A federal grand jury has indicted a Baltimore man on accusations that he called in a bomb threat to a courthouse in Western Maryland. The headline identifies the courthouse as the one in Hagerstown.",
   "tags": [
    "TERRORISM"
   ],
@@ -1690,7 +1740,7 @@
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-humanitarian-presence-maban-september-2026",
   "time": "2026-12-18T14:03:22+00:00",
   "brief": "Country: South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "This 3",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1752,6 +1802,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+  "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+  "time": "2026-12-18T13:38:16+00:00",
+  "brief": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "How Countries Donald Trump Has Bombed Are Celebrating Christmas - Newsweek",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newsweek.com/how-countries-donald-trump-has-bombed-are-celebrating-christmas-12804620&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0o4gNSUpPOGvvbkx6FKXL-",
@@ -1762,6 +1826,19 @@
    "TERRORISM"
   ],
   "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli forces fire stun grenades at Al Jazeera crew",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
+  "time": "2026-12-18T13:27:16+00:00",
+  "brief": "Israeli forces fire stun grenades at Al Jazeera crew",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -1829,6 +1906,19 @@
   ],
   "country": "Tanzania",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
+  "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
+  "time": "2026-12-18T12:31:23+00:00",
+  "brief": "United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -2045,32 +2135,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Parts of Nemours Children's Hospital evacuated due to bomb threat - Delaware Online",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.delawareonline.com/story/news/2026/12/17/bomb-threat-at-nemours-hospital-in-rockland-under-investigation/93282680007/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw27HruSzVNvFuP3jCJK32EC",
-  "time": "2026-12-18T09:14:34+00:00",
-  "brief": "New Castle County police are investigating a reported bomb threat that led to the evacuation of parts of Nemours Hospital in Rockland.",
-  "ai_summary": "New Castle County police are investigating a reported bomb threat that led to the evacuation of parts of Nemours Children's Hospital in Rockland, Delaware. The excerpt names the facility as Nemours Hospital, while the headline refers to Nemours Children's Hospital.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Today in History: December 18, US launches heaviest bombing campaign of the Vietnam War",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.orlandosentinel.com/2026/12/18/today-in-history-december-18-us-launches-heaviest-bombing-campaign-of-the-vietnam-war/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3a6bHvgnInouDtR-H0qfuH",
-  "time": "2026-12-18T09:02:18+00:00",
-  "brief": "... Picture released on December 19, 1972 during the Linebacker II operation, US aerial bombing campaign, called “The December Raids” and “The ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "thn",
   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
@@ -2082,32 +2146,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Trump agrees to \"suspend the bombing and attack of Iran\" for 2 weeks if Iran opens Strait of Hormuz",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://abc7.com/live-updates/iran-war-strait-hormuz-ceasefire-trump-stock-market/18847792/entry/18853704/%3Fuserab%3Dabcn_article_nfy_v2-691*v2_model_enabled-3729,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495,otv_search_page_design_unification-546*variant_b_search_redesign-2300,follow_otv_on_google-683*variant_a_control-3659,otv_web_live-581*variant_b_live_redesign-2511,otv_web_content_rec_v2-703*variant_b_content_recs-3789,abcn_verts_postmvp_ux-672*variant_a_control-3589,otvlink_abcnnav-576*variant_c_localnews-3316,abcn_verts_article_entry-747*variant_c_bottom_entry-4049,abcn_verts_carousel_pos-746*variant_a_control-3994,abcn_verts_duration_badge-748*variant_b_no_badge-4002&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1cheAYcmh7kVNZw4kvd6YP",
-  "time": "2026-12-18T08:53:41+00:00",
-  "brief": "President Donald Trump says he is has agreed to suspend a planned bombing attack of Iran for two weeks.",
-  "ai_summary": "Trump has agreed to suspend a planned bombing attack on Iran for two weeks, according to the excerpt, on the condition that Iran opens the Strait of Hormuz. The headline frames the suspension as contingent on Iran reopening the strait, but the excerpt provides no further details about the terms or timing.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Car bombing in central Kyiv kills four Ukrainian defenders",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://subscription.ukrweekly.com/car-bombing-in-central-kyiv-kills-four-ukrainian-defenders/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0RSfl8XaWVZGOygD0Ecu9g",
-  "time": "2026-12-18T08:26:54+00:00",
-  "brief": "LVIV, Ukraine – A car bomb exploded in central Kyiv on December 11, killing a decorated Ukrainian brigadier general, two senior military officers ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "bleeping",
@@ -2137,19 +2175,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "ga-terror",
-  "title": "UMaine bomb threat: Campus to reopen after device resembling dynamite found",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.seacoastonline.com/story/news/local/2026/12/17/university-of-maine-orono-campus-closed-bomb-threat-investigation/93276300007/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1BD6LrtfKuCLKtsftngitH",
-  "time": "2026-12-18T07:52:19+00:00",
-  "brief": "Flagg said the response involved bomb technicians from the state police and the Bureau of Alcohol, Tobacco, Firearms and Explosives. It also included ...",
-  "ai_summary": "The University of Maine campus is set to reopen after a bomb threat",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
@@ -2174,20 +2199,6 @@
    "REGIONAL"
   ],
   "country": "Indonesia",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-  "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T07:05:36+00:00",
-  "brief": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-  "ai_summary": "Vice President Sara Duterte has said she accepts a verdict that removed her from office as Philippine Vice President. The conviction also disqualifies her from running in the 2028 presidential election, in which she had been the frontrunner.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Philippines",
   "region": "Asia"
  },
  {
@@ -2307,19 +2318,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-  "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T01:30:09+00:00",
-  "brief": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-  "ai_summary": "A judge has ordered the release of a 15-year-old girl who was arrested in connection with the fatal beating of Chinese chef Jacky Liang on a New York City subway train. She is one of three teenagers charged in the attack.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
