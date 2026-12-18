@@ -14,21 +14,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
-  "time": "2026-12-18T05:37:03+00:00",
-  "brief": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
-  "ai_summary": "Heavy rains have caused deadly flooding in Dar es Salaam, Tanzania's largest city. The flooding has killed people and left hundreds homeless.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Tanzania",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
@@ -134,6 +119,45 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "FBI Chicago's Joint Terrorism Task Force protects from violent attacks",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://abc7chicago.com/videoClip/20173969/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw12sVNQtx01l-CcokCWTEZP",
+  "time": "2026-12-18T04:48:37+00:00",
+  "brief": "FBI Chicago's Joint Terrorism Task Force shared to the ABC7 I-Team how it maintains a 45-year-old mission to protect the public from violent ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "US strike kills three 'narco- terrorists ' in Caribbean - DW.com",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0Q_TCV8z4DLDyh5Vr5zyzc",
+  "time": "2026-12-18T04:46:14+00:00",
+  "brief": "... terrorists \" in September 2025. Critics have questioned both the legality and effectiveness of the operations, especially since fentanyl, a ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "FBI Chicago's Joint Terrorism Task Force maintains its mission: protect public from violent attacks",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D7LV7-bVLREw&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3BTA5zn_JErvSma0m0ASbz",
+  "time": "2026-12-18T04:35:22+00:00",
+  "brief": "Streaming now at https://abc7.ws/484PqhJ FBI Chicago's Joint Terrorism Task Force shared to the ABC7 I-Team how it maintains a 45-year-old mission ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1107,6 +1131,32 @@
  },
  {
   "feed": "ga-terror",
+  "title": "How online hate spreads after attacks like deadly Milwaukee mosque shooting - WPR",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wpr.org/news/online-hate-after-attacks-milwaukee-mosque-shooting&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3J-asiziErI_sWm0FvR6qg",
+  "time": "2026-12-17T23:19:56+00:00",
+  "brief": "“Unfortunately, it's part of a larger trend or pattern of this type of white supremacist terrorism that you see in terms of the kind of underlying ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Two men convicted of spying for Iran jailed for total of 13 years | Metropolitan Police",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.met.police.uk/news/two-men-convicted-of-spying-for-iran-jailed-for-total-of-13-years-516245&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3qKT1Nru7hq0TKSMcFszO4",
+  "time": "2026-12-17T23:09:20+00:00",
+  "brief": "Deputy Assistant Commissioner Vicki Evans, Senior National Coordinator for Counter Terrorism Policing (CTP), said: “These men are facing lengthy ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "18-year-old faces South Dakota charge over USD bomb , shooting threat - KTIV",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ktiv.com/2026/12/17/18-year-old-faces-south-dakota-charge-over-usd-bomb-shooting-threat/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw298OIRcbr2LEJvLBFVnJXZ",
   "time": "2026-12-17T23:00:55+00:00",
@@ -1606,17 +1656,18 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "How MI5 stopped an Iran 'assassination' plot in London - BBC",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cqz0kvd457r4o&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0XOPeL1OQhmIFj82y5ybhX",
-  "time": "2026-12-17T20:28:18+00:00",
-  "brief": "Counter Terrorism Policing London/Press Association Two police mugshots of men with a few days ... Two men have been jailed for spying on behalf of ...",
+  "feed": "aj-all",
+  "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+  "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+  "time": "2026-12-17T20:27:04+00:00",
+  "brief": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
   "ai_summary": "",
   "tags": [
-   "TERRORISM"
+   "SURGE",
+   "CONFLICT"
   ],
-  "country": "Iran",
-  "region": "Middle East"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1630,19 +1681,6 @@
   ],
   "country": "Japan",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Teenager charged over alleged violent extremist material offences",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.gov.au/news-centre/media-release/teenager-charged-over-alleged-violent-extremist-material-offences&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0_81Fsrt2tXoHp34kVPgm6",
-  "time": "2026-12-17T20:22:58+00:00",
-  "brief": "A male youth, 17, has been charged by the Tasmania Joint Counter Terrorism Team (TAS JCTT) for alleged terrorism -related offences, ...",
-  "ai_summary": "A 17-year-old male youth has been charged by the Tasmania Joint Counter Terrorism Team (TAS JCTT) over alleged terrorism-related offences. The headline indicates the charges relate to alleged violent extremist material offences, though the excerpt is truncated and provides no further details.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bleeping",
@@ -1687,19 +1725,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Andorra signs Council of Europe Convention on Laundering, Search, Seizure and ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.coe.int/fr/web/portal/-/andorra-signs-council-of-europe-convention-on-laundering-search-seizure-and-confiscation-of-the-proceeds-from-crime-and-on-the-financing-of-terrorism&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1GDxPdCPSXFlBaEjP3U5S_",
-  "time": "2026-12-17T20:09:01+00:00",
-  "brief": "The text addresses the fact that quick access to financial information or information on assets held by criminal organisations, including terrorist ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Andorra",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
   "title": "Lancaster police investigate downtown bomb threat | One person in custody - WGAL",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wgal.com/article/pa-lancaster-city-police-incident-road-closed/74734403&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw36DTEEqvhx1kljpamNuSTJ",
   "time": "2026-12-17T20:04:51+00:00",
@@ -1710,19 +1735,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Inside Russia's Sabotage Campaign: How Putin's Intelligence Agencies Are at War with NATO - CSIS",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.csis.org/analysis/inside-russias-sabotage-campaign&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2_nCA0sCUORmjALlKcRKZV",
-  "time": "2026-12-17T19:57:09+00:00",
-  "brief": "Deputy Director and Fellow, Warfare, Irregular Threats, and Terrorism Program. Image. A.J. Dilts. Senior Program Manager, Defense and ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -1759,19 +1771,6 @@
   "ai_summary": "Redis has",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Castle Rock Man Sentenced To 54 Months After Pleading Guilty To Attempting To Provide ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.justice.gov/usao-co/pr/castle-rock-man-sentenced-54-months-after-pleading-guilty-attempting-provide-material&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1SiZJJJnGBfhS6BE-sbzxz",
-  "time": "2026-12-17T19:04:13+00:00",
-  "brief": "This sentencing of a man who attempted to join a foreign terrorist organization is a result of painstaking work by the FBI Denver Joint Terrorism Task ...",
-  "ai_summary": "A Castle Rock",
-  "tags": [
-   "TERRORISM"
   ],
   "country": null,
   "region": "Global"
@@ -2247,7 +2246,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034571",
   "time": "2026-12-17T12:05:41+00:00",
   "brief": "On 14/12/2026, a forest fire started in Australia, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 14/12/2026 and lasted until 17/12/2026, according to the excerpt. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
