@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bleeping",
+  "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+  "time": "2026-12-18T11:24:48+00:00",
+  "brief": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+  "ai_summary": "Barracuda Networks has released security patches for a vulnerability in its Email Security Gateway (ESG) that is being exploited in command injection attacks. The headline describes the flaw as being used in zero-day attacks.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "1-month-old baby dies from extreme cold in Gaza",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+  "time": "2026-12-18T11:14:11+00:00",
+  "brief": "33-day-old Rajaa Abu Hatab has died from extreme cold in Gaza after six days in intensive care.",
+  "ai_summary": "A 33-day-old infant, Rajaa Abu Hatab, died from extreme cold in Gaza after spending six days in intensive care. The report describes the death as caused by extreme cold, and it is the subject of the headline about a 1-month-old baby.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "thn",
   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
@@ -249,7 +275,7 @@
   "url": "https://reliefweb.int/report/thailand/beyond-journey-mountain-highlands-coastal-communities-making-migration-choice",
   "time": "2026-12-18T09:39:33+00:00",
   "brief": "Country: Thailand Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Marking International Migrants Day, under the theme “Beyond the Journey”, the Food and Agriculture Organization of the United Nations (FAO) is calling for greater…",
-  "ai_summary": "",
+  "ai_summary": "The Food and Agriculture Organization of the United Nations (",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -860,7 +886,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "On December 18, 2026, at 07:06 UTC, a magnitude 5.9 earthquake with a depth of 104.467 km struck Indonesia, potentially affecting 510 thousand people at MMI IV. The headline classifies the event as green, and the excerpt gives the local time as 7:06:48 AM.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1041,19 +1067,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "JD Vance is wrong about the NHS",
-  "url": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss",
-  "time": "2026-12-18T06:05:51+00:00",
-  "brief": "The UK’s struggling healthcare system still has much to teach the US.",
-  "ai_summary": "The article argues that JD Vance is wrong about the UK's National Health Service (NHS), though the headline does not say what he claimed. The excerpt describes the NHS as a struggling healthcare system that",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -2774,19 +2787,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-  "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-  "time": "2026-12-17T01:34:34+00:00",
-  "brief": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-  "ai_summary": "The U.S. Department of Justice is investigating a",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "bbc-world",
