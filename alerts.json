@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-  "time": "2026-12-18T22:59:22+00:00",
-  "brief": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
-  "ai_summary": "Mourners gathered at a Brooklyn funeral home to remember Liang Jie Cai, a Chinese chef known as \"Jacky\" who was killed in a subway assault. The gathering was held to honour him as a victim of the attack at a Brooklyn subway station.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
@@ -26,20 +12,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-  "time": "2026-12-18T22:43:57+00:00",
-  "brief": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -1478,6 +1450,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Russian strike sets wooden Ukrainian church ablaze",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+  "time": "2026-12-18T16:17:39+00:00",
+  "brief": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+  "ai_summary": "A Russian strike set a wooden Cossack-style church on fire in Zaporizhzhia, Ukraine, according to footage shown in the report. The footage shows the church engulfed in flames after the attack.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Why I Became a Conscientious Objector: Air Force 2nd Lt. Alejandro Muniz on Iran War ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.democracynow.org/2026/12/18/alejandro_muniz&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3oJrviMCUJ3aIytyRJkLUp",
@@ -1621,6 +1606,21 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Argentine lawmaker tears UK flag during Falklands debate",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+  "time": "2026-12-18T15:38:16+00:00",
+  "brief": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+  "ai_summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament. The incident took place during a debate on the Falklands.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1925,7 +1925,7 @@
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-humanitarian-presence-maban-september-2026",
   "time": "2026-12-18T14:03:22+00:00",
   "brief": "Country: South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The U",
   "tags": [
    "CONFLICT",
    "REGIONAL"
