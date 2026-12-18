@@ -1,5 +1,31 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+  "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+  "time": "2026-12-18T00:21:30+00:00",
+  "brief": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+  "ai_summary": "The US House Ethics",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+  "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T00:17:57+00:00",
+  "brief": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+  "ai_summary": "Survivors of recent communal attacks in Nigeria describe the horror they witnessed, with one saying a death from the violence still haunts them. The attacks add to a long-running conflict over land, grazing rights, farming, and cattle rustling.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034577",
@@ -11,6 +37,19 @@
    "REGIONAL"
   ],
   "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+  "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+  "time": "2026-12-18T00:07:56+00:00",
+  "brief": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+  "ai_summary": "Egypt has signed an agreement with the Board of Peace, a Gaza-related body, to provide police training. According to The New York Times, nearly 400 Palestinians are expected to take part in the training programme in Egypt.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Egypt",
   "region": "Africa"
  },
  {
@@ -310,20 +349,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Honduras: Latin America and the Caribbean: El Niño - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
-  "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
-  "time": "2026-12-17T21:56:22+00:00",
-  "brief": "Countries: Honduras, Antigua and Barbuda, Barbados, Bolivia (Plurinational State of), Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Jamaica, Nicaragua, Peru, Saint Lucia, Venezuela (Bolivarian Republic of) Source: UN Office for…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Honduras",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -1102,20 +1127,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 17/12/2026",
-  "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-17122026",
-  "time": "2026-12-17T18:17:24+00:00",
-  "brief": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Qatar grant aims to ease Gaza’s fuel crisis",
   "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
@@ -1127,48 +1138,6 @@
   ],
   "country": "Qatar",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Somali",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-somali",
-  "time": "2026-12-17T18:16:01+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Tigrigna",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-tigrigna",
-  "time": "2026-12-17T18:15:04+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Afaan Oromo",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-afaan-oromo",
-  "time": "2026-12-17T18:13:27+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1184,47 +1153,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Amharic",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-amharic",
-  "time": "2026-12-17T18:10:28+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-  "time": "2026-12-17T18:09:44+00:00",
-  "brief": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-  "ai_summary": "Donald Trump has vetoed",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-  "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-  "time": "2026-12-17T18:07:28+00:00",
-  "brief": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-  "ai_summary": "Dozens of Kataib Hezbollah fighters have left an Iraqi stronghold, according to the headline. The excerpt reports that Iraq's prime minister ordered the disbandment of Iran-aligned brigades as the government tries to centralise control.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Man who plotted terror attacks filmed preparations - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cm75223ev7qko&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0L8bMBan2bwOh1aFH2X-g6",
@@ -1236,20 +1164,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern ENG",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-eng",
-  "time": "2026-12-17T18:03:16+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1538,20 +1452,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen Minimum Expenditure Basket (MEB) and Multipurpose Cash Assistance (MPCA) Transfer Value Update for Encircled Ta’iz - December 2026 Summary Note (Effective immediately; transition until 31 December 2026)",
-  "url": "https://reliefweb.int/report/yemen/yemen-minimum-expenditure-basket-meb-and-multipurpose-cash-assistance-mpca-transfer-value-update-encircled-taiz-december-2026-summary-note-effective-immediately-transition-until-31-december-2026",
-  "time": "2026-12-17T16:18:39+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Revealed: The FBI's sprawling domestic terrorism case against a trans woman",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/us-news/2026/dec/17/fbi-domestic-terrorism-case-trans-woman-louisiana&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2UXexY3H0JllHy8UUBEdmg",
@@ -1718,20 +1618,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Libya Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/libya/wfp-libya-country-brief-november-2026",
-  "time": "2026-12-17T15:30:21+00:00",
-  "brief": "Country: Libya Source: World Food Programme Please refer to the attached file. IN NUMBERS 53,516 people assisted in September 58,997 people assisted in October 446 mt food distributed in September 448.5 mt food distributed in October USD 100,983 cash transferred in September USD…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Libya",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
@@ -1743,20 +1629,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Ethiopia Situation Report No. 5 (September - October 2026)",
-  "url": "https://reliefweb.int/report/ethiopia/unicef-ethiopia-situation-report-no-5-september-october-2026",
-  "time": "2026-12-17T15:29:19+00:00",
-  "brief": "Country: Ethiopia Source: UN Children's Fund Please refer to the attached file. Highlights Hostilities escalated across northern Ethiopia from late September, and conflict around Moyale from mid-October displaced large numbers of people, restricting humanitarian access and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1825,20 +1697,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine Cash Working Group, 2 December 2026 [Meeting Minutes] [EN/UK]",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk",
-  "time": "2026-12-17T14:49:21+00:00",
-  "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
@@ -1891,104 +1749,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) (July–September 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026",
-  "time": "2026-12-17T14:13:50+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "The UN Office",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:11:29+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - North-eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-north-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:09:57+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "This document, sourced from the UN",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Kenya Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/kenya/wfp-kenya-country-brief-november-2026-0",
-  "time": "2026-12-17T14:09:51+00:00",
-  "brief": "Country: Kenya Source: World Food Programme Please refer to the attached file. • Food concerns grew in November as persistently below average rainfall and rising living costs put more pressure on vulnerable households. Earlier forecasts had projected above-average rainfall, but…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Northern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-northern-region-july-september-2026",
-  "time": "2026-12-17T14:08:28+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Highlands (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-highlands-july-september-2026",
-  "time": "2026-12-17T14:07:09+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-region-july-september-2026",
-  "time": "2026-12-17T14:05:25+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
@@ -2000,34 +1760,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - South–eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-south-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:03:22+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Palestine, conflict - Global LTC - Telecoms Partners Teleconference #50 | Date: 10/12/2026 Time: 13:00 UTC [Meeting Minutes]",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-conflict-global-ltc-telecoms-partners-teleconference-50-date-10122026-time-1300-utc-meeting-minutes",
-  "time": "2026-12-17T14:03:04+00:00",
-  "brief": "Country: occupied Palestinian territory Sources: Emergency Telecommunications Cluster, International Organization for Migration, Logistics Cluster Please refer to the attached file. Situation update • Humanitarian conditions across the occupied Palestinian territory (oPt) remain…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2915,7 +2647,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532",
   "time": "2026-12-16T20:02:55+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, beginning on 15 December 2026 and lasting until 17 December 2026. The notification is labeled \"Green,\" but the excerpt provides no further details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -3162,19 +2894,6 @@
   ],
   "country": "Japan",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-  "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T00:23:55+00:00",
-  "brief": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-  "ai_summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business, which the headline describes as a $200 million migrant bail empire. The headline indicates the owners now face these disturbing allegations of abuse, but the excerpt provides no further details about the claims, the business, or any legal proceedings.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "thn",
