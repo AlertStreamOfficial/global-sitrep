@@ -27,6 +27,33 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+  "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T00:34:48+00:00",
+  "brief": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+  "ai_summary": "Inés Mendoza, a social",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+  "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T00:32:48+00:00",
+  "brief": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw24ZzGGehAp3E28eGajUv56",
@@ -134,6 +161,19 @@
   "region": "Africa"
  },
  {
+  "feed": "bbc-world",
+  "title": "Amazon versus Walmart – the race for faster delivery",
+  "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T00:02:50+00:00",
+  "brief": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+  "ai_summary": "Amazon and Walmart are each investing billions of dollars to speed up their product delivery. The article's excerpt does not indicate which company will win this race.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034499",
@@ -234,7 +274,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog_entry/australian-antisemitism-probe-launched-after-bondi-terror-attack-delivers-final-report-parts-to-be-published-later-today/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3dSsfA_s9Dn6ljeGgHYcif",
   "time": "2026-12-17T23:31:34+00:00",
   "brief": "Australian antisemitism probe launched after Bondi terror attack delivers final report; parts to be published later today ... terrorist act .",
-  "ai_summary": "",
+  "ai_summary": "An Australian antisemitism probe, launched after the Bondi terror attack, has delivered its final report. Parts of the report are to be published later the same day.",
   "tags": [
    "TERRORISM"
   ],
@@ -644,7 +684,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/Boston25News/videos/breaking-update-university-of-maine-officials-say-that-the-device-of-concern-fou/1976713559955932/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0hBK1I-igREMTNI_aP6bZm",
   "time": "2026-12-17T20:56:01+00:00",
   "brief": "This is a breaking news report from WABI about a bomb threat at the University of Maine. The post provides an update, citing university officials, ...",
-  "ai_summary": "",
+  "ai_summary": "WABI reported a breaking update, citing University of Maine officials, about a \"device of concern\" on campus. The excerpt describes the matter as a bomb threat at the university, but it does not prov",
   "tags": [
    "TERRORISM"
   ],
@@ -1002,7 +1042,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://mcb.org.uk/bomb-threat-email-targeting-mosques-yet-another-warning-sign/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1aSfHYUjLHocweL5_RQX7P",
   "time": "2026-12-17T20:01:34+00:00",
   "brief": "Hundreds of mosques and Muslim faith schools across the UK, as well as the Muslim Council of Britain (MCB) ourselves, received emails earlier this ...",
-  "ai_summary": "",
+  "ai_summary": "Hundreds of mosques and Muslim faith schools across the UK, along with the Muslim Council of Britain, received bomb threat emails earlier this (week, per the excerpt's truncated text). The headline frames these threats as yet another warning sign for Muslim communities, though the excerpt is cut off and does not provide further details.",
   "tags": [
    "TERRORISM"
   ],
@@ -1237,7 +1277,7 @@
   "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-17122026",
   "time": "2026-12-17T18:17:24+00:00",
   "brief": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "An explosion occurred at",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1555,7 +1595,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-minimum-expenditure-basket-meb-and-multipurpose-cash-assistance-mpca-transfer-value-update-encircled-taiz-december-2026-summary-note-effective-immediately-transition-until-31-december-2026",
   "time": "2026-12-17T16:18:39+00:00",
   "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1922,7 +1962,7 @@
   "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026",
   "time": "2026-12-17T14:11:29+00:00",
   "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "This document,",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2581,19 +2621,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-  "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T06:22:05+00:00",
-  "brief": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-  "ai_summary": "India and the EU have signed a landmark trade deal, described as the \"mother of all deals,\" that aims to open markets and reshape their ties. The agreement comes amid U.S. President Trump's global tariff wars, which are reshaping international trade.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Iraq journalists killed in suicide assault: Police - Inshorts",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://inshorts.com/en/tags/violence&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3skKPR18pymnlvJuTGOA0V",
@@ -2752,19 +2779,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-  "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T01:42:43+00:00",
-  "brief": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
-  "ai_summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021, and her schooling had been disrupted by Covid. Five years later, she still struggles to read, and the headline asks whether she has caught up.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
@@ -2776,19 +2790,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Young Africans hired to play video games for Chinese players",
-  "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T01:28:36+00:00",
-  "brief": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-  "ai_summary": "Chinese players of the video game Delta Force pay young Africans to play the tedious parts of the game on their behalf. The article's excerpt indicates this arrangement is a way for players to avoid the dull sections of the game, but the headline and excerpt provide no further details.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
