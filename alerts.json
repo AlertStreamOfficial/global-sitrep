@@ -1,5 +1,45 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+  "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T18:08:12+00:00",
+  "brief": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Canada",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US farm bill passes Senate, heads to Trump for signature",
+  "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+  "time": "2026-12-18T17:58:07+00:00",
+  "brief": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
+  "ai_summary": "The US farm bill has passed the Senate and now heads to President Trump for his signature. According to the excerpt, its passage ends years of gridlock and secures agricultural safety nets and new opportunities for US farmers.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ecuador: Latinoamérica y El Caribe Resumen de Situación Semanal al 18 de diciembre 2026",
+  "url": "https://reliefweb.int/report/ecuador/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-18-de-diciembre-2026",
+  "time": "2026-12-18T17:57:45+00:00",
+  "brief": "Countries: Ecuador, Aruba (The Netherlands), Barbados, Bonaire, Saint Eustatius and Saba (The Netherlands), Curaçao (The Netherlands), Dominica, Haiti, Paraguay, Peru, Saint Lucia, Trinidad and Tobago Source: UN Office for the Coordination of Humanitarian Affairs Please refer to…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
+ },
+ {
   "feed": "thn",
   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
@@ -109,7 +149,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cair.com/press_releases/cair-ohio-holds-emergency-community-response-safety-security-training-in-response-to-terror-attack-on-milwaukee-mosque/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3nU-om1SMQb1Uo1hTjVnvB",
   "time": "2026-12-18T17:01:49+00:00",
   "brief": "CAIR-Ohio Holds Emergency Community Response Safety & Security Training in Response to Terror Attack on Milwaukee Mosque ... terrorist attacks on the ...",
-  "ai_summary": "",
+  "ai_summary": "The Council on American-Islamic Relations (CAIR",
   "tags": [
    "TERRORISM"
   ],
@@ -413,7 +453,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034616",
   "time": "2026-12-18T16:03:34+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in South Sudan and the Central African Republic was reported as a \"green\" notification. According",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -572,19 +612,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
-  "url": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T15:46:31+00:00",
-  "brief": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
-  "ai_summary": "Roger, a 35-year-old chimpanzee, has reportedly become the first chimp to receive a pacemaker, according to the sanctuary Save the Chimps. He was diagnosed with a complete heart block and was at very high risk of sudden death.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1126,7 +1153,7 @@
   "url": "https://reliefweb.int/report/mali/mali-compte-rendu-cluster-education-decembre-2026-meeting-minutes",
   "time": "2026-12-18T14:10:29+00:00",
   "brief": "Country: Mali Sources: Education Cluster, Government of the Republic of Mali, Save the Children, UN Children's Fund Please refer to the attached file. Agenda 1. Suivi des recommandations de la dernière réunion ; 2. Présentation des données sur la fonctionnalité des écoles : mise…",
-  "ai_summary": "",
+  "ai_summary": "The minutes",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1388,20 +1415,6 @@
    "REGIONAL"
   ],
   "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR calls for urgent aid and investment as Chad continues welcoming Sudanese refugees",
-  "url": "https://reliefweb.int/report/chad/unhcr-calls-urgent-aid-and-investment-chad-continues-welcoming-sudanese-refugees",
-  "time": "2026-12-18T13:33:16+00:00",
-  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees N’DJAMENA – Concluding a visit to Chad, UNHCR’s Assistant High Commissioner for Operations, Antón Leis García, warned of mounting humanitarian needs in the east of the country, where refugees continue to flee the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
   "region": "Africa"
  },
  {
@@ -1723,21 +1736,6 @@
   ],
   "country": "Ecuador",
   "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-  "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-  "time": "2026-12-18T11:35:05+00:00",
-  "brief": "US presidential vetoes have been overridden only 112 times, often amid dramatic political clashes in Congress.",
-  "ai_summary": "The article presents a history of US presidential veto overrides, covering presidents from Roosevelt and Nixon to Reagan and Trump",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -2494,7 +2492,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573",
   "time": "2026-12-17T16:02:59+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification was iss",
   "tags": [
    "SURGE",
    "REGIONAL"
