@@ -1,6 +1,19 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T13:12:29+00:00",
+  "brief": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
   "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-18T13:07:59+00:00",
@@ -11,6 +24,34 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "High-Resolution Panel Regression Framework for Estimating Drought-Related Economic Losses: Evidence from Maharashtra, India",
+  "url": "https://reliefweb.int/report/india/high-resolution-panel-regression-framework-estimating-drought-related-economic-losses-evidence-maharashtra-india",
+  "time": "2026-12-18T13:07:33+00:00",
+  "brief": "Country: India Sources: CGIAR, International Water Management Institute Please refer to the attached file. Citation Rajkhowa, Pallavi, and Giriraj Amarnath. 2026. High-Resolution Panel Regression Framework for Estimating Drought-Related Economic Losses: Evidence from…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Ukraine Country Brief, December 2026 [EN/UK]",
+  "url": "https://reliefweb.int/report/ukraine/wfp-ukraine-country-brief-december-2026-enuk",
+  "time": "2026-12-18T12:56:40+00:00",
+  "brief": "Country: Ukraine Source: World Food Programme Please refer to the attached files. HIGHLIGHTS: WFP assisted an estimated 488,700 people across its activities in frontline areas of Ukraine in November. WFP is preparing for a three-month urban area winter response covering seven…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -26,6 +67,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "World: What brings people back? Reflections on trust and humanitarian action | The Chronicles of Displacement",
+  "url": "https://reliefweb.int/report/world/what-brings-people-back-reflections-trust-and-humanitarian-action-chronicles-displacement",
+  "time": "2026-12-18T12:39:40+00:00",
+  "brief": "Country: World Source: ODI - Humanitarian Practice Network By Roy Gebrayel Accountability in humanitarian action is a curious concept. It is everywhere in some circles, barely mentioned in others, and almost non-existent in a few. Its importance seems to shift depending on where…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Eight people die as floods hit Tanzanian capital",
   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
@@ -37,6 +92,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Northern Mozambique: 10,000s of people flee escalating violence",
+  "url": "https://reliefweb.int/report/mozambique/northern-mozambique-10000s-people-flee-escalating-violence",
+  "time": "2026-12-18T12:33:05+00:00",
+  "brief": "Country: Mozambique Source: Norwegian Refugee Council Ancha, who is displaced from Ncole to Muaja camp in Cabo Delgado, is collecting a shelter kit during an NRC distribution in December. Photo: Timóteo Assane/NRC Northern Mozambique: 10,000s of people flee escalating violence…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mozambique",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -64,6 +133,48 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Ecuador Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/ecuador/wfp-ecuador-country-brief-december-2026",
+  "time": "2026-12-18T12:29:12+00:00",
+  "brief": "Country: Ecuador Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • El Niño intensified rainfall and emergency conditions across Ecuador in November 2026, entering a mature phase as the country remained under a nationwide red alert, with forecasts…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: Humanitarian Situation Report | 17 December 2026",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-17-december-2026",
+  "time": "2026-12-18T12:26:36+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Key Highlights An 11-day-old infant dies due to exposure to extreme cold in Gaza, the second child reported to have died from cold this…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: Reported impact snapshot | Gaza Strip (16 December 2026)",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-16-december-2026",
+  "time": "2026-12-18T12:24:46+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -176,6 +287,20 @@
   "region": "Africa"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-preparedness-future-outbreaks",
+  "time": "2026-12-18T12:03:05+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations The European Commission is providing an additional €3.4 million to the World Health Organization (WHO) to support the ongoing…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034608",
@@ -271,6 +396,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Care in conflict: The care dimensions of the full-scale war in Ukraine",
+  "url": "https://reliefweb.int/report/ukraine/care-conflict-care-dimensions-full-scale-war-ukraine",
+  "time": "2026-12-18T11:50:38+00:00",
+  "brief": "Country: Ukraine Sources: REACH Initiative, UN Women Please refer to the attached file. Unpaid care work is the invisible backbone of households and communities. In Ukraine, the full-scale war is making it heavier, costlier, riskier and harder to sustain. Attacks on civilian…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "thn",
   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
@@ -339,6 +478,34 @@
   ],
   "country": "Bolivia",
   "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan's girls face impossible odds. The world is adding to them",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistans-girls-face-impossible-odds-world-adding-them",
+  "time": "2026-12-18T11:33:10+00:00",
+  "brief": "Country: Afghanistan Source: UN Children's Fund This is a summary of what was said by UNICEF Spokesperson, James Elder, to whom quoted text may be attributed – at today's press briefing at the Palais des Nations in Geneva GENEVA, 18 December – “In the first eleven months of this…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+  "url": "https://reliefweb.int/report/ukraine/update-380-iaea-director-general-statement-situation-ukraine",
+  "time": "2026-12-18T11:33:05+00:00",
+  "brief": "Country: Ukraine Source: International Atomic Energy Agency The IAEA team at the Zaporizhzhya Nuclear Power Plant (ZNPP) reported a substantial increase over the past ten days in diesel fuel stocks for emergency generators and other essential equipment at the site, Director…",
+  "ai_summary": "The International Atomic Energy Agency (",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -420,6 +587,48 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Sudan Emergency: Population movements from Sudan (14 December 2026)",
+  "url": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-14-december-2026",
+  "time": "2026-12-18T11:03:09+00:00",
+  "brief": "Countries: Sudan, Central African Republic, Chad, Egypt, Ethiopia, Libya, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached Infographic. There are now 11.4 million forcibly displaced due to the outbreak of conflict in Sudan since April…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Underlying Household Vulnerabilities to Climatic Shocks in Kenya (December 2026)",
+  "url": "https://reliefweb.int/report/kenya/underlying-household-vulnerabilities-climatic-shocks-kenya-december-2026",
+  "time": "2026-12-18T11:03:05+00:00",
+  "brief": "Country: Kenya Source: REACH Initiative Please refer to the attached file. Context and Rationale Kenya is recurrently affected by climatic shocks, particularly drought, flooding and extreme temperatures, which disrupt livelihoods, food and water access, infrastructure and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Kenya",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: Présentation de la réunion nationale du Cluster ATCS/SLSC du 10 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/presentation-de-la-reunion-nationale-du-cluster-atcsslsc-du-10-decembre-2026",
+  "time": "2026-12-18T11:00:02+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: International Organization for Migration, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Agenda • Revue des points d’action de la précédente réunion. • Aperçu de la réponse et des réalisations…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
@@ -433,17 +642,32 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T10:55:10+00:00",
-  "brief": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
+  "feed": "reliefweb",
+  "title": "DR Congo: Compte rendu de la réunion nationale du Cluster ATCS/SLSC du 10 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/compte-rendu-de-la-reunion-nationale-du-cluster-atcsslsc-du-10-decembre-2026",
+  "time": "2026-12-18T10:55:35+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: International Organization for Migration, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Agenda de la réunion 1. Revue des points d'action de la réunion nationale du 26 novembre 2026. 2. Aperçu de…",
+  "ai_summary": "",
   "tags": [
-   "SURGE"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "Ukraine",
-  "region": "Europe"
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Central African Republic Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/central-african-republic/wfp-central-african-republic-country-brief-december-2026",
+  "time": "2026-12-18T10:50:38+00:00",
+  "brief": "Country: Central African Republic Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP continued providing food, cash-based assistance, school feeding and resilience support to refugees, internally displaced persons and vulnerable host communities…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -513,6 +737,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (août 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-aout-2026",
+  "time": "2026-12-18T10:15:13+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
   "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
@@ -524,6 +762,48 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Despite growing restrictions on their rights and freedoms, Afghan women are working to deliver life-saving humanitarian assistance",
+  "url": "https://reliefweb.int/report/afghanistan/despite-growing-restrictions-their-rights-and-freedoms-afghan-women-are-working-deliver-life-saving-humanitarian-assistance",
+  "time": "2026-12-18T10:03:20+00:00",
+  "brief": "Country: Afghanistan Source: UN Women Shakila is one of 500,000 people affected by the earthquake. Many are still living in informal settlements in the mountains of Kunar more than a year later. They now face a second winter in tents designed to provide temporary shelter. For…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Les migrants restent bien plus près de chez eux qu’on ne le pense à travers le monde, affirme la Directrice générale de l’OIM",
+  "url": "https://reliefweb.int/report/world/les-migrants-restent-bien-plus-pres-de-chez-eux-quon-ne-le-pense-travers-le-monde-affirme-la-directrice-generale-de-loim",
+  "time": "2026-12-18T10:03:17+00:00",
+  "brief": "Country: World Source: International Organization for Migration Genève, le 18 décembre 2026 – Près de la moitié des migrants internationaux dans le monde vivent dans leur région d’origine, alors que le discours public sur la migration reste largement axé sur les franchissements…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Migration Is Closer to Home Than World Thinks, IOM Chief Says",
+  "url": "https://reliefweb.int/report/world/migration-closer-home-world-thinks-iom-chief-says",
+  "time": "2026-12-18T10:03:12+00:00",
+  "brief": "Country: World Source: International Organization for Migration Geneva, 18 December 2026 – Nearly half of the world’s international migrants live within their region of origin, yet public discourse on migration continues to focus largely on border crossings, crises and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
