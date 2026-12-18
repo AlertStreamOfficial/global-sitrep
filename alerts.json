@@ -14,6 +14,33 @@
   "region": "Asia"
  },
  {
+  "feed": "bbc-world",
+  "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+  "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T07:06:04+00:00",
+  "brief": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+  "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T07:05:36+00:00",
+  "brief": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "Mozambique Nutrition Cluster Calls for US$23 Million to Protect Vulnerable Children and Women Ahead of El Niño",
   "url": "https://reliefweb.int/report/mozambique/mozambique-nutrition-cluster-calls-us23-million-protect-vulnerable-children-and-women-ahead-el-nino",
@@ -387,6 +414,21 @@
   "ai_summary": "Broadcom released updates on Thursday to fix 13 security vulnerabilities across VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical flaws that could allow arbitrary code execution on the system. The headline adds that these critical flaws could enable VM escape on hosts.",
   "tags": [
    "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+  "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T05:18:13+00:00",
+  "brief": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "TERRORISM"
   ],
   "country": null,
   "region": "Global"
@@ -771,6 +813,19 @@
   "region": "Africa"
  },
  {
+  "feed": "bbc-world",
+  "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+  "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T03:13:59+00:00",
+  "brief": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
   "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
@@ -980,6 +1035,19 @@
   ],
   "country": "Saudi Arabia",
   "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+  "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T01:30:09+00:00",
+  "brief": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+  "ai_summary": "A judge has ordered the release of a 15-year-old girl who was arrested in connection with the fatal beating of Chinese chef Jacky Liang on a New York City subway train. She is one of three teenagers charged in the attack.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1406,6 +1474,19 @@
   "region": "Asia"
  },
  {
+  "feed": "bbc-world",
+  "title": "Watch: Why is the US population growing at its lowest rate in history?",
+  "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T22:41:04+00:00",
+  "brief": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Device found on UMaine campus resembled dynamite, was not explosive, police say - WMUR",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wmur.com/article/university-maine-bomb-threat/74731136&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2jRy2MotGZi7H5-TwHT85V",
@@ -1667,20 +1748,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "At least 13 killed by mudslide in Peruvian Andes",
-  "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T20:51:07+00:00",
-  "brief": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-  "ai_summary": "At least 13 people were killed by a mudslide in the Peruvian Andes. According to the excerpt, excessive rain, exacerbated by El Niño, caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Russian forces drop FAB-250 aerial bomb on school in Sloviansk - Ukrinform",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ukrinform.net/rubric-ato/4196389-russian-forces-drop-fab250-aerial-bomb-on-school-in-sloviansk.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1JmsyP5Mdq4HEg9V_V2Yyt",
@@ -1852,19 +1919,6 @@
   "region": "Asia"
  },
  {
-  "feed": "bbc-world",
-  "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-  "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T17:46:04+00:00",
-  "brief": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-  "ai_summary": "Nigeria experienced a nationwide blackout after its power grid collapsed. The collapse has exposed long-stand",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Germany sends Android device alerts to Keenadu malware victims",
   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
@@ -1876,19 +1930,6 @@
   ],
   "country": "Germany",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Five countries first to receive cash from UN loss and damage climate fund",
-  "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T16:38:34+00:00",
-  "brief": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-  "ai_summary": "The first climate loss and damage funds have been handed out to five countries: Armenia, Ivory Coast, Jamaica, Somalia",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Armenia",
-  "region": "Asia"
  },
  {
   "feed": "bleeping",
@@ -2031,6 +2072,20 @@
  },
  {
   "feed": "bbc-world",
+  "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+  "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-17T15:55:52+00:00",
+  "brief": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+  "ai_summary": "Israel's new government has been condemned for advancing plans for 3,000 settler homes, with Palestinians and Israeli peace groups criticising the new defence minister. The minister has said the government is \"committed to strengthening settlements.\"",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Sicily to offer €500 a month to stop young people leaving",
   "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-17T15:54:00+00:00",
@@ -2069,20 +2124,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-  "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T14:55:05+00:00",
-  "brief": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-  "ai_summary": "Ukrainian President Zelensky called Trump's remark that Ukraine does not want a peace deal \"nonsense.\" He said Trump's",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
@@ -2109,19 +2150,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-  "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T14:42:20+00:00",
-  "brief": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-  "ai_summary": "A fire broke out on the tanker Lilac off Djibouti's coast, leaving seven people missing. Djibouti says the cause of the fire is unknown, while a British maritime agency reports that the vessel was hit by a projectile.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Djibouti",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
@@ -2143,32 +2171,6 @@
   "ai_summary": "A new algorithm for breaking elliptic curve cryptography, the math behind Bitcoin and Ethereum signatures, has been published. Its author",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-  "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T14:03:48+00:00",
-  "brief": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-  "ai_summary": "TikTok has been fined €1.9 billion and ordered to stop using \"addictive features.\" The company said it strongly disagrees with the decision and will appeal.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-  "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T13:52:29+00:00",
-  "brief": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-  "ai_summary": "A new report says the pilots of a Learjet that crashed in Florida, killing everyone aboard, were war",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
@@ -2221,19 +2223,6 @@
   "ai_summary": "Cybersecurity researchers reported a WebRTC-based payment card skimmer that was found on eight websites and delivered malicious JavaScript through the genuine jsDelivr CDN, disguised as Vue, jQuery, and Bootstrap. The headline also indicates that attackers abused the Lowe's CDN for similar skimmer deployments, though the excerpt provides no details on that part.",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-  "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T12:55:51+00:00",
-  "brief": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-  "ai_summary": "A teacher in a Swedish preschool class has been fined for taping children's mouths shut. The teacher was also found to have placed sticky notes on two of the children's foreheads.",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
@@ -2486,20 +2475,6 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-  "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T11:20:14+00:00",
-  "brief": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-  "ai_summary": "The Senate impeachment court convicted Philippine Vice President Sara Duterte, 48",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
@@ -2511,19 +2486,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-  "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T10:12:48+00:00",
-  "brief": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-  "ai_summary": "A portrait of Mitch McConnell was unveiled as",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "bleeping",
@@ -2647,19 +2609,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "bbc-world",
-  "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-  "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T07:58:48+00:00",
-  "brief": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-  "ai_summary": "New Zealand mayor Wayne Brown has been ordered to undergo conflict resol",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "New Zealand",
-  "region": "Oceania"
- },
- {
   "feed": "ga-terror",
   "title": "Countering Swarm Attacks by High-Speed Suicide USVs, POSTECH's 'Loonshot' Named Top Project",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.fnnews.com/news/202612170950486229&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2rLQCWCEui0oNvoC5VyuNH",
@@ -2711,19 +2660,6 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Former fighter pilot extradited from Australia to face charges in US",
-  "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T06:05:08+00:00",
-  "brief": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-  "ai_summary": "A former fighter pilot has been extradited from Australia to face charges in the United States. He is accused of violating U.S. arms-control laws by training Chinese fighter pilots.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -2791,19 +2727,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-  "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T02:00:49+00:00",
-  "brief": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
-  "ai_summary": "Former *",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "bbc-world",
@@ -3135,20 +3058,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "G20 exposes rifts between Trump and allies on Russia",
-  "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-16T01:44:27+00:00",
-  "brief": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-  "ai_summary": "The G20 summit exposed rifts between the Trump administration and its allies over Russia,",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
