@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T09:47:36+00:00",
+  "brief": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+  "ai_summary": "Congress overrode President Trump's veto of a bill related to the Epstein files, making it law. Trump had vetoed the measure, arguing it put victims' privacy at risk and exposed officials to legal \"attack,\" and the override came hours later as a rare rebuke of him.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "India mine blast exposes safety lapses as death toll climbs",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+  "time": "2026-12-18T09:45:03+00:00",
+  "brief": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
+  "ai_summary": "A coal mine explosion in eastern India has killed 42 people, with the death toll rising over the six days since the blast. The headline attributes the disaster to safety lapses, though the excerpt itself does not describe the cause.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "Thailand: Beyond the journey: From mountain highlands to coastal communities, making migration a choice",
   "url": "https://reliefweb.int/report/thailand/beyond-journey-mountain-highlands-coastal-communities-making-migration-choice",
@@ -12,6 +39,19 @@
   ],
   "country": "Thailand",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "In the country that renamed Christmas, what place is left for the Church?",
+  "url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
+  "time": "2026-12-18T09:34:04+00:00",
+  "brief": "In Uruguay, the Church retains a social role, even as its influence over public life and personal choices has waned.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Uruguay",
+  "region": "South America"
  },
  {
   "feed": "reliefweb",
@@ -81,13 +121,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
+  "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
   "time": "2026-12-18T09:12:12+00:00",
-  "brief": "Journalists are attacked while covering the pro-Netanyahu, antigovernment demonstrations.",
-  "ai_summary": "",
+  "brief": "Journalists and police attacked as new government says former PM bears responsibility for 'rampant' violence.",
+  "ai_summary": "Right-wing pro-Netanyahu protests in Israel turned violent, with journalists and police attacked, and authorities arrested 11 people. The new government holds former Prime Minister Netanyahu responsible for what it describes as \"rampant\" violence.",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "POLITICS"
   ],
   "country": "Israel",
   "region": "Middle East"
@@ -1001,20 +1042,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T05:44:39+00:00",
-  "brief": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-  "ai_summary": "Congress overrode President Trump's veto of a bill related to the Epstein files, making it law. Trump had vetoed the measure, arguing it put victims' privacy at risk and exposed officials to legal \"attack,\" and the override came hours later as a rare rebuke of him.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "aj-all",
   "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
@@ -1147,19 +1174,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
-  "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
-  "time": "2026-12-18T04:54:09+00:00",
-  "brief": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
-  "ai_summary": "Luigi Mangione is set to be sentenced for killing US health chief Brian Thompson, the UnitedHealthcare CEO. Prosecutors are seeking a life sentence, and Mangione has admitted to the killing.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Salama Kitawi indicted for allegedly running Hamas West Bank network from jail",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/middle-east/article-918617&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3Ucay1_Ov5VT9zmKDF921H",
@@ -1249,20 +1263,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Israelis block roads in violent anti-government protests",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-  "time": "2026-12-18T03:53:14+00:00",
-  "brief": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
-  "ai_summary": "Israeli police used water cannons and stun grenades against anti-government protesters who were blocking roads in Jerusalem. The headline describes the protests as violent, though the excerpt itself does not detail who initiated the violence.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
