@@ -41,12 +41,26 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "Burundi: Humanitarian Action for Children 2027 - Protecting children amid overlapping crises in the Great Lakes",
+  "url": "https://reliefweb.int/report/burundi/humanitarian-action-children-2027-protecting-children-amid-overlapping-crises-great-lakes",
+  "time": "2026-12-18T06:30:04+00:00",
+  "brief": "Countries: Burundi, Rwanda, Uganda, United Republic of Tanzania Source: UN Children's Fund Please refer to the attached file. HIGHLIGHTS In 2027, an estimated 5 million people, including 2.9 million children, will require humanitarian assistance in Burundi, Rwanda, Uganda and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burundi",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
   "url": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
   "time": "2026-12-18T06:21:35+00:00",
   "brief": "Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.",
-  "ai_summary": "",
+  "ai_summary": "Everton beat Fleetwood Town convincingly to reach the",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -100,7 +114,7 @@
   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
   "time": "2026-12-18T06:04:58+00:00",
   "brief": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no…",
-  "ai_summary": "",
+  "ai_summary": "1Password reported that an attacker who began with a fake job interview used a stol",
   "tags": [
    "CYBER"
   ],
@@ -796,20 +810,6 @@
   ],
   "country": "Sri Lanka",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Paraguay: Heavy Rainfall and Flooding Linked to El Niño in Paraguay - Situational Report No. 3 (December 17th, 2026)",
-  "url": "https://reliefweb.int/report/paraguay/paraguay-heavy-rainfall-and-flooding-linked-el-nino-paraguay-situational-report-no-3-december-17th-2026",
-  "time": "2026-12-18T02:06:09+00:00",
-  "brief": "Country: Paraguay Source: Plan International Please refer to the attached file. The emergency keeps getting worse. Decree 7320 keeps a 30-day state of emergency in Asunción and six departments. A landslide in Amambay left two Indigenous girls missing. Asunción: 95 shelters are…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Paraguay",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
