@@ -41,12 +41,25 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+  "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T08:12:12+00:00",
+  "brief": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+  "ai_summary": "Japan's central bank, the Bank of Japan, raised its interest rate for the third time this year, as it works to control inflation. The headline notes that this marks the most rate hikes in a single year since 1989.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "World Arabic Language Day: The push to promote Modern Standard Arabic",
   "url": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
   "time": "2026-12-18T08:11:17+00:00",
   "brief": "This year, the 'rich linguistic and cultural heritage' of the language spoken by 500 million is being celebrated.",
-  "ai_summary": "",
+  "ai_summary": "World Arabic Language Day highlights an effort to promote",
   "tags": [
    "SURGE"
   ],
@@ -1582,20 +1595,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034577",
-  "time": "2026-12-18T00:09:55+00:00",
-  "brief": "On 13/12/2026, a forest fire started in South Sudan, until 17/12/2026.",
-  "ai_summary": "A forest fire in South Sudan started on 13 December 2026 and continued until 17 December 2026. The notification is labeled \"Green,\" but the source material does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Amazon versus Walmart – the race for faster delivery",
   "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
@@ -1647,19 +1646,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-  "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T23:22:33+00:00",
-  "brief": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-  "ai_summary": "Commerce Secretary Howard Lutnick faces calls to resign after rejecting blame for Nvidia chip smuggling during a f",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2041,20 +2027,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034578",
-  "time": "2026-12-17T16:07:33+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Central African Republic, South Sudan, until 17/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic and South Sudan, beginning on 13 December 2026. The excerpt states the fire lasted until 17 December 2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Ghana",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034563",
   "time": "2026-12-17T16:05:38+00:00",
@@ -2069,30 +2041,16 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034576",
-  "time": "2026-12-17T16:04:45+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Australia, until 17/12/2026.",
-  "ai_summary": "A forest fire began in Australia on 13 December 2026 and continued until 17 December 2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "title": "Green forest fire notification in Nigeria",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034556",
+  "time": "2026-12-17T16:04:49+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Nigeria, until 17/12/2026.",
+  "ai_summary": "A forest fire in Nigeria started on 13/12/2026 and continued until 17/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, location, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034575",
-  "time": "2026-12-17T16:03:43+00:00",
-  "brief": "On 13/12/2026, a forest fire started in Ethiopia, until 17/12/2026.",
-  "ai_summary": "A forest fire started in Ethiopia on 13/12/2026 and was reported as lasting until 17/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, location within Ethiopia, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
+  "country": "Nigeria",
   "region": "Africa"
  },
  {
@@ -2742,6 +2700,34 @@
   "region": "North America"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034534",
+  "time": "2026-12-17T04:04:42+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 17/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 13/12/2026 and was reported as lasting until 17/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034533",
+  "time": "2026-12-17T04:02:03+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Central African Republic, until 17/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 13/12/2026 and was reported as lasting until 17/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Two catchy songs, one familiar tune and a $10m dispute",
   "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
@@ -2925,6 +2911,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034530",
+  "time": "2026-12-16T16:01:34+00:00",
+  "brief": "On 13/12/2026, a forest fire started in Australia, until 17/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 13 December 2026 and continued until 17 December 2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about the fire's cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "gdacs",
