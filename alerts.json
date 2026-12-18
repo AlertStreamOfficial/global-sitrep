@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+  "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T23:01:59+00:00",
+  "brief": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+  "time": "2026-12-18T22:59:22+00:00",
+  "brief": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+  "ai_summary": "Mourners gathered at a Brooklyn funeral home to remember Liang Jie Cai, known as \"Jacky,\" a Chinese chef who was killed in a subway assault. The headline frames the gathering as an honour for him as a victim of a Brooklyn subway station attack.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
@@ -12,6 +39,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+  "time": "2026-12-18T22:43:57+00:00",
+  "brief": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+  "ai_summary": "The United States has announced new sanctions against Cu",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -216,7 +257,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/article/hyxn00bmw7l&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3CSTWNubNjYDkXUOsxrpCr",
   "time": "2026-12-18T21:02:29+00:00",
   "brief": "... terrorism .\" The foreign terrorist organization designation will take effect upon publication in the Federal Register, the State Department said. A ...",
-  "ai_summary": "",
+  "ai_summary": "The US is designating an international neo-Nazi group as a foreign terrorist organization, a move the State Department announced. The designation will take effect once it is published",
   "tags": [
    "TERRORISM"
   ],
@@ -394,20 +435,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034629",
-  "time": "2026-12-18T20:10:43+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Central African Republic, until 18/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 15/12/2026 and continued until 18/12/2026. The notification is categorized as \"green,\" but the excerpt provides no further details about the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thecanadianpressnews.ca/national/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/article_07a9965f-57f7-5dba-b225-c26bf3f78f82.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2N1O_uhNTIb0XImY29jTlz",
@@ -445,20 +472,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Senegal",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034628",
-  "time": "2026-12-18T20:07:38+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Senegal, until 18/12/2026.",
-  "ai_summary": "A forest fire began in Senegal on 15 December 2026 and continued until 18 December 2026. The headline describes it as a green forest fire notification, but the provided text does not give further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Senegal",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1450,19 +1463,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Russian strike sets wooden Ukrainian church ablaze",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-  "time": "2026-12-18T16:17:39+00:00",
-  "brief": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
-  "ai_summary": "A Russian strike set a wooden Cossack-style church on fire in Zaporizhzhia, Ukraine, according to footage shown in the report. The footage shows the church engulfed in flames after the attack.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Why I Became a Conscientious Objector: Air Force 2nd Lt. Alejandro Muniz on Iran War ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.democracynow.org/2026/12/18/alejandro_muniz&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3oJrviMCUJ3aIytyRJkLUp",
@@ -1516,6 +1516,48 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034617",
+  "time": "2026-12-18T16:03:54+00:00",
+  "brief": "On 15/12/2026, a forest fire started in South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire in South Sudan was reported as starting on 15 December 2026 and lasting until 18 December 2026. The notification is labeled \"Green,\" but the provided material does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034616",
+  "time": "2026-12-18T16:03:34+00:00",
+  "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034615",
+  "time": "2026-12-18T16:03:11+00:00",
+  "brief": "On 15/12/2026, a forest fire started in Central African Republic, until 18/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 15/12/2026 and continued until 18/12/2026. The notification is labeled \"Green,\" but the provided information does not specify the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034608",
   "time": "2026-12-18T16:03:06+00:00",
@@ -1527,6 +1569,34 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034614",
+  "time": "2026-12-18T16:02:56+00:00",
+  "brief": "On 15/12/2026, a forest fire started in South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 15 December 2026 and was set to last until 18 December 2026. The notification is labeled \"Green,\" but the provided text does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034613",
+  "time": "2026-12-18T16:02:51+00:00",
+  "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1608,21 +1678,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "aj-all",
-  "title": "Argentine lawmaker tears UK flag during Falklands debate",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-  "time": "2026-12-18T15:38:16+00:00",
-  "brief": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-  "ai_summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament. The incident took place during a debate on the Falklands.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Free yuri visual novel x turn-based RPG Summer Under the Aurora follows a group of girls ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://automaton-media.com/en/news/free-yuri-visual-novel-x-turn-based-rpg-summer-under-the-aurora-follows-a-group-of-girls-fighting-off-alien-invaders/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2LFKYO2VTTAa4i5dOEBtvM",
@@ -1695,7 +1750,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.geo.tv/latest/695562-cabinet-approves-rs5m-compensation-for-families-of-terrorism-victims&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0ayDBxF74Hq1vqkb3XzbJf",
   "time": "2026-12-18T15:21:07+00:00",
   "brief": "... Representational image of people gathered at a damaged mosque following a suicide attack at a police facility in Kohat ...",
-  "ai_summary": "",
+  "ai_summary": "The Cabin",
   "tags": [
    "TERRORISM"
   ],
@@ -2014,34 +2069,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034601",
-  "time": "2026-12-18T12:03:31+00:00",
-  "brief": "On 15/12/2026, a forest fire started in South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire in South Sudan was reported as starting on 15 December 2026 and lasting until 18 December 2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034599",
-  "time": "2026-12-18T12:03:12+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Central African Republic, until 18/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 15/12/2026 and lasted until 18/12/2026. The notification is labeled \"Green,\" but the headline and excerpt do not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -2230,20 +2257,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034600",
-  "time": "2026-12-18T08:02:40+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
@@ -2415,19 +2428,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-  "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T00:17:57+00:00",
-  "brief": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-  "ai_summary": "Survivors of recent communal attacks in Nigeria describe the horror they witnessed, with one saying a death from the violence still haunts them. The attacks add to a long-running conflict over land, grazing rights, farming, and cattle rustling.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "bbc-world",
   "title": "Amazon versus Walmart – the race for faster delivery",
   "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-18T00:02:50+00:00",
@@ -2478,32 +2478,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "The Evolution of Jihadist Terrorism in France: An Analysis of Six Attacks | Hudson Institute",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hudson.org/national-security-defense/evolution-jihadist-terrorism-france-analysis-six-attacks&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw07WvGGsmIzil09f_WYMKQb",
-  "time": "2026-12-17T22:07:24+00:00",
-  "brief": "Beyond the scale and lethality of the attacks, two things stood out: For the first time, suicide bombers conducted a successful attack in France, and ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Suspected IS suicide bombers kill dozens at Istanbul airport - KVAL",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://kval.com/news/nation-world/gallery/turkish-official-says-2-explosions-rock-istanbul-airport-multiple-people-injured%3Fphoto%3D3&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0NH3RrFF2IUSZZXgaxi76l",
-  "time": "2026-12-17T21:21:23+00:00",
-  "brief": "Skip to main content. View Thumbnails More Galleries. 3/52. Istanbul airport attack , Tuesday, June 28, 2016. (DHA via CNN Newsource.",
-  "ai_summary": "Suspected Islamic State suicide bombers killed dozens of people at Istanbul airport",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Turkey",
-  "region": "Middle East"
  },
  {
   "feed": "bleeping",
