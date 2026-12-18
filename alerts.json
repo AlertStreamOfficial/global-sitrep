@@ -1,6 +1,19 @@
 [
  {
   "feed": "aj-all",
+  "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+  "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+  "time": "2026-12-18T01:20:38+00:00",
+  "brief": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+  "ai_summary": "Venezuelan leader Nicolás Maduro and his wife have asked a U.S. court to dismiss the charges against them, arguing they have sovereign immunity. The judge has not yet ruled on their immunity claims, and the couple faces drug trafficking and torture charges.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
+  "feed": "aj-all",
   "title": "Republicans defy Trump and override veto to release Epstein files",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
   "time": "2026-12-18T01:01:40+00:00",
@@ -549,20 +562,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Honduras: Latin America and the Caribbean: El Niño - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
-  "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
-  "time": "2026-12-17T21:56:22+00:00",
-  "brief": "Countries: Honduras, Antigua and Barbuda, Barbados, Bolivia (Plurinational State of), Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Jamaica, Nicaragua, Peru, Saint Lucia, Venezuela (Bolivarian Republic of) Source: UN Office for…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Honduras",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "aj-all",
   "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
   "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
@@ -613,20 +612,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Bangladesh: Epidemiological Highlights - Epi Week 45; 8-14 Nov 2026",
-  "url": "https://reliefweb.int/report/bangladesh/bangladesh-epidemiological-highlights-epi-week-45-8-14-nov-2026",
-  "time": "2026-12-17T21:33:05+00:00",
-  "brief": "Countries: Bangladesh, Myanmar Source: World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1287,75 +1272,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-  "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-  "time": "2026-12-17T18:28:15+00:00",
-  "brief": "Protesters denounce political repression, rising living costs and deteriorating public services.",
-  "ai_summary": "Tunisians rallied against President Kais Saied on the anniversary of the country's uprising, chanting \"We want life.\" Protesters denounced political repression, rising living costs, and deteriorating public services.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 17/12/2026",
-  "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-17122026",
-  "time": "2026-12-17T18:17:24+00:00",
-  "brief": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Somali",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-somali",
-  "time": "2026-12-17T18:16:01+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Tigrigna",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-tigrigna",
-  "time": "2026-12-17T18:15:04+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Afaan Oromo",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-afaan-oromo",
-  "time": "2026-12-17T18:13:27+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Maha: MGM Hospital Dean commits suicide in Nagpur amid Winter Session, probe ordered",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehawk.in/news/states-and-uts/maharashtra/maha-mgm-hospital-dean-commits-suicide-in-nagpur-amid-winter-session-probe-ordered&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1yBvwRGU8njNV8ECdBeudX",
@@ -1369,20 +1285,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern Amharic",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-amharic",
-  "time": "2026-12-17T18:10:28+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Man who plotted terror attacks filmed preparations - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cm75223ev7qko&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0L8bMBan2bwOh1aFH2X-g6",
@@ -1394,20 +1296,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ethiopia: PSEA Reporting Flowchart: How we handle your concern ENG",
-  "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-eng",
-  "time": "2026-12-17T18:03:16+00:00",
-  "brief": "Country: Ethiopia Source: Inter-Agency Ethiopia PSEA Network Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1605,20 +1493,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen Minimum Expenditure Basket (MEB) and Multipurpose Cash Assistance (MPCA) Transfer Value Update for Encircled Ta’iz - December 2026 Summary Note (Effective immediately; transition until 31 December 2026)",
-  "url": "https://reliefweb.int/report/yemen/yemen-minimum-expenditure-basket-meb-and-multipurpose-cash-assistance-mpca-transfer-value-update-encircled-taiz-december-2026-summary-note-effective-immediately-transition-until-31-december-2026",
-  "time": "2026-12-17T16:18:39+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Revealed: The FBI's sprawling domestic terrorism case against a trans woman",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/us-news/2026/dec/17/fbi-domestic-terrorism-case-trans-woman-louisiana&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2UXexY3H0JllHy8UUBEdmg",
@@ -1688,34 +1562,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "ACNUR Uruguay: Hoja Informativa Estadística - Junio 2026",
-  "url": "https://reliefweb.int/report/uruguay/acnur-uruguay-hoja-informativa-estadistica-junio-2026",
-  "time": "2026-12-17T16:04:07+00:00",
-  "brief": "Countries: Uruguay, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Uruguay",
-  "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "ACNUR Paraguay: Hoja Informativa Estadística - Junio 2026",
-  "url": "https://reliefweb.int/report/paraguay/acnur-paraguay-hoja-informativa-estadistica-junio-2026",
-  "time": "2026-12-17T16:03:44+00:00",
-  "brief": "Countries: Paraguay, Bolivia (Plurinational State of), Colombia, Cuba, Syrian Arab Republic, Venezuela (Bolivarian Republic of) Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Paraguay",
-  "region": "South America"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034575",
@@ -1730,20 +1576,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "ACNUR Chile: Hoja Informativa Estadística Población Venezolana - Junio 2026",
-  "url": "https://reliefweb.int/report/chile/acnur-chile-hoja-informativa-estadistica-poblacion-venezolana-junio-2026",
-  "time": "2026-12-17T16:03:34+00:00",
-  "brief": "Countries: Chile, Afghanistan, Colombia, Cuba, occupied Palestinian territory, Venezuela (Bolivarian Republic of) Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chile",
-  "region": "South America"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034574",
@@ -1756,20 +1588,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "ACNUR Bolivia: Hoja Informativa Estadística - Junio 2026",
-  "url": "https://reliefweb.int/report/bolivia-plurinational-state/acnur-bolivia-hoja-informativa-estadistica-junio-2026",
-  "time": "2026-12-17T16:03:25+00:00",
-  "brief": "Countries: Bolivia (Plurinational State of), Colombia, Cuba, Peru, Syrian Arab Republic, Venezuela (Bolivarian Republic of) Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bolivia",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
@@ -1791,7 +1609,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573",
   "time": "2026-12-17T16:02:59+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification labeled \"",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1841,20 +1659,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Libya Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/libya/wfp-libya-country-brief-november-2026",
-  "time": "2026-12-17T15:30:21+00:00",
-  "brief": "Country: Libya Source: World Food Programme Please refer to the attached file. IN NUMBERS 53,516 people assisted in September 58,997 people assisted in October 446 mt food distributed in September 448.5 mt food distributed in October USD 100,983 cash transferred in September USD…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Libya",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
@@ -1866,20 +1670,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Ethiopia Situation Report No. 5 (September - October 2026)",
-  "url": "https://reliefweb.int/report/ethiopia/unicef-ethiopia-situation-report-no-5-september-october-2026",
-  "time": "2026-12-17T15:29:19+00:00",
-  "brief": "Country: Ethiopia Source: UN Children's Fund Please refer to the attached file. Highlights Hostilities escalated across northern Ethiopia from late September, and conflict around Moyale from mid-October displaced large numbers of people, restricting humanitarian access and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1948,20 +1738,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine Cash Working Group, 2 December 2026 [Meeting Minutes] [EN/UK]",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk",
-  "time": "2026-12-17T14:49:21+00:00",
-  "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
@@ -2012,62 +1788,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) (July–September 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026",
-  "time": "2026-12-17T14:13:50+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - Eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:11:29+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Operational Presence (3W) - North-eastern Region (July–September 2026)",
-  "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-north-eastern-region-july-september-2026",
-  "time": "2026-12-17T14:09:57+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Kenya Country Brief, November 2026",
-  "url": "https://reliefweb.int/report/kenya/wfp-kenya-country-brief-november-2026-0",
-  "time": "2026-12-17T14:09:51+00:00",
-  "brief": "Country: Kenya Source: World Food Programme Please refer to the attached file. • Food concerns grew in November as persistently below average rainfall and rising living costs put more pressure on vulnerable households. Earlier forecasts had projected above-average rainfall, but…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
