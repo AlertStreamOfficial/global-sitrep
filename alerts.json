@@ -1,11 +1,24 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T18:22:59+00:00",
+  "brief": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Statement on Haiti by Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator",
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "On 18 December 2026, UN Under-Secretary-General for Hum",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -112,7 +125,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0mk1ezLiVrA2fM642SkCec",
   "time": "2026-12-18T17:23:28+00:00",
   "brief": "DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG. Nearly 94,000 derogatory information indicators ...",
-  "ai_summary": "",
+  "ai_summary": "The Fox News article reports that a Department of Homeland Security inspector general report found DHS failed to review more than 740 flagged Afghans admitted under a Biden-era parole program, and that one parolee had a terrorism record. The excerpt also states that nearly 94,000 derogatory information indicators were identified, though it does not provide further detail on those indicators.",
   "tags": [
    "TERRORISM"
   ],
@@ -764,6 +777,19 @@
   "region": "Africa"
  },
  {
+  "feed": "ga-terror",
+  "title": "Dutch terror threat remains substantial amid youth radicalization, right-wing violence",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://nltimes.nl/2026/12/18/dutch-terror-threat-remains-substantial-amid-youth-radicalization-right-wing-violence&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0d4_ygY_T1vx4qxKCK-7GE",
+  "time": "2026-12-18T15:25:53+00:00",
+  "brief": "The Netherlands' terror level remains at 4, the second-highest category, meaning there is still a realistic chance of an attack ... Dutch terror threat ...",
+  "ai_summary": "The Netherlands' terror threat level remains at 4 out of 5, the second-highest category, meaning a realistic chance of an attack still exists. The headline also points to youth radicalization and right-wing violence as factors contributing to the threat.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Netherlands",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Israel",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327",
@@ -830,19 +856,6 @@
   ],
   "country": "Paraguay",
   "region": "South America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T15:16:26+00:00",
-  "brief": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1363,19 +1376,6 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Bondi terror attack Royal Commission delivers 74 recommendations | 7NEWS - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DViBxvHP-p8c&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0J73-vhBpnEyyhod42lGFK",
-  "time": "2026-12-18T13:46:03+00:00",
-  "brief": "It's likely no extra counter terrorism resources or intelligence could have prevented the Bondi Beach terror attack .",
-  "ai_summary": "A Royal Commission into",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "aj-all",
