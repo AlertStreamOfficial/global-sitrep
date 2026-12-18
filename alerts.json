@@ -1,6 +1,20 @@
 [
  {
   "feed": "aj-all",
+  "title": "US military strike on boat in the Caribbean kills three people",
+  "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+  "time": "2026-12-18T07:23:53+00:00",
+  "brief": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
+  "ai_summary": "A US military strike on a boat in the Caribbean has killed three people, marking the fourth such strike in three weeks. The Trump administration has reportedly killed more than 250 people on vessels in these strikes.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
   "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
   "time": "2026-12-18T07:20:47+00:00",
@@ -46,7 +60,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-18T07:06:04+00:00",
   "brief": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-  "ai_summary": "",
+  "ai_summary": "Anthropic has unveiled hundreds of potential biological discoveries made using AI. The company is offering scientists up to $100 million in grants to investigate these findings.",
   "tags": [
    "SURGE"
   ],
@@ -1369,20 +1383,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-  "time": "2026-12-18T00:00:00+00:00",
-  "brief": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-  "ai_summary": "Iran struck at least eight oil tankers in the Strait of Hormuz within 24 hours, according to the report, marking a record single-day total since the US-Israel war began. The headline describes this as a record daily toll for attacks on oil tankers in the Hormuz area.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Ministry submits IHC reply in suicide attack case | The Express Tribune",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://tribune.com.pk/story/2646115/ministry-submits-ihc-reply-in-suicide-attack-case&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1-6qc5lj-fvZIptg0OJOyi",
@@ -2048,7 +2048,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573",
   "time": "2026-12-17T16:02:59+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 17/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, starting on 15 December 2026 and lasting until 17 December 2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
