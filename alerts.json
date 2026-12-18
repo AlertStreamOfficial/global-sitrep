@@ -13,20 +13,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
-  "url": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
-  "time": "2026-12-18T02:01:52+00:00",
-  "brief": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
-  "ai_summary": "A court in Argentina has eased the house arrest conditions for former President Cristina Fernández de Kirchner, removing her ankle monitor and lifting visitor restrictions. The ruling leaves her six-year corruption sentence unchanged.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Final Report of the Royal Commission on Antisemitism and Social Cohesion",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pm.gov.au/media/final-report-royal-commission-antisemitism-and-social-cohesion&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw30C3Rd8NyW20EczQ3hnp1w",
@@ -791,7 +777,7 @@
   "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
   "time": "2026-12-17T21:56:22+00:00",
   "brief": "Countries: Honduras, Antigua and Barbuda, Barbados, Bolivia (Plurinational State of), Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Jamaica, Nicaragua, Peru, Saint Lucia, Venezuela (Bolivarian Republic of) Source: UN Office for…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1441,6 +1427,19 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+  "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+  "time": "2026-12-17T19:22:09+00:00",
+  "brief": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
+  "ai_summary": "Israeli settlers reportedly attacked a mosque in the village of Kour in the Tulkarem governorate of the occupied West Bank and attempted to burn it down. In the same incident, they set fire to a truck parked nearby.",
+  "tags": [
+   "SURGE"
   ],
   "country": "Israel",
   "region": "Middle East"
