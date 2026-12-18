@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T21:45:15+00:00",
+  "brief": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+  "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+  "time": "2026-12-18T21:29:35+00:00",
+  "brief": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+  "ai_summary": "Hundreds gathered in New York City to mourn Jacky Liang, a Chinese immigrant chef who died after a subway attack in November. Liang's family and New York officials, including Mamdani, honoured him at the event.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbc.ca/news/canada/ottawa/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing-9.7468037&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1LWrpy69UkYbkzRL6qTBxZ",
@@ -647,7 +673,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.britannica.com/question/How-did-the-2001-terrorist-attacks-in-the-United-States-change-Europols-focus&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0qypzXNNfK19HSNbjRTU6x",
   "time": "2026-12-18T18:47:17+00:00",
   "brief": "Later, in 2014, Europol began a project to store information about people suspected of crossing borders to commit terrorist acts. The project ...",
-  "ai_summary": "",
+  "ai_summary": "The excer",
   "tags": [
    "TERRORISM"
   ],
@@ -788,19 +814,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T18:22:59+00:00",
-  "brief": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -1829,19 +1842,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "IPL vs PSL: The battle for cricket’s biggest stars",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
-  "time": "2026-12-18T14:18:33+00:00",
-  "brief": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
-  "ai_summary": "The Pakistan Super League is attracting major international cricket stars with lucrative deals, according to the excerpt. The headline frames this as part of a broader competition with the Indian Premier League (IPL) for cricket's biggest players.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Letter bomb at Royal Mail sorting office 'was intended for police station' - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cm93035g8731o&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1NSmEhee56qllOk_6cWT5n",
@@ -1888,7 +1888,7 @@
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-humanitarian-presence-maban-september-2026",
   "time": "2026-12-18T14:03:22+00:00",
   "brief": "Country: South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "This document is a 3Ws (Who, What, Where) mapping of humanitarian presence in Ma",
   "tags": [
    "CONFLICT",
    "REGIONAL"
