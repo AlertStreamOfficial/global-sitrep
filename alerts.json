@@ -1,5 +1,87 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "WFP Ecuador Country Brief December 2026",
+  "url": "https://reliefweb.int/report/ecuador/wfp-ecuador-country-brief-december-2026",
+  "time": "2026-12-18T12:29:12+00:00",
+  "brief": "Country: Ecuador Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: Humanitarian Situation Report | 17 December 2026",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-17-december-2026",
+  "time": "2026-12-18T12:26:36+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Key Highlights An 11-day-old infant dies due to exposure to extreme cold in Gaza, the second child reported to have died from cold this…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: Reported impact snapshot | Gaza Strip (16 December 2026)",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-16-december-2026",
+  "time": "2026-12-18T12:24:46+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+  "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+  "time": "2026-12-18T12:17:57+00:00",
+  "brief": "Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.",
+  "ai_summary": "A month-old baby girl, Raja Abu Hatab, has died from extreme cold in Gaza, becoming the third infant in the territory to die from the cold this winter. Officials warn that this number is likely to rise.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+  "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+  "time": "2026-12-18T12:07:17+00:00",
+  "brief": "Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+  "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+  "time": "2026-12-18T12:06:21+00:00",
+  "brief": "Rom Braslavski previously spoke of his desire to ‘hang’ Palestinian prisoners.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Senegal, Gambia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034588",
@@ -61,7 +143,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034499",
   "time": "2026-12-18T12:03:06+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, until 15/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in South Sudan on 15/12/2026, according to the notification. The excerpt gives no end time beyond the same date, and it provides no details on the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -152,6 +234,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Care in conflict: The care dimensions of the full-scale war in Ukraine",
+  "url": "https://reliefweb.int/report/ukraine/care-conflict-care-dimensions-full-scale-war-ukraine",
+  "time": "2026-12-18T11:50:38+00:00",
+  "brief": "Country: Ukraine Sources: REACH Initiative, UN Women Please refer to the attached file. Unpaid care work is the invisible backbone of households and communities. In Ukraine, the full-scale war is making it heavier, costlier, riskier and harder to sustain. Attacks on civilian…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Peru",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
@@ -207,6 +303,34 @@
   ],
   "country": "Bolivia",
   "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan's girls face impossible odds. The world is adding to them",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistans-girls-face-impossible-odds-world-adding-them",
+  "time": "2026-12-18T11:33:10+00:00",
+  "brief": "Country: Afghanistan Source: UN Children's Fund This is a summary of what was said by UNICEF Spokesperson, James Elder, to whom quoted text may be attributed – at today's press briefing at the Palais des Nations in Geneva GENEVA, 18 December – “In the first eleven months of this…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+  "url": "https://reliefweb.int/report/ukraine/update-380-iaea-director-general-statement-situation-ukraine",
+  "time": "2026-12-18T11:33:05+00:00",
+  "brief": "Country: Ukraine Source: International Atomic Energy Agency The IAEA team at the Zaporizhzhya Nuclear Power Plant (ZNPP) reported a substantial increase over the past ten days in diesel fuel stocks for emergency generators and other essential equipment at the site, Director…",
+  "ai_summary": "The International Atomic Energy Agency (IAEA) reported that its team at the Zaporizhzhya Nuclear Power Plant in Ukraine observed a substantial",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -275,6 +399,48 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Sudan Emergency: Population movements from Sudan (14 December 2026)",
+  "url": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-14-december-2026",
+  "time": "2026-12-18T11:03:09+00:00",
+  "brief": "Countries: Sudan, Central African Republic, Chad, Egypt, Ethiopia, Libya, South Sudan, Uganda Source: UN High Commissioner for Refugees Please refer to the attached Infographic. There are now 11.4 million forcibly displaced due to the outbreak of conflict in Sudan since April…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Underlying Household Vulnerabilities to Climatic Shocks in Kenya (December 2026)",
+  "url": "https://reliefweb.int/report/kenya/underlying-household-vulnerabilities-climatic-shocks-kenya-december-2026",
+  "time": "2026-12-18T11:03:05+00:00",
+  "brief": "Country: Kenya Source: REACH Initiative Please refer to the attached file. Context and Rationale Kenya is recurrently affected by climatic shocks, particularly drought, flooding and extreme temperatures, which disrupt livelihoods, food and water access, infrastructure and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Kenya",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: Présentation de la réunion nationale du Cluster ATCS/SLSC du 10 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/presentation-de-la-reunion-nationale-du-cluster-atcsslsc-du-10-decembre-2026",
+  "time": "2026-12-18T11:00:02+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: International Organization for Migration, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Agenda • Revue des points d’action de la précédente réunion. • Aperçu de la réponse et des réalisations…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
@@ -288,6 +454,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: Compte rendu de la réunion nationale du Cluster ATCS/SLSC du 10 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/compte-rendu-de-la-reunion-nationale-du-cluster-atcsslsc-du-10-decembre-2026",
+  "time": "2026-12-18T10:55:35+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: International Organization for Migration, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Agenda de la réunion 1. Revue des points d'action de la réunion nationale du 26 novembre 2026. 2. Aperçu de…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -299,6 +479,20 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Central African Republic Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/central-african-republic/wfp-central-african-republic-country-brief-december-2026",
+  "time": "2026-12-18T10:50:38+00:00",
+  "brief": "Country: Central African Republic Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP continued providing food, cash-based assistance, school feeding and resilience support to refugees, internally displaced persons and vulnerable host communities…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -368,6 +562,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (août 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-aout-2026",
+  "time": "2026-12-18T10:15:13+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
   "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
@@ -381,6 +589,62 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Despite growing restrictions on their rights and freedoms, Afghan women are working to deliver life-saving humanitarian assistance",
+  "url": "https://reliefweb.int/report/afghanistan/despite-growing-restrictions-their-rights-and-freedoms-afghan-women-are-working-deliver-life-saving-humanitarian-assistance",
+  "time": "2026-12-18T10:03:20+00:00",
+  "brief": "Country: Afghanistan Source: UN Women Shakila is one of 500,000 people affected by the earthquake. Many are still living in informal settlements in the mountains of Kunar more than a year later. They now face a second winter in tents designed to provide temporary shelter. For…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Les migrants restent bien plus près de chez eux qu’on ne le pense à travers le monde, affirme la Directrice générale de l’OIM",
+  "url": "https://reliefweb.int/report/world/les-migrants-restent-bien-plus-pres-de-chez-eux-quon-ne-le-pense-travers-le-monde-affirme-la-directrice-generale-de-loim",
+  "time": "2026-12-18T10:03:17+00:00",
+  "brief": "Country: World Source: International Organization for Migration Genève, le 18 décembre 2026 – Près de la moitié des migrants internationaux dans le monde vivent dans leur région d’origine, alors que le discours public sur la migration reste largement axé sur les franchissements…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Migration Is Closer to Home Than World Thinks, IOM Chief Says",
+  "url": "https://reliefweb.int/report/world/migration-closer-home-world-thinks-iom-chief-says",
+  "time": "2026-12-18T10:03:12+00:00",
+  "brief": "Country: World Source: International Organization for Migration Geneva, 18 December 2026 – Nearly half of the world’s international migrants live within their region of origin, yet public discourse on migration continues to focus largely on border crossings, crises and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Mauritania: Mauritanie — Rapport sur le profil des migrants à Bassikounou (mars 2026)",
+  "url": "https://reliefweb.int/report/mauritania/mauritanie-rapport-sur-le-profil-des-migrants-bassikounou-mars-2026",
+  "time": "2026-12-18T10:03:07+00:00",
+  "brief": "Country: Mauritania Source: International Organization for Migration Please refer to the attached file. La présente étude couvre la ville de Bassikounou, située dans le sud-est de la Mauritanie, dans la wilaya du Hodh El Chargui, à proximité de la frontière avec le Mali. Cette…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mauritania",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "India mine blast exposes safety lapses as death toll climbs",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
@@ -391,6 +655,20 @@
    "SURGE"
   ],
   "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Thailand: Beyond the journey: From mountain highlands to coastal communities, making migration a choice",
+  "url": "https://reliefweb.int/report/thailand/beyond-journey-mountain-highlands-coastal-communities-making-migration-choice",
+  "time": "2026-12-18T09:39:33+00:00",
+  "brief": "Country: Thailand Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Marking International Migrants Day, under the theme “Beyond the Journey”, the Food and Agriculture Organization of the United Nations (FAO) is calling for greater…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Thailand",
   "region": "Asia"
  },
  {
@@ -420,6 +698,34 @@
   "region": "South America"
  },
  {
+  "feed": "reliefweb",
+  "title": "World: Los migrantes permanecen más cerca de sus hogares de lo que se cree en todo el mundo, señala la Directora General de la OIM",
+  "url": "https://reliefweb.int/report/world/los-migrantes-permanecen-mas-cerca-de-sus-hogares-de-lo-que-se-cree-en-todo-el-mundo-senala-la-directora-general-de-la-oim",
+  "time": "2026-12-18T09:33:09+00:00",
+  "brief": "Country: World Source: International Organization for Migration Ginebra, 18 de diciembre de 2026 – Cerca de la mitad de los migrantes internacionales de todo el mundo viven en su región de origen. Aun así, el discurso público sobre la migración se centra en gran medida en los…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Norway provides US$8.2 million to WFP as millions face worsening hunger in South Sudan",
+  "url": "https://reliefweb.int/report/south-sudan/norway-provides-us82-million-wfp-millions-face-worsening-hunger-south-sudan",
+  "time": "2026-12-18T09:32:27+00:00",
+  "brief": "Countries: South Sudan, Norway Source: World Food Programme Please refer to the attached file. JUBA, South Sudan – The United Nations World Food Programme (WFP) welcomes a vital contribution of NOK 80 million (US$8.2 million) from the Government of Norway to deliver life-saving…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Norway",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Takeaways from AP investigation on Russia's bombing of a civilian Ukrainian shelter",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://wtop.com/world/2026/12/takeaways-from-ap-investigation-on-russias-bombing-of-a-civilian-ukrainian-shelter/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Tubk7CHSQqoJ95a1wHk4X",
@@ -444,6 +750,20 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Août 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-aout-2026",
+  "time": "2026-12-18T09:17:29+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -739,20 +1059,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-  "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-  "time": "2026-12-18T07:30:34+00:00",
-  "brief": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
@@ -764,33 +1070,6 @@
    "REGIONAL"
   ],
   "country": "Indonesia",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "US military strike on boat in the Caribbean kills three people",
-  "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-  "time": "2026-12-18T07:23:53+00:00",
-  "brief": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
-  "ai_summary": "A US military strike on a boat in the Caribbean killed three people, marking the fourth such strike in three weeks. According to the excerpt, the Trump administration has killed more than 250 people on vessels in these strikes.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-  "time": "2026-12-18T07:20:47+00:00",
-  "brief": "Islamabad points to foreign interference, but questions remain over the evidence behind its claims.",
-  "ai_summary": "Pakistan has accused India and Afghanistan of supporting Baloch rebels and says foreign interference is involved. The excerpt notes,",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Pakistan",
   "region": "Asia"
  },
  {
