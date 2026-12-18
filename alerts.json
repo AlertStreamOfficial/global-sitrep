@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Bolivia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+  "time": "2026-12-18T11:34:39+00:00",
+  "brief": "On 16/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A flood in Bolivia began on 16/12/2026 and lasted until 18/12/2026, according to the latest update. The event caused no deaths and no displacements, and it is classified as a green alert.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Bolivia",
+  "region": "South America"
+ },
+ {
   "feed": "bleeping",
   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
@@ -11,19 +25,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "1-month-old baby dies from extreme cold in Gaza",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
-  "time": "2026-12-18T11:14:11+00:00",
-  "brief": "33-day-old Rajaa Abu Hatab has died from extreme cold in Gaza after six days in intensive care.",
-  "ai_summary": "A 33-day-old infant, Rajaa Abu Hatab, died from extreme cold in Gaza after spending six days in intensive care. The report describes the death as caused by extreme cold, and it is the subject of the headline about a 1-month-old baby.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -167,7 +168,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
   "time": "2026-12-18T10:32:27+00:00",
   "brief": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
-  "ai_summary": "",
+  "ai_summary": "Families of missing miners in India are kee",
   "tags": [
    "SURGE"
   ],
@@ -585,7 +586,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034602",
   "time": "2026-12-18T08:03:53+00:00",
   "brief": "On 14/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 14/12/2026, according to the excerpt. The excerpt states the fire lasted until 18/12/2026, and the headline describes it as a \"green forest fire notification,\" without further detail.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1067,6 +1068,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "JD Vance is wrong about the NHS",
+  "url": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss",
+  "time": "2026-12-18T06:05:51+00:00",
+  "brief": "The UK’s struggling healthcare system still has much to teach the US.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -2324,20 +2338,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034535",
-  "time": "2026-12-17T12:11:58+00:00",
-  "brief": "On 13/12/2026, a forest fire started in South Sudan, Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire was reported in South Sudan, Sudan, beginning on 13/12/2026 and lasting until 18/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what this classification means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
