@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-  "time": "2026-12-18T22:43:57+00:00",
-  "brief": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "bbc-world",
   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
@@ -1006,7 +992,7 @@
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "In a stat",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1620,6 +1606,21 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Argentine lawmaker tears UK flag during Falklands debate",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+  "time": "2026-12-18T15:38:16+00:00",
+  "brief": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+  "ai_summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament. The incident occurred during a debate on the Falklands, according to the headline.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
