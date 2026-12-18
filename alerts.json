@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "We have never seen this many cyber-attacks. This is why they're happening",
+  "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-18T11:56:13+00:00",
+  "brief": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+  "ai_summary": "A recent article reports an explosion in hacking over the past two months, with attacks hitting services and major brands alike. Its headline states that a cyber security \"chaos phase\" has arrived and that one AI tool",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Care in conflict: The care dimensions of the full-scale war in Ukraine",
   "url": "https://reliefweb.int/report/ukraine/care-conflict-care-dimensions-full-scale-war-ukraine",
@@ -155,7 +169,7 @@
   "title": "DR Congo: Présentation de la réunion nationale du Cluster ATCS/SLSC du 10 décembre 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/presentation-de-la-reunion-nationale-du-cluster-atcsslsc-du-10-decembre-2026",
   "time": "2026-12-18T11:00:02+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Shelter, Land and Site Coordination Cluster Please refer to the attached file.",
+  "brief": "Country: Democratic Republic of the Congo Sources: International Organization for Migration, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Agenda • Revue des points d’action de la précédente réunion. • Aperçu de la réponse et des réalisations…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -1773,20 +1787,6 @@
   ],
   "country": "Spain",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "We have never seen this many cyber-attacks. This is why they're happening",
-  "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T00:32:48+00:00",
-  "brief": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-  "ai_summary": "A recent article reports an explosion in hacking over the past two months, with attacks hitting services and major brands alike. Its headline states that a cyber security \"chaos phase\" has arrived and that one AI tool",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
