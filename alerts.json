@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+  "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-19T00:12:39+00:00",
+  "brief": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+  "ai_summary": "A US soldier, Gannon Ken Van Dyke, was found guilty of wire fraud over a $400,000 bet on the ouster of Venezuelan leader Nicolás Maduro. He was acquitted on four other charges, including unlawfully using confidential information to bet on the Venezuelan leader's capture.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
@@ -42,19 +55,6 @@
   "region": "Africa"
  },
  {
-  "feed": "bbc-world",
-  "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-  "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T00:00:47+00:00",
-  "brief": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-  "ai_summary": "A US soldier, Gannon Ken Van Dyke, was found guilty of wire fraud over a $400,000 bet on the ouster of Venezuelan leader Nicolás Maduro. He was acquitted on four other charges, including unlawfully using confidential information to bet on the Venezuelan leader's capture.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
@@ -93,6 +93,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+  "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+  "time": "2026-12-18T23:54:45+00:00",
+  "brief": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -762,7 +775,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-tackles-terror/a-80261988&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1tSWQfLdXzWF8-bJqpUGQm",
   "time": "2026-12-18T19:58:11+00:00",
   "brief": "In light of the persistent threat of terrorist attacks, Leuschner said Germany faces the difficult challenge of striking a balance between security ...",
-  "ai_summary": "",
+  "ai_summary": "The DW.com headline states that the Berlin Christmas",
   "tags": [
    "TERRORISM"
   ],
@@ -781,6 +794,19 @@
   ],
   "country": "Lebanon",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "A NATO soldier with the ISAF stand at the site of a suicide attack in Kabul | Reuters Connect",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/a-nato-soldier-with-the-isaf-stand-at-the-site-of-a-suicide-attack-in-kabul/dGFnOnJldXRlcnMuY29tLDIwMTM6bmV3c21sX0dNMUU5NUcxRUtQMDE&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw37g5Y8r_gfl75asfWu66SN",
+  "time": "2026-12-18T19:56:12+00:00",
+  "brief": "A NATO soldier with the International Security Assistance Force (ISAF) stand at the site of a suicide attack in Kabul May 16, 2013. A suicide bomber",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -1459,19 +1485,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-  "time": "2026-12-18T16:35:11+00:00",
-  "brief": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
-  "ai_summary": "Israel has returned the bodies of two Palestinian teenagers after months of withholding them, according to the headline. Families in the occupied West Bank have since buried the two teenagers.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "reliefweb",
   "title": "Haiti: Haïti - ETT 116 : Suivi des réponses humanitaires suite aux déplacements liés aux violences armées à Port-au-Prince (Département de l'Ouest)",
   "url": "https://reliefweb.int/report/haiti/haiti-ett-116-suivi-des-reponses-humanitaires-suite-aux-deplacements-lies-aux-violences-armees-port-au-prince-departement-de-louest",
@@ -1597,7 +1610,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034617",
   "time": "2026-12-18T16:03:54+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Sudan on 15 December 2026 and continued until 18 December 2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1681,7 +1694,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034607",
   "time": "2026-12-18T16:01:56+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 16/12/2026 and continued until 18/12/2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1822,6 +1835,19 @@
   ],
   "country": "Paraguay",
   "region": "South America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Residents stand near the wreckage of a truck used in a suicide bomb attack in Tikrit",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/residents-stand-near-the-wreckage-of-a-truck-used-in-a-suicide-bomb-attack-in-tikrit/dGFnOnJldXRlcnMuY29tLDIwMDc6bmV3c21sX0dNMURXSURCWklBQQ&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3S8jubZQM2obsTmkpq142F",
+  "time": "2026-12-18T15:02:42+00:00",
+  "brief": "Residents stand near the wreckage of a truck used in a suicide bomb attack in Tikrit, 175 km (109 miles) north of Baghdad October 8, 2007.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2283,6 +2309,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "FlyDubai co-pilot allegedly plotted 9/11-style attack on Israeli airport, UAE says - WGME",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://wgme.com/news/nation-world/gallery/flydubai-co-pilot-hamam-al-hammami-allegedly-plotted-911-style-attack-on-israeli-ben-gurion-tel-aviv-airport-uae-united-arab-emirates-attorney-general-says-extremist-literature-terrorism-suicide-attacks-aviation-career-investigation%3Fphoto%3D2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0ly5e5cDy9-VLTQAhmlW__",
+  "time": "2026-12-18T07:08:51+00:00",
+  "brief": "WGME CBS 13 provides news, sports, weather and local event coverage in the Portland, Maine area including Lewiston, Augusta, Brunswick, Westbrook, ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "South Korean Military Moves to Bring Suicide Drones to Infantry Squads, Expand Attack Force",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.news1.kr/en/politics/1000022574&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0M25RWjF053qDS6-kWNBat",
   "time": "2026-12-18T06:12:41+00:00",
@@ -2464,19 +2503,6 @@
   ],
   "country": "Côte d'Ivoire",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ministry submits IHC reply in suicide attack case | The Express Tribune",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://tribune.com.pk/story/2646115/ministry-submits-ihc-reply-in-suicide-attack-case&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1-6qc5lj-fvZIptg0OJOyi",
-  "time": "2026-12-17T23:57:24+00:00",
-  "brief": "During the hearing of a case regarding compensation for victims of the suicide attack on the Islamabad Judicial Complex, the ministry submitted a ...",
-  "ai_summary": "The Ministry has submitted a reply to the Islamabad High Court (IHC)",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -3087,7 +3113,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
   "time": "2026-12-16T16:00:47+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 16/12/2026 and lasted until 18/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided information does not explain what \"green\" refers to or provide further details about the fire.",
   "tags": [
    "SURGE",
    "REGIONAL"
