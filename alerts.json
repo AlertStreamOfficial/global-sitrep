@@ -1,5 +1,89 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Benin",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034627",
+  "time": "2026-12-19T04:03:00+00:00",
+  "brief": "On 15/12/2026, a forest fire started in Benin, until 18/12/2026.",
+  "ai_summary": "A forest fire started in Benin on 15/12/2026 and lasted until 18/12/2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Benin",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
+  "time": "2026-12-19T04:02:46+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire began in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt states the fire lasted until 18/12/2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
+  "time": "2026-12-19T04:01:11+00:00",
+  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 16 December 2026 and continued until 18 December 2026. The source is a notification headlined \"Green forest fire notification,\" but the excerpt provides no further details about the fire's cause, location, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Senegal",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034626",
+  "time": "2026-12-19T04:01:04+00:00",
+  "brief": "On 17/12/2026, a forest fire started in Senegal, until 18/12/2026.",
+  "ai_summary": "A forest fire started in Senegal on 17/12/2026 and continued until 18/12/2026, according to a notification headlined \"Green forest fire notification in Senegal.\" The excerpt does not provide further details such as the fire's size, location within Senegal, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Senegal",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610",
+  "time": "2026-12-19T04:00:50+00:00",
+  "brief": "On 17/12/2026, a forest fire started in Ethiopia, until 18/12/2026.",
+  "ai_summary": "A forest fire started in Ethiopia on 17/12/2026 and continued until 18/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
+  "time": "2026-12-19T04:00:27+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "DR Congo: République démocratique du Congo - Présence opérationnelle des acteurs de la réponse humanitaire dans les zones affectées par la MVE - au 31 août 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-31-aout-2026",
@@ -12,6 +96,19 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+  "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-19T03:33:24+00:00",
+  "brief": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+  "ai_summary": "The Trump administration has threatened a legal fight over a new Epstein law, and legal experts say this could delay the release of any new revelations in the case. The headline indicates that the path for releasing new Epstein files remains uncertain even with the new law in place.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -51,6 +148,19 @@
   ],
   "country": "Bolivia",
   "region": "South America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+  "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-19T03:10:23+00:00",
+  "brief": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+  "ai_summary": "Japan has approved a major boost to its defence spending, citing a \"strong sense of crisis.\" The plan identifies China as Japan's \"greatest strategic challenge,\" and Beijing has accused Tokyo of threatening regional peace.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Japan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -289,48 +399,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Benin",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034627",
-  "time": "2026-12-19T00:06:22+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Benin, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Benin on 15/12/2026 and lasted until 18/12/2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Benin",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
-  "time": "2026-12-19T00:05:05+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire began in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt states the fire lasted until 18/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
-  "time": "2026-12-19T00:02:09+00:00",
-  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 16 December 2026 and continued until 18 December 2026. The source is a notification headlined \"Green forest fire notification,\" but the excerpt provides no further details about the fire's cause, location, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "A little boy's thank you letter takes this Indian film to Oscars",
   "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
@@ -342,48 +410,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Senegal",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034626",
-  "time": "2026-12-19T00:01:46+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Senegal, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Senegal on 17/12/2026 and continued until 18/12/2026, according to a notification headlined \"Green forest fire notification in Senegal.\" The excerpt does not provide further details such as the fire's size, location within Senegal, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Senegal",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610",
-  "time": "2026-12-19T00:01:09+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Ethiopia, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Ethiopia on 17/12/2026 and continued until 18/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-19T00:00:26+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1651,19 +1677,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "bbc-world",
-  "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-  "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T16:24:32+00:00",
-  "brief": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-  "ai_summary": "At least 14 migrants died after their dinghy struck rocks off an Italian island, with eight of the dead being women and six being children. A further 32 people were rescued, and several others are still missing.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034617",
@@ -1987,19 +2000,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "US man who faced nine execution dates told by judge he can walk free from court",
-  "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T14:43:54+00:00",
-  "brief": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-  "ai_summary": "Richard Glossip, a US man who had faced nine execution dates, was told by a judge that he can walk free from court. He was convicted of",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "reliefweb",
