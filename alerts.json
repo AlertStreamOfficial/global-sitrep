@@ -1,75 +1,5 @@
 [
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ghana",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034635",
-  "time": "2026-12-19T08:03:06+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Ghana, until 19/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ghana",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
-  "time": "2026-12-19T08:01:39+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire began in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt indicates the fire was active until 18/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
-  "time": "2026-12-19T08:01:24+00:00",
-  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 16 December 2026 and continued until 18 December 2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610",
-  "time": "2026-12-19T08:00:54+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Ethiopia, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Ethiopia on 17/12/2026 and lasted until 18/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that label means or give further details about the fire.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-19T08:00:43+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
   "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
@@ -108,6 +38,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://lethbridgenewsnow.com/2026/12/18/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3aM7HAddu4GSJPksFheGMK",
+  "time": "2026-12-19T07:21:02+00:00",
+  "brief": "OTTAWA — Canada has refused France's extradition request for Hassan Diab three years after the Ottawa man was found guilty of a 1980 bombing in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -214,20 +157,6 @@
   "region": "Europe"
  },
  {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
-  "time": "2026-12-19T06:19:00+00:00",
-  "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, with an alert rated green. It potentially affected about 20 thousand people at MMI IV.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
   "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
@@ -267,20 +196,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
-  "time": "2026-12-19T05:16:58+00:00",
-  "brief": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-  "ai_summary": "An earthquake of magnitude 5.5 and depth 35 km struck Guatemala on December 19, 2026, at 04:56 UTC, with an alert level of green. It potentially affected about 950 thousand people at MMI IV.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Guatemala",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "bbc-world",
   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -292,6 +207,19 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "We condemn the recent Israeli bombing of the United Nations site on Mount Hermon and ... - CGTN",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.cgtn.com/news/2026-12-19/news-1SZQWPtdy92/p.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2kqQsR1MEYeohKDd26ZaX1",
+  "time": "2026-12-19T05:08:17+00:00",
+  "brief": "... bombing of the United Nations site on Mount Hermon and call for a UN investigation. BREAKING NEWS. Get timely updates on major events from around ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -360,6 +288,19 @@
   "region": "Oceania"
  },
  {
+  "feed": "ga-terror",
+  "title": "Edmond bomb squad helps deactivate live World War II smoke grenade - KOCO",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.koco.com/article/edmond-bomb-squad-deactivates-world-war-ii-smoke-grenade/74748325&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2cZ-WwM2Pfz4GUrziytFNo",
+  "time": "2026-12-19T04:22:20+00:00",
+  "brief": "Officials said Edmond police bomb technicians helped deactivate a live World War II smoke grenade found in a home before the U.S. military took ...",
+  "ai_summary": "Edmond police bomb technicians helped deactivate a live World War II smoke grenade found in a home, according to officials. The excerpt indicates the U.S. military then took the device, though it cuts off before giving further details.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Hezbollah supporters launch fireworks toward govt headquarters",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
@@ -371,34 +312,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Senegal",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034628",
-  "time": "2026-12-19T04:03:52+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Senegal, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Senegal on 15 December 2026 and continued until 18 December 2026. The headline describes it as a green forest fire notification, but the provided information does not give further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Senegal",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Benin",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034627",
-  "time": "2026-12-19T04:03:00+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Benin, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Benin on 15/12/2026 and continued until 18/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Benin",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -414,18 +327,17 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Senegal",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034626",
-  "time": "2026-12-19T04:01:04+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Senegal, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Senegal on 17/12/2026 and continued until 18/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided information does not specify its cause, size, or impact.",
+  "feed": "ga-terror",
+  "title": "How did the search for the Boston Marathon bombing suspects end in Watertown?",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.britannica.com/place/How-did-the-search-for-the-Boston-Marathon-bombing-suspects-end-in-Watertown&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2-WK3aX17egYJ4EdHbCqgK",
+  "time": "2026-12-19T03:38:30+00:00",
+  "brief": "The search for the Boston Marathon bombing suspects concluded in [Watertown](https://www.britannica.com/place/Watertown-Massachusetts) following a ...",
+  "ai_summary": "",
   "tags": [
-   "SURGE",
-   "REGIONAL"
+   "TERRORISM"
   ],
-  "country": "Senegal",
-  "region": "Africa"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -595,6 +507,19 @@
   ],
   "country": "Mexico",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbc.ca/lite/story/9.7468037&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3KodKIZ0gLDLNG-GUwzLVz",
+  "time": "2026-12-19T01:52:21+00:00",
+  "brief": "... bombing in 1980. (Adrian Wyld/The Canadian Press). Load image. Open image in new tab. France's national counterterrorism prosecutor's office says ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1016,20 +941,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
-  "time": "2026-12-18T22:44:32+00:00",
-  "brief": "On 12/18/2026 10:28:12 PM, an earthquake occurred in Mariana Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:112.588km.",
-  "ai_summary": "An earthquake of magnitude 5.6 with a depth of 112.588 km occurred in the Mariana Islands on December 18, 2026, at 22:28 UTC. The excerpt states the earthquake was potentially affecting an area that is listed as unknown.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "'When Will World Leaders Stand Up?' Asks UN Expert as Trump Ramps Up Murder Spree",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.commondreams.org/news/trump-boat-strike&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw07Tiur0NP-7-ddcnL3rakD",
@@ -1145,6 +1056,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Scene of a bombing at the Emab business centre is pictured filled with wreckages of burnt ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/scene-of-a-bombing-at-the-emab-business-centre-is-pictured-filled-with-wreckages-of-burnt-cars-at-the-business-district-in-abuja/dGFnOnJldXRlcnMuY29tLDIwMTQ6bmV3c21sX0dNMUVBNlExTUlUMDE%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMTQ6bmV3c21sX0dNMUVBNlExTU9BMDE%26position%3D1&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1Ssi9PdcnVwN-F5_zfGR1b",
+  "time": "2026-12-18T21:47:55+00:00",
+  "brief": "The scene of a bombing at the Emab business centre is pictured filled with wreckages of burnt cars, at the business district in Abuja June 26, ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1292,19 +1216,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "France says Canada declined extradition request for Hassan Diab over 1980 synagogue bombing",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cp24.com/news/world/2026/12/18/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-synagogue-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw32gQ5Q0JZ123dIGs1jyLnu",
-  "time": "2026-12-18T20:47:43+00:00",
-  "brief": "... after the Ottawa man was found guilty of a 1980 bombing in Paris.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
   "title": "Berlin terror attack : Victims' families fight to keep memories alive | DW News - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D7UDn9OaDlD4&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2lZujCCjham9Ag9CytvECG",
   "time": "2026-12-18T20:27:23+00:00",
@@ -1325,59 +1236,6 @@
   "ai_summary": "Two major Polish energy companies, Orlen and Tauron, have been hit by cyberattacks that disrupted their operations and may have compromised data. The attacks reportedly disrupted gas station sales.",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "UMaine has reopened to the public after Thursday's bomb scare - Bangor Daily News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bangordailynews.com/2026/12/18/bangor/bangor-police-courts/orono-maine-umaine-campus-reopened-bomb-scare/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3kF6pR3tS_-Gd9Jy--DIAa",
-  "time": "2026-12-18T20:10:47+00:00",
-  "brief": "Students leave dorms after being evacuated due to a bomb threat that closed the University of Maine campus in Orono on Thursday.",
-  "ai_summary": "The University of Maine in Orono was closed on Thursday after a bomb threat led to the evacuation of students from their dorms. The campus has since reopened to the public following the incident.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thecanadianpressnews.ca/national/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/article_07a9965f-57f7-5dba-b225-c26bf3f78f82.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2N1O_uhNTIb0XImY29jTlz",
-  "time": "2026-12-18T20:09:51+00:00",
-  "brief": "... three years after the Ottawa man was found guilty of a 1980 bombing .",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "AP reconstructs Russian attack on Komyshuvakha: 3-tonne aerial bomb was fitted with ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/18/8068419/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0CO0-Se88WQOczlbVuAARM",
-  "time": "2026-12-18T20:08:49+00:00",
-  "brief": "These were two 500-kilogram aerial bombs dropped by a Russian Su-34. Later, at 10:35 in the morning, another bomb exploded inside the shelter. Fire ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583247",
-  "time": "2026-12-18T20:04:55+00:00",
-  "brief": "On 12/18/2026 7:42:55 PM, an earthquake occurred in Central Mid-Atlantic Ridge potentially affecting [unknown]. The earthquake had Magnitude 5.5M, Depth:10km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
   ],
   "country": null,
   "region": "Global"
@@ -1437,19 +1295,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Canada declines France's extradition request for Hassan Diab over 1980 Paris synagogue bombing",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theglobeandmail.com/canada/article-extradition-request-hassan-diab-1980-paris-synagogue-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0T5pdl270rSYqPg0jCGfos",
-  "time": "2026-12-18T19:44:15+00:00",
-  "brief": "... bombing in Paris. A Dec. 15 letter from the prosecutor's office says Canada recently told French officials the legal threshold required to proceed ...",
-  "ai_summary": "Canada has declined France's extradition request for",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
   "title": "US Air Force member commits suicide after war on Iran deployment, citing moral anguish ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.presstv.co.uk/Detail/2026/12/18/783508/us-airman-dies-by-suicide-after-war-on-iran-deployment-citing-anguish-over-minab-school-attack-repor&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3ROZGDXo1FGdN2xlWolYtA",
   "time": "2026-12-18T19:33:06+00:00",
@@ -1460,19 +1305,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.castanet.net/news/Canada/641629/France-says-Canada-declined-extradition-request-for-Hassan-Diab-over-1980-bombing&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3mry29K6J4UJW_H4Brj4Y7",
-  "time": "2026-12-18T19:28:10+00:00",
-  "brief": "... Canada has refused an extradition request for Hassan Diab, three years after the Ottawa man was found guilty of a 1980 bombing in Paris.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1644,34 +1476,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034608",
-  "time": "2026-12-18T16:03:06+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034607",
-  "time": "2026-12-18T16:01:56+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 16/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 18/12/2026, and the headline describes it as a \"green forest fire notification.\"",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "bbc-world",
   "title": "German states back commission to assess possible ban on far-right AfD",
   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
@@ -1722,20 +1526,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Israel",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327",
-  "time": "2026-12-18T15:23:01+00:00",
-  "brief": "On 16/12/2026, a flood started in Israel, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A flood in Israel began on 16 December 2026 and lasted until 18 December 2026, according to the last update. The event caused no deaths and no displacement, and it has been issued a green alert.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1868,20 +1658,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 5 thousand in MMI VI.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
-  "time": "2026-12-18T13:07:07+00:00",
-  "brief": "On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 5 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.",
-  "ai_summary": "An earthquake of magnitude 7.1 struck Russia on December 18, 2026, at 12:54 UTC, at a depth of 79.744 km. It potentially affected about 7,000 people at Modified Mercalli Intensity VI.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "Justin Timberlake tells documentary he was abused as a toddler",
   "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
@@ -1895,20 +1671,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034599",
-  "time": "2026-12-18T12:03:12+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Central African Republic, until 18/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 15/12/2026 and lasted until 18/12/2026. The notification is labeled \"Green,\" but the headline and excerpt do not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -1920,20 +1682,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034598",
-  "time": "2026-12-18T12:00:25+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire was reported in Ethiopia and South Sudan, beginning on 16 December 2026 and lasting until 18 December 2026. The notification is labeled \"Green,\" but the excerpt does not explain what this designation means or provide further details about the fire's location, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "cisa",
@@ -1961,48 +1709,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Peru",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
-  "time": "2026-12-18T11:36:17+00:00",
-  "brief": "On 16/12/2026, a flood started in Peru, lasting until 18/12/2026 (last update). The flood caused 5 deaths and 0 displaced .",
-  "ai_summary": "A flood in Peru began on 16/12/2026 and lasted until 18/12/2026, according to the last update. The flood caused 5 deaths and no displaced people, and the alert was classified as green.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Peru",
-  "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Ecuador, Indonesia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-  "time": "2026-12-18T11:35:45+00:00",
-  "brief": "On 16/12/2026, a flood started in Ecuador, Indonesia, lasting until 18/12/2026 (last update). The flood caused 1 deaths and 67 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ecuador",
-  "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Bolivia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-  "time": "2026-12-18T11:34:39+00:00",
-  "brief": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A flood in Bolivia began on 15/12/2026 and lasted until 18/12/2026, according to the last update. The flood caused no deaths and no displacements, and it was given a green alert level.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Bolivia",
-  "region": "South America"
  },
  {
   "feed": "thn",
@@ -2094,20 +1800,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
-  "time": "2026-12-18T07:26:33+00:00",
-  "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "A magnitude 5.9 earthquake with a depth of 104.467 km struck Indonesia on December 18, 2026, at 07:06 UTC, potentially affecting about 510 thousand people at Modified Mercalli Intensity (MMI) IV. The alert is labeled green, and the excerpt gives the local-time equivalent of the event as 7:06:48 AM on 12/18/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2254,20 +1946,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Côte d'Ivoire",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034586",
-  "time": "2026-12-18T00:01:16+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Côte d'Ivoire, until 18/12/2026.",
-  "ai_summary": "A forest fire began in Côte d'Ivoire on 16/12/2026 and continued until 18/12/2026. The headline describes it as a green forest fire notification, but the provided information does not give further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Côte d'Ivoire",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Watch: Why is the US population growing at its lowest rate in history?",
   "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
@@ -2357,20 +2035,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034570",
-  "time": "2026-12-17T16:00:58+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 17/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 16/12/2026 and continued until 17/12/2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "bleeping",
@@ -2710,34 +2374,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034559",
-  "time": "2026-12-17T08:01:21+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 16/12/2026, according to the excerpt. The excerpt indicates the fire lasted until 18/12/2026, and the headline describes it as a \"green\" forest fire notification, though the excerpt does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034558",
-  "time": "2026-12-17T08:01:12+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "A forest fire began in Australia on 16/12/2026 and lasted until 18/12/2026, according to the notification. The headline identifies it as a \"green\" forest fire notification, but the provided text does not explain what that term means or give further details about the fire.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "bbc-world",
   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
   "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
@@ -2791,48 +2427,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
-  "time": "2026-12-16T21:19:55+00:00",
-  "brief": "On 12/16/2026 9:13:03 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.7M, Depth:146km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034529",
-  "time": "2026-12-16T20:02:06+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 17/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 16/12/2026 and continued until 17/12/2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about the fire's cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
-  "time": "2026-12-16T16:00:47+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 16 December 2026 and was active until 18 December 2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "cisa",
   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
@@ -2845,20 +2439,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
-  "time": "2026-12-16T01:12:49+00:00",
-  "brief": "On 12/16/2026 1:00:47 AM, an earthquake occurred in Bonin Islands, Japan Region potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:550.078km.",
-  "ai_summary": "A magnitude 5.7 earthquake struck the Bonin Islands region of Japan on December 16, 2026, at 01:00 UTC, at a depth of 550.078 km. According to the alert, no people were affected within 100 km of the epicenter.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Japan",
-  "region": "Asia"
  },
  {
   "feed": "cisa",
