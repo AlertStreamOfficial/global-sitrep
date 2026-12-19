@@ -2,6 +2,20 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
+  "time": "2026-12-19T20:12:20+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire began in Ethiopia, South Sudan, on 16/12/2026, according to a notification with a green status. The excerpt states the fire lasted until 18/12/2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
   "time": "2026-12-19T20:02:25+00:00",
   "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
@@ -14,6 +28,33 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+  "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+  "time": "2026-12-19T20:02:06+00:00",
+  "brief": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Spotify Wrapped: How much does it know about you?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+  "time": "2026-12-19T20:00:48+00:00",
+  "brief": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
+  "ai_summary": "Spotify Wrapped is an annual feature that turned users' personal listening data into a global marketing phenomenon. The headline asks how much Spotify knows about its users, but the excerpt does not address the extent of that data.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "People must remain vigilant against terrorism : Shariful Alam | Others",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bssnews.net/others/458366&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1Ipe9yf99VCyfopAaZLzLc",
@@ -22,6 +63,32 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+  "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+  "time": "2026-12-19T19:53:00+00:00",
+  "brief": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why does London say Wallahi?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+  "time": "2026-12-19T19:52:46+00:00",
+  "brief": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
+  "ai_summary": "The article notes that Arabic has ent",
+  "tags": [
+   "SURGE"
   ],
   "country": null,
   "region": "Global"
@@ -576,20 +643,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
-  "time": "2026-12-19T16:05:31+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire began in Ethiopia, South Sudan, on 16/12/2026, according to a notification with a green status. The excerpt states the fire lasted until 18/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610",
   "time": "2026-12-19T16:02:49+00:00",
@@ -1029,10 +1082,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Liverpool 2-1 Tottenham Hotspur LIVE: Premier League",
+  "title": "Liverpool 2-1 Tottenham Hotspur: Premier League – as it happened",
   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
   "time": "2026-12-19T14:30:00+00:00",
-  "brief": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+  "brief": "All the updates as Liverpool provisionally move up to third with a 2-1 win at Anfield over Tottenham Hotspur.",
   "ai_summary": "The article is a live blog covering the Premier League match between Liverpool and Tottenham Hotspur. It offers build-",
   "tags": [
    "SURGE"
@@ -1421,20 +1474,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-  "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-  "time": "2026-12-19T12:27:30+00:00",
-  "brief": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
-  "ai_summary": "Nepal and Syria are calling for accountability after an Israeli strike killed four Nepali peacekeepers. Nepal's foreign minister, visiting Damascus and Tel Aviv, says those responsible must face justice.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Nepal",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "The University of Maine campus reopens Friday following bomb threat - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/JmbhZJ82NZs&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw25Ywf6GWYxBUr8heMBS6z6",
@@ -1471,19 +1510,6 @@
    "TERRORISM"
   ],
   "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-  "time": "2026-12-19T12:10:09+00:00",
-  "brief": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.",
-  "ai_summary": "Fighters from the Iran-backed group Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Sakhar in central Iraq. The headline indicates that displaced Iraqis are returning home as a result.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
   "region": "Middle East"
  },
  {
@@ -1566,19 +1592,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-  "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-  "time": "2026-12-19T11:55:53+00:00",
-  "brief": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
-  "ai_summary": "Real Madrid coach José Mourinho has ruled out a transfer for Brazil international Endrick despite the forward's concerns over playing time. Earlier this week, Endrick said he wanted to leave the club because he was not getting enough minutes.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Spain",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Ahmed Hagagy, REUTERS, Author at Toronto Sun",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://torontosun.com/author/ahmed-hagagy-reuters/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2lBkmv4AyxU8BfxhIZYuNb",
@@ -1590,19 +1603,6 @@
   ],
   "country": "Kuwait",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Why is the world fighting over AI chips?",
-  "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-  "time": "2026-12-19T11:30:48+00:00",
-  "brief": "Governments are stopping shipments of advanced computer chips at borders.",
-  "ai_summary": "Governments are stopping shipments of advanced computer chips at their borders. The headline asks why the world is fighting over AI chips, but the excerpt does not explain the reasons behind these actions.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
