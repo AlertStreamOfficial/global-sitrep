@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
+  "time": "2026-12-19T06:19:00+00:00",
+  "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
   "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
@@ -1534,7 +1548,7 @@
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "In a statement dated 18 December 2026, UN Under-",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1717,20 +1731,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034608",
-  "time": "2026-12-18T16:03:06+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
