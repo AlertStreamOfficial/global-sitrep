@@ -1,29 +1,16 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Rubio clears way to deport Somali refugees without permanent residence",
-  "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-  "time": "2026-12-19T04:57:37+00:00",
-  "brief": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
-  "ai_summary": "",
+  "feed": "bbc-world",
+  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-19T05:13:33+00:00",
+  "brief": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
   "tags": [
    "SURGE"
   ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-  "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
-  "time": "2026-12-19T04:54:24+00:00",
-  "brief": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.",
-  "ai_summary": "A US federal judge has ruled that Homeland Security may not hold immigrants awaiting deportation at Guantanamo Bay or other overseas sites. The judge found that federal law does not permit the department to use such locations as immigration detention centers.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -834,19 +821,6 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T21:45:15+00:00",
-  "brief": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-  "ai_summary": "Ukraine reportedly struck a bridge linking Russia to Crimea, according to a Moscow-installed official. The official says traffic on the bridge has been suspended and emergency services are at the scene, though the extent of the damage remains unclear.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/us-designates-maniac-murder-cult-a-terrorist-organization&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2DIjIEtiZrUDAGpZb36UAW",
@@ -1056,6 +1030,19 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "aj-all",
+  "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+  "time": "2026-12-18T20:47:45+00:00",
+  "brief": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "France says Canada declined extradition request for Hassan Diab over 1980 synagogue bombing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cp24.com/news/world/2026/12/18/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-synagogue-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw32gQ5Q0JZ123dIGs1jyLnu",
@@ -1067,6 +1054,20 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+  "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+  "time": "2026-12-18T20:47:38+00:00",
+  "brief": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
+  "ai_summary": "Aid needs in Chad are rising as tens of thousands of people flee the conflict in Sudan, according to the UN. A UN Refugee Agency official has warned that Chad is on \"the front line of the world's largest displacement crisis.\"",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1966,7 +1967,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-rapport-mensuel-sur-les-deplacements-est-de-la-rdc-novembre-2026",
   "time": "2026-12-18T14:53:50+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Points saillants des tendances pour le mois de novembre Les conflits armés et la dégradation de la situation sécuritaire demeurent les principaux facteurs de déplacement dans l’Est…",
-  "ai_summary": "",
+  "ai_summary": "A Mercy Corps monthly displ",
   "tags": [
    "CONFLICT",
    "REGIONAL"
