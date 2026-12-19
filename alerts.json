@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Bolivia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+  "time": "2026-12-19T09:15:51+00:00",
+  "brief": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A flood in Bolivia began on 15/12/2026 and lasted until 18/12/2026, according to the last update. The event caused 0 deaths and 0 displaced people, and it was classified as a green alert.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Bolivia",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Owner of car in which General Sirchenko was killed notified in absentia of suspicion of terrorism",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/19/8068485/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0PwyvDWaGhaaYcSIPBKj0m",
@@ -106,20 +120,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Bolivia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-  "time": "2026-12-19T08:35:43+00:00",
-  "brief": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A flood in Bolivia began on 15/12/2026 and lasted until 18/12/2026, according to the last update. The event caused 0 deaths and 0 displaced people, and it was classified as a green alert.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Bolivia",
-  "region": "South America"
  },
  {
   "feed": "aj-all",
