@@ -31,7 +31,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wowt.com/video/2026/12/19/florida-investigates-alleged-domestic-terrorist-organizations/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3b7nuMoTt0Lx9F-2nWwB8M",
   "time": "2026-12-19T16:16:21+00:00",
   "brief": "Florida's state government is continuing to take action against alleged domestic terrorist organizations.",
-  "ai_summary": "",
+  "ai_summary": "Florida's state government is investigating alleged domestic terrorist organizations and says it is continuing to take action against them. The report, published by WOWT, provides no further details about which groups are involved or what actions have been taken.",
   "tags": [
    "TERRORISM"
   ],
@@ -128,7 +128,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
   "time": "2026-12-19T16:01:11+00:00",
   "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, starting on 17/12/2026 and lasting until 19/12/2026. The notification is categorized as \"green,\" but the excerpt provides no further details on the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -262,11 +262,11 @@
  },
  {
   "feed": "bleeping",
-  "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-  "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+  "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+  "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
   "time": "2026-12-19T15:26:32+00:00",
   "brief": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.…",
-  "ai_summary": "Threat actors are posting fake \"fixes\" in replies to GitHub bug reports, including on issues in OpenAI's Codex and Anthropic's Claude Code repositories as well as dozens of other projects. The fixes are tailored to trick users into running a PowerShell command that installs malware.",
+  "ai_summary": "Threat actors are posting tailored fake fixes as replies to GitHub bug reports, including issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. The fake fixes trick users into running a PowerShell command that installs malware.",
   "tags": [
    "CYBER"
   ],
@@ -1366,7 +1366,7 @@
   "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan",
   "time": "2026-12-19T09:12:15+00:00",
   "brief": "Country: Sudan Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident and Humanitarian Coordinator in Sudan Sudan is facing a food and nutrition catastrophe, and the window to prevent further loss of life is rapidly closing. Humanitarian and development…",
-  "ai_summary": "",
+  "ai_summary": "A joint statement from the UN Office",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2250,7 +2250,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-rapport-mensuel-sur-les-deplacements-est-de-la-rdc-novembre-2026",
   "time": "2026-12-18T14:53:50+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Points saillants des tendances pour le mois de novembre Les conflits armés et la dégradation de la situation sécuritaire demeurent les principaux facteurs de déplacement dans l’Est…",
-  "ai_summary": "",
+  "ai_summary": "A Mercy Corps report from the DR Congo Crisis Analysis Team provides",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3166,7 +3166,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
   "time": "2026-12-16T16:00:47+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 16/12/2026 and was set to last until 19/12/2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details on its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
