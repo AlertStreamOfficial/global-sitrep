@@ -1,33 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-  "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-  "time": "2026-12-19T20:56:48+00:00",
-  "brief": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-  "ai_summary": "Cuban leader Miguel Diaz-Canel has warned of \"hell on earth\" if Cuba is attacked, as tensions with the United States rise. He says Havana does not seek war with the US but will defend itself.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "aj-all",
-  "title": "Israel imposes sweeping movement restrictions across West Bank",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-  "time": "2026-12-19T20:52:16+00:00",
-  "brief": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-  "ai_summary": "Israel has launched a major military operation in the occupied West Bank and closed more than 50 checkpoints. The action is part of sweeping movement restrictions across the territory.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
@@ -315,6 +287,19 @@
    "TERRORISM"
   ],
   "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Counter- Terrorism Committee conducts follow-up assessment visit to Bosnia and Herzegovina",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.un.org/securitycouncil/ctc/zh/node/82887&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2bONOmV2g7L36C8pbwwEcp",
+  "time": "2026-12-19T18:08:56+00:00",
+  "brief": "The Counter- Terrorism Committee Executive Directorate (CTED) conducted a follow-up assessment visit to Bosnia and Herzegovina from 26 to 30 ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Bosnia and Herzegovina",
   "region": "Europe"
  },
  {
@@ -1424,19 +1409,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "Gaza's new gunmen: Inside the Palestinian militias working for Israel against Hamas",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/gazas-new-gunmen-inside-the-palestinian-militias-working-for-israel-against-hamas/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1rNt-gxTg3wekEWrpUZPp0",
-  "time": "2026-12-19T13:32:47+00:00",
-  "brief": "Israel's relationship with the militias is mutually beneficial, said Igal Shiri, a senior researcher on Palestinian issues at Amit Terrorism and ...",
-  "ai_summary": "The article reports on Palest",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
@@ -1489,6 +1461,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+  "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+  "time": "2026-12-19T13:21:25+00:00",
+  "brief": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
@@ -1500,6 +1485,19 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+  "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+  "time": "2026-12-19T12:58:43+00:00",
+  "brief": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2150,7 +2148,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-13-december-2026",
   "time": "2026-12-18T15:26:46+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: International Organization for Migration Please refer to the attached file. Across affected and priority preparedness countries, IOM has supported 292 points of entry (PoEs) and points of control (PoCs) as part of its regional…",
-  "ai_summary": "",
+  "ai_summary": "The International Organization for Migration (IOM) has issued Situation Report No",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2302,7 +2300,7 @@
   "url": "https://reliefweb.int/report/mali/mali-compte-rendu-cluster-education-decembre-2026-meeting-minutes",
   "time": "2026-12-18T14:10:29+00:00",
   "brief": "Country: Mali Sources: Education Cluster, Government of the Republic of Mali, Save the Children, UN Children's Fund Please refer to the attached file. Agenda 1. Suivi des recommandations de la dernière réunion ; 2. Présentation des données sur la fonctionnalité des écoles : mise…",
-  "ai_summary": "",
+  "ai_summary": "The Education",
   "tags": [
    "CONFLICT",
    "REGIONAL"
