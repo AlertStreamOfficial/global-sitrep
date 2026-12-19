@@ -500,7 +500,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.itv.com/news/calendar/2026-12-18/mystery-man-who-helped-brit-shot-in-krakow-attack-found&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1rvwFTY575IBVeCnSWHz60",
   "time": "2026-12-19T13:53:41+00:00",
   "brief": "Two men helped Harry that day. The man who helped save a tourist from York who was shot in the Krakow terror attack has come forward. Harry Marchant ...",
-  "ai_summary": "",
+  "ai_summary": "A man who helped save Harry Marchant, a tourist",
   "tags": [
    "TERRORISM"
   ],
@@ -627,7 +627,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "France deploys police nationwide ahead of cost-of-living protests",
+  "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
   "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
   "time": "2026-12-19T13:26:57+00:00",
   "brief": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
@@ -887,20 +887,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
-  "time": "2026-12-19T12:02:57+00:00",
-  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 16/12/2026 and was reported as lasting until 19/12/2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2648,6 +2634,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034586",
+  "time": "2026-12-18T00:01:16+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Côte d'Ivoire, until 19/12/2026.",
+  "ai_summary": "A forest fire started in Côte d'Ivoire on 16/12/2026 and lasted until 19/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
