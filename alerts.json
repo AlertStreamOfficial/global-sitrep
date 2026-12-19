@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+  "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "time": "2026-12-19T06:57:04+00:00",
+  "brief": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
   "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
@@ -11,6 +24,19 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "thn",
+  "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "time": "2026-12-19T06:49:06+00:00",
+  "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -3072,32 +3098,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-  "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-  "time": "2026-12-16T18:49:03+00:00",
-  "brief": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the…",
-  "ai_summary": "Cisco disclosed that a critical flaw, tracked as CVE-2026-131524 with a CVSS score of 10.0, is being actively exploited in its Secure Firewall ASA and FTD software. According to the excerpt, a remote attacker with no login access could exploit the bug to run code as root or crash the device.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-  "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-  "time": "2026-12-16T17:00:55+00:00",
-  "brief": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to…",
-  "ai_summary": "Germany's Federal Office for Information Security (BSI) has started showing warnings on the screens of Android devices infected with Keenadu, a backdoor preinstalled in the firmware and apps of low-cost tablets. The agency reportedly delivers these alerts by sending commands through the backdoor itself.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
