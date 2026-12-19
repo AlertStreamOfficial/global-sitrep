@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Senegal",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034628",
+  "time": "2026-12-19T12:05:36+00:00",
+  "brief": "On 15/12/2026, a forest fire started in Senegal, until 18/12/2026.",
+  "ai_summary": "A forest fire began in Senegal on 15 December 2026 and continued until 18 December 2026. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Senegal",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander - AP News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://apnews.com/article/russia-ukraine-war-kyiv-bombing-7008cb5ffaadd9a67defa278f8451f43&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2iYWuABoxri5hnhJADRqkI",
@@ -107,19 +121,6 @@
    "TERRORISM"
   ],
   "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-  "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-  "time": "2026-12-19T11:55:53+00:00",
-  "brief": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Spain",
   "region": "Europe"
  },
  {
@@ -641,20 +642,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Senegal",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034628",
-  "time": "2026-12-19T08:05:09+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Senegal, until 18/12/2026.",
-  "ai_summary": "A forest fire began in Senegal on 15 December 2026 and continued until 18 December 2026. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Senegal",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "IDF Raises West Bank Deployment After Unusual Security Alerts",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.haaretz.com/west-bank/2026-12-19/ty-article/.premium/idf-raises-west-bank-deployment-after-unusual-security-alert/000001a2-8ce8-d344-afb3-8cf952700000&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1-0gn-XWLPsarnl01LySoh",
@@ -955,6 +942,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+  "time": "2026-12-19T05:20:28+00:00",
+  "brief": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
+  "ai_summary": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA's AmericaFest. The headline reports that he cast himself apart from \"boring\" conservatives.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -1863,7 +1863,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034607",
   "time": "2026-12-18T16:01:56+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
+  "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
   "ai_summary": "A forest fire started in Australia on 16/12/2026 and was active until 18/12/2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
   "tags": [
    "SURGE",
@@ -2106,7 +2106,7 @@
   "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
   "time": "2026-12-18T14:32:14+00:00",
   "brief": "Country: Mozambique Source: Johanniter-Unfall-Hilfe Please refer to the attached file. Together with Associação h2n and Ayuda en Acción, Johanniter deliver integrated lifesaving assistance and strengthen community resilience. El Niño is increasing the risk of heavy rainfall and…",
-  "ai_summary": "",
+  "ai_summary": "Johanniter-Unfall-Hilfe, together with Associação h2n and Ayuda en Acción, has launched a humanitarian assistance project in Mozambique's Cabo Delgado province to deliver integrated lifesaving aid and strengthen community resilience. The excerpt notes that El Niño is increasing the risk of heavy rainfall, which is the context for the project.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2147,7 +2147,7 @@
   "url": "https://reliefweb.int/report/mali/mali-compte-rendu-cluster-education-decembre-2026-meeting-minutes",
   "time": "2026-12-18T14:10:29+00:00",
   "brief": "Country: Mali Sources: Education Cluster, Government of the Republic of Mali, Save the Children, UN Children's Fund Please refer to the attached file. Agenda 1. Suivi des recommandations de la dernière réunion ; 2. Présentation des données sur la fonctionnalité des écoles : mise…",
-  "ai_summary": "",
+  "ai_summary": "These meeting minutes from the Education Cluster in",
   "tags": [
    "CONFLICT",
    "REGIONAL"
