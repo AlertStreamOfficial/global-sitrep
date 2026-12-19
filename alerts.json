@@ -26,6 +26,32 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+  "time": "2026-12-19T15:11:58+00:00",
+  "brief": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+  "ai_summary": "Israeli forces have launched a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians. The headline frames the action as Israel tightening its grip on the territory, as reported by Jerusalem Daily.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+  "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+  "time": "2026-12-19T15:11:18+00:00",
+  "brief": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -1190,20 +1216,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-  "time": "2026-12-19T08:41:21+00:00",
-  "brief": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-  "ai_summary": "Israeli forces have launched a large-scale \"military operation\" in the occupied West Bank, according to the headline. The accompanying excerpt states that raids across the territory are disrupting life for more than two million people.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnn.com/2026/12/19/politics/inside-the-security-scramble-triggered-by-rumors-of-an-iranian-dirty-bomb-in-dc&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2wccXOYgzjNFspSfbq46va",
@@ -1228,19 +1240,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
-  "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
-  "time": "2026-12-19T08:31:49+00:00",
-  "brief": "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified 'security threats'.",
-  "ai_summary": "Israeli forces have closed 50 checkpoints and tightened movement restrictions across the occupied West Bank, according to the report. The army cited unspecified \"security threats\" as the reason for the measures.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
