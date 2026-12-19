@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
+  "time": "2026-12-19T05:16:58+00:00",
+  "brief": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
+  "ai_summary": "An earthquake of magnitude 5.5 and depth 35 km struck Guatemala on December 19, 2026, at 04:56 UTC, with an alert level of green. It potentially affected about 950 thousand people at MMI IV.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Guatemala",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bbc-world",
   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -64,20 +78,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Benin",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034627",
-  "time": "2026-12-19T04:03:00+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Benin, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Benin on 15/12/2026 and continued until 18/12/2026, according to the notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Benin",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1534,7 +1534,7 @@
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "Tom Fletcher, UN Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordin",
   "tags": [
    "CONFLICT",
    "REGIONAL"
