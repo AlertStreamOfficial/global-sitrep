@@ -66,6 +66,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "How did the Phoenix Park murders change public attitudes toward terrorism in Ireland?",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.britannica.com/biography/How-did-the-Phoenix-Park-murders-change-public-attitudes-toward-terrorism-in-Ireland&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1C_E12Gm2D-6b_EcKjQPXc",
+  "time": "2026-12-19T21:54:48+00:00",
+  "brief": "... terrorism . [1] This widespread condemnation of violence fundamentally altered the political landscape. [Charles Stewart Parnell](https://www ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ireland",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Police fire tear gas as anti-government protests sweep France",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
@@ -1502,19 +1515,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Wisconsin woman faces terrorist charge after allegedly threatening to blow up Green Bay bank",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wfrv.com/news/local-news/ashley-smith-bank-arrest/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1t_tarA4nhpnX9zfHjEdla",
-  "time": "2026-12-19T13:50:03+00:00",
-  "brief": "A Green Bay woman faces terrorist threat charges after allegedly telling US Bank employees she would blow the building up.",
-  "ai_summary": "A Green Bay, Wisconsin woman faces terrorist threat charges after allegedly telling U.S. Bank employees she would blow up the building. The charges stem from allegations that she made the threat to bank staff, as reported in the headline and excerpt.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -3108,7 +3108,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
   "time": "2026-12-16T16:00:47+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 16/12/2026 and was set to run until 19/12/2026, according to the excerpt. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
   "tags": [
    "SURGE",
    "REGIONAL"
