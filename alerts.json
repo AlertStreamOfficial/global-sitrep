@@ -1,29 +1,17 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-  "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-  "time": "2026-12-19T19:53:00+00:00",
-  "brief": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
+  "time": "2026-12-19T20:02:25+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "REGIONAL"
   ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Why does London say Wallahi?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
-  "time": "2026-12-19T19:52:46+00:00",
-  "brief": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
+  "country": "Ethiopia",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -161,7 +149,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
   "time": "2026-12-19T18:04:30+00:00",
   "brief": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-  "ai_summary": "",
+  "ai_summary": "China has canceled the premiere of *Dune* amid a controversy over a cost",
   "tags": [
    "SURGE"
   ],
@@ -643,20 +631,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-19T16:00:56+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1579,6 +1553,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
+  "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+  "time": "2026-12-19T11:55:53+00:00",
+  "brief": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
+  "ai_summary": "Real Madrid coach José Mourinho has ruled out a transfer for Brazil international Endrick despite the forward's concerns over playing time. Earlier this week, Endrick said he wanted to leave the club because he was not getting enough minutes.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Unusual West Bank security alert: residents told not to leave settlements",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/article/r1g7tq7bme&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3nQ0tuA6Z8oOUmR8usx-I_",
@@ -1603,6 +1590,19 @@
   ],
   "country": "Kuwait",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why is the world fighting over AI chips?",
+  "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+  "time": "2026-12-19T11:30:48+00:00",
+  "brief": "Governments are stopping shipments of advanced computer chips at borders.",
+  "ai_summary": "Governments are stopping shipments of advanced computer chips at their borders. The headline asks why the world is fighting over AI chips, but the excerpt does not explain the reasons behind these actions.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
