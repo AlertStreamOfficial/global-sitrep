@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-  "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-  "time": "2026-12-19T17:52:54+00:00",
-  "brief": "About 48m people lived in food-insecure households in the US, according to 2024 data from the US Department of Agriculture.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - KRMG",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://krmg.com/2026/12/19/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-a-military-commander/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1XD4Ei_wIQTKN2hzbnWRU2",
@@ -57,7 +44,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
   "time": "2026-12-19T17:22:24+00:00",
   "brief": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-  "ai_summary": "",
+  "ai_summary": "An explosion and fire broke out at a NIPCO gas station in Lagos on Saturday. The incident injured three people and dam",
   "tags": [
    "SURGE"
   ],
@@ -362,6 +349,19 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Gulf, Arab nations and organizations condemn Houthi strike on Saudi power station",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.com/saudi-arabia/gulf-arab-nations-and-organizations-condemn-houthi-strike-on-saudi-power-station-3017045&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Hmy43Mfvb1Vmm18ooiK9m",
+  "time": "2026-12-19T15:56:40+00:00",
+  "brief": "... terrorist attacks and hold their perpetrators accountable.” Jordan condemnation. In a foreign ministry statement, Jordan reiterated its 'absolute ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1451,6 +1451,20 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Proposed $7bn US weapons deal for Israel: What we know",
+  "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+  "time": "2026-12-19T11:03:33+00:00",
+  "brief": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
+  "ai_summary": "The United States is moving forward with a proposed $7bn in weapons sales to Israel. The move",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Ukraine names suspect in terrorist attack that killed Brig. Gen. Sirchenko",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.nv.ua/russian-war/kyiv-car-bombing-suspect-charged-police-release-video-of-dec-11-blast-50669492.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0AiuZLiXABt15pQ26UM9i9",
@@ -1540,19 +1554,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ukraine's SBU and police uncover circumstances of terrorist attack that killed three ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://glavnoe.in.ua/en/news-en/ukraines-sbu-and-police-uncover-circumstances-of-terrorist-attack-that-killed-three-ukrainian-servicemen&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3eM8KPNSjJlKyhJTC-PiQw",
-  "time": "2026-12-19T10:04:55+00:00",
-  "brief": "Suspect in Kyiv terrorist attack has left for Belarus · Four killed in central Kyiv: SBU launches terrorism investigation. Tags: terrorist attack . If ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2068,7 +2069,7 @@
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "In a statement dated 18 December 2026, UN Under-Secretary-",
   "tags": [
    "CONFLICT",
    "REGIONAL"
