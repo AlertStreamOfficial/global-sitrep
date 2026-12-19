@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Bolivia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+  "time": "2026-12-19T08:35:43+00:00",
+  "brief": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A flood in Bolivia began on 15/12/2026 and lasted until 18/12/2026, according to the last update. The event caused 0 deaths and 0 displaced people, and it was classified as a green alert.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Bolivia",
+  "region": "South America"
+ },
+ {
   "feed": "aj-all",
   "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
@@ -2058,7 +2072,7 @@
   "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
   "time": "2026-12-18T14:32:14+00:00",
   "brief": "Country: Mozambique Source: Johanniter-Unfall-Hilfe Please refer to the attached file. Together with Associação h2n and Ayuda en Acción, Johanniter deliver integrated lifesaving assistance and strengthen community resilience. El Niño is increasing the risk of heavy rainfall and…",
-  "ai_summary": "",
+  "ai_summary": "Johanniter-Unfall-Hilfe, together with Associação h2n and Ayuda en Acción, has launched a humanitarian assistance project in Mozambique's Cabo Delgado province to deliver integrated lifesaving assistance and strengthen community resilience. The excerpt states that El Niño is increasing the risk of heavy rainfall, though the text is cut off before describing further risks.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2269,20 +2283,6 @@
    "REGIONAL"
   ],
   "country": "Ecuador",
-  "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Bolivia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-  "time": "2026-12-18T11:34:39+00:00",
-  "brief": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A flood in Bolivia began on 15/12/2026 and lasted until 18/12/2026, according to the last update. The event caused 0 deaths and 0 displaced people, and it was classified as a green alert.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Bolivia",
   "region": "South America"
  },
  {
