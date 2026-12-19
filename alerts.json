@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+  "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+  "time": "2026-12-19T15:45:05+00:00",
+  "brief": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+  "ai_summary": "Two people were killed in an Israeli strike on southern Lebanon. The attack comes as UN peacekeepers prepare to leave the area, where Israel continues to occupy territory.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Ukrainian authorities charge suspect in deadly car bombing as Russia and Ukraine trade strikes",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3dsOFbjxGJT2JWUeNDoNF_",
@@ -83,7 +97,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
   "time": "2026-12-19T15:11:18+00:00",
   "brief": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-  "ai_summary": "",
+  "ai_summary": "A US soldier was convicted of wire fraud over bets he placed on Polymarket about Nicolas Maduro, though he was acquitted on other charges. Gannon Van Dyke faces up to 20 years in prison, with sentencing set for June 25 by a federal judge.",
   "tags": [
    "SURGE"
   ],
@@ -109,7 +123,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.com/world/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-a-military-commander-3017080&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw10eTLMj66dJjgH2VCP6Q3Y",
   "time": "2026-12-19T15:05:37+00:00",
   "brief": "KYIV: Ukraine's security service has charged a man with organizing a bombing in central Kyiv that killed a decorated Ukrainian commander and three ...",
-  "ai_summary": "",
+  "ai_summary": "Ukraine's security service has charged a man with organizing a bombing in central Kyiv that killed a decorated Ukrainian commander and three others. The excerpt is cut off, so further details about the suspect or the attack are not available.",
   "tags": [
    "TERRORISM"
   ],
@@ -1267,20 +1281,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-  "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-  "time": "2026-12-19T08:53:59+00:00",
-  "brief": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
-  "ai_summary": "Relatives of four Nepali peacekeepers killed in an Israeli attack on a UN post in southern Syria are mourning them and demanding account",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "US says thousands of Somali refugees could be deported - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/c60qjqldx1kxo&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2SFbwEHm-wd3V4ozr7zv3r",
@@ -1643,7 +1643,7 @@
   "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-19T01:13:58+00:00",
   "brief": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-  "ai_summary": "",
+  "ai_summary": "Abbas Mandegar, a designer who says he makes unsettling, spiky",
   "tags": [
    "SURGE"
   ],
@@ -1836,11 +1836,11 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
+  "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, No people affected in 100km.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583247",
   "time": "2026-12-18T20:04:55+00:00",
-  "brief": "On 12/18/2026 7:42:55 PM, an earthquake occurred in Central Mid-Atlantic Ridge potentially affecting [unknown]. The earthquake had Magnitude 5.5M, Depth:10km.",
-  "ai_summary": "",
+  "brief": "On 12/18/2026 7:42:55 PM, an earthquake occurred in Central Mid-Atlantic Ridge potentially affecting No people affected in 100km. The earthquake had Magnitude 5.5M, Depth:10km.",
+  "ai_summary": "A magnitude 5.5 earthquake with a depth of 10 km occurred on the Central Mid-Atlantic Ridge on December 18, 2026, at 19:42 UTC. The alert was rated green, and no people were reported affected within 100 km of the event.",
   "tags": [
    "SURGE",
    "REGIONAL"
