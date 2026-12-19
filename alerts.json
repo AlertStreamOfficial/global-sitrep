@@ -2448,7 +2448,7 @@
   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
   "time": "2026-12-18T05:18:19+00:00",
-  "brief": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are…",
+  "brief": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13…",
   "ai_summary": "Broadcom released updates on Thursday to fix 13 security vulnerabilities across VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical flaws that could allow arbitrary code execution on the system. The headline adds that these critical flaws could enable VM escape on hosts.",
   "tags": [
    "CYBER"
