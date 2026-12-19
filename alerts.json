@@ -1,6 +1,35 @@
 [
  {
   "feed": "aj-all",
+  "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+  "time": "2026-12-19T08:55:02+00:00",
+  "brief": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+  "ai_summary": "President",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+  "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+  "time": "2026-12-19T08:53:59+00:00",
+  "brief": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
   "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
   "time": "2026-12-19T08:41:21+00:00",
@@ -912,19 +941,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-  "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-  "time": "2026-12-19T01:08:07+00:00",
-  "brief": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-  "ai_summary": "A mudslide in the Peruvian Andes has raised the death toll to 21, according to the headline. Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Ards and North Down backs MARA and calls on Mid Ulster to demand end to dissident terrorism",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.uup.org/ards_and_north_down_backs_mara_and_calls_on_mid_ulster_to_demand_end_to_dissident_terrorism&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2XBE2fvPrw3vtrXmFgov-K",
@@ -949,20 +965,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-  "time": "2026-12-19T00:52:41+00:00",
-  "brief": "Trump threatens to pull US troops in meeting with South Korean leader",
-  "ai_summary": "Former",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1816,7 +1818,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034613",
   "time": "2026-12-18T16:02:51+00:00",
   "brief": "On 15/12/2026, a forest fire started in South Sudan, Central African Republic, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in South Sudan, Central African Republic, on 15/12/2026, according to the excerpt. The excerpt states that the fire lasted until 18/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
