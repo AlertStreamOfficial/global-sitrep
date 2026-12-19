@@ -67,6 +67,19 @@
   "region": "Africa"
  },
  {
+  "feed": "bbc-world",
+  "title": "Chinese premiere of Dune: Part Three cancelled",
+  "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-19T08:04:25+00:00",
+  "brief": "Cinemas in several Chinese cities have also pulled advance screenings.",
+  "ai_summary": "The Chinese premiere of *Dune: Part Three* has been cancelled. Cinemas in several",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
@@ -135,6 +148,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "US says thousands of Somali refugees could be deported",
+  "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-19T07:27:23+00:00",
+  "brief": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+  "ai_summary": "The US State Department has reportedly said that thousands of Somali refugees could be deported, claiming they present a \"persistent terrorist threat\" to the country. The headline and excerpt do not provide further details on the government's reasoning, the timeline, or any formal action taken.",
+  "tags": [
+   "SURGE",
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -272,7 +299,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctvnews.ca/world/article/us-designates-nihilist-group-maniac-murder-cult-a-foreign-terrorist-organization/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Yob3ZMJ2sv6zvoXrAaN6k",
   "time": "2026-12-19T06:33:02+00:00",
   "brief": "The United States on Friday designated neo-Nazi group the Maniac Murder Cult a foreign terrorist organization, taking aim at its acts of violence.",
-  "ai_summary": "",
+  "ai_summary": "The United States on Friday designated the neo-Nazi group Maniac Murder Cult as a foreign terrorist organization, citing its acts of violence. The headline characterizes the group as a \"nihilistic violent extremist\" organization.",
   "tags": [
    "TERRORISM"
   ],
@@ -311,7 +338,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, potentially affecting about 20,000 people at MMI IV. The event was given a green alert level in the headline.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1639,7 +1666,7 @@
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "In a statement dated 18",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1797,19 +1824,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "German states back commission to assess possible ban on far-right AfD",
-  "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T15:51:58+00:00",
-  "brief": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-  "ai_summary": "Twelve of Germany's 16 states have backed a commission to examine whether banning the far-right AfD party would be possible under the constitution. The headline reports that German states are backing this commission, and the excerpt confirms the number of states in support.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Germany",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2163,30 +2177,17 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "Justin Timberlake tells documentary he was abused as a toddler",
-  "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-18T12:49:23+00:00",
-  "brief": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-  "ai_summary": "Justin Timberlake told a TV documentary series about him that he was abused as a",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034599",
-  "time": "2026-12-18T12:03:12+00:00",
-  "brief": "On 15/12/2026, a forest fire started in Central African Republic, until 18/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 15/12/2026 and continued until 18/12/2026. The notification is labeled \"Green,\" but the provided information does not specify its meaning or describe the fire's size, cause, or impact.",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034601",
+  "time": "2026-12-18T12:03:31+00:00",
+  "brief": "On 15/12/2026, a forest fire started in South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire in South Sudan began on 15 December 2026 and was set to run until 18 December 2026, according to a notification with the headline \"Green forest fire notification.\" The headline's \"Green\" label is not explained in the excerpt, so its meaning cannot be determined from the provided text.",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
-  "country": "Central African Republic",
+  "country": "South Sudan",
   "region": "Africa"
  },
  {
