@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+  "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-19T23:05:29+00:00",
+  "brief": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
   "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
@@ -1825,19 +1838,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-  "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T03:33:24+00:00",
-  "brief": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-  "ai_summary": "The Trump administration has threatened a legal fight over a new Epstein law, and legal experts say this could delay the release of any new revelations in the case. The headline indicates that the path for releasing new Epstein files remains uncertain even with the new law in place.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
   "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-19T01:58:10+00:00",
@@ -2367,6 +2367,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034598",
+  "time": "2026-12-18T12:00:25+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire started in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt states the fire lasted until 18/12/2026, but it provides no further details about its size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
   "feed": "cisa",
   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -2592,20 +2606,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Côte d'Ivoire",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034586",
-  "time": "2026-12-18T00:01:16+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Côte d'Ivoire, until 19/12/2026.",
-  "ai_summary": "A forest fire started in Côte d'Ivoire on 16/12/2026 and lasted until 19/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Côte d'Ivoire",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Watch: Why is the US population growing at its lowest rate in history?",
   "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
@@ -2695,20 +2695,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034570",
-  "time": "2026-12-17T16:00:58+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -3022,6 +3008,34 @@
   "region": "North America"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034559",
+  "time": "2026-12-17T08:01:21+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
+  "ai_summary": "A forest fire in Australia started on 16/12/2026 and lasted until 18/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided information does not explain what \"green\" means in this context.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034558",
+  "time": "2026-12-17T08:01:12+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 16/12/2026 and lasted until 18/12/2026, according to the excerpt. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "bbc-world",
   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
   "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
@@ -3095,20 +3109,6 @@
   "time": "2026-12-16T20:02:06+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 17/12/2026.",
   "ai_summary": "A forest fire started in Australia on 16/12/2026 and continued until 17/12/2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
-  "time": "2026-12-16T16:00:47+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 16/12/2026 and was set to run until 19/12/2026, according to the excerpt. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
   "tags": [
    "SURGE",
    "REGIONAL"
