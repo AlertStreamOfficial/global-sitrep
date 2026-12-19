@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-  "time": "2026-12-19T16:46:55+00:00",
-  "brief": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
-  "ai_summary": "Protesters gathered outside Israel's London embassy to oppose an amended Israeli death penalty law. The headline identifies the demonstrators as Palestinian prisoners, though the excerpt does not specify their number or any further details of the protest.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "BJP slams CM Vijay over presence of Sri Lankan MP in govt event - OpIndia",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.opindia.com/news-updates/bjp-joseph-vijay-hizbullah-easter-sunday-bombing-accused/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2Xedh5vTSqtNGHkwUc3_Ei",
@@ -666,7 +653,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
+  "title": "France deploys police nationwide ahead of cost-of-living protests",
   "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
   "time": "2026-12-19T13:26:57+00:00",
   "brief": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
@@ -1490,6 +1477,21 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+  "time": "2026-12-19T08:55:02+00:00",
+  "brief": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+  "ai_summary": "Trump has threatened to withdraw US troops from South Korea over the trade deficit, according to the headline. The excerpt says he will pull the troops out unless the two countries reach a deal on trade and military costs.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
