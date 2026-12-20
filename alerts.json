@@ -26,20 +26,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-  "time": "2026-12-20T17:39:17+00:00",
-  "brief": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
-  "ai_summary": "The head of the World Health Organization called for a ceasefire during a visit to a district in eastern Democratic Republic of the Congo that is affected by Ebola. The excerpt does not provide further details about the visit or the ceasefire call.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Jordan executes nine convicted of terrorism crimes",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://sana.sy/en/middle-east/2370191/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2H8GTcj87twr4kmg9ZcfqL",
@@ -1115,6 +1101,21 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+  "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+  "time": "2026-12-20T11:22:57+00:00",
+  "brief": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in address as 75,000 supporters flood central Beirut.",
+  "ai_summary": "Hezbollah supporters, reported at 75,000, rallied in central Beirut near government headquarters while Secretary-General Naim Qassem delivered a defiant address. The rally comes amid an intensifying power struggle in Lebanon.",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Golan: There will not be a 'Netanyahu intifada' | The Times of Israel",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog_entry/golan-there-will-not-be-a-netanyahu-intifada/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1PIxB9rw7GIZ0I2R8-QOe3",
@@ -2013,7 +2014,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
   "time": "2026-12-19T05:16:58+00:00",
   "brief": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.5 and depth 35 km struck Guatemala on December 19, 2026, at 04:56 UTC, according to the headline. The excerpt states that it potentially affected 950 thousand people at MMI IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
