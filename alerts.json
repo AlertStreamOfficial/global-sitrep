@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-  "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-  "time": "2026-12-20T13:13:48+00:00",
-  "brief": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
   "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
@@ -24,33 +11,6 @@
    "POLITICS"
   ],
   "country": "Maldives",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-  "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-  "time": "2026-12-20T13:05:44+00:00",
-  "brief": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "India cricket board says funds recovered after bank cyberattack",
-  "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-  "time": "2026-12-20T13:01:20+00:00",
-  "brief": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "India",
   "region": "Asia"
  },
  {
@@ -155,12 +115,11 @@
   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
   "time": "2026-12-20T11:22:57+00:00",
-  "brief": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in televised address as supporters flood central Beirut.",
+  "brief": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
   "ai_summary": "Supporters of Hezbollah gathered in Riad al-Solh Square, near government headquarters, ahead of a televised address by Secretary-General Naim Qassem. The rally comes as a power struggle in Lebanon intensifies.",
   "tags": [
    "SURGE",
-   "POLITICS",
-   "REGIONAL"
+   "POLITICS"
   ],
   "country": "Lebanon",
   "region": "Middle East"
@@ -847,13 +806,26 @@
   "url": "https://reliefweb.int/report/yemen/yemen-market-and-trade-bulletin-november-2026-issued-20th-december-2026",
   "time": "2026-12-20T06:27:52+00:00",
   "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. SHORT-TERM OUTLOOK AND IMPLICATIONS ON FOOD SECURITY: Acute food insecurity in Yemen is projected to worsen through early-to-mid 2027 as import dependency, climate…",
-  "ai_summary": "",
+  "ai_summary": "The FAO's Yemen Market and Trade Bullet",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": "Yemen",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Heavy rain triggers powerful mudslide in Ecuador",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+  "time": "2026-12-20T06:26:42+00:00",
+  "brief": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
+  "ai_summary": "Heavy rain triggered a powerful mudslide in Ecuador, sweeping away streets and homes. Rescue workers are trying to find survivors.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -999,6 +971,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+  "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+  "time": "2026-12-20T05:44:55+00:00",
+  "brief": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+  "ai_summary": "Virat Kohli and Shubman Gill both scored centuries as India won the three-match ODI series against Sri Lanka. India lost the opening match but won the next two to take the series.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Jordanian authorities execute nine convicted terrorists | Emirates News Agency",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wam.ae/en/article/17l1t9n-jordanian-authorities-execute-nine-convicted&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1-hRpoy5gPbxaa8OenlR45",
@@ -1050,6 +1035,19 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+  "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+  "time": "2026-12-20T05:17:46+00:00",
+  "brief": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1907,7 +1905,7 @@
   "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan",
   "time": "2026-12-19T09:12:15+00:00",
   "brief": "Country: Sudan Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident and Humanitarian Coordinator in Sudan Sudan is facing a food and nutrition catastrophe, and the window to prevent further loss of life is rapidly closing. Humanitarian and development…",
-  "ai_summary": "",
+  "ai_summary": "A joint statement from the UN Office for the Coordination of Humanitarian Affairs and the UN Resident and Humanitarian Coordinator in Sudan warns that",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2177,7 +2175,7 @@
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "In a statement dated 18 December 2026, UN Under-Secretary-General",
   "tags": [
    "CONFLICT",
    "REGIONAL"
