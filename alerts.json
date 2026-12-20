@@ -13,6 +13,36 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Australia’s Department of Home Affairs hit by cyberattack",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+  "time": "2026-12-20T03:55:02+00:00",
+  "brief": "Australia’s most powerful government department has come under cyber attack.",
+  "ai_summary": "Australia's Department of Home Affairs, described as the country's most powerful government department, has been hit by a cyberattack. No further details about the attack, such as its source, scope, or impact, are provided.",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "CYBER"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US Vice President JD Vance jeered at conservative convention",
+  "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+  "time": "2026-12-20T03:47:48+00:00",
+  "brief": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Jordan hangs nine convicted of terrorism offenses - Arab News PK",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.pk/middle-east/jordan-hangs-nine-convicted-of-terrorism-offenses-3010519&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1yB4cqqqdlIJ04z8one2-F",
@@ -97,7 +127,7 @@
   "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
   "time": "2026-12-20T02:47:23+00:00",
   "brief": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
-  "ai_summary": "",
+  "ai_summary": "The headline asks whether a US military aircraft sale to Libya could unite its rival forces. The excerpt reports that Washington's proposed",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -151,7 +181,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/19/world-news/israel-foils-hamas-terror-plot-arrests-230-suspects-in-west-bank-operations/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2qCyo0XxV1x0CVKazl1bKm",
   "time": "2026-12-20T02:06:07+00:00",
   "brief": "... terrorist attack . AFP via Getty Images. “The counterterrorism campaign ... Hamas is the terrorist group behind the horrific Oct. 7 terrorist attacks ...",
-  "ai_summary": "",
+  "ai_summary": "Israel says it foiled a \"complex\" Hamas",
   "tags": [
    "TERRORISM"
   ],
@@ -874,33 +904,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-  "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-  "time": "2026-12-19T20:02:06+00:00",
-  "brief": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Saudi Arabia",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Spotify Wrapped: How much does it know about you?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-  "time": "2026-12-19T20:00:48+00:00",
-  "brief": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
-  "ai_summary": "Spotify Wrapped is an annual feature that turned users' personal listening data into a global marketing phenomenon. The headline asks how much Spotify knows about its users, but the excerpt does not address the extent of that data.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
