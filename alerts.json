@@ -14,20 +14,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Fourth infant dies from severe cold in Gaza",
-  "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-  "time": "2026-12-20T16:02:09+00:00",
-  "brief": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
@@ -128,7 +114,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
   "time": "2026-12-20T15:55:49+00:00",
   "brief": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-  "ai_summary": "",
+  "ai_summary": "The headline asks what US troops in South Korea cost and why Tr",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -161,6 +147,19 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Watertown Mall bomb threat deemed not credible, police say - WCVB",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wcvb.com/article/watertown-mall-evacuated-bomb-threat-report/74750598&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2f6NNQObMoyLa9eigv8Fbo",
+  "time": "2026-12-20T15:41:48+00:00",
+  "brief": "Watertown Mall was evacuated Saturday after a bomb threat report, and police later cleared the building.",
+  "ai_summary": "The Watertown Mall was evacuated Saturday following a bomb threat report. Police later cleared the building, and the threat was deemed not credible.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -258,6 +257,19 @@
   "region": "Europe"
  },
  {
+  "feed": "ga-terror",
+  "title": "Car blast kills two near Tehran in 'targeted assassination,' Iranian media say - CNN",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnn.com/2026/12/20/middleeast/iran-car-bombing-assassination-intl&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3MaKTST86Ut9ONw3kbdTji",
+  "time": "2026-12-20T15:17:54+00:00",
+  "brief": "Two people were killed when a vehicle exploded and caught fire near the Iranian capital, Tehran, on Sunday, according to multiple semi-official ...",
+  "ai_summary": "A vehicle exploded and caught fire near Tehran on Sunday, killing two people, according to multiple semi-official Iranian media outlets. The headline describes the blast as a \"targeted assassination,\" as reported by Iranian media.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
@@ -283,6 +295,19 @@
   ],
   "country": "Bangladesh",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "38 years after Flight 103 bombing , the fight for justice continues (Editorial Board Opinion)",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.syracuse.com/opinion/2026/12/38-years-after-flight-103-bombing-the-fight-for-justice-continues-editorial-board-opinion.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3LNOVA_eEjXkGF4D-_KrWV",
+  "time": "2026-12-20T15:02:18+00:00",
+  "brief": "A suspected bomb maker faces trial in Washington next month. Syracuse University's tributes to its 35 lost students endure.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -326,6 +351,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Poland builds bomb shelters as fears of Russian attack grow - DW News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/poland-builds-bomb-shelters-as-fears-of-russian-attack-grow/video-80257983&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1vHxo-MkI25ztaXvo-7cmP",
+  "time": "2026-12-20T14:35:40+00:00",
+  "brief": "Poland plans to spend nearly €4 billion building bomb shelters over the next five years, as Russia's ongoing war in Ukraine fuels fears of a ...",
+  "ai_summary": "Poland plans to spend nearly €4 billion on building bomb shelters over the next five years. The plan is driven by fears of a Russian attack, which have grown as Russia's war in Ukraine continues.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Poland",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Jordan executes three men over deadly church shooting - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cw144zz42exeo&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3J1Dbsk-g60_g8ndl-zksz",
   "time": "2026-12-20T14:21:54+00:00",
@@ -349,6 +387,32 @@
   ],
   "country": "India",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Putin's Men BOMB Ukraine-Bound Ships Near Odesa, Massive Overnight Assault Rocks Zelensky",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D3AgpX5DqSZY&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1vuYDrzsw3TrH0kRdefQDY",
+  "time": "2026-12-20T14:01:58+00:00",
+  "brief": "A deadly explosion at Serbia's Prva Iskra explosives factory is now at the centre of a major intelligence controversy.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Iran war live: Car bomb 'assassinates specialist' in blast west of Tehran - Al Jazeera",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2HU1Tl1cWYFsoTQagegE4L",
+  "time": "2026-12-20T13:49:41+00:00",
+  "brief": "Tensions with the US and Israel rise after Iranian media report the killing of a 'specialist' in a car bombing .",
+  "ai_summary": "Iranian media reported that a \"specialist\" was killed in a car bombing in a blast west of Tehran, according to an Al Jazeera live report. The excerpt states that the reported killing has raised tensions with the United States and Israel.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -414,6 +478,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Bombs cut power and water, but Kyiv's Christmas won't be dimmed - The Times",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thetimes.com/world/russia-ukraine-war/article/ukraine-kyiv-christmas-concert-despite-drones-jv80q6mgm&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3HtQes0mN88kCC51odfBPF",
+  "time": "2026-12-20T13:24:15+00:00",
+  "brief": "Bombs cut power and water, but Kyiv's Christmas won't be dimmed. Though daily Russian attacks have made it a front line, the Ukrainian capital is ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -699,6 +776,20 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "JD Vance booed and heckled at conservative conference in Arizona",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+  "time": "2026-12-20T10:34:46+00:00",
+  "brief": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
+  "ai_summary": "US Vice President JD Vance",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Jordan executes nine convicted of terrorism , including three over church attack - Al Arabiya",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.alarabiya.net/News/middle-east/2026/12/20/jordan-executes-nine-convicted-of-terrorism-including-three-over-church-attack&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0gadrEM-bbt-XlYai9zNRG",
@@ -739,6 +830,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Massachusetts Target temporarily evacuated after bomb threat as shoppers scramble before ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/boston/news/watertown-mall-target-bomb-threat-evacuated-massachusetts/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3gEDiZ3-74rzGuc68d7NGx",
+  "time": "2026-12-20T10:26:36+00:00",
+  "brief": "Holiday shopping at a Target in Watertown, Massachusetts, was interrupted Saturday due to a bomb threat.",
+  "ai_summary": "Shoppers at a Target in Watertown, Massachusetts, were temporarily evacuated on Saturday after a bomb threat interrupted holiday shopping. The headline indicates the evacuation occurred as shoppers were scrambling before a deadline, but the excerpt does not provide further details.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Bareilly man hacks wife to death, dies by suicide after dispute over younger son's vomiting",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hindustantimes.com/india-news/up-bareilly-man-hacks-wife-to-death-dies-by-suicide-after-dispute-over-younger-sons-vomiting-101797759659203.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2IY6B2fHjndYKf9uXZaZoy",
   "time": "2026-12-20T10:10:03+00:00",
@@ -762,6 +866,19 @@
    "REGIONAL"
   ],
   "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander | Hot ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hotsr.com/news/2026/dec/20/ukraine-charges-a-suspect-in-the-kyiv-car-bomb/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0YC7qbLbXjwUMmDN3HBgL9",
+  "time": "2026-12-20T10:04:16+00:00",
+  "brief": "KYIV, Ukraine — Ukraine's security service has charged a man with organizing a bombing in central Kyiv earlier this month that killed a decorated ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
   "region": "Europe"
  },
  {
@@ -823,6 +940,19 @@
   "time": "2026-12-20T09:21:53+00:00",
   "brief": "... attacked churches and tourist hotels in 2019. Also read: The inside story of the 9 suicide bombers behind Sri Lanka's savage Easter attacks.",
   "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Sri Lanka",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Sri Lanka army official arrested in connection with 2019 Easter Sunday bombings",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehindu.com/news/international/sri-lanka-army-official-arrested-in-connection-with-2019-easter-sunday-bombings/article71837727.ece&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Fu_O7w0O3-rFGcSQTFsnN",
+  "time": "2026-12-20T09:21:53+00:00",
+  "brief": "Sri Lankan Army official arrested over 2019 Easter bombings ; officials face charges for aiding attackers and ignoring prior Indian intelligence.",
+  "ai_summary": "A Sri Lankan Army official has been arrested in connection with the 2019 Easter",
   "tags": [
    "TERRORISM"
   ],
@@ -987,6 +1117,19 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Death Toll Reaches 2, with 5 Injured Following Paramotor Bombing Attack in Ramree",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.narinjara.com/news/detail/6b26d0ac3d381afddf871f1d&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw00c0HUyod2VfD_2FeneaZH",
+  "time": "2026-12-20T06:48:26+00:00",
+  "brief": "On the afternoon of December 19, the military junta carried out a bombing attack on the town of Ramree in Arakan (Rakhine) State using a motorized ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1174,6 +1317,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander - KRCG",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://krcgtv.com/news/nation-world/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-a-military-commander&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1r39cohmqPzSiit-hvHhoJ",
+  "time": "2026-12-20T04:25:31+00:00",
+  "brief": "Ukraine's SBU says it charged a 66-year-old suspect in the Dec. 11 Kyiv car bombing that killed a decorated commander and 3 others, ...",
+  "ai_summary": "Ukraine's SBU has charged a 66-year-old suspect in the December 11 car bombing in Kyiv that killed a decorated military commander and three others. The excerpt is cut off, so no further details about the suspect or the attack are available.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Jordan hangs nine convicted of terrorism offenses - ARAB NEWS",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.jp/en/middle-east/jordan-hangs-nine-convicted-of-terrorism-offenses-3001987&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1CSenxb0bQNfcVRhsH9mzd",
   "time": "2026-12-20T04:17:01+00:00",
@@ -1238,6 +1394,19 @@
   ],
   "country": "Ecuador",
   "region": "South America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Car bombing kills 2 in Iraq's Tikrit | Middle East News - Yeni Şafak English",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/car-bombing-kills-2-in-iraqs-tikrit-2880216&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1NUfcYRpsDccu_skQS_y5e",
+  "time": "2026-12-20T02:53:35+00:00",
+  "brief": "He said a number of shops were damaged in the bombing . There was no claim of responsibility for the attack. Iraqi forces had dislodged the Daesh ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1425,6 +1594,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pressdemocrat.com/2026/12/19/ukraine-charges-a-suspect-in-the-kyiv-car-bomb-that-killed-a-military-commander/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1Bce83E7IyrEHAeTx6hVWd",
+  "time": "2026-12-19T23:15:14+00:00",
+  "brief": "The Dec. 11 bombing , the highest-profile attack of its kind in Kyiv since Russia's full-scale invasion in February 2022, marks a new challenge for ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
@@ -1452,19 +1634,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Trump admin. moves to send Israel $7 billion in arms despite congressional pushback",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/international/article-918679&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0lT42A3eCAGcDHyjYpiBIc",
-  "time": "2026-12-19T22:34:12+00:00",
-  "brief": "The Times reported that the State Department formally notified Congress of the proposed transfers, including tens of thousands of heavy bombs and ...",
-  "ai_summary": "The Trump administration has moved to send Israel about $7 billion in arms despite pushback from Congress, according to a report in the Times. The State Department reportedly formally notified Congress of the proposed transfers, which include tens of thousands of heavy bombs, among other items.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "Death toll climbs to 20 in suicide bombing in NW Pakistan | Asia News - Yeni Şafak English",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/at-least-12-killed-in-election-rally-in-nw-pakistan-3436063&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0tbEdI2t4YhIL-zO8kZJpC",
   "time": "2026-12-19T22:31:40+00:00",
@@ -1475,19 +1644,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Israeli intel fed US assessment of Iranian dirty bomb , chemical threat to Washington - report",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/international/article-918708&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0QfunQvjVIKUyYwshhIthU",
-  "time": "2026-12-19T22:01:24+00:00",
-  "brief": "... bomb , CNN reported on Friday. The threat assessment combined ... bomb intelligence. Steven Cash, a former national security official with the ...",
-  "ai_summary": "According to a report, Israe",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -1504,58 +1660,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "'Every Euro Funds Bombs !': EU Lawmakers Launch Furious Attack on Russian Energy",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DH6zIRYPUgnU&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0DVMHn5FxtStl1NfR-mj_S",
-  "time": "2026-12-19T21:35:46+00:00",
-  "brief": "Members of the European Parliament erupt in a heated debate over Europe's reliance on Russian fossil fuels, with lawmakers demanding tougher ...",
-  "ai_summary": "Members of the European",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Netflix's New 7-Part Military Thriller Scores 767 Million Minutes Despite Bombing on Rotten ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://movieweb.com/trinity-netflix-nielsen-ratings/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3FfapZS2hSka0UW2Q3X9CE",
-  "time": "2026-12-19T21:31:49+00:00",
-  "brief": "Netflix's New 7-Part Military Thriller Scores 767 Million Minutes Despite Bombing on Rotten Tomatoes. Netflix Trinity Military Thriller streaming ...",
-  "ai_summary": "Netflix's",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "How did Britain use balloons to defend against low-level bombing during World War II?",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.britannica.com/technology/How-did-Britain-use-balloons-to-defend-against-low-level-bombing-during-World-War-II&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0dYzNb7EC9u7zIt8nnt5UJ",
-  "time": "2026-12-19T21:30:49+00:00",
-  "brief": "... bombing raids. [1] These large, oval-shaped, unmanned balloons were moored to the ground around major target areas using strong steel tethers ...",
-  "ai_summary": "Britain used large, oval-shaped, unmanned balloons moored to the ground by strong steel tethers around major target areas to defend against low-level bombing raids. The excerpt does not provide further details on how the balloons worked or how effective they were.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Jewish groups decry Ottawa's refusal to extradite professor found guilty of synagogue bombing",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://nationalpost.com/news/canada/jewish-groups-decry-ottawas-refusal-to-extradite-professor-found-guilty-of-synagogue-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2AXkRM_sulKgzjx9w2OkhR",
-  "time": "2026-12-19T20:49:31+00:00",
-  "brief": "Canada has refused France's extradition request for Hassan Diab three years after the Ottawa professor was found guilty of a 1980 synagogue bombing in ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
@@ -1567,45 +1671,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ukraine charges suspect over Kyiv car bombing that killed military commander",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unb.com.bd/category/World/ukraine-charges-suspect-over-kyiv-car-bombing-that-killed-military-commander/203161&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0lTJGVQ04_-W21OOlwcC0k",
-  "time": "2026-12-19T20:22:22+00:00",
-  "brief": "Ukraine's security service has charged a man accused of organising a car bombing in central Kyiv that killed a decorated military commander and ...",
-  "ai_summary": "Ukraine's security service has char",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Russian-born man charged with Ukraine bombing that killed military commander",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/19/world-news/russian-born-man-charged-with-ukraine-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1zYzR3tqryFQI7xjp6GUHF",
-  "time": "2026-12-19T20:10:37+00:00",
-  "brief": "Ukraine charged a man with organizing a Dec. 11 car bombing in Kyiv that killed a senior military commander and three others on Russian orders.",
-  "ai_summary": "Ukraine has charged a Russian-born man with organizing a December 11 car bombing in Kyiv that killed a senior military commander and three others, which Ukrainian authorities say was carried out on Russian orders. The charges were announced by Ukraine, and the excerpt provides no further details about the suspect or the investigation.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "'Pensioner' charged after Kyiv car bomb that killed decorated general - LBC",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lbc.co.uk/article/pensioner-charged-kyiv-car-bomb-5HjdphC_2/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1RZgPug9vberXB22k-hR_f",
-  "time": "2026-12-19T20:00:35+00:00",
-  "brief": "The suspect planted the car bomb under the orders of the Russian intelligence services, the SBU said.",
-  "ai_summary": "A pensioner has been charged over a car bomb in Kyiv that killed a decorated general. According to the SBU, the suspect planted the bomb on the orders of Russian intelligence services.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -1645,71 +1710,6 @@
   ],
   "country": "Turkey",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ukraine Charges a Suspect in the Kyiv Car Bomb That Killed a Military Commander",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.usnews.com/news/world/articles/2026-12-19/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-a-military-commander&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2Hz6vXMNGn9YLC2Dku1gef",
-  "time": "2026-12-19T18:30:55+00:00",
-  "brief": "KYIV, Ukraine (AP) — Ukraine's security service has charged a man with organizing a bombing in central Kyiv earlier this month that killed a ...",
-  "ai_summary": "Ukraine's security service has charged a man with organizing a bombing in central Ky",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctvnews.ca/world/article/ukraine-charges-a-suspect-in-the-kyiv-car-bomb-that-killed-a-military-commander/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3eNcp35pF9QRKjxwFtAsrF",
-  "time": "2026-12-19T18:29:40+00:00",
-  "brief": "Ukraine's security service has charged a man with organizing a bombing in central Kyiv earlier this month that killed a decorated Ukrainian ...",
-  "ai_summary": "Ukraine's security service has charged a man with organizing a car bombing in central Kyiv earlier this month that killed a decorated Ukrainian military commander. The excerpt is cut off, so no further details about the suspect, the bombing, or the commander can be confirmed.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Russian-born man, 66, charged over car bombing that killed Ukrainian general in central Kyiv",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailymail.com/news/article-16382181/Russian-charged-car-bomb-killed-Ukrainian-general.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1b6xqizbo7IG1CZ8TvLRHa",
-  "time": "2026-12-19T18:00:01+00:00",
-  "brief": "The suspect had planted the bomb on orders from Russian intelligence services and then fled to Belarus, the Security Service of Ukraine, known as the ...",
-  "ai_summary": "A 66-year-old Russian-born man has been charged over a car bombing in central Kyiv that killed a Ukrainian general. According to the Security Service of Ukraine, the suspect planted the bomb on orders from Russian intelligence services and then fled to Belarus.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ukraine charges suspect in deadly Kyiv car bombing - Egyptian Gazette",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://egyptian-gazette.com/world/ukraine-charges-suspect-in-deadly-kyiv-car-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2n30nhnhvES0Un9qZBHMcE",
-  "time": "2026-12-19T17:50:56+00:00",
-  "brief": "Ukraine's security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian ...",
-  "ai_summary": "Ukraine's security service has charged a man with organizing a b",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - KRMG",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://krmg.com/2026/12/19/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-a-military-commander/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1XD4Ei_wIQTKN2hzbnWRU2",
-  "time": "2026-12-19T17:37:59+00:00",
-  "brief": "... bomb on the orders of Russian intelligence services before fleeing to Belarus. The Dec. 11 bombing , the highest-profile attack of its kind in Kyiv ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
