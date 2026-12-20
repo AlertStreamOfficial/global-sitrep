@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T15:50:30+00:00",
+  "brief": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+  "ai_summary": "Ukraine says fresh strikes on the Crimean Bridge, which it calls Putin's bridge, have halted r",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Jordan executes 9 people convicted of terrorism , including 3 linked to church attack",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://today.lorientlejour.com/article/1558350/jordan-executes-9-people-convicted-of-terrorism-including-3-linked-to-church-attack.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1_HMVO-nQSyQQInsendJ5s",
@@ -70,7 +83,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
   "time": "2026-12-20T15:29:28+00:00",
   "brief": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-  "ai_summary": "",
+  "ai_summary": "Cuban President Díaz-Canel warned that any invaders would face \"hell on earth\" as reports of possible US military action circulated. The headline asks whether Trump will topple Cuba's communist government, but the excerpt does not confirm any such plan.",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -173,19 +186,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-20T14:42:11+00:00",
-  "brief": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-  "ai_summary": "Ukraine says fresh strikes on the Crimean Bridge, which it calls Putin's bridge, have halted r",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -2568,7 +2568,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.9 struck Indonesia at a depth of 104.467 km on December 18, 2026, at 07:06 UTC, with an alert level of green. The event potentially affected about 510 thousand people at Modified Mercalli Intensity (MMI) IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
