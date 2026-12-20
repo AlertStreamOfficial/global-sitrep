@@ -1,16 +1,45 @@
 [
  {
-  "feed": "bbc-world",
-  "title": "Chinese premiere of Dune: Part Three cancelled",
-  "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-20T03:56:01+00:00",
-  "brief": "Cinemas in several Chinese cities have also pulled advance screenings.",
-  "ai_summary": "The Chinese premiere of *Dune: Part Three* has been cancelled. Cinemas in several",
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
+  "time": "2026-12-20T04:02:49+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire started in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt indicates the fire lasted until 18/12/2026.",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "REGIONAL"
   ],
-  "country": "China",
-  "region": "Asia"
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034665",
+  "time": "2026-12-20T04:02:13+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 17/12/2026 and was set to last until 20/12/2026, according to a notification with the headline \"Green forest fire notification in South Sudan.\" The excerpt does not provide details on the fire's cause, size, location within South Sudan, or any impacts.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
+  "time": "2026-12-20T04:01:28+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -48,7 +77,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.pk/middle-east/jordan-hangs-nine-convicted-of-terrorism-offenses-3010519&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1yB4cqqqdlIJ04z8one2-F",
   "time": "2026-12-20T03:44:30+00:00",
   "brief": "Jordan executed nine individuals convicted of terrorism offenses on December 20, 2026, marking the country's largest mass execution in nearly a ...",
-  "ai_summary": "",
+  "ai_summary": "Jordan executed nine people convicted of terrorism offenses on December 20, 2026, according to an Arab News PK report. The excerpt describes it as the country's largest mass execution in nearly a number of years,",
   "tags": [
    "TERRORISM"
   ],
@@ -187,6 +216,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Serbia seeks international help to investigate factory explosion",
+  "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T02:00:53+00:00",
+  "brief": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -362,18 +405,18 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
-  "time": "2026-12-20T00:04:38+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt indicates the fire lasted until 18/12/2026.",
+  "feed": "bbc-world",
+  "title": "Police officers injured as Israel anti-government protests turn violent",
+  "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T00:05:23+00:00",
+  "brief": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+  "ai_summary": "",
   "tags": [
    "SURGE",
-   "REGIONAL"
+   "POLITICS"
   ],
-  "country": "Ethiopia",
-  "region": "Africa"
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -401,20 +444,6 @@
   ],
   "country": "Germany",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-20T00:00:50+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1697,20 +1726,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
-  "time": "2026-12-19T12:02:57+00:00",
-  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 16/12/2026 and continued until 19/12/2026, according to a notification. The notification is labeled \"Green,\" but the provided text does not explain what this designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Iran Says It Is Breaking US Naval Blockade as Ship Attacks Hit Monthly High - NewsCord",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://newscord.org/article/iran-says-it-is-breaking-us-naval-blockade-as-ship-attacks-hit-monthly-high--Story_20261219_1297fdd9&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0VhWItKXNtJZC_oNGCoO40",
@@ -2037,7 +2052,7 @@
   "url": "https://reliefweb.int/report/chad/tchad-rapport-de-situation-lac-ndeg3-30-novembre-2026",
   "time": "2026-12-18T19:05:55+00:00",
   "brief": "Country: Chad Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS Choléra : Aucun nouveau cas ni décès signalé depuis le 18 novembre. Malgré cette accalmie, la surveillance communautaire, la prévention et l’accès…",
-  "ai_summary": "",
+  "ai_summary": "The UN",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2542,7 +2557,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "On December 18, 2026, at 07:06 UTC, a magnitude 5.9 earthquake with a depth of 104.467 km struck Indonesia, potentially affecting 510 thousand people at MMI IV intensity. The headline classifies the event as green, indicating a low alert level.",
   "tags": [
    "SURGE",
    "REGIONAL"
