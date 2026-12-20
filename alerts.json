@@ -13,6 +13,33 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+  "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+  "time": "2026-12-20T11:22:57+00:00",
+  "brief": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
+  "ai_summary": "Supporters of Hezbollah gathered in Riad al-Solh Square, near government headquarters, ahead of a televised address by Secretary-General Naim Qassem. The rally comes as a power struggle in Lebanon intensifies.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+  "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+  "time": "2026-12-20T11:22:43+00:00",
+  "brief": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
+  "ai_summary": "Lebanon is debating the future of Hezbollah, which has been weakened, with supporters saying the group has filled gaps left by the state and critics arguing it has undermined government efforts. The excerpt presents these two opposing views without indicating how the debate will be resolved.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Golan: There will not be a 'Netanyahu intifada' | The Times of Israel",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog_entry/golan-there-will-not-be-a-netanyahu-intifada/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1PIxB9rw7GIZ0I2R8-QOe3",
@@ -1078,20 +1105,6 @@
   "region": "South America"
  },
  {
-  "feed": "aj-all",
-  "title": "5.7 magnitude earthquake hits eastern Turkiye",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-  "time": "2026-12-20T03:32:09+00:00",
-  "brief": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
-  "ai_summary": "A magnitude 5.7 earthquake struck Turkiye's Van province on Sunday morning, according to the report. Surveillance footage captured the moment the quake hit.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.durhamradionews.com/archives/221375&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0dRl3bLMho1nTKQQG24koR",
@@ -1116,19 +1129,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-  "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-  "time": "2026-12-20T03:14:20+00:00",
-  "brief": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Brazil",
-  "region": "South America"
  },
  {
   "feed": "reliefweb",
@@ -2204,7 +2204,7 @@
   "url": "https://reliefweb.int/report/ecuador/latin-america-caribbean-weekly-situation-update-18-december-2026",
   "time": "2026-12-18T18:08:02+00:00",
   "brief": "Countries: Ecuador, Aruba (The Netherlands), Barbados, Bonaire, Saint Eustatius and Saba (The Netherlands), Curaçao (The Netherlands), Dominica, Haiti, Paraguay, Peru, Saint Lucia, Trinidad and Tobago Source: UN Office for the Coordination of Humanitarian Affairs Please refer to…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs",
   "tags": [
    "CONFLICT",
    "REGIONAL"
