@@ -341,7 +341,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Jordan to execute three men for deadly church attack, state media say",
+  "title": "Jordan executes three men for deadly church attack",
   "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
   "time": "2026-12-20T00:54:42+00:00",
   "brief": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
@@ -1378,34 +1378,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034647",
-  "time": "2026-12-19T16:06:30+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Central African Republic, until 19/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 16/12/2026 and lasted until 19/12/2026. The notification is labeled \"Green,\" though the headline and excerpt do not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034646",
-  "time": "2026-12-19T16:06:27+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Central African Republic, until 19/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 16/12/2026 and was reported as lasting until 19/12/2026. The notification is labeled \"green,\" but the provided information does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610",
   "time": "2026-12-19T16:02:49+00:00",
@@ -1726,6 +1698,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
+  "time": "2026-12-19T12:02:57+00:00",
+  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 16/12/2026 and continued until 19/12/2026, according to a notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, location, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Iran Says It Is Breaking US Naval Blockade as Ship Attacks Hit Monthly High - NewsCord",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://newscord.org/article/iran-says-it-is-breaking-us-naval-blockade-as-ship-attacks-hit-monthly-high--Story_20261219_1297fdd9&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0VhWItKXNtJZC_oNGCoO40",
@@ -1824,7 +1810,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake with magnitude 5.7 and a depth of 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, potentially affecting about 20 thousand people at MMI IV. The earthquake was rated green on the alert scale.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2094,7 +2080,7 @@
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "In a statement dated 18 December 2026, Tom F",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2108,7 +2094,7 @@
   "url": "https://reliefweb.int/report/ecuador/latin-america-caribbean-weekly-situation-update-18-december-2026",
   "time": "2026-12-18T18:08:02+00:00",
   "brief": "Countries: Ecuador, Aruba (The Netherlands), Barbados, Bonaire, Saint Eustatius and Saba (The Netherlands), Curaçao (The Netherlands), Dominica, Haiti, Paraguay, Peru, Saint Lucia, Trinidad and Tobago Source: UN Office for the Coordination of Humanitarian Affairs Please refer to…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Hum",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2190,7 +2176,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-13-december-2026",
   "time": "2026-12-18T15:26:46+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: International Organization for Migration Please refer to the attached file. Across affected and priority preparedness countries, IOM has supported 292 points of entry (PoEs) and points of control (PoCs) as part of its regional…",
-  "ai_summary": "",
+  "ai_summary": "The International Organization for Migration (IOM) has issued Situation Report No. 31, covering",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2720,6 +2706,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034570",
+  "time": "2026-12-17T16:00:58+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "thn",
