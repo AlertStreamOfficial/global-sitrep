@@ -1,5 +1,75 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
+  "time": "2026-12-20T16:03:25+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire in Ethiopia and South Sudan was reported as starting on 16/12/2026 and lasted until 18/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
+  "time": "2026-12-20T16:02:06+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 17 December 2026 and continued until 20 December 2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
+  "time": "2026-12-20T16:01:53+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 17 December 2026 and was set to run until 20 December 2026. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
+  "time": "2026-12-20T16:01:27+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
+  "time": "2026-12-20T16:00:32+00:00",
+  "brief": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 19/12/2026 and was set to continue until 20/12/2026, according to the notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
@@ -11,6 +81,46 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Hidden In Plain Sight | True Crime Reports",
+  "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+  "time": "2026-12-20T15:58:26+00:00",
+  "brief": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+  "time": "2026-12-20T15:57:23+00:00",
+  "brief": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
+  "ai_summary": "Reuters reported, based on its investigation, that Israel has allegedly provided funds to anti-Hamas militias operating in Gaza. The headline frames this as Israel funding Palestinian militias to fight Hamas, though the excerpt describes the funding as alleged.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+  "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+  "time": "2026-12-20T15:55:49+00:00",
+  "brief": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -39,6 +149,32 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+  "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+  "time": "2026-12-20T15:40:39+00:00",
+  "brief": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
+  "ai_summary": "The",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+  "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+  "time": "2026-12-20T15:38:12+00:00",
+  "brief": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
+  "ai_summary": "England beat South Africa by 218 runs in the first Test to take a 1-0 series lead. Gus Atkinson took 4-51 as England claimed the convincing win on day four of the match.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Terrorism Update Details - at-least-seven- terrorists -two-civilian-and-one-sf-personnel-killed ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.satp.org/terrorism-update/at-least-seven-terrorists-two-civilian-and-one-sf-personnel-killed-in-separate-incidents-in-balochistan&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw22Oze0PsOJSKXtZ4r9TMh0",
@@ -63,6 +199,21 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+  "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+  "time": "2026-12-20T15:29:28+00:00",
+  "brief": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -387,34 +538,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
-  "time": "2026-12-20T12:04:28+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire in Ethiopia and South Sudan was reported as starting on 16/12/2026 and lasted until 18/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-20T12:01:36+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Jordan Hangs Nine Convicted of Terrorism Offenses",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2qCkMPxaxQUtwjz4hkef6_",
@@ -445,7 +568,7 @@
   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
   "time": "2026-12-20T11:22:57+00:00",
-  "brief": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in televised address as supporters flood central Beirut.",
+  "brief": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in address as 75,000 supporters flood central Beirut.",
   "ai_summary": "Supporters of Hezbollah gathered in Riad al-Solh Square, near government headquarters, ahead of a televised address by Secretary-General Naim Qassem. The rally comes as a power struggle in Lebanon intensifies.",
   "tags": [
    "SURGE",
@@ -642,34 +765,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-  "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-  "time": "2026-12-20T10:05:09+00:00",
-  "brief": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
-  "ai_summary": "A severe storm is threatening Christmas travel on the US East Coast, according to the headline. The accompanying excerpt adds that severe weather is sweeping across the United States and poses a risk of travel disruptions over the holiday period.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "War and poverty put pregnant women’s lives at risk in Yemen",
-  "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-  "time": "2026-12-20T10:01:03+00:00",
-  "brief": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
-  "ai_summary": "Conflict and economic hardship in Yemen are putting pregnant women's lives at risk, according to the report. As fighting intensifies and economic challenges continue, many women cannot access prenatal care.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Jordan executes 9 people convicted of terrorism -related crimes - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DDrrXUgR9M0E&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1DCuDpAwAV5Af6YO45thGc",
@@ -694,19 +789,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-  "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-  "time": "2026-12-20T09:38:58+00:00",
-  "brief": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
-  "ai_summary": "Palestinian families in the East Jerusalem neighbourhood of Sheikh Jarrah continue to face an uphill battle to remain in their homes, according to the headline. Five years after a global campaign temporarily halted evictions there, the state and settlers are again pursuing them, per the excerpt.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -735,20 +817,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-  "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-  "time": "2026-12-20T09:24:33+00:00",
-  "brief": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Saudi Arabia",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Sri Lanka army official arrested in connection with 2019 Easter Sunday bombings",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehindu.com/news/international/sri-lanka-army-official-arrested-in-connection-with-2019-easter-sunday-bombings/article71837727.ece&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3Fu_O7w0O3-rFGcSQTFsnN",
@@ -760,32 +828,6 @@
   ],
   "country": "Sri Lanka",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Belgian students protest police brutality and tuition fees",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-  "time": "2026-12-20T09:20:18+00:00",
-  "brief": "Belgian students protest police brutality and tuition fees",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
-  "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
-  "time": "2026-12-20T09:18:24+00:00",
-  "brief": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1736,20 +1778,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034646",
-  "time": "2026-12-19T16:06:27+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Central African Republic, until 19/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 16/12/2026 and lasted until 19/12/2026. The notification is labeled \"green,\" but the headline and excerpt provide no further details about the fire's size, location, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610",
   "time": "2026-12-19T16:02:49+00:00",
@@ -1874,19 +1902,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Afghan Shi'ite Muslim men carry the coffin of one of the victims of Monday's suicide attack at ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/afghan-shiite-muslim-men-carry-the-coffin-of-one-of-the-victims-of-mondays-suicide-attack-at-the-mosque-in-kabul-afghanistan/dGFnOnJldXRlcnMuY29tLDIwMTY6bmV3c21sX1MxQUVVT01CVlFBQQ%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMTc6bmV3c21sX1JDMTNEODAxNjNEMA%26position%3D2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1o_KsjUW_0e9VLPjxeCh8h",
-  "time": "2026-12-19T15:04:20+00:00",
-  "brief": "Afghan Shi'ite Muslim men carry the coffin of one of the victims of Monday's suicide attack at the mosque, in Kabul, Afghanistan November 23, ...",
-  "ai_summary": "Afghan Shi'ite",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
   "title": "Baghaei Questions U.S. War After Airman's Death by Suicide , Minab Attack - ISNA",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.isna.ir/news/1405092819340/Baghaei-Questions-U-S-War-After-Airman-s-Death-by-Suicide-Minab&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw36qlv-t9t8rkbfUB6EsXpk",
   "time": "2026-12-19T14:18:52+00:00",
@@ -1897,6 +1912,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Boko Haram kills hundreds in assault on Baga - CSW",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.csw.org.uk/zh/%25E6%258C%2589/boko-haram-kills-hundreds-in-assault-on-baga-2440/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3TFMMJPc-BwnW3F2TexdWV",
+  "time": "2026-12-19T13:47:54+00:00",
+  "brief": "On 10 January, a suicide bomb attack , in which explosives were strapped to a ten year-old girl, killed at least 16 people and injured over 20 people.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -3032,20 +3060,6 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034559",
-  "time": "2026-12-17T08:01:21+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
-  "ai_summary": "A forest fire in Australia started on 16/12/2026 and was reported as continuing until 18/12/2026. The headline also refers to a \"green\" forest fire",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034558",
   "time": "2026-12-17T08:01:12+00:00",
   "brief": "On 16/12/2026, a forest fire started in Australia, until 18/12/2026.",
@@ -3110,20 +3124,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034529",
-  "time": "2026-12-16T20:02:06+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 17/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 16 December 2026 and was active until 17 December 2026. The headline describes it as a \"green\" forest fire notification, but the provided information does not explain what that label means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "cisa",
