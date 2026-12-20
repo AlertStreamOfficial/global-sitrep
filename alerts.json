@@ -28,6 +28,20 @@
  },
  {
   "feed": "aj-all",
+  "title": "Why are US servicemen leaving the military?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+  "time": "2026-12-20T01:12:41+00:00",
+  "brief": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
   "title": "Iraqi militias protest government disarmament order",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
   "time": "2026-12-20T01:00:05+00:00",
@@ -274,6 +288,19 @@
   "time": "2026-12-19T22:34:12+00:00",
   "brief": "The Times reported that the State Department formally notified Congress of the proposed transfers, including tens of thousands of heavy bombs and ...",
   "ai_summary": "The Trump administration has moved to send Israel about $7 billion in arms despite pushback from Congress, according to a report in the Times. The State Department reportedly formally notified Congress of the proposed transfers, which include tens of thousands of heavy bombs, among other items.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Israel, India face same challenges from cross-border terrorism : Israeli Consul General backs ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/world/asia/israel-india-face-same-challenges-from-cross-border-terrorism-israeli-consul-general-backs-amit-shahs-remarks20261219160039/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3kvDhghO-LGF2DMOuCKYNt",
+  "time": "2026-12-19T22:33:53+00:00",
+  "brief": "... terrorism strikes with those of Israel and the United States, saying that both India and Israel face similar challenges from terrorism and must ...",
+  "ai_summary": "",
   "tags": [
    "TERRORISM"
   ],
@@ -1029,19 +1056,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Gas station explosion injures several and destroys cars in Nigeria",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-  "time": "2026-12-19T17:22:24+00:00",
-  "brief": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Union Home Minister Amit Shah highlighted the government's efforts against terrorism and ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DhI04BuTE4r/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2A32GXMDNZfSAgmrNsl9A6",
@@ -1493,19 +1507,6 @@
   ],
   "country": "Japan",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Eleven Detainees, Including Seven “Named Terrorism Defendants”, Removed from Harsh ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://borkena.com/ethiopia-eleven-detainees-including-seven-named-terrorism-defendants-removed-from-harsh-tanker-wing/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3_ZKCQLsrB8dxYQuKdq24N",
-  "time": "2026-12-19T15:07:38+00:00",
-  "brief": "The group includes eight defendants facing terrorism charges linked to the conflict in the Amhara region. On Friday, December 18, 2026, prison ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2279,7 +2280,7 @@
   "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
   "time": "2026-12-18T14:32:14+00:00",
   "brief": "Country: Mozambique Source: Johanniter-Unfall-Hilfe Please refer to the attached file. Together with Associação h2n and Ayuda en Acción, Johanniter deliver integrated lifesaving assistance and strengthen community resilience. El Niño is increasing the risk of heavy rainfall and…",
-  "ai_summary": "",
+  "ai_summary": "Johanniter-Unfall-Hilfe, together with Associação h2n and Ayuda en Acción, has launched a humanitarian assistance project in Mozambique's Cabo Delgado province to deliver integrated lifesaving assistance and strengthen community resilience. The excerpt states that El Niño is increasing the risk of heavy rainfall, though the excerpt is cut off and does not provide further details on the risks.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
