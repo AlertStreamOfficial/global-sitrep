@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Nine Months of Lies",
-  "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
-  "time": "2026-12-20T14:51:39+00:00",
-  "brief": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Georgia",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -735,6 +722,19 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
+  "url": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
+  "time": "2026-12-20T07:43:34+00:00",
+  "brief": "Should Head agree to the reported offer, it would go down as the biggest deal in global franchise cricket history.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1875,16 +1875,16 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.sfchronicle.com/news/world/article/ukraine-charges-suspect-in-kyiv-car-bomb-that-22588999.php&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw371CgHP7laxml9Si6i-PaS",
-  "time": "2026-12-19T14:59:49+00:00",
-  "brief": "... bomb on the orders of Russian intelligence services. He fled to Belarus, the SBU said. The Dec. 11 bombing , the highest-profile attack of its kind ...",
-  "ai_summary": "Uk",
+  "title": "Baghaei Questions U.S. War After Airman's Death by Suicide , Minab Attack - ISNA",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.isna.ir/news/1405092819340/Baghaei-Questions-U-S-War-After-Airman-s-Death-by-Suicide-Minab&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw36qlv-t9t8rkbfUB6EsXpk",
+  "time": "2026-12-19T14:18:52+00:00",
+  "brief": "Baghaei Questions U.S. War After Airman's Death by Suicide , Minab Attack . Iranian Foreign Ministry spokesperson Esmaeil Baghaei reacted on X to ...",
+  "ai_summary": "",
   "tags": [
    "TERRORISM"
   ],
-  "country": "Ukraine",
-  "region": "Europe"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -2341,7 +2341,7 @@
   "url": "https://reliefweb.int/report/south-sudan/multi-cluster-advocacy-saving-lives-2027-means-doing-things-differently",
   "time": "2026-12-18T14:44:23+00:00",
   "brief": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file. KEY MESSAGES Needs are rising as funding falls. In 2027, 8.7 million people will need food security and livelihoods assistance, 9.2 million health assistance, 9.08 million WASH assistance and 5.9…",
-  "ai_summary": "",
+  "ai_summary": "The Nutrition Cluster's multi-cluster",
   "tags": [
    "CONFLICT",
    "REGIONAL"
