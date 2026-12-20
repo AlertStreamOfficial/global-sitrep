@@ -1,5 +1,18 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+  "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+  "time": "2026-12-20T16:17:54+00:00",
+  "brief": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
@@ -12,6 +25,20 @@
   ],
   "country": "Ethiopia",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Fourth baby dies from severe cold in Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+  "time": "2026-12-20T16:02:09+00:00",
+  "brief": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -763,33 +790,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Pakistan and India summon diplomats over border incident",
-  "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-  "time": "2026-12-20T10:38:22+00:00",
-  "brief": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
-  "ai_summary": "Pakistan and India have summoned each other's diplomats over a border incident. Islamabad rejects New Delhi's claims of cross-border infilt",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "JD Vance booed and heckled at conservative conference in Arizona",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-  "time": "2026-12-20T10:34:46+00:00",
-  "brief": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
-  "ai_summary": "US Vice President JD Vance",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Jordan executes nine convicted of terrorism , including three over church attack - Al Arabiya",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.alarabiya.net/News/middle-east/2026/12/20/jordan-executes-nine-convicted-of-terrorism-including-three-over-church-attack&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0gadrEM-bbt-XlYai9zNRG",
@@ -874,7 +874,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hotsr.com/news/2026/dec/20/ukraine-charges-a-suspect-in-the-kyiv-car-bomb/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0YC7qbLbXjwUMmDN3HBgL9",
   "time": "2026-12-20T10:04:16+00:00",
   "brief": "KYIV, Ukraine — Ukraine's security service has charged a man with organizing a bombing in central Kyiv earlier this month that killed a decorated ...",
-  "ai_summary": "",
+  "ai_summary": "Ukraine's security service has charged a man with organizing a bombing in central Kyiv",
   "tags": [
    "TERRORISM"
   ],
@@ -1401,7 +1401,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/car-bombing-kills-2-in-iraqs-tikrit-2880216&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1NUfcYRpsDccu_skQS_y5e",
   "time": "2026-12-20T02:53:35+00:00",
   "brief": "He said a number of shops were damaged in the bombing . There was no claim of responsibility for the attack. Iraqi forces had dislodged the Daesh ...",
-  "ai_summary": "",
+  "ai_summary": "A car bombing in Tikrit, Iraq, killed two people, and a number of shops were damaged in the blast. No group has claimed responsibility for the attack, which occurred after Iraqi forces had dislodged Daesh from the city.",
   "tags": [
    "TERRORISM"
   ],
