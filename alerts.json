@@ -1956,6 +1956,20 @@
   "region": "Asia"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
+  "time": "2026-12-19T12:02:57+00:00",
+  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 16/12/2026 and continued until 19/12/2026, according to a notification headlined \"Green forest fire notification.\" The headline's \"green\" label is not explained in the excerpt, so its meaning cannot be determined from the provided text.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "Joint statement: Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan",
   "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan",
@@ -3115,17 +3129,17 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
-  "time": "2026-12-16T21:19:55+00:00",
-  "brief": "On 12/16/2026 9:13:03 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.7M, Depth:146km.",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
+  "time": "2026-12-16T16:00:47+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "cisa",
@@ -3140,20 +3154,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
-  "time": "2026-12-16T01:12:49+00:00",
-  "brief": "On 12/16/2026 1:00:47 AM, an earthquake occurred in Bonin Islands, Japan Region potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:550.078km.",
-  "ai_summary": "A magnitude 5.7 earthquake struck the Bonin Islands region of Japan at 01:00 UTC on December 16, 2026, at a depth of 550.078 km. According to the report, no people were affected within 100 km of the epicenter.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Japan",
-  "region": "Asia"
  },
  {
   "feed": "cisa",
