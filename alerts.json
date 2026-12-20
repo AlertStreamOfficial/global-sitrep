@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
+  "time": "2026-12-20T01:17:39+00:00",
+  "brief": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+  "ai_summary": "An earthquake of magnitude 5.8 and depth 10 km struck the South Sandwich Islands region on December 20, 2026, at 01:00 UTC, as reported in the headline. The excerpt states that it occurred at 1:00:18 AM and may have affected an area that is unspecified in the source.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
   "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
@@ -11,20 +25,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Why are US servicemen leaving the military?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-  "time": "2026-12-20T01:12:41+00:00",
-  "brief": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -1029,6 +1029,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Gas station explosion injures several and destroys cars in Nigeria",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+  "time": "2026-12-19T17:22:24+00:00",
+  "brief": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Union Home Minister Amit Shah highlighted the government's efforts against terrorism and ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DhI04BuTE4r/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2A32GXMDNZfSAgmrNsl9A6",
@@ -1722,7 +1735,7 @@
   "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan",
   "time": "2026-12-19T09:12:15+00:00",
   "brief": "Country: Sudan Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident and Humanitarian Coordinator in Sudan Sudan is facing a food and nutrition catastrophe, and the window to prevent further loss of life is rapidly closing. Humanitarian and development…",
-  "ai_summary": "",
+  "ai_summary": "A joint statement from the UN Office for the Coordination of Humanitarian Affairs and the UN Resident and",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2017,7 +2030,7 @@
   "url": "https://reliefweb.int/report/chad/tchad-rapport-de-situation-lac-ndeg3-30-novembre-2026",
   "time": "2026-12-18T19:05:55+00:00",
   "brief": "Country: Chad Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS Choléra : Aucun nouveau cas ni décès signalé depuis le 18 novembre. Malgré cette accalmie, la surveillance communautaire, la prévention et l’accès…",
-  "ai_summary": "",
+  "ai_summary": "The UN",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2148,20 +2161,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034607",
-  "time": "2026-12-18T16:01:56+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "reliefweb",
