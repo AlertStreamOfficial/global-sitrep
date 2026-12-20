@@ -450,7 +450,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
   "time": "2026-12-20T01:17:39+00:00",
   "brief": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "A magnitude 5.8 earthquake with a depth of 10 km occurred in the South Sandwich Islands region on December 20, 2026, at 1:00 UTC. The alert was rated green, and the potentially affected area is listed as unknown.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1406,6 +1406,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Journalists identify Russian pilots who boast online about bombing Ukraine",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.nv.ua/russian-war/russian-su-34-pilots-popov-kolyadny-boast-online-of-attacks-on-ukraine-50669507.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3FETd9wMBkgAqSRptr3vnh",
+  "time": "2026-12-19T16:45:41+00:00",
+  "brief": "OCCRP and Toronto Television identify Su-34 pilot-bloggers accused of KAB bomb attacks on Ukraine.",
+  "ai_summary": "Investigative outlets OCCRP and Toronto Television have identified Su-34 pilots who posted about their activities online and are accused of dropping KAB guided bombs on Ukraine. The report centers on pilots who boasted on social media about these alleged bombing attacks.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "BJP slams CM Vijay over presence of Sri Lankan MP in govt event - OpIndia",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.opindia.com/news-updates/bjp-joseph-vijay-hizbullah-easter-sunday-bombing-accused/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2Xedh5vTSqtNGHkwUc3_Ei",
   "time": "2026-12-19T16:41:51+00:00",
@@ -1416,19 +1429,6 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general - BBC",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cm62p2r1109wo&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2jeTQV4KdmeACsBNHeTfrt",
-  "time": "2026-12-19T16:27:43+00:00",
-  "brief": "Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week. Ukraine's security service SBU ...",
-  "ai_summary": "Ukraine's security service (SBU) says it has identified a suspect in a car bomb that killed a senior general in Kyiv last week. The excerpt is cut off, so no further details about the suspect, the general, or the attack are available.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1865,7 +1865,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, with a green alert level. It potentially affected about 20 thousand people at Modified Mercalli Intensity (MMI) IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
