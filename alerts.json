@@ -1,19 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "Fire kills furniture factory workers in India",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-  "time": "2026-12-20T14:04:24+00:00",
-  "brief": "Fire kills furniture factory workers in India",
-  "ai_summary": "A",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
   "title": "US border security chief vows to ramp up ICE arrests next year",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
   "time": "2026-12-20T13:35:36+00:00",
@@ -558,7 +545,7 @@
   "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
   "time": "2026-12-20T09:02:03+00:00",
   "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of…",
-  "ai_summary": "",
+  "ai_summary": "O",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -814,6 +801,19 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
+  "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
+  "time": "2026-12-20T06:59:54+00:00",
+  "brief": "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2342,7 +2342,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-rapport-mensuel-sur-les-deplacements-est-de-la-rdc-novembre-2026",
   "time": "2026-12-18T14:53:50+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Points saillants des tendances pour le mois de novembre Les conflits armés et la dégradation de la situation sécuritaire demeurent les principaux facteurs de déplacement dans l’Est…",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
