@@ -1,5 +1,73 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
+  "time": "2026-12-20T00:04:38+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire began in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt indicates the fire lasted until 18/12/2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
+  "time": "2026-12-20T00:00:50+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why has Nigeria’s national power grid crashed again?",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+  "time": "2026-12-19T23:48:26+00:00",
+  "brief": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+  "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+  "time": "2026-12-19T23:46:30+00:00",
+  "brief": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+  "ai_summary": "Seven people were killed and more than 60 injured when Bangladeshi security forces opened fire to disperse supporters of former Prime Minister Sheikh Hasina who were blocking highways in central Bangladesh. The clashes between Hasina's supporters and security forces left seven dead.\n\nNote: The excerpt and headline do not explicitly name Hasina as \"former Prime Minister,\" so that description comes from general knowledge rather than the provided text. Strictly from",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran claims the US is arming dissidents. Is it true?",
+  "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+  "time": "2026-12-19T23:44:32+00:00",
+  "brief": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+  "ai_summary": "Iran has claimed",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "UN set for caretaker leader: Here’s what we know",
   "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
@@ -331,20 +399,6 @@
   "region": "Europe"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
-  "time": "2026-12-19T20:12:20+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire began in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt indicates the fire lasted until 18/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Russian-born man charged with Ukraine bombing that killed military commander",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/19/world-news/russian-born-man-charged-with-ukraine-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1zYzR3tqryFQI7xjp6GUHF",
@@ -369,20 +423,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-19T20:02:25+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1413,19 +1453,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-  "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-  "time": "2026-12-19T15:11:18+00:00",
-  "brief": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Eleven Detainees, Including Seven “Named Terrorism Defendants”, Removed from Harsh ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://borkena.com/ethiopia-eleven-detainees-including-seven-named-terrorism-defendants-removed-from-harsh-tanker-wing/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3_ZKCQLsrB8dxYQuKdq24N",
@@ -1476,32 +1503,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Liverpool 2-1 Tottenham Hotspur: Premier League – as it happened",
-  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
-  "time": "2026-12-19T14:30:00+00:00",
-  "brief": "All the updates as Liverpool provisionally move up to third with a 2-1 win at Anfield over Tottenham Hotspur.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-  "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-  "time": "2026-12-19T14:28:08+00:00",
-  "brief": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
-  "ai_summary": "Young players across the US are filling mahjong tables, and they say the game gives them a good reason to put down their phones, look up, and talk. The excerpt frames this as a mahjong revival among young Americans, though it does not provide further details such as scale or specific reasons beyond social interaction.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2276,7 +2277,7 @@
   "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
   "time": "2026-12-18T14:32:14+00:00",
   "brief": "Country: Mozambique Source: Johanniter-Unfall-Hilfe Please refer to the attached file. Together with Associação h2n and Ayuda en Acción, Johanniter deliver integrated lifesaving assistance and strengthen community resilience. El Niño is increasing the risk of heavy rainfall and…",
-  "ai_summary": "",
+  "ai_summary": "Johanniter-Unfall-Hilfe, together with Associação h2n and Ayuda en Acción, has launched a humanitarian assistance project in Mozambique's Cabo Delgado province to deliver integrated lifesaving assistance and strengthen community resilience. The excerpt states that El Niño is increasing the risk of heavy rainfall, though the text is cut off before describing further effects.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
