@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T22:19:15+00:00",
+  "brief": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+  "ai_summary": "Ukraine says fresh strikes on the Crimean Bridge, which it calls Putin's bridge, have halted r",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Top Iranian missile scientist killed by car bomb : Tehran state media - New York Post",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/20/world-news/top-iranian-missile-scientist-killed-by-car-bomb-tehran-state-media/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0kkOnrYIXYrcwutcws1F3W",
@@ -1059,19 +1072,6 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-20T15:50:30+00:00",
-  "brief": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-  "ai_summary": "Ukraine says fresh strikes on the Crimean Bridge, which it calls Putin's bridge, have halted r",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "A Deadly Attack in Serbia Fits a Pattern - The Atlantic",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theatlantic.com/international/2026/12/serbia-attack-russian-sabotage/689882/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1yXroaSWFKSGnjFOHYGvMJ",
@@ -1879,7 +1879,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
   "time": "2026-12-19T16:01:11+00:00",
   "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification concerning South Sudan and the Central African Republic was issued, with",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2048,20 +2048,6 @@
    "REGIONAL"
   ],
   "country": "Senegal",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Présence opérationnelle des acteurs de la réponse humanitaire dans les zones affectées par la MVE - au 31 août 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-31-aout-2026",
-  "time": "2026-12-19T03:48:38+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
   "region": "Africa"
  },
  {
@@ -2417,6 +2403,20 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Nearly 400,000 people displaced as Yemen crisis deepens, with families sleeping in the open and children going hungry, warns action for humanity",
+  "url": "https://reliefweb.int/report/yemen/nearly-400000-people-displaced-yemen-crisis-deepens-families-sleeping-open-and-children-going-hungry-warns-action-humanity",
+  "time": "2026-12-18T14:43:17+00:00",
+  "brief": "Country: Yemen Source: Action for Humanity Action For Humanity, one of the leading agencies operating and a Humanitarian Country Team member in Yemen, warns that displacement has risen sharply as its teams uncover worsening conditions in camps, with families lacking shelter,…",
+  "ai_summary": "Action for Humanity, a humanitarian agency and member of the Humanitarian Country Team in Yemen, warns that displacement there has risen sharply, with nearly 400,000 people displaced as its teams find worsening conditions in camps, including families lacking shelter. The headline also reports that families are sleeping in the open and children are going hungry.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
