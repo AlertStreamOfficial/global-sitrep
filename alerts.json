@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+  "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T05:26:43+00:00",
+  "brief": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+  "ai_summary": "Australia's Home Affairs department was hit in the latest in a series of cyber-attacks. The excerpt states that a number of organisations across the country have been affected by these attacks in recent weeks.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+  "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+  "time": "2026-12-20T05:17:46+00:00",
+  "brief": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Latest letter bomb device was 'intended for PSNI station' - RTE",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.rte.ie/news/regional/2026/1219/1603502-letter-bomb-strabane/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1ENSPBrGaGUXI2gMVYKoyF",
@@ -22,6 +49,21 @@
   "tags": [
    "SURGE",
    "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Vance calls out hecklers as he's booed at conservative conference",
+  "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T04:15:07+00:00",
+  "brief": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
   ],
   "country": "United States",
   "region": "North America"
@@ -415,6 +457,20 @@
    "TERRORISM"
   ],
   "country": "Jordan",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+  "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T00:16:54+00:00",
+  "brief": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -880,20 +936,6 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "aj-all",
-  "title": "Israel imposes sweeping movement restrictions across West Bank",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-  "time": "2026-12-19T20:52:16+00:00",
-  "brief": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-  "ai_summary": "Israel has launched a major military operation in the occupied West Bank, according to the report. The operation has included closing more than 50 checkpoints, and the headline describes it as imposing sweeping movement restrictions across the territory.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1916,19 +1958,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-  "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T01:13:58+00:00",
-  "brief": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-  "ai_summary": "Abbas Mandegar, a designer who says he makes unsettling, spiky",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "bbc-world",
   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
   "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-19T00:16:22+00:00",
@@ -1939,19 +1968,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-  "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T00:12:39+00:00",
-  "brief": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-  "ai_summary": "A US soldier, Gannon Ken Van Dyke, was found guilty of wire fraud over a $400,000 bet on the ouster of Venezuelan leader Nicolás Maduro. He was acquitted on four other charges, including unlawfully using confidential information to bet on the Venezuelan leader's capture.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -2301,7 +2317,7 @@
   "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
   "time": "2026-12-18T14:32:14+00:00",
   "brief": "Country: Mozambique Source: Johanniter-Unfall-Hilfe Please refer to the attached file. Together with Associação h2n and Ayuda en Acción, Johanniter deliver integrated lifesaving assistance and strengthen community resilience. El Niño is increasing the risk of heavy rainfall and…",
-  "ai_summary": "",
+  "ai_summary": "Johanniter-Unfall-Hilfe, together with Associação h2n and Ayuda en Acción, has launched a humanitarian assistance project in Mozambique's Cabo Delgado province to deliver integrated lifesaving assistance and strengthen community resilience. The excerpt notes that El Niño is increasing the risk of heavy rainfall, though the text is cut off before describing further effects.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3096,19 +3112,6 @@
   "ai_summary": "A newly patched critical flaw in Fortinet FortiWeb, trac",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Two catchy songs, one familiar tune and a $10m dispute",
-  "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-17T01:51:07+00:00",
-  "brief": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-  "ai_summary": "The BBC's Shaimaa Kh",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
