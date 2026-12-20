@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+  "time": "2026-12-20T16:39:47+00:00",
+  "brief": "Jordan has executed nine people convicted of terrorism-related crimes.",
+  "ai_summary": "Jordan has executed nine people who were convicted of terrorism-related crimes, according to the report. The excerpt provides no further details about the individuals, the charges, or the timing of the executions.",
+  "tags": [
+   "SURGE",
+   "TERRORISM"
+  ],
+  "country": "Jordan",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Jordan executes nine people convicted of terrorism offences - Euronews.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2z0cSAMStxlVqFsKOz8nc8",
@@ -10,6 +24,19 @@
    "TERRORISM"
   ],
   "country": "Jordan",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+  "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+  "time": "2026-12-20T16:17:54+00:00",
+  "brief": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -958,20 +985,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-  "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-  "time": "2026-12-20T10:59:25+00:00",
-  "brief": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "New Zealand",
-  "region": "Oceania"
- },
- {
   "feed": "ga-terror",
   "title": "Jordan executes 3 convicted in church attack, and other Mideast news | kvue.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kvue.com/article/syndication/associatedpress/jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/616-2bb482d2-bacc-4a65-bf02-0d96b72a4146&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw39f8zxBIOOozitHzywr-8l",
@@ -996,19 +1009,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Pakistan and India summon diplomats over border incident",
-  "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-  "time": "2026-12-20T10:38:22+00:00",
-  "brief": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
-  "ai_summary": "Pakistan and India have summoned each other's diplomats over a border incident. Islamabad rejects New Delhi's claims of cross-border infiltration and alleges that Indian forces fired on an unarmed civilian.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1985,7 +1985,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 with a depth of 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, and was rated green by the alert system. The event potentially affected about 20 thousand people at Modified Mercalli Intensity (MMI) IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
