@@ -2,6 +2,20 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
+  "time": "2026-12-20T08:07:05+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
   "time": "2026-12-20T08:00:59+00:00",
   "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
@@ -19,7 +33,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0VralUtL7RwNH11qM0yIj5",
   "time": "2026-12-20T07:49:30+00:00",
   "brief": "Men convicted of carrying out fatal terror attack after killing nine worshipers in a Greek Orthodox church on October 23.",
-  "ai_summary": "",
+  "ai_summary": "Jordan has executed three men convicted of a deadly terror attack that killed nine worshipers in a Greek Orthodox church on October 23, and six others were executed for separate terror offenses. The excerpt identifies the three as men convicted of carrying out the church attack, but it does not provide their names or further details about the other six cases.",
   "tags": [
    "TERRORISM"
   ],
@@ -633,20 +647,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
-  "time": "2026-12-20T04:02:49+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034665",
   "time": "2026-12-20T04:02:13+00:00",
@@ -1030,7 +1030,7 @@
   "title": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
   "time": "2026-12-20T00:00:26+00:00",
-  "brief": "Secretary of State's comments come as Iran warns of a 'greater risk' to US troops if fighting resumes.",
+  "brief": "Rubio's comments come as Iran warns of a 'greater risk' to US troops if fighting resumes.",
   "ai_summary": "Iran has warned the United States that the risks would be \"greater\" if fighting resumes in the",
   "tags": [
    "SURGE",
