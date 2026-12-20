@@ -1,5 +1,32 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+  "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+  "time": "2026-12-20T11:22:57+00:00",
+  "brief": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+  "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+  "time": "2026-12-20T11:22:43+00:00",
+  "brief": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Jordan hangs nine people convicted of terrorism , including three linked to church funeral attack",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://newsonair.gov.in/jordan-hangs-nine-people-convicted-of-terrorism-including-three-linked-to-church-funeral-attack/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0oYYw2CCPxrLlmEN5VhpZp",
@@ -1052,20 +1079,6 @@
   "region": "South America"
  },
  {
-  "feed": "aj-all",
-  "title": "5.7 magnitude earthquake hits eastern Turkiye",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-  "time": "2026-12-20T03:32:09+00:00",
-  "brief": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
-  "ai_summary": "A magnitude 5.7 earthquake struck Turkiye's Van province on Sunday morning, and the moment was captured on surveillance footage. The provided information does not include details on damage, casualties, or the quake's exact timing beyond the morning.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.durhamradionews.com/archives/221375&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0dRl3bLMho1nTKQQG24koR",
@@ -1090,19 +1103,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-  "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-  "time": "2026-12-20T03:14:20+00:00",
-  "brief": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Brazil",
-  "region": "South America"
  },
  {
   "feed": "reliefweb",
@@ -1730,7 +1730,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
   "time": "2026-12-19T16:01:11+00:00",
   "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, beginning on 17/12/2026 and lasting until 19/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
