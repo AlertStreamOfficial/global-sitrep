@@ -1,6 +1,19 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T14:42:11+00:00",
+  "brief": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+  "ai_summary": "Ukraine says fresh strikes on the Crimean Bridge, which it calls Putin's bridge, have halted r",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-20T14:38:23+00:00",
@@ -1554,19 +1567,6 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-  "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T19:07:20+00:00",
-  "brief": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-  "ai_summary": "Chile's environmental watchdog has ordered an Anglo American copper mine east of the capital to halt operations for 10 days following a spill. The order follows the spill referenced in the headline, which is the only cause the headline provides.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Chile",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "Suicide explosion kills 11 soldiers in NW Pakistan | Asia News - Yeni Şafak English",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/suicide-explosion-kills-11-soldiers-in-nw-pakistan-3063901&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0kPLGCjQZZel2vvEVR8vWZ",
@@ -1833,21 +1833,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-  "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T15:59:59+00:00",
-  "brief": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-  "ai_summary": "Ukraine says it has identified a suspect in a car bomb attack in Kyiv that killed a senior general. Ukrainian officials have not yet released the suspect's name, though they want to charge him in absentia with terrorism offences.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "bleeping",
@@ -2205,7 +2190,7 @@
   "url": "https://reliefweb.int/report/ecuador/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-18-de-diciembre-2026",
   "time": "2026-12-18T17:57:45+00:00",
   "brief": "Countries: Ecuador, Aruba (The Netherlands), Barbados, Bonaire, Saint Eustatius and Saba (The Netherlands), Curaçao (The Netherlands), Dominica, Haiti, Paraguay, Peru, Saint Lucia, Trinidad and Tobago Source: UN Office for the Coordination of Humanitarian Affairs Please refer to…",
-  "ai_summary": "",
+  "ai_summary": "This is a weekly situation summary for Latin America and the",
   "tags": [
    "CONFLICT",
    "REGIONAL"
