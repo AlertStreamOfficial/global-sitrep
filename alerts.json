@@ -1,6 +1,19 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+  "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T15:59:49+00:00",
+  "brief": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+  "ai_summary": "Tens of thousands of Hezbollah supporters staged a mass protest in central Beirut. In a televised speech, the group's leader, Naim Qassem, called for the expulsion of the US ambassador.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-20T15:50:30+00:00",
@@ -24,32 +37,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-  "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-  "time": "2026-12-20T15:40:39+00:00",
-  "brief": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-  "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-  "time": "2026-12-20T15:38:12+00:00",
-  "brief": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
-  "ai_summary": "England beat South Africa by 218 runs in the first Test to take a 1-0 series lead. Gus Atkinson took 4-51 as England secured the convincing win on day four of the match.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -76,21 +63,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-  "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-  "time": "2026-12-20T15:29:28+00:00",
-  "brief": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-  "ai_summary": "Cuban President Díaz-Canel warned that any invaders would face \"hell on earth\" as reports of possible US military action circulated. The headline asks whether Trump will topple Cuba's communist government, but the excerpt does not confirm any such plan.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -186,19 +158,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-  "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-20T14:38:23+00:00",
-  "brief": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-  "ai_summary": "Tens of thousands of Hezbollah supporters staged a mass protest in central Beirut. In a televised speech, the group's leader, Naim Qassem, called for the expulsion of the US ambassador.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -486,7 +445,7 @@
   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
   "time": "2026-12-20T11:22:57+00:00",
-  "brief": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in address as 75,000 supporters flood central Beirut.",
+  "brief": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in televised address as supporters flood central Beirut.",
   "ai_summary": "Supporters of Hezbollah gathered in Riad al-Solh Square, near government headquarters, ahead of a televised address by Secretary-General Naim Qassem. The rally comes as a power struggle in Lebanon intensifies.",
   "tags": [
    "SURGE",
@@ -776,6 +735,20 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+  "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+  "time": "2026-12-20T09:24:33+00:00",
+  "brief": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Sri Lanka army official arrested in connection with 2019 Easter Sunday bombings",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehindu.com/news/international/sri-lanka-army-official-arrested-in-connection-with-2019-easter-sunday-bombings/article71837727.ece&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3Fu_O7w0O3-rFGcSQTFsnN",
@@ -787,6 +760,32 @@
   ],
   "country": "Sri Lanka",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Belgian students protest police brutality and tuition fees",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+  "time": "2026-12-20T09:20:18+00:00",
+  "brief": "Belgian students protest police brutality and tuition fees",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+  "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
+  "time": "2026-12-20T09:18:24+00:00",
+  "brief": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2175,7 +2174,7 @@
   "url": "https://reliefweb.int/report/haiti/statement-haiti-mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator",
   "time": "2026-12-18T18:16:21+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. New York, 18 December 2026 Violence is tightening its grip on Carrefour, on the outskirts of Port-au-Prince. Escalating violence is killing and injuring people,…",
-  "ai_summary": "",
+  "ai_summary": "Tom Fletcher, UN Under-Secretary-General for Humanitarian Aff",
   "tags": [
    "CONFLICT",
    "REGIONAL"
