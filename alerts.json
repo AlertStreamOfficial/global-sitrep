@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Chinese premiere of Dune: Part Three cancelled",
+  "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T03:56:01+00:00",
+  "brief": "Cinemas in several Chinese cities have also pulled advance screenings.",
+  "ai_summary": "The Chinese premiere of *Dune: Part Three* has been cancelled. Cinemas in several",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Jordan hangs nine convicted of terrorism offenses - Arab News PK",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.pk/middle-east/jordan-hangs-nine-convicted-of-terrorism-offenses-3010519&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1yB4cqqqdlIJ04z8one2-F",
@@ -11,6 +24,33 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Thief robs Brazilian reporter live on air",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+  "time": "2026-12-20T03:41:10+00:00",
+  "brief": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+  "ai_summary": "A motorcyclist snatched the phone of Brazilian reporter Bruna Carvalho during a live broadcast in Rio de Janeiro. The headline describes the incident as a theft that occurred live on air.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "5.7 magnitude earthquake hits eastern Turkiye",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+  "time": "2026-12-20T03:32:09+00:00",
+  "brief": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+  "ai_summary": "A magnitude 5.7 earthquake struck Turkiye's Van province on Sunday morning, and the moment was captured on surveillance footage. The provided information does not include details on damage, casualties, or the quake's exact timing beyond the morning.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -31,7 +71,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.middleeasteye.net/live-blog/live-blog-update/jordan-executes-october-church-attack-perpetrators&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0a3A6KWNNGsgEp0SXyOrU9",
   "time": "2026-12-20T03:18:32+00:00",
   "brief": "The attack in Karak governorate killed nine people. ... Authorities described it as a terrorist act carried out by extremists and warned such violence ...",
-  "ai_summary": "",
+  "ai_summary": "Jordan has executed the perpet",
   "tags": [
    "TERRORISM"
   ],
@@ -151,7 +191,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.channelnewsasia.com/listen/cna938-rewind/new-terrorism-report-threat-singapore-remains-high-sgtoday-6376101%3Ffield_season_value%3D619366%26page%3D11&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0swJfyVR-_6-s8AoLUtNdk",
   "time": "2026-12-20T01:15:41+00:00",
   "brief": "The threat of terrorism to Singapore remains high, according to the Internal Security Department (ISD)'s annual Singapore Terrorism Threat ...",
-  "ai_summary": "",
+  "ai_summary": "The Internal Security Department (ISD) has released its annual Singapore Terrorism Threat report, which states that the threat of terrorism to Singapore remains high. The excerpt is truncated, so no further details from the report are available.",
   "tags": [
    "TERRORISM"
   ],
@@ -889,32 +929,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-  "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-  "time": "2026-12-19T19:53:00+00:00",
-  "brief": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
-  "ai_summary": "Liverpool beat Tottenham H",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Why does London say Wallahi?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
-  "time": "2026-12-19T19:52:46+00:00",
-  "brief": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Commemoration of the Terrorist Attack at Breitscheidplatz - Berlin.de",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.berlin.de/en/news/10830056-5559700-commemoration-of-the-terrorist-attack-at.en.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2ORUqZKXFMGSpODw9Vm9VU",
@@ -1639,19 +1653,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-  "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T12:37:58+00:00",
-  "brief": "Cinemas in several Chinese cities have also pulled advance screenings.",
-  "ai_summary": "The Chinese premiere of *Dune: Part Three* has been cancelled. Cinemas in several",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
