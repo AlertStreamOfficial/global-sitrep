@@ -1391,6 +1391,34 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034647",
+  "time": "2026-12-19T16:06:30+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Central African Republic, until 19/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 16/12/2026 and was reported as lasting until 19/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034646",
+  "time": "2026-12-19T16:06:27+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Central African Republic, until 19/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 16/12/2026 and lasted until 19/12/2026. The notification is labeled \"Green,\" though the excerpt does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610",
   "time": "2026-12-19T16:02:49+00:00",
@@ -1696,20 +1724,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
-  "time": "2026-12-19T12:02:57+00:00",
-  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 16/12/2026 and continued until 19/12/2026, according to a notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, location, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2706,20 +2720,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034570",
-  "time": "2026-12-17T16:00:58+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 16/12/2026, according to the excerpt. The excerpt indicates the fire was active until 19/12/2026, and the headline describes it as a \"green\" forest fire notification, though the excerpt provides no further detail on what \"green\" means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
