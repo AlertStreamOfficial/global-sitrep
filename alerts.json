@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "US strike on alleged drug boat in Caribbean kills four",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-  "time": "2026-12-20T04:32:33+00:00",
-  "brief": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
-  "ai_summary": "The US military has released footage of a strike on an alleged drug trafficking boat in the Caribbean, and the headline reports that the strike killed four people. The excerpt does not provide further details about the incident, the evidence for the alleged trafficking, or the circumstances of the strike.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
@@ -909,6 +895,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+  "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+  "time": "2026-12-19T20:24:59+00:00",
+  "brief": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
+  "ai_summary": "Spain's national rail operator, Renfe, was hit by a cyberattack that compromised personal data. The company has not confirmed how many customers were affected, but has advised website users to take precautions.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Russian-born man charged with Ukraine bombing that killed military commander",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/19/world-news/russian-born-man-charged-with-ukraine-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1zYzR3tqryFQI7xjp6GUHF",
@@ -1378,6 +1378,34 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034647",
+  "time": "2026-12-19T16:06:30+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Central African Republic, until 19/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 16/12/2026 and lasted until 19/12/2026. The notification is labeled \"Green,\" though the headline and excerpt do not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034646",
+  "time": "2026-12-19T16:06:27+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Central African Republic, until 19/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 16/12/2026 and was reported as lasting until 19/12/2026. The notification is labeled \"green,\" but the provided information does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610",
   "time": "2026-12-19T16:02:49+00:00",
@@ -1698,20 +1726,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
-  "time": "2026-12-19T12:02:57+00:00",
-  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 16/12/2026 and continued until 19/12/2026, according to a notification with the headline \"Green forest fire notification in South Sudan.\" The excerpt provides no further details about the fire's cause, size, location within the country, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Iran Says It Is Breaking US Naval Blockade as Ship Attacks Hit Monthly High - NewsCord",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://newscord.org/article/iran-says-it-is-breaking-us-naval-blockade-as-ship-attacks-hit-monthly-high--Story_20261219_1297fdd9&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0VhWItKXNtJZC_oNGCoO40",
@@ -1743,7 +1757,7 @@
   "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan",
   "time": "2026-12-19T09:12:15+00:00",
   "brief": "Country: Sudan Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident and Humanitarian Coordinator in Sudan Sudan is facing a food and nutrition catastrophe, and the window to prevent further loss of life is rapidly closing. Humanitarian and development…",
-  "ai_summary": "",
+  "ai_summary": "Sudan is facing a food and nutrition catastrophe, and a joint statement from the UN Office for the Coordination of Humanitarian Affairs and the UN Resident and Humanitarian Coordinator in Sudan calls for urgent action to avert a worsening situation. The statement warns that the window to prevent further loss of life is rapidly closing.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2706,20 +2720,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034570",
-  "time": "2026-12-17T16:00:58+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
