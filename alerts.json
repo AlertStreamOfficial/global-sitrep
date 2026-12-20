@@ -1,5 +1,33 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
+  "time": "2026-12-20T12:04:28+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "A forest fire started in Ethiopia, South Sudan, on 16/12/2026 and continued until 18/12/2026. The notification is labeled \"Green,\" but the source material provides no further details about the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
+  "time": "2026-12-20T12:01:36+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Jordan executes three men over deadly church shooting",
   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
@@ -466,34 +494,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
-  "time": "2026-12-20T08:07:05+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Ethiopia, South Sudan, on 16/12/2026 and continued until 18/12/2026. The notification is labeled \"Green,\" but the source material provides no further details about the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-20T08:00:59+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2286,7 +2286,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-13-december-2026",
   "time": "2026-12-18T15:26:46+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: International Organization for Migration Please refer to the attached file. Across affected and priority preparedness countries, IOM has supported 292 points of entry (PoEs) and points of control (PoCs) as part of its regional…",
-  "ai_summary": "",
+  "ai_summary": "IOM's Situation",
   "tags": [
    "CONFLICT",
    "REGIONAL"
