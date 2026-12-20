@@ -1,5 +1,32 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Pakistan and India summon diplomats over border incident",
+  "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+  "time": "2026-12-20T10:38:22+00:00",
+  "brief": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "JD Vance booed and heckled at conservative conference in Arizona",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+  "time": "2026-12-20T10:34:46+00:00",
+  "brief": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
+  "ai_summary": "JD Vance was booed and heckled at the conservative \"AmericaFest\" conference in Arizona, according to the report. The excerpt confirms only that he was heckled at the event, and it does not provide further details about the incident.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "After Bondi, what lessons could Australia learn from Scotland's Dunblane massacre",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theaustralian.com.au/nation/after-bondi-what-lessons-could-australia-learn-from-scotlands-dunblane-massacre/news-story/60fbc44ae275575770098b175643e215&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw12sHvv9_zmg_btVsoWha9B",
@@ -1118,20 +1145,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Dozens injured at Israel’s biggest protest yet against new government",
-  "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-  "time": "2026-12-20T02:13:56+00:00",
-  "brief": "Police say 43 officers injured and 45 people arrested as demonstrators light bonfires and block a highway.",
-  "ai_summary": "Thousands joined what has been described as Israel's biggest protest yet against the new government. According to police, 29 officers were injured and more than 20 people were arrested as demonstrators lit bonfires and blocked a highway.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Israel foils 'complex' Hamas terror plot, arrests 230 suspects in West Bank crackdown",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/19/world-news/israel-foils-hamas-terror-plot-arrests-230-suspects-in-west-bank-operations/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2qCyo0XxV1x0CVKazl1bKm",
@@ -1157,19 +1170,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "13 year old Iranian girl invades pitch to hug favourite player",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-  "time": "2026-12-20T01:41:09+00:00",
-  "brief": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
-  "ai_summary": "A 13-year-old Iranian girl ran onto a football pitch to hug her favourite player, and crowds cheered her. The excerpt does not provide further details about the event, the player, or the match.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -1946,7 +1946,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, with a GLIDE-style alert rated green. It potentially affected about 20 thousand people at Modified Mercalli Intensity (MMI) IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
