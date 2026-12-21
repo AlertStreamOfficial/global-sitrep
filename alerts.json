@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-  "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-  "time": "2026-12-21T19:35:52+00:00",
-  "brief": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "reliefweb",
   "title": "World: 2026 Hurricane Season (June – November) - DG ECHO Daily Map | 21/12/2026",
   "url": "https://reliefweb.int/map/world/2026-hurricane-season-june-november-dg-echo-daily-map-21122026",
@@ -1209,7 +1196,7 @@
   "url": "https://reliefweb.int/report/central-african-republic/obo-137-former-combatants-turn-their-backs-armed-violence-through-cvr-program",
   "time": "2026-12-21T13:50:12+00:00",
   "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic In Obo, in Haut-Mbomou Prefecture, the ninth cohort of MINUSCA’s Community Violence Reduction (CVR) Program brought together 300 participants, including…",
-  "ai_summary": "",
+  "ai_summary": "In Obo, Haut-Mbomou Prefecture, Central African Republic",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1713,6 +1700,20 @@
   "ai_summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, has disclosed a data breach in which hackers stole the information of an undisclosed number of customers. The company has not said how many customers were affected.",
   "tags": [
    "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
+  "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+  "time": "2026-12-21T11:34:23+00:00",
+  "brief": "Demonstrators condemn new Victoria government's plan to dump groundbreaking treaty 12 months after signing.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
   ],
   "country": null,
   "region": "Global"
