@@ -1,16 +1,17 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Football match in Benin halted after swarm of bees invades pitch",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
-  "time": "2026-12-21T14:01:14+00:00",
-  "brief": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
-  "ai_summary": "A football match in Benin was halted after a swarm of bees invaded the pitch. The invasion forced players to take cover.",
+  "feed": "reliefweb",
+  "title": "WFP Bangladesh Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/bangladesh/wfp-bangladesh-country-brief-december-2026",
+  "time": "2026-12-21T14:19:49+00:00",
+  "brief": "Country: Bangladesh Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
   "tags": [
-   "SURGE"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "Benin",
-  "region": "Africa"
+  "country": "Bangladesh",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -189,20 +190,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations",
-  "time": "2026-12-21T13:20:05+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Introduction The Democratic Republic of the Congo (DRC) is facing its 17th Ebola epidemic, declared in May 2026. It is the largest ever recorded in the country. As of 1 December,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -474,20 +461,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "French FM enters Gaza, calls on Israel to lift blockade",
-  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-  "time": "2026-12-21T12:12:28+00:00",
-  "brief": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
-  "ai_summary": "French Foreign Minister Jean-Noel Barrot has called on Israel to lift its blockade of Ga",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
   "time": "2026-12-21T12:12:28+00:00",
@@ -499,6 +472,20 @@
   ],
   "country": "North Korea",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "French FM enters Gaza, calls on Israel to lift blockade",
+  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+  "ai_summary": "French Foreign Minister Jean-Noel Barrot has called on Israel to lift its blockade of Ga",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1363,6 +1350,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+  "time": "2026-12-21T08:24:17+00:00",
+  "brief": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
+  "ai_summary": "A ship caught fire at a Yemeni port following reported Saudi-led coalition strikes against the Houthis. The reports describe the strikes as the apparent trigger, but the excerpt does not confirm their cause or the extent of damage.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
