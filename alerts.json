@@ -97,6 +97,33 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+  "url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
+  "time": "2026-12-21T15:49:22+00:00",
+  "brief": "Government faces uphill struggle to fulfil PM's pledge to get rough sleepers off the streets in time for Christmas.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+  "time": "2026-12-21T15:48:12+00:00",
+  "brief": "Sudan drone attack kills more than 40 civilians, says MSF",
+  "ai_summary": "A drone attack in Sudan has killed more than 40 civilians, according to Doctors Without Borders (MSF). The information provided does not include further details about the attack, such as its location, date, or who carried it out.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "bleeping",
   "title": "Coinbase data breach exposes customer KYC verification information",
   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
@@ -354,7 +381,7 @@
   "url": "https://reliefweb.int/report/central-african-republic/obo-137-former-combatants-turn-their-backs-armed-violence-through-cvr-program",
   "time": "2026-12-21T13:50:12+00:00",
   "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic In Obo, in Haut-Mbomou Prefecture, the ninth cohort of MINUSCA’s Community Violence Reduction (CVR) Program brought together 300 participants, including…",
-  "ai_summary": "",
+  "ai_summary": "The UN Multidimensional Integrated Stabilization Mission",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -883,20 +910,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "French FM enters Gaza, calls on Israel to lift blockade",
-  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-  "time": "2026-12-21T12:12:28+00:00",
-  "brief": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
-  "ai_summary": "French Foreign Minister Jean-Noel Barrot has called on Israel to lift its blockade of Ga",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
   "time": "2026-12-21T12:12:28+00:00",
@@ -908,6 +921,20 @@
   ],
   "country": "North Korea",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "French FM enters Gaza, calls on Israel to lift blockade",
+  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+  "ai_summary": "French Foreign Minister Jean-Noel Barrot has called on Israel to lift its blockade of Ga",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1677,19 +1704,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Gaza at a crossroads: Can Palestinians move beyond survival?",
-  "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss",
-  "time": "2026-12-21T09:02:05+00:00",
-  "brief": "Gaza looks to 2027 as people suffer in the winter rain without shelter, while Israel's new leaders offer little hope.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "9 executed in Jordan, including 3 ISIS terrorists who attacked a church - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dz-aLTNqmZKc&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0yQHSE2hDIscK4byW_Zwzb",
@@ -1714,20 +1728,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-  "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-  "time": "2026-12-21T08:37:50+00:00",
-  "brief": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
-  "ai_summary": "Two more ships were reportedly attacked in the Strait of Hormuz, according to the headline. Iranian Foreign Minister Abbas Araghchi said Iran won't \"kneel before the enemy\" despite US pressure.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
