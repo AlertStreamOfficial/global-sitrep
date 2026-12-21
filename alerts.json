@@ -1,5 +1,45 @@
 [
  {
+  "feed": "thn",
+  "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+  "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+  "time": "2026-12-21T18:53:31+00:00",
+  "brief": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited…",
+  "ai_summary": "Ivanti has suspended its cloud-hosted IT Service Management service after attackers accessed a database of credentials that customers had shared with the platform, according to a customer advisory. The excerpt states that credentials harvested in the attack have been used against a limited number of targets, though it is cut off before naming them.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Will Benjamin Netanyahu be able to make a comeback?",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+  "time": "2026-12-21T18:41:17+00:00",
+  "brief": "Israel’s former prime minister calls on supporters to demonstrate.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "thn",
+  "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+  "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+  "time": "2026-12-21T18:33:29+00:00",
+  "brief": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first…",
+  "ai_summary": "A suspected ShinyHunters hacker allegedly tried to have two people killed, according to Dutch prosecutors, who named a former Google researcher who investigated the data theft group and one of the group's former members as the targets for the first time at the suspect's first court appearance. The excerpt is cut off, so further details of the case are not available.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "US university remembers killed students on anniversary of Pan Am Lockerbie bombing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenationalnews.com/news/us/2026/12/21/lockerbie-remembrance-syracuse-pan-am/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2RPbxZ9qkBq-H5ZAtKnp6i",
@@ -11,6 +51,21 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+  "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+  "time": "2026-12-21T18:26:21+00:00",
+  "brief": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -26,6 +81,19 @@
   "region": "North America"
  },
  {
+  "feed": "thn",
+  "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+  "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+  "time": "2026-12-21T18:09:44+00:00",
+  "brief": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Teens arrested over foiled terrorist attack targeting politicians: French authorities",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/21/world-news/teens-arrested-over-foiled-terrorist-attack-targeting-politicians/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3Y40UyN1ee-pxmiDDxbs8n",
@@ -36,6 +104,19 @@
    "TERRORISM"
   ],
   "country": "France",
+  "region": "Europe"
+ },
+ {
+  "feed": "thn",
+  "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+  "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+  "time": "2026-12-21T17:56:57+00:00",
+  "brief": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Belarus",
   "region": "Europe"
  },
  {
@@ -328,20 +409,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine: Rehabilitation Technical Working Group (RTWG) - Meeting Minutes, December 18, 2026 [EN/UK]",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-rehabilitation-technical-working-group-rtwg-meeting-minutes-december-18-2026-enuk",
-  "time": "2026-12-21T16:08:18+00:00",
-  "brief": "Country: Ukraine Source: World Health Organization Please refer to the attached files. Chairs: World Health Organization (WHO), Momentum Wheels for Humanity Ukraine (MWH) Participants: Momentum Wheels for Humanity, CF ‘ZDOROVI’, Central Project Management Agency (CPVA), GAR, CO…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
@@ -380,20 +447,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
-  "time": "2026-12-21T16:02:47+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt indicates the fire lasted until 18/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -447,48 +500,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-21T16:01:17+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-  "time": "2026-12-21T16:01:13+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
-  "ai_summary": "A forest fire was reported in Australia starting on 19/12/2026 and lasting until 21/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that label means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
-  "time": "2026-12-21T16:00:48+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 20/12/2026 and continued until 21/12/2026, according to a notification with the headline \"Green forest fire notification in South Sudan.\" The excerpt provides no further details about the fire's size, location within the country, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -610,20 +621,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Clustr santé Tchad: rapport de réunion de coordination mensuelle_03122026",
-  "url": "https://reliefweb.int/report/chad/clustr-sante-tchad-rapport-de-reunion-de-coordination-mensuelle03122026",
-  "time": "2026-12-21T15:22:16+00:00",
-  "brief": "Country: Chad Sources: Health Cluster, World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Zaidi's Order for Iran-Backed Militia Brigades To Disband Will Only Be as Strong as Its Enforcement",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fdd.org/analysis/zaidis-order-for-iran-backed-militia-brigades-to-disband-will-only-be-as-strong-as-its-enforcement/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2ELgo9LDOZq3LF3EN7CxZ2",
@@ -741,20 +738,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "South Sudan: Humanitarian Coordinator calls for urgent action to avert famine in Jonglei State",
-  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-coordinator-calls-urgent-action-avert-famine-jonglei-state",
-  "time": "2026-12-21T14:59:41+00:00",
-  "brief": "Country: South Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Juba, 21 December 2026 – The Humanitarian Coordinator for South Sudan, Toily Kurbanov, has expressed grave concern over the famine risk announcement in Nyirol,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Flight 103 bombing still demands justice | Syracuse Post-Standard - Roanoke Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://roanoke.com/opinion/column/article_b8797ecd-9b53-531d-ac28-dceec4e20f46.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3awMM4C-4elIIp_C-rmZXi",
@@ -859,20 +842,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Bangladesh Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/bangladesh/wfp-bangladesh-country-brief-december-2026",
-  "time": "2026-12-21T14:19:49+00:00",
-  "brief": "Country: Bangladesh Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "French Prosecutor Says 2 Arrested Over a Foiled Attack Plot; Targets Included Politicians",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.usnews.com/news/world/articles/2026-12-21/french-prosecutor-says-2-arrested-over-a-foiled-attack-plot-targets-included-politicians&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2uHsdw3aKVF0ikcpX1C1g9",
@@ -938,34 +907,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Syrian Arab Republic — Population Mobility and Baseline Assessment — Round 21 (01–31 October 2026)",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-population-mobility-and-baseline-assessment-round-21-01-31-october-2026",
-  "time": "2026-12-21T13:58:21+00:00",
-  "brief": "Countries: Syrian Arab Republic, Jordan, Lebanon, Türkiye Source: International Organization for Migration Please refer to the attached file. Since the transition of power on 8 December 2024, the Syrian Arab Republic (hereafter referred to as Syria) has experienced substantial…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
-  "url": "https://reliefweb.int/report/world/icrc-and-africa-cdc-highlight-widening-gap-between-law-and-reality-healthcare-conflict",
-  "time": "2026-12-21T13:54:00+00:00",
-  "brief": "Country: World Source: International Committee of the Red Cross The International Committee of the Red Cross (ICRC) and Africa Centres for Disease Control and Prevention (Africa CDC) held a joint event in Addis Ababa, Ethiopia, on 24 November on the sidelines of the fifth…",
-  "ai_summary": "The International Committee of the Red Cross",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "French prosecutor says 2 arrested over a foiled attack plot; targets included politicians",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wsls.com/news/world/2026/12/21/french-prosecutor-says-2-arrested-over-a-foiled-attack-plot-targets-included-politicians/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1IU1w4qiBSLom1-x5gEFmD",
@@ -992,34 +933,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "CAR: Obo: 137 former combatants turn their backs on armed violence through the CVR Program",
-  "url": "https://reliefweb.int/report/central-african-republic/obo-137-former-combatants-turn-their-backs-armed-violence-through-cvr-program",
-  "time": "2026-12-21T13:50:12+00:00",
-  "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic In Obo, in Haut-Mbomou Prefecture, the ninth cohort of MINUSCA’s Community Violence Reduction (CVR) Program brought together 300 participants, including…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "The humanitarian response to the June 2026 earthquakes in Venezuela - Lessons for the current phase, the transition and the design of 2027 projects (November 2026)",
-  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/humanitarian-response-june-2026-earthquakes-venezuela-lessons-current-phase-transition-and-design-2027-projects-november-2026",
-  "time": "2026-12-21T13:47:46+00:00",
-  "brief": "Country: Venezuela (Bolivarian Republic of) Source: Instituto de Estudios sobre Conflictos y Acción Humanitaria Please refer to the attached file. This report presents the results of a real-time learning exercise on the humanitarian response to the earthquakes of 24 June 2026 in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Venezuela",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "Foreign Secretary, DG ISPR vow to bring all facilitators of Reko Diq attack to justice",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://sabahnews.net/english/news/foreign-secretary-dg-ispr-vow-to-bring-all-facilitators-of-reko-diq-attack-to-justice/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0yaGXyZEH5bH8XNKjnJeSM",
@@ -1031,20 +944,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "More Food, More Jobs, More Hope: World Bank Expands Support for Sudanese Families",
-  "url": "https://reliefweb.int/report/sudan/more-food-more-jobs-more-hope-world-bank-expands-support-sudanese-families",
-  "time": "2026-12-21T13:43:34+00:00",
-  "brief": "Country: Sudan Source: World Bank US$240 million in new and additional financing will help families meet urgent needs, support young people to earn a living, and help farmers restore food production. WASHINGTON, December 21, 2026 – For millions of families in Sudan, the ongoing…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1086,20 +985,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "oPt: Gaza: Where winter flooding turns wastewater into a serious public health hazard",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-where-winter-flooding-turns-wastewater-serious-public-health-hazard",
-  "time": "2026-12-21T13:40:13+00:00",
-  "brief": "Country: occupied Palestinian territory Source: International Committee of the Red Cross Palestinians in Gaza live surrounded by wastewater. It makes people ill. Heavy rains and winter flooding only make it worse. For communities to live in health and with dignity, they need…",
-  "ai_summary": "Palestinians in Gaza are living surrounded by wastewater, which is making people ill, and heavy rains and winter flooding are worsening the situation, according to the International Committee of the Red Cross. The excerpt indicates that communities need proper conditions to live in health and dignity, but it is cut off before specifying what those needs are.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "In Handala's Footsteps: Patterns of Psychological Warfare Among Houthi Hackers - ICT",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://ict.org.il/in-handalas-footsteps-patterns-of-psychological-warfare-among-houthi-hackers/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2OJSYbFO6MbOuNiFbuUduK",
@@ -1139,34 +1024,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict",
-  "url": "https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict",
-  "time": "2026-12-21T13:31:08+00:00",
-  "brief": "Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Taliban must halt forced evictions in Kabul’s predominantly Shia-Hazara neighbourhood",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-taliban-must-halt-forced-evictions-kabuls-predominantly-shia-hazara-neighbourhood",
-  "time": "2026-12-21T13:28:15+00:00",
-  "brief": "Country: Afghanistan Source: Amnesty International The Taliban must immediately halt the ongoing forced eviction of residents of a predominantly Shia-Hazara neighbourhood in Afghanistan’s capital Kabul and end the arbitrary arrest and detention of those resisting eviction,…",
-  "ai_summary": "Amnesty International has called on the Taliban to immediately halt the ongoing forced evictions of",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "Four Seasons singer Frankie Valli dies aged 92",
   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
@@ -1178,20 +1035,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
-  "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
-  "time": "2026-12-21T13:24:30+00:00",
-  "brief": "Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field…",
-  "ai_summary": "Médecins Sans Frontières (MSF) strongly condemned a",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1257,20 +1100,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Three ways the strongest El Niño on record will threaten children in 2027",
-  "url": "https://reliefweb.int/report/world/three-ways-strongest-el-nino-record-will-threaten-children-2027",
-  "time": "2026-12-21T13:03:04+00:00",
-  "brief": "Countries: World, Cook Islands, Fiji, Haiti, Kenya, Madagascar, Malawi, Peru, Samoa, Tonga, Uganda, Zambia Source: Save the Children LONDON/GENEVA 21 December 2026 – The strongest El Niño on record will continue to fuel extreme weather around the world in 2027, pushing more…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Fiji",
-  "region": "Oceania"
  },
  {
   "feed": "bbc-world",
@@ -1365,34 +1194,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-21T12:41:01+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026, according to the last update. The flood reportedly caused no deaths and no displacements.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026",
-  "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-51-14-20-december-2026",
-  "time": "2026-12-21T12:37:15+00:00",
-  "brief": "Countries: Indonesia, Malaysia, Philippines Source: ASEAN Coordinating Centre for Humanitarian Assistance Please refer to the attached Infographic. REGIONAL SUMMARY: During the fifty-first week of 2026, a total of 77 disasters were reported across ASEAN region, including…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
   "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
@@ -1432,20 +1233,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine Health Cluster Partner Emergency Response to Attacks, as of 30 November 2026",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-partner-emergency-response-attacks-30-november-2026",
-  "time": "2026-12-21T12:16:33+00:00",
-  "brief": "Country: Ukraine Sources: Health Cluster, World Health Organization Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
   "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
@@ -1474,20 +1261,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-  "time": "2026-12-21T12:12:28+00:00",
-  "brief": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
-  "ai_summary": "North Korea has carried out six nuclear tests and is estimated to have around 60 warheads. Its missiles can reach the United States, according to the report on its growing nuclear and missile arsenal.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "North Korea",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
   "title": "French FM enters Gaza, calls on Israel to lift blockade",
   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
   "time": "2026-12-21T12:12:28+00:00",
@@ -1501,32 +1274,18 @@
   "region": "Europe"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
-  "time": "2026-12-21T12:01:21+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 18/12/2026 and was set to last until 20/12/2026, according to a notification. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "feed": "aj-all",
+  "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+  "ai_summary": "North Korea has carried out six nuclear tests and is estimated to have around 60 warheads. Its missiles can reach the United States, according to the report on its growing nuclear and missile arsenal.",
   "tags": [
    "SURGE",
-   "REGIONAL"
+   "CONFLICT"
   ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
-  "time": "2026-12-21T12:00:53+00:00",
-  "brief": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire in South Sudan was reported starting on 19 December 2026, according to the notification. The fire was recorded as lasting until 20 December 2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
+  "country": "North Korea",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1542,20 +1301,6 @@
   ],
   "country": "Lebanon",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Nepal: Rasuwa Flood Situation Report No. 14 (As of 16 December 2026)",
-  "url": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-situation-report-no-14-16-december-2026",
-  "time": "2026-12-21T11:45:30+00:00",
-  "brief": "Country: Nepal Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident Coordinator in Nepal Please refer to the attached file. HIGHLIGHTS The Government of Nepal has published the Post Disaster Needs Assessment (PDNA) for the Rasuwa–Bhotekoshi flood of 26…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nepal",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1650,33 +1395,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
-  "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
-  "time": "2026-12-21T11:25:43+00:00",
-  "brief": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
-  "ai_summary": "According to analys",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "QRCS, YHF join hands to support Yemen’s primary health care facilities [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/qrcs-yhf-join-hands-support-yemens-primary-health-care-facilities-enar",
-  "time": "2026-12-21T11:23:06+00:00",
-  "brief": "Country: Yemen Source: Qatar Red Crescent Society Please refer to the attached files. December 21st, 2026 ― Doha, Qatar: In coordination with the United Nations Office for the Coordination of Humanitarian Affairs (OCHA), the representation office of Qatar Red Crescent Society…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Trader Amar Shendge arrested in Dr Falke suicide case - Hindusthan Samachar English",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.hindusthansamachar.in/Encyc/2026/12/21/Dr-Falke-suicide-accused-held.php&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw07yULaz8UZiBNUiDo-xU27",
@@ -1690,20 +1408,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Resilient systems: What sustainability looks like in Afghanistan",
-  "url": "https://reliefweb.int/report/afghanistan/resilient-systems-what-sustainability-looks-afghanistan",
-  "time": "2026-12-21T11:03:06+00:00",
-  "brief": "Country: Afghanistan Source: Concern Worldwide As I arrived at the Family Health House in Ghanj, a large group of women and young children were waiting outside to see one of the two midwives who run the clinic. Inside, solar power keeps vaccines cold, running water ensures a…",
-  "ai_summary": "A Concern Worldw",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Today in History: December 21, Pan Am Flight 103 bombing over Lockerbie | National News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mankatofreepress.com/news/state_national_news/today-in-history-december-21-pan-am-flight-103-bombing-over-lockerbie/article_2b1580ce-8d72-56b5-90cb-84d23a741bde.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw12TO-RerYQ-305xH7rQtyE",
@@ -1715,20 +1419,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-  "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-  "time": "2026-12-21T10:51:04+00:00",
-  "brief": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
-  "ai_summary": "French President Macron is set to visit peacekeepers from the UN force as tensions rise in Lebanon. The visit comes amid simmering tensions between the Lebanese government and Hezbollah.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -1756,20 +1446,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen — Weekly Mobility and Needs Monitoring (13 – 19 December 2026)",
-  "url": "https://reliefweb.int/report/yemen/yemen-weekly-mobility-and-needs-monitoring-13-19-december-2026",
-  "time": "2026-12-21T10:33:28+00:00",
-  "brief": "Country: Yemen Source: International Organization for Migration Please refer to the attached Infographic. From 1 January to 19 December 2026, IOM Yemen DTM tracked 74,315 households (HH) (445,890 Individuals) who experienced displacement at least once. Between 13 and 19 December…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2284,34 +1960,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
-  "time": "2026-12-20T16:02:06+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 17 December 2026, according to the notification. The excerpt indicates the fire was active until 20 December 2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
-  "time": "2026-12-20T16:01:53+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 17/12/2026 and was expected to last until 20/12/2026, according to the notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -2323,34 +1971,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034665",
-  "time": "2026-12-20T04:02:13+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 17 December 2026 and continued until 21 December 2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
-  "time": "2026-12-20T01:17:39+00:00",
-  "brief": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
-  "ai_summary": "An earthquake of magnitude 5.8 with a depth of 10 km struck the South Sandwich Islands region on December 20, 2026, at 01:00 UTC. The alert was rated green, and the potentially affected area is listed as unknown.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -2365,118 +1985,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-  "time": "2026-12-19T21:57:25+00:00",
-  "brief": "On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km.",
-  "ai_summary": "On December 19, 2026, at 21:36 UTC, a magnitude 5.8 earthquake with a depth of 10",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Turkey",
-  "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610",
-  "time": "2026-12-19T16:02:49+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Ethiopia, until 18/12/2026.",
-  "ai_summary": "A forest fire started in Ethiopia on 17 December 2026 and continued until 18 December 2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034645",
-  "time": "2026-12-19T16:02:05+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 21/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 17/12/2026 and continued until 21/12/2026. The notification was categorized as green, according to the headline.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034644",
-  "time": "2026-12-19T16:01:15+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 17/12/2026 and was set to continue until 21/12/2026, according to a notification. The headline describes the notification as a green forest fire alert, but the source provides no further details on the fire's cause, size, location within the country, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
-  "time": "2026-12-19T16:01:11+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 19/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034641",
-  "time": "2026-12-19T16:01:05+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Australia, until 20/12/2026.",
-  "ai_summary": "A forest fire began in Australia on 18/12/2026 and was active until 20/12/2026. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about the fire's cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
-  "time": "2026-12-19T16:00:43+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034642",
-  "time": "2026-12-19T16:00:26+00:00",
-  "brief": "On 19/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -2503,20 +2011,6 @@
   ],
   "country": "Japan",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034612",
-  "time": "2026-12-19T12:02:57+00:00",
-  "brief": "On 16/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
-  "ai_summary": "A forest fire in South Sudan started on 16/12/2026 and was active until 19/12/2026, according to a notification. The headline describes it as a green forest fire notification, but the source provides no further details about its cause, size, location, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -2558,48 +2052,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
-  "time": "2026-12-19T06:19:00+00:00",
-  "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "On December 19, 2026, at 06:03 UTC",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
-  "time": "2026-12-19T05:16:58+00:00",
-  "brief": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-  "ai_summary": "An earthquake of magnitude 5.5 and depth 35 km struck Guatemala on December 19, 2026, at 04:56 UTC, according to the alert's headline. The excerpt states that it potentially affected about 950 thousand people at MMI IV.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Guatemala",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Senegal",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034626",
-  "time": "2026-12-19T04:01:04+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Senegal, until 19/12/2026.",
-  "ai_summary": "A forest fire started in Senegal on 17 December 2026 and continued until 19 December 2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Senegal",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
   "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
@@ -2608,20 +2060,6 @@
   "ai_summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare executive Brian Thompson in New York in 2",
   "tags": [
    "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
-  "time": "2026-12-18T22:44:32+00:00",
-  "brief": "On 12/18/2026 10:28:12 PM, an earthquake occurred in Mariana Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:112.588km.",
-  "ai_summary": "An earthquake of magnitude 5.6 with a depth of 112.588 km struck the Mariana Islands on December 18, 2026, at 22:28 UTC. The excerpt states the quake potentially affected an area that is listed as unknown, and the headline carries a green alert level.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
   ],
   "country": null,
   "region": "Global"
@@ -2666,20 +2104,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583247",
-  "time": "2026-12-18T20:04:55+00:00",
-  "brief": "On 12/18/2026 7:42:55 PM, an earthquake occurred in Central Mid-Atlantic Ridge potentially affecting [unknown]. The earthquake had Magnitude 5.5M, Depth:10km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bleeping",
   "title": "Side-channel attack could leak 1Password vault data to any site",
   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
@@ -2719,20 +2143,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Israel",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327",
-  "time": "2026-12-18T15:23:01+00:00",
-  "brief": "On 16/12/2026, a flood started in Israel, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A flood in Israel began on 16/12/2026 and lasted until 18/12/2026, according to the last update. The event caused no deaths and no displacements, and it was labeled a green flood alert.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
@@ -2744,20 +2154,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
-  "time": "2026-12-18T13:07:07+00:00",
-  "brief": "On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 50 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.",
-  "ai_summary": "On December 18, 2026, at 12:54 UTC, a magnitude 7.1 earthquake with a depth of 79.744 km struck Russia, potentially affecting 50,000 people at MMI VI. The event was rated green by the alert system.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -2798,34 +2194,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Peru",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
-  "time": "2026-12-18T11:36:17+00:00",
-  "brief": "On 16/12/2026, a flood started in Peru, lasting until 18/12/2026 (last update). The flood caused 5 deaths and 0 displaced .",
-  "ai_summary": "A flood in Peru began on 16/12/2026 and lasted until 18/12/2026, according to the last update. The flood caused 5 deaths and no displaced people, and the alert was rated green.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Peru",
-  "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Ecuador, Indonesia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-  "time": "2026-12-18T11:35:45+00:00",
-  "brief": "On 16/12/2026, a flood started in Ecuador, Indonesia, lasting until 18/12/2026 (last update). The flood caused 1 deaths and 67 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ecuador",
-  "region": "South America"
  },
  {
   "feed": "thn",
@@ -2878,20 +2246,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
-  "time": "2026-12-18T07:26:33+00:00",
-  "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -3017,45 +2371,6 @@
   "time": "2026-12-17T14:24:20+00:00",
   "brief": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also…",
   "ai_summary": "A new algorithm for breaking elliptic curve cryptography, the math behind Bitcoin and Ethereum signatures, has been published. Its author",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-  "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-  "time": "2026-12-17T13:51:19+00:00",
-  "brief": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the…",
-  "ai_summary": "A friend request the recipient never accepted could allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app, according to researchers at the University of Toronto's Citizen Lab. The researchers reconstructed the attack and linked it to Candiru, the excerpt indicates, though the excerpt is cut off before describing the link in detail.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-  "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-  "time": "2026-12-17T12:57:41+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security…",
-  "ai_summary": "Cybersecurity researchers reported a WebRTC-based payment card skimmer that was found on eight websites and delivered malicious JavaScript through the genuine jsDelivr CDN, disguised as Vue, jQuery, and Bootstrap. The headline also indicates that attackers abused the Lowe's CDN for similar skimmer deployments, though the excerpt provides no details on that part.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-  "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-  "time": "2026-12-17T12:40:00+00:00",
-  "brief": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On…",
-  "ai_summary": "AI systems are increasingly able to find and exploit software flaws, a shift the author describes as the biggest change to cybersecurity in thirty years, bringing both serious concern and new opportunities. The article, titled \"When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027,\" presents predictions for the field, though the excerpt does not specify what those predictions are.",
   "tags": [
    "CYBER"
   ],
@@ -3229,19 +2544,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "thn",
-  "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-  "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-  "time": "2026-12-17T11:30:39+00:00",
-  "brief": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of…",
-  "ai_summary": "Google has agreed to pay $",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "cisa",
