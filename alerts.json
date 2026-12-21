@@ -1,5 +1,18 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Football match in Benin halted after swarm of bees invades pitch",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+  "time": "2026-12-21T14:01:14+00:00",
+  "brief": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
+  "ai_summary": "A football match in Benin was halted after a swarm of bees invaded the pitch. The invasion forced players to take cover.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Benin",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "Syrian Arab Republic — Population Mobility and Baseline Assessment — Round 21 (01–31 October 2026)",
   "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-population-mobility-and-baseline-assessment-round-21-01-31-october-2026",
@@ -197,7 +210,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/beni-pourquoi-la-confiance-peine-etre-restauree-perceptions-rumeurs-et-attentes-des-communautes",
   "time": "2026-12-21T13:16:49+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Introduction et objectif La République démocratique du Congo (RDC) affronte sa 17ᵉ épidémie d’Ebola, déclarée en mai 2026. C’est la plus importante jamais enregistrée dans le pays.…",
-  "ai_summary": "",
+  "ai_summary": "A",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -475,20 +488,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-  "time": "2026-12-21T12:12:28+00:00",
-  "brief": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
-  "ai_summary": "North Korea has carried out six nuclear tests and is estimated to have around 60 warheads. Its missiles can reach the United States, according to the report on its growing nuclear and missile arsenal.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "North Korea",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
   "title": "French FM enters Gaza, calls on Israel to lift blockade",
   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
   "time": "2026-12-21T12:12:28+00:00",
@@ -500,6 +499,20 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+  "ai_summary": "North Korea has carried out six nuclear tests and is estimated to have around 60 warheads. Its missiles can reach the United States, according to the report on its growing nuclear and missile arsenal.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "North Korea",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1350,20 +1363,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
-  "time": "2026-12-21T08:24:17+00:00",
-  "brief": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
-  "ai_summary": "A ship caught fire at a Yemeni port following reported Saudi-led coalition strikes targeting the Houthis. The excerpt describes these strikes as reported, and no further details about the cause or extent of the damage are provided.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Saudi Arabia",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
