@@ -1,11 +1,25 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Russia accused of involvement in deadly Serbia factory blasts",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+  "time": "2026-12-21T17:08:05+00:00",
+  "brief": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+  "ai_summary": "Russia has been accused of involvement in deadly blasts at a factory in Serbia. According to reports, US intelligence links Russia's military intelligence agency",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "MWL Condemns Terrorist Houthi Militia's Attack on Pier at Jazan City Port",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.spa.gov.sa/en/N2761885&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2ZbcYS-GMGx18_hKfB72nE",
   "time": "2026-12-21T17:03:41+00:00",
   "brief": "MWL Condemns Terrorist Houthi Militia's Attack on Pier at Jazan City Port ... terrorist attacks , which run counter to religious values, violate ...",
-  "ai_summary": "",
+  "ai_summary": "The Muslim World League (MWL) condem",
   "tags": [
    "TERRORISM"
   ],
@@ -1291,20 +1305,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "French FM enters Gaza, calls on Israel to lift blockade",
-  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-  "time": "2026-12-21T12:12:28+00:00",
-  "brief": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
-  "ai_summary": "French Foreign Minister Jean-Noel Barrot has called on Israel to lift its blockade of Ga",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
   "time": "2026-12-21T12:12:28+00:00",
@@ -1316,6 +1316,20 @@
   ],
   "country": "North Korea",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "French FM enters Gaza, calls on Israel to lift blockade",
+  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+  "ai_summary": "French Foreign Minister Jean-Noel Barrot has called on Israel to lift its blockade of Ga",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1700,19 +1714,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
-  "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
-  "time": "2026-12-21T10:35:35+00:00",
-  "brief": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
-  "ai_summary": "Thai authorities rescued 240 people and are investigating a suspected trafficking network. According to the excerpt, police found migrants, including Bangladeshis and members of the Rohingya community, being held in detention camps on Thai islands.",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
