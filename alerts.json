@@ -56,32 +56,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "China confirms three MERS cases to WHO",
-  "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-  "time": "2026-12-21T07:58:16+00:00",
-  "brief": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
-  "ai_summary": "China's National Disease Control and Prevention Administration has notified the World Health Organization of three confirmed cases of MERS (Middle East Respiratory Syndrome). The report marks China's notification of these three confirmed infections to the UN health agency.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "How Israel turned Jordan’s water scarcity into political dependency",
-  "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
-  "time": "2026-12-21T07:58:14+00:00",
-  "brief": "Decades of water appropriation and unequal agreements have compounded Jordan’s natural water scarcity.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
@@ -318,7 +292,7 @@
   "url": "https://reliefweb.int/report/india/subseasonal-seasonal-s2s-system-climate-action-technical-review-november-2026",
   "time": "2026-12-21T05:28:55+00:00",
   "brief": "Country: India Sources: CGIAR, International Water Management Institute Please refer to the attached file. Authors Surya Kiran Guniganti, National Researcher, International Water Management Institute (IWMI), Delhi, India Giriraj Amarnath, Research Group Leader - Water Data for…",
-  "ai_summary": "",
+  "ai_summary": "This technical review, dated November",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -494,7 +468,7 @@
   "url": "https://reliefweb.int/report/world/locust-watch-seasonal-precipitation-predictions-desert-locust-winter-and-spring-breeding-areas-january-june-2027-19-december-2026",
   "time": "2026-12-21T03:50:59+00:00",
   "brief": "Countries: World, Algeria, Chad, Djibouti, Egypt, Eritrea, Ethiopia, India, Iran (Islamic Republic of), Libya, Mali, Mauritania, Morocco, Niger, Oman, Pakistan, Saudi Arabia, Somalia, Sudan, Tunisia, Yemen Source: Food and Agriculture Organization of the United Nations Please…",
-  "ai_summary": "",
+  "ai_summary": "The Food and Agriculture Organization of the United Nations (FAO)",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1185,6 +1159,33 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+  "time": "2026-12-20T20:47:08+00:00",
+  "brief": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+  "ai_summary": "Jerusalem's Latin Patriarch, Cardinal Pizzaballa, led a pre-Christmas Mass in Gaza amid the ongoing war. The excerpt confirms that he presided over the Mass there.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Local New York governments sue Trump over Lake Ontario name change",
+  "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+  "time": "2026-12-20T20:40:02+00:00",
+  "brief": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
