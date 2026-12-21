@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "European investigators to help Serbia establish cause of deadly explosion",
+  "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T13:08:30+00:00",
+  "brief": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+  "ai_summary": "A team from Eurojust will help Serbian prosecutors establish the cause of a deadly explosion by comparing it with suspected sabotage and drone attacks elsewhere in Europe. The excerpt does not say when the explosion occurred or how many people were killed.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+  "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T13:01:36+00:00",
+  "brief": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bleeping",
   "title": "Nestlé data breach exposed information of 1 million accounts",
   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
@@ -11,32 +37,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "European investigators to help Serbia establish cause of deadly explosion",
-  "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T12:51:24+00:00",
-  "brief": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-  "ai_summary": "A team from Eurojust will help Serbian prosecutors establish the cause of a deadly explosion by comparing it with suspected sabotage and drone attacks elsewhere in Europe. The excerpt does not say when the explosion occurred or how many people were killed.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-  "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
-  "time": "2026-12-21T12:49:40+00:00",
-  "brief": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
-  "ai_summary": "India will host neighbouring Sri Lanka for a three-match T20 series to close out the year, according to the article's excerpt. The headline indicates the coverage includes the schedule, match times, teams, and livestreaming details, though the excerpt itself does not provide these specifics.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -95,20 +95,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026",
-  "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-51-14-20-december-2026",
-  "time": "2026-12-21T12:37:15+00:00",
-  "brief": "Countries: Indonesia, Malaysia, Philippines Source: ASEAN Coordinating Centre for Humanitarian Assistance Please refer to the attached Infographic. REGIONAL SUMMARY: During the fifty-first week of 2026, a total of 77 disasters were reported across ASEAN region, including…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
   "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
@@ -117,6 +103,19 @@
   "ai_summary": "In 2024, Frankie Valli was awarded a star on the",
   "tags": [
    "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "thn",
+  "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+  "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "time": "2026-12-21T12:29:54+00:00",
+  "brief": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up…",
+  "ai_summary": "Software supply chain security company JFrog reported that thousands of fake AI coding agent skills flooded the skills.sh directory, which is credited to Vercel, in a campaign designed to install an information stealer on Windows machines. The excerpt states that the campaign pushed the site's rankings up, but it is cut off there, so the details of that ranking manipulation are not available.",
+  "tags": [
+   "CYBER"
   ],
   "country": null,
   "region": "Global"
@@ -135,18 +134,17 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine Health Cluster Partner Emergency Response to Attacks, as of 30 November 2026",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-partner-emergency-response-attacks-30-november-2026",
-  "time": "2026-12-21T12:16:33+00:00",
-  "brief": "Country: Ukraine Sources: Health Cluster, World Health Organization Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "feed": "thn",
+  "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+  "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+  "time": "2026-12-21T12:21:36+00:00",
+  "brief": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs…",
+  "ai_summary": "Researchers found that attackers ran malicious code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects through pull requests that were never merged, with a near-identical wave following the next day. The clearest exposure cited is the API key used by the Gemini CLI's test jobs.",
   "tags": [
-   "CONFLICT",
-   "REGIONAL"
+   "CYBER"
   ],
-  "country": "Ukraine",
-  "region": "Europe"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -288,20 +286,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Nepal: Rasuwa Flood Situation Report No. 14 (As of 16 December 2026)",
-  "url": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-situation-report-no-14-16-december-2026",
-  "time": "2026-12-21T11:45:30+00:00",
-  "brief": "Country: Nepal Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident Coordinator in Nepal Please refer to the attached file. HIGHLIGHTS The Government of Nepal has published the Post Disaster Needs Assessment (PDNA) for the Rasuwa–Bhotekoshi flood of 26…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nepal",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Jordan hangs 3 men who killed 10 in Greek Orthodox church attack , deadliest in decades",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.christianpost.com/news/jordan-hangs-3-men-who-killed-10-in-greek-orthodox-church-attack.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw09wwCKduYDp5-dDvCu0JQg",
@@ -420,20 +404,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "QRCS, YHF join hands to support Yemen’s primary health care facilities [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/qrcs-yhf-join-hands-support-yemens-primary-health-care-facilities-enar",
-  "time": "2026-12-21T11:23:06+00:00",
-  "brief": "Country: Yemen Source: Qatar Red Crescent Society Please refer to the attached files. December 21st, 2026 ― Doha, Qatar: In coordination with the United Nations Office for the Coordination of Humanitarian Affairs (OCHA), the representation office of Qatar Red Crescent Society…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Barrick invokes force majeure at Pakistan mine after militant attack - Reuters",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/markets/commodities/barrick-invokes-force-majeure-pakistan-mine-after-militant-attack-2026-12-21/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw36BzHqPjzb5HVFul6vFusF",
@@ -444,20 +414,6 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Resilient systems: What sustainability looks like in Afghanistan",
-  "url": "https://reliefweb.int/report/afghanistan/resilient-systems-what-sustainability-looks-afghanistan",
-  "time": "2026-12-21T11:03:06+00:00",
-  "brief": "Country: Afghanistan Source: Concern Worldwide As I arrived at the Family Health House in Ghanj, a large group of women and young children were waiting outside to see one of the two midwives who run the clinic. Inside, solar power keeps vaccines cold, running water ensures a…",
-  "ai_summary": "The article",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
   "region": "Asia"
  },
  {
@@ -515,34 +471,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen — Weekly Mobility and Needs Monitoring (13 – 19 December 2026)",
-  "url": "https://reliefweb.int/report/yemen/yemen-weekly-mobility-and-needs-monitoring-13-19-december-2026",
-  "time": "2026-12-21T10:33:28+00:00",
-  "brief": "Country: Yemen Source: International Organization for Migration Please refer to the attached Infographic. From 1 January to 19 December 2026, IOM Yemen DTM tracked 74,315 households (HH) (445,890 Individuals) who experienced displacement at least once. Between 13 and 19 December…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine — Displacement and Return Report — General Population Survey Round 26 (October–December 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-displacement-and-return-report-general-population-survey-round-26-october-december-2026",
-  "time": "2026-12-21T10:33:05+00:00",
-  "brief": "Country: Ukraine Source: International Organization for Migration Please refer to the attached file. Between 7 October and 14 December 2026, the International Organization for Migration (IOM) carried out Round 26 of the General Population Survey (GPS), which provides a…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
   "url": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
@@ -567,20 +495,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Lebanon Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/lebanon/wfp-lebanon-country-brief-december-2026",
-  "time": "2026-12-21T10:15:19+00:00",
-  "brief": "Countries: Lebanon, Syrian Arab Republic Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS To sustain assistance over a longer period and maximize the use of available resources, WFP reduced the number of Syrian refugees receiving cash assistance…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -622,20 +536,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Italy weekly sea arrivals update - 21 December 2026",
-  "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-21-december-2026",
-  "time": "2026-12-21T10:03:12+00:00",
-  "brief": "Countries: Italy, Algeria, Bangladesh, Eritrea, Greece, Libya, Pakistan, Somalia, Sudan, Tunisia, Türkiye, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "The UN High",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Saudi's Worst Night? Houthis Bomb 3 Power Stations: Emergency Warning Issued for ... - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DUV8ukEBBF9o&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1XKw-cUkB_omBpbhWAqq0h",
@@ -674,34 +574,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen SLSC Situation Update - 17 December 2026 - RRM Displacement Data",
-  "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-17-december-2026-rrm-displacement-data",
-  "time": "2026-12-21T09:37:58+00:00",
-  "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen SLSC Situation Update - 16 December 2026 - DTM Displacement Data",
-  "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-16-december-2026-dtm-displacement-data",
-  "time": "2026-12-21T09:36:06+00:00",
-  "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -821,20 +693,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "UNHCR Jordan: Participatory Assessment Report- (January-July 2026)",
-  "url": "https://reliefweb.int/report/jordan/unhcr-jordan-participatory-assessment-report-january-july-2026",
-  "time": "2026-12-21T09:03:10+00:00",
-  "brief": "Country: Jordan Source: UN High Commissioner for Refugees Please refer to the attached file. Introduction Between January and July 2026, UNHCR conducted a Participatory Assessment (PA) to ensure that refugee voices continue to inform protection risk analysis, programming…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Jordan",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "Gaza at a crossroads: Can Palestinians move beyond survival?",
   "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss",
@@ -905,7 +763,7 @@
   "title": "Probe into Beirut blast arrests former military officials",
   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
   "time": "2026-12-21T08:28:59+00:00",
-  "brief": "Judge leading investigation into 2020 port explosion orders several former senior military officials detained.",
+  "brief": "Judge leading probe into 2020 port explosion orders several former senior military officials detained.",
   "ai_summary": "A judge leading the investigation into the 2020 Beirut port explosion has issued arrest warrants for former senior military officials, according to the report's excerpt. The headline specifically names a warrant for Lebanon's former army chief in connection with the blast.",
   "tags": [
    "SURGE",
@@ -955,20 +813,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "South Sudan | Refugee Response Update: Flash Update #2: Escalating Influx from Sudan to Renk and Aweil (20 December 2026)",
-  "url": "https://reliefweb.int/report/south-sudan/south-sudan-refugee-response-update-flash-update-2-escalating-influx-sudan-renk-and-aweil-20-december-2026",
-  "time": "2026-12-21T08:03:10+00:00",
-  "brief": "Countries: South Sudan, Sudan Source: UN High Commissioner for Refugees Please refer to the attached file. Situation Overview Further to UNHCR’s Flash Update: Influx from Sudan and DRC (7 December 2026), arrivals from Sudan have accelerated sharply in Renk and Northern Bahr el…",
-  "ai_summary": "UNHCR",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "China confirms three MERS cases to WHO",
   "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
@@ -992,20 +836,6 @@
    "SURGE"
   ],
   "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "occupied Palestinian territory (oPt) Situation Analysis: (30/11/2026 - 06/12/2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-opt-situation-analysis-30112026-06122026",
-  "time": "2026-12-21T07:33:01+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Data Friendly Space Please refer to the attached file. Executive Summary The Occupied Palestinian Territories face a catastrophic humanitarian crisis marked by severe food insecurity, mass displacement, and the near-collapse of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
   "region": "Middle East"
  },
  {
@@ -1048,90 +878,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Myanmar Situation Analysis: (07/12/2026 - 13/12/2026)",
-  "url": "https://reliefweb.int/report/myanmar/myanmar-situation-analysis-07122026-13122026",
-  "time": "2026-12-21T07:13:10+00:00",
-  "brief": "Country: Myanmar Source: Data Friendly Space Please refer to the attached file. Executive Summary Myanmar faces a protracted humanitarian emergency characterized by widespread displacement, ongoing armed conflict, severe economic deterioration, and compounding natural disasters.…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Myanmar",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Myanmar Situation Analysis: (30/11/2026 - 06/12/2026)",
-  "url": "https://reliefweb.int/report/myanmar/myanmar-situation-analysis-30112026-06122026",
-  "time": "2026-12-21T07:13:07+00:00",
-  "brief": "Country: Myanmar Source: Data Friendly Space Please refer to the attached file. Executive Summary Myanmar faces a protracted humanitarian emergency characterized by widespread displacement, ongoing armed conflict, severe economic deterioration, and compounding natural disasters.…",
-  "ai_summary": "This is a situation analysis of Myanmar covering",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Myanmar",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Myanmar Situation Analysis: (23/11/2026 - 29/11/2026)",
-  "url": "https://reliefweb.int/report/myanmar/myanmar-situation-analysis-23112026-29112026",
-  "time": "2026-12-21T07:13:04+00:00",
-  "brief": "Country: Myanmar Source: Data Friendly Space Please refer to the attached file. Executive Summary Myanmar faces a protracted humanitarian emergency characterized by widespread displacement, ongoing armed conflict, severe economic deterioration, and compounding natural disasters.…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Myanmar",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Pakistan | Joint IOM and UNHCR border monitoring report on inflows from the Islamic Republic of Iran #29 (1 Mar - 17 Dec 2026)",
-  "url": "https://reliefweb.int/report/pakistan/pakistan-joint-iom-and-unhcr-border-monitoring-report-inflows-islamic-republic-iran-29-1-mar-17-dec-2026",
-  "time": "2026-12-21T07:03:11+00:00",
-  "brief": "Countries: Pakistan, Iran (Islamic Republic of) Sources: International Organization for Migration, UN High Commissioner for Refugees Please refer to the attached Infographic. In response to developments in the region, IOM and UNHCR collected information on inflows into Pakistan…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: ASEAN-UN Joint Strategic Plan of Action on Disaster Management V (2026-2030)",
-  "url": "https://reliefweb.int/report/world/asean-un-joint-strategic-plan-action-disaster-management-v-2026-2030",
-  "time": "2026-12-21T06:59:54+00:00",
-  "brief": "Country: World Sources: Association of Southeast Asian Nations, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. The ASEAN-UN Joint Strategic Plan of Action on Disaster Management V (JSPADM V) 2026–2030 provides a strategic framework for…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Benin: Humanitarian Action for Children 2027 - West and Central Africa Region",
-  "url": "https://reliefweb.int/report/benin/humanitarian-action-children-2027-west-and-central-africa-region",
-  "time": "2026-12-21T06:47:45+00:00",
-  "brief": "Countries: Benin, Cabo Verde, Congo, Côte d'Ivoire, Equatorial Guinea, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Mauritania, Sao Tome and Principe, Senegal, Sierra Leone, Togo Source: UN Children's Fund Please refer to the attached file. HIGHLIGHTS Humanitarian needs…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Benin",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Lockerbie anniversary marked ahead of suspected bomb maker's trial - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cm5yy343pdw5o&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2LfeZw1SovSOs9U73u0fHw",
@@ -1143,6 +889,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Malaysia’s PM under pressure after coalition partner quits",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+  "time": "2026-12-21T06:39:41+00:00",
+  "brief": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Malaysia",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -2481,19 +2241,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-  "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T01:13:58+00:00",
-  "brief": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-  "ai_summary": "Abbas Mandegar makes un",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "bbc-world",
   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
   "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-19T00:16:22+00:00",
@@ -3187,32 +2934,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-  "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-  "time": "2026-12-17T08:36:28+00:00",
-  "brief": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a…",
-  "ai_summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway appliances to gain root access, install persistent malicious files, and delete log entries, according to Barracuda. The appliances filter organizations' email, and the company has released a fix.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-  "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-  "time": "2026-12-17T08:30:11+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory…",
-  "ai_summary": "Cybersecurity researchers have dis",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United Arab Emirates",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
