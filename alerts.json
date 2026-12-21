@@ -94,6 +94,32 @@
   "region": "Global"
  },
  {
+  "feed": "thn",
+  "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+  "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+  "time": "2026-12-21T11:30:25+00:00",
+  "brief": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones,…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "thn",
+  "title": "Your Post-Quantum Migration Needs Five Deadlines",
+  "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+  "time": "2026-12-21T11:30:00+00:00",
+  "brief": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
   "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
@@ -368,8 +394,8 @@
   "title": "Yemen SLSC Situation Update - 16 December 2026 - DTM Displacement Data",
   "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-16-december-2026-dtm-displacement-data",
   "time": "2026-12-21T09:36:06+00:00",
-  "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
+  "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "A situation update on Yemen dated 16 December 2026 presents",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3133,19 +3159,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "thn",
-  "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-  "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-  "time": "2026-12-17T08:01:26+00:00",
-  "brief": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text…",
-  "ai_summary": "H",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
   "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
@@ -3155,19 +3168,6 @@
   "tags": [
    "SURGE",
    "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-  "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-  "time": "2026-12-17T07:14:15+00:00",
-  "brief": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed…",
-  "ai_summary": "Drupal's security team warned that attackers are actively exploiting a critical flaw in the core JSON:API module that can expose restricted site data. Only sites with the module installed are affected, and the excerpt indicates a fix is available.",
-  "tags": [
-   "CYBER"
   ],
   "country": null,
   "region": "Global"
