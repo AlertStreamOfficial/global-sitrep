@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US braces for storm that could bring Christmas travel disruption",
+  "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T12:46:25+00:00",
+  "brief": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+  "ai_summary": "A storm is forecast to bring rain, snow, and powerful winds to the US this week, as millions of people travel for Christmas. The headline indicates that the storm could cause travel disruption during the holiday period.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
@@ -390,6 +404,20 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Resilient systems: What sustainability looks like in Afghanistan | Concern Worldwide",
+  "url": "https://reliefweb.int/report/afghanistan/resilient-systems-what-sustainability-looks-afghanistan-concern-worldwide",
+  "time": "2026-12-21T11:03:06+00:00",
+  "brief": "Country: Afghanistan Source: Concern Worldwide As I arrived at the Family Health House in Ghanj, a large group of women and young children were waiting outside to see one of the two midwives who run the clinic. Inside, solar power keeps vaccines cold, running water ensures a…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
   "region": "Asia"
  },
  {
@@ -1077,20 +1105,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: The Netherlands renews Multi-Year Core support to UNDP",
-  "url": "https://reliefweb.int/report/world/netherlands-renews-multi-year-core-support-undp",
-  "time": "2026-12-21T06:40:09+00:00",
-  "brief": "Countries: World, Netherlands Source: UN Development Programme New York – The Government of the Netherlands has reaffirmed its longstanding partnership with the United Nations Development Programme (UNDP) and is committing EUR 47 million in regular (core) resources for…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Netherlands",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Malaysia’s PM under pressure after coalition partner quits",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
@@ -1429,20 +1443,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "US braces for storm that could bring Christmas travel disruption",
-  "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T02:09:25+00:00",
-  "brief": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-  "ai_summary": "A storm is forecast to bring rain, snow, and powerful winds to the US this week, as millions of people travel for Christmas. The headline indicates that the storm could cause travel disruption during the holiday period.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2310,7 +2310,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
   "time": "2026-12-19T16:00:43+00:00",
   "brief": "On 19/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 19/12/2026, according to the excerpt. The excerpt gives no further details, such as its size, cause, or whether it is still burning after 19/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
