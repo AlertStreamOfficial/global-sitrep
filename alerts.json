@@ -28,6 +28,20 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+  "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+  "time": "2026-12-21T10:51:04+00:00",
+  "brief": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+  "ai_summary": "French President Emmanuel Macron is set to visit UN peacekeepers as tensions rise in Lebanon. His visit coincides with simmering tensions between the Lebanese government and Hezbollah.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "DR Congo: ERM 2026 HH - versions - Dec 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/erm-2026-hh-versions-dec-2026",
@@ -42,6 +56,19 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+  "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+  "time": "2026-12-21T10:43:05+00:00",
+  "brief": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+  "ai_summary": "The",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "European investigators to help Serbia establish cause of deadly explosion",
   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
@@ -53,6 +80,19 @@
   ],
   "country": "Serbia",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+  "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+  "time": "2026-12-21T10:35:35+00:00",
+  "brief": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+  "ai_summary": "Thai authorities rescued 240 people and are investigating a suspected trafficking network. According to the excerpt, police found migrants, including Bangladeshis and members of the Rohingya community, being held in detention camps on Thai islands.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -352,7 +392,7 @@
   "title": "Probe into Beirut blast arrests former military officials",
   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
   "time": "2026-12-21T08:28:59+00:00",
-  "brief": "Judge leading highly-sensitive probe into 2020 port explosion orders four former senior military officials be detained.",
+  "brief": "Judge leading highly sensitive probe into 2020 port explosion orders four former senior military officials be detained.",
   "ai_summary": "A judge leading the investigation into the 2020 Beirut port explosion has issued arrest warrants for former senior military officials, according to the report's excerpt. The headline specifically names a warrant for Lebanon's former army chief in connection with the blast.",
   "tags": [
    "SURGE",
@@ -594,10 +634,10 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Pakistan: UNHCR-IOM Joint Border Monitoring Report # 29 on Inflows From The Islamic Republic of Iran 1 Mar - 17 Dec 2026",
-  "url": "https://reliefweb.int/report/pakistan/unhcr-iom-joint-border-monitoring-report-29-inflows-islamic-republic-iran-1-mar-17-dec-2026",
+  "title": "Pakistan | Joint IOM and UNHCR border monitoring report on inflows from the Islamic Republic of Iran #29 (1 Mar - 17 Dec 2026)",
+  "url": "https://reliefweb.int/report/pakistan/pakistan-joint-iom-and-unhcr-border-monitoring-report-inflows-islamic-republic-iran-29-1-mar-17-dec-2026",
   "time": "2026-12-21T07:03:11+00:00",
-  "brief": "Countries: Pakistan, Iran (Islamic Republic of) Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "brief": "Countries: Pakistan, Iran (Islamic Republic of) Sources: International Organization for Migration, UN High Commissioner for Refugees Please refer to the attached Infographic. In response to developments in the region, IOM and UNHCR collected information on inflows into Pakistan…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -1085,45 +1125,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "The giant winter waves of Nazare, Portugal are back",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
-  "time": "2026-12-21T03:19:13+00:00",
-  "brief": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
-  "ai_summary": "Giant",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Portugal",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Copper mine in Chile still spilling contaminated water into river",
-  "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-  "time": "2026-12-21T03:15:23+00:00",
-  "brief": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
-  "ai_summary": "A copper mine in Chile is still spilling contaminated water into a river, according to the headline. The mine's operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Chile",
-  "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "OpenAI says it paused use of model after it began training ‘daughter’",
-  "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-  "time": "2026-12-21T03:03:25+00:00",
-  "brief": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2200,7 +2201,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
   "time": "2026-12-19T16:00:43+00:00",
   "brief": "On 19/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 19/12/2026, according to the excerpt. The excerpt gives no further details, such as the fire's size, cause, or current status, and it does not say when the fire ended beyond the end date of 19/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
