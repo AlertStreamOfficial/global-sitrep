@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+  "time": "2026-12-21T03:53:54+00:00",
+  "brief": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+  "ai_summary": "A critical authentication bypass vulnerability in Keycloak is reportedly being exploited in attacks to take over user accounts, including administrator accounts. The attacks reportedly allow threat actors to gain access without knowing passwords or completing multi-factor authentication.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "The Media Line: Jordan Executes 9 Terrorism Convicts, Including 3 Behind Greek Orthodox ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dewittdailynews.com/the-media-line-jordan-executes-9-terrorism-convicts-including-3-behind-greek-orthodox-church-attack/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3jNEWLojhkKSkm8xJTxUm9",
@@ -31,7 +44,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
   "time": "2026-12-21T03:19:13+00:00",
   "brief": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
-  "ai_summary": "",
+  "ai_summary": "Giant winter waves have returned to",
   "tags": [
    "SURGE"
   ],
@@ -2236,7 +2249,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, potentially affecting about 20,000 people at MMI IV. The event was rated green by the alert system.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2477,7 +2490,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034598",
   "time": "2026-12-18T12:00:25+00:00",
   "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt indicates the fire was active until 18/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2761,19 +2774,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Germany sends Android device alerts to Keenadu malware victims",
-  "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-  "time": "2026-12-17T17:32:37+00:00",
-  "brief": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-  "ai_summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the communications of the Keenadu Android backdoor. The BSI is using the malware itself to display pop-up warnings to users whose devices are infected.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
  },
  {
   "feed": "thn",
