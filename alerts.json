@@ -257,6 +257,20 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+  "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T06:10:07+00:00",
+  "brief": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Equatorial Guinea",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
@@ -378,6 +392,19 @@
    "REGIONAL"
   ],
   "country": "Cambodia",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "China detains 60 people in diseased pork scandal",
+  "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T05:06:46+00:00",
+  "brief": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+  "ai_summary": "China has detained 60 people over a pork scandal, according to the headline. An excerpt reports that sick and dying pigs were sold to slaughterhouses at a discount in Harbin, as found by a local newspaper.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
   "region": "Asia"
  },
  {
@@ -924,15 +951,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+  "title": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
   "time": "2026-12-21T00:00:00+00:00",
-  "brief": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+  "brief": "IRGC commander warns 'appropriate action will be taken' as crippling port restrictions hammer Tehran's economy.",
   "ai_summary": "Iranian Foreign Minister Abbas Araghchi said",
   "tags": [
    "SURGE",
-   "CONFLICT",
-   "POLITICS"
+   "CONFLICT"
   ],
   "country": "Iran",
   "region": "Middle East"
@@ -1669,19 +1695,6 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-  "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-20T17:12:28+00:00",
-  "brief": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-  "ai_summary": "First Lady",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "French police detain teens over plot against Melenchon's far-left party, Le Monde reports",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.sacbee.com/news/nation-world/world/article318650726.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2PRBfpBkRGqU9LeEeEu1gt",
@@ -1930,19 +1943,6 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Jordan executes three men over deadly church shooting",
-  "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-20T11:32:25+00:00",
-  "brief": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-  "ai_summary": "Jordan executed three men over a deadly church sh",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Jordan",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
