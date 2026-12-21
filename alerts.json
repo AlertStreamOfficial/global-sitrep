@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "France’s foreign minister briefly visits Gaza",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-  "time": "2026-12-21T16:47:53+00:00",
-  "brief": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
-  "ai_summary": "France's foreign minister made a brief visit to Gaza. The visit took place alongside a convoy of seven trucks carrying aid to Palestinian families.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "Greenland's PM says plan made in case he was seized by US",
   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
@@ -91,6 +77,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine: Rehabilitation Technical Working Group (RTWG) - Meeting Minutes, December 18, 2026 [EN/UK]",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-rehabilitation-technical-working-group-rtwg-meeting-minutes-december-18-2026-enuk",
+  "time": "2026-12-21T16:08:18+00:00",
+  "brief": "Country: Ukraine Source: World Health Organization Please refer to the attached files. Chairs: World Health Organization (WHO), Momentum Wheels for Humanity Ukraine (MWH) Participants: Momentum Wheels for Humanity, CF ‘ZDOROVI’, Central Project Management Agency (CPVA), GAR, CO…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -1173,20 +1173,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-  "time": "2026-12-21T12:12:28+00:00",
-  "brief": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
-  "ai_summary": "North Korea has carried out six nuclear tests and is estimated to have around 60 warheads. Its missiles can reach the United States, according to the report on its growing nuclear and missile arsenal.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "North Korea",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
   "title": "French FM enters Gaza, calls on Israel to lift blockade",
   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
   "time": "2026-12-21T12:12:28+00:00",
@@ -1198,6 +1184,20 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+  "ai_summary": "North Korea has carried out six nuclear tests and is estimated to have around 60 warheads. Its missiles can reach the United States, according to the report on its growing nuclear and missile arsenal.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "North Korea",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1666,20 +1666,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine — Displacement and Return Report — General Population Survey Round 26 (October–December 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-displacement-and-return-report-general-population-survey-round-26-october-december-2026",
-  "time": "2026-12-21T10:33:05+00:00",
-  "brief": "Country: Ukraine Source: International Organization for Migration Please refer to the attached file. Between 7 October and 14 December 2026, the International Organization for Migration (IOM) carried out Round 26 of the General Population Survey (GPS), which provides a…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Ukraine carries out further attacks on key Crimean bridge to Russia - ABC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1O2Op5hLxVsIlNdwnkPjGI",
@@ -1716,6 +1702,19 @@
    "SURGE"
   ],
   "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
+  "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+  "time": "2026-12-21T10:11:01+00:00",
+  "brief": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Arab Emirates",
   "region": "Middle East"
  },
  {
