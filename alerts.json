@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Four people killed in drone attack on Iraq highway",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+  "time": "2026-12-21T21:05:29+00:00",
+  "brief": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
+ },
+ {
   "feed": "bleeping",
   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
@@ -54,6 +68,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Congress votes to ban prediction market bets on war, terrorism , assassinations",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2SpPWp-wSzy3ESHiMCUHUh",
+  "time": "2026-12-21T20:35:24+00:00",
+  "brief": "Congress has voted to prohibit prediction markets from offering bets on war, terrorism and assassinations. The House approved the DEATH BETS Act ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pbs.org/newshour/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3s_2W5cdyPwjxrN8_Q1vL7",
   "time": "2026-12-21T20:34:57+00:00",
@@ -64,6 +91,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Online betting on war, terrorism , assassination ban adopted by US House with bipartisan support",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jewishrhody.com/stories/online-betting-on-war-terrorism-assassination-ban-adopted-by-us-house-with-bipartisan-support,198175&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0zZUlolbiKbJaqBCpBHOOu",
+  "time": "2026-12-21T20:34:42+00:00",
+  "brief": "Online betting on war, terrorism , assassination ban adopted by US House with bipartisan support. Posted Monday, December 21, 2026 2:56 pm. Via The ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -876,32 +916,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "Jordan Executes 9 People Convicted of Terrorism -Related Crimes - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DuniKkbiyh0U&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2iQChDSK_TvUdCZ1pBYAOm",
-  "time": "2026-12-21T17:36:51+00:00",
-  "brief": "jordan #executions # terrorism #internationalnews #breakingnews #arynews #worldnews Follow the ARY News channel on WhatsApp: https://bit.ly/46e5HzY ...",
-  "ai_summary": "Jordan executed nine people convicted of terrorism-related crimes, according to a YouTube video headline from ARY News. The video's excerpt consists only of hashtags and a link to the channel's WhatsApp page, so it provides no further details about the executions.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Jordan",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "FBI tip helps France uncover alleged terror plot by teens drawn to Nazism and ISIS",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/article/rjgclo8bxe&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2uQcVlnYvVPUVTinIIXpqj",
-  "time": "2026-12-21T17:32:16+00:00",
-  "brief": "Investigators reportedly uncovered expressions of hatred toward Jews and Arabs, admiration for Nazi ideology and the Islamic State terrorist ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Sudan gold mine collapse kills at least 30 people",
   "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
@@ -1453,7 +1467,7 @@
   "url": "https://reliefweb.int/report/central-african-republic/obo-137-former-combatants-turn-their-backs-armed-violence-through-cvr-program",
   "time": "2026-12-21T13:50:12+00:00",
   "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic In Obo, in Haut-Mbomou Prefecture, the ninth cohort of MINUSCA’s Community Violence Reduction (CVR) Program brought together 300 participants, including…",
-  "ai_summary": "",
+  "ai_summary": "In Obo, Haut-Mbomou Prefecture, Central",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1834,20 +1848,6 @@
    "SURGE"
   ],
   "country": "Japan",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
-  "time": "2026-12-21T12:13:02+00:00",
-  "brief": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
-  "ai_summary": "The",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Philippines",
   "region": "Asia"
  },
  {
