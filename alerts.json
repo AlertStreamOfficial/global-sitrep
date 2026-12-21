@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Coinbase data breach exposes customer KYC verification information",
+  "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+  "time": "2026-12-21T15:26:55+00:00",
+  "brief": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+  "ai_summary": "Coinbase says attackers who breached identity verification provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. The excerpt describes Coinbase as one of the world's largest cryptocurrency exchanges, but it provides no further details about the scope or impact of the breach.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
   "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
@@ -25,6 +38,19 @@
   ],
   "country": "Chad",
   "region": "Africa"
+ },
+ {
+  "feed": "thn",
+  "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+  "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+  "time": "2026-12-21T15:10:41+00:00",
+  "brief": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bleeping",
@@ -473,7 +499,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DeMhLXdKXD7E&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0ypiGtiNajisv7oH_I-PSu",
   "time": "2026-12-21T12:58:14+00:00",
   "brief": "'We can build an atomic bomb right now. It is not difficult for us.' Iranian MP Ebrahim Rezaei has delivered a startling nuclear warning to ...",
-  "ai_summary": "",
+  "ai_summary": "Iranian MP Ebrahim Rezaei",
   "tags": [
    "TERRORISM"
   ],
@@ -2810,19 +2836,6 @@
   "region": "Global"
  },
  {
-  "feed": "bleeping",
-  "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-  "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-  "time": "2026-12-18T09:16:32+00:00",
-  "brief": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-  "ai_summary": "SonicWall has warned customers that attackers are actively targeting a critical authentication bypass vulnerability in its SMA1000 products. The flaw was patched on Thursday.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "thn",
   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
@@ -3198,19 +3211,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "thn",
-  "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-  "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-  "time": "2026-12-17T08:47:35+00:00",
-  "brief": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security…",
-  "ai_summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
