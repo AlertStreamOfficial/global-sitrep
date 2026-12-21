@@ -1,5 +1,45 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Serbian police arrest former PM and eight others over corruption",
+  "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+  "time": "2026-12-21T16:08:26+00:00",
+  "brief": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
+  "ai_summary": "Serbian police have arrested a former prime minister and eight others in a corruption probe. The detainees are being held on suspicion of abuse of office, money laundering, and tax evasion.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+  "time": "2026-12-21T16:08:03+00:00",
+  "brief": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Is UK PM Andy Burnham on track to end homelessness?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+  "time": "2026-12-21T16:04:15+00:00",
+  "brief": "UK Prime Minister Andy Burnham pledged to end homelessness by Christmas when he took office in June.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
@@ -12,6 +52,20 @@
   ],
   "country": "Ethiopia",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "At least three killed after Israel shells UNRWA building in Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+  "time": "2026-12-21T16:01:21+00:00",
+  "brief": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "bleeping",
@@ -102,7 +156,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
   "time": "2026-12-21T15:49:22+00:00",
   "brief": "Government faces uphill struggle to fulfil PM's pledge to get rough sleepers off the streets in time for Christmas.",
-  "ai_summary": "",
+  "ai_summary": "Homelessness is rising in Britain, according to a report whose headline includes a quote from a worker who says they \"often work through a l",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -910,20 +964,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-  "time": "2026-12-21T12:12:28+00:00",
-  "brief": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
-  "ai_summary": "North Korea has carried out six nuclear tests and is estimated to have around 60 warheads. Its missiles can reach the United States, according to the report on its growing nuclear and missile arsenal.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "North Korea",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
   "title": "French FM enters Gaza, calls on Israel to lift blockade",
   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
   "time": "2026-12-21T12:12:28+00:00",
@@ -935,6 +975,20 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+  "ai_summary": "North Korea has carried out six nuclear tests and is estimated to have around 60 warheads. Its missiles can reach the United States, according to the report on its growing nuclear and missile arsenal.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "North Korea",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1521,19 +1575,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
-  "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
-  "time": "2026-12-21T10:09:12+00:00",
-  "brief": "Egypt Culture Ministry says 'the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts.'",
-  "ai_summary": "Egyptian singer Mohamed Mounir, described as an iconic figure in Egypt, has",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Egypt",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Saudi's Worst Night? Houthis Bomb 3 Power Stations: Emergency Warning Issued for ... - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DUV8ukEBBF9o&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1XKw-cUkB_omBpbhWAqq0h",
@@ -1547,20 +1588,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-  "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
-  "time": "2026-12-21T09:47:43+00:00",
-  "brief": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
-  "ai_summary": "Iranian media have described the killing of an Iranian \"expert\" as a \"targeted assassination,\" though authorities have not yet confirmed the identities of the victims. The headline asks what is known about the incident, but the available information is limited to the media's characterization and the lack of official identification.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -1571,19 +1598,6 @@
    "SURGE"
   ],
   "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
-  "url": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win?traffic_source=rss",
-  "time": "2026-12-21T09:35:31+00:00",
-  "brief": "Jose Mourinho's second-placed side moved to 43 points after overcoming a defiant Deportivo, who sit 13th on 19.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Spain",
   "region": "Europe"
  },
  {
@@ -1650,19 +1664,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Arsenal leave Man United bottom of the table for Christmas – key takeaways",
-  "url": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino?traffic_source=rss",
-  "time": "2026-12-21T09:11:46+00:00",
-  "brief": "Al Jazeera Sport picks five takeaways from Arsenal's 3-2 win that leaves Man United rooted to the bottom of the table.",
-  "ai_summary": "Al Jazeera Sport has highlighted five tak",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2453,7 +2454,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
   "time": "2026-12-19T16:00:43+00:00",
   "brief": "On 19/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 19/12/2026, according to the excerpt. The excerpt gives no further details, such as the fire's size, cause, or current status, and its end date is also listed as 19/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2882,7 +2883,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.9 struck Indonesia on December 18, 2026, at 07:06 UTC, at a depth of 104.467 km. It was rated green by the alert system and potentially affected about 510 thousand people at Modified Mercalli Intensity (MMI) IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
