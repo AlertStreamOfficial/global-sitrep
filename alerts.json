@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T14:53:39+00:00",
+  "brief": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+  "ai_summary": "Open",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Where Did Terrorist Funding Come From? Which Terrorists Did India Shelter? DG ISPR ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DZdX8Yun-1iw&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0Ej6i5jDIOooo1gSGgWIMJ",
@@ -113,7 +126,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wsls.com/news/world/2026/12/21/french-prosecutor-says-2-arrested-over-a-foiled-attack-plot-targets-included-politicians/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1IU1w4qiBSLom1-x5gEFmD",
   "time": "2026-12-21T13:52:51+00:00",
   "brief": "PARIS – France's national anti- terrorism prosecutor said Monday authorities have thwarted preparations for a potential attack, targets of which ...",
-  "ai_summary": "",
+  "ai_summary": "French authorities arrested two people over a foiled plot, and the national anti-terrorism prosecutor said on Monday that officials had thwarted preparations for a potential attack.",
   "tags": [
    "TERRORISM"
   ],
@@ -1267,19 +1280,6 @@
   ],
   "country": "New Zealand",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-  "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T10:22:56+00:00",
-  "brief": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-  "ai_summary": "Open",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -2841,7 +2841,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.9 with a depth of 104.467 km struck Indonesia on December 18, 2026, at 07:06 UTC, potentially affecting about 510 thousand people at MMI IV. The excerpt gives the local time as 7:06:48 AM on 12/18/2026, and the headline's \"Green\" label indicates the alert level.",
   "tags": [
    "SURGE",
    "REGIONAL"
