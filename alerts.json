@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Greenland's PM says plan made in case he was seized by US",
+  "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T16:47:35+00:00",
+  "brief": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+  "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T16:45:04+00:00",
+  "brief": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+  "ai_summary": "A storm is forecast to bring rain, snow, and powerful winds to the US this week, as millions of people travel for Christmas. The headline indicates that the storm could cause travel disruption during the holiday period.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Terrorism In Balochistan | DGISPR Explosive Revelations | 9 PM Headlines ARY News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D7f9nf2zf03U&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2ka7ptD65ix2kgzBrvH14X",
@@ -187,20 +214,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-  "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T15:50:04+00:00",
-  "brief": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-  "ai_summary": "A storm is forecast to bring rain, snow, and powerful winds to the US this week, as millions of people travel for Christmas. The headline indicates that the storm could cause travel disruption during the holiday period.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -472,7 +485,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.usnews.com/news/world/articles/2026-12-21/french-prosecutor-says-2-arrested-over-a-foiled-attack-plot-targets-included-politicians&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2uHsdw3aKVF0ikcpX1C1g9",
   "time": "2026-12-21T14:13:47+00:00",
   "brief": "PARIS (AP) — France's national anti- terrorism prosecutor said Monday authorities have thwarted preparations for a potential attack, ...",
-  "ai_summary": "",
+  "ai_summary": "French authorities arrested two people over a foiled attack plot, according to the headline. France's national anti-terrorism prosecutor said Monday that authorities had thwarted preparations for a potential attack, and the headline states that the targ",
   "tags": [
    "TERRORISM"
   ],
@@ -578,7 +591,7 @@
   "url": "https://reliefweb.int/report/central-african-republic/obo-137-former-combatants-turn-their-backs-armed-violence-through-cvr-program",
   "time": "2026-12-21T13:50:12+00:00",
   "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic In Obo, in Haut-Mbomou Prefecture, the ninth cohort of MINUSCA’s Community Violence Reduction (CVR) Program brought together 300 participants, including…",
-  "ai_summary": "",
+  "ai_summary": "The UN Multidimensional Integrated Stabilization Mission in the Central African",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -937,7 +950,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://meduza.io/en/feature/2026/12/21/russian-fighter-pilots-posted-videos-of-themselves-bombing-ukraine-while-hiding-their-identities-journalists-tracked-down-two-of-them-using-clues-from-social-media&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3_JYnuett3K4EPn-qnMVv_",
   "time": "2026-12-21T12:49:53+00:00",
   "brief": "He regularly posts videos of his bombing runs and selfies from his plane's cockpit while taking care to conceal his identity. For instance, he ...",
-  "ai_summary": "",
+  "ai_summary": "Russian fighter pilots have posted videos of their bombing runs over Ukraine, along with selfies taken in the cockpit, while concealing their identities. The excerpt indicates that one pilot regularly does this, but the available text does not say more about the specific content or details of these posts.",
   "tags": [
    "TERRORISM"
   ],
@@ -2350,19 +2363,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-  "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T23:05:29+00:00",
-  "brief": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-  "ai_summary": "L",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
