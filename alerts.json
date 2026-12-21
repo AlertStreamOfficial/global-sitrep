@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+  "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T09:28:34+00:00",
+  "brief": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+  "ai_summary": "The UK has warned Saudi Arabia that its diplomats must obey the law, following a report that",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Today in History: December 21, Pan Am Flight 103 bombing over Lockerbie | National News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thetimestribune.com/news/national_news/today-in-history-december-21-pan-am-flight-103-bombing-over-lockerbie/article_ab6ae099-d285-5816-bb5c-b40badfa4086.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0bFf5cZPM1iwKBXTqIEmzL",
@@ -57,7 +70,7 @@
   "url": "https://reliefweb.int/report/jordan/unhcr-jordan-participatory-assessment-report-january-july-2026",
   "time": "2026-12-21T09:03:10+00:00",
   "brief": "Country: Jordan Source: UN High Commissioner for Refugees Please refer to the attached file. Introduction Between January and July 2026, UNHCR conducted a Participatory Assessment (PA) to ensure that refugee voices continue to inform protection risk analysis, programming…",
-  "ai_summary": "",
+  "ai_summary": "UNHC",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -257,6 +270,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "occupied Palestinian territory (oPt) Situation Analysis: [30/11/2026] - [06/12/2026]",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-opt-situation-analysis-30112026-06122026",
+  "time": "2026-12-21T07:33:01+00:00",
+  "brief": "Country: occupied Palestinian territory Source: Data Friendly Space Please refer to the attached file. Executive Summary The Occupied Palestinian Territories face a catastrophic humanitarian crisis marked by severe food insecurity, mass displacement, and the near-collapse of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "thn",
   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
@@ -281,6 +308,20 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Myanmar Situation Analysis: [07/12/2026] - [13/12/2026]",
+  "url": "https://reliefweb.int/report/myanmar/myanmar-situation-analysis-07122026-13122026",
+  "time": "2026-12-21T07:13:10+00:00",
+  "brief": "Country: Myanmar Source: Data Friendly Space Please refer to the attached file. Executive Summary Myanmar faces a protracted humanitarian emergency characterized by widespread displacement, ongoing armed conflict, severe economic deterioration, and compounding natural disasters.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Myanmar",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -532,7 +573,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://mediaindia.eu/tv-video/pan-am-103-bombing-terrorist-attacks-on-aircraft/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw399FXcvO2mrV0F6qQRdqgr",
   "time": "2026-12-21T05:29:57+00:00",
   "brief": "#OnThisDay: On December 21, 1988, Pan Am Flight 103, travelling from London to New York, was destroyed by a terrorist bomb over Lockerbie, ...",
-  "ai_summary": "",
+  "ai_summary": "On December 21, 1988, Pan Am Flight 103, trav",
   "tags": [
    "TERRORISM"
   ],
@@ -863,20 +904,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Lebanon: Six months into ceasefire, 115,000 children still displaced as Israeli attacks continue",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-six-months-ceasefire-115000-children-still-displaced-israeli-attacks-continue",
-  "time": "2026-12-21T03:20:43+00:00",
-  "brief": "Country: Lebanon Source: Save the Children BEIRUT, 21 December 2026 - Six months after a renewed ceasefire was announced in Lebanon on 19 June, thousands of children are still unable to return home, with continued Israeli forces' attacks, destroyed villages and unexploded…",
-  "ai_summary": "Save the Children reported from",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
@@ -927,20 +954,6 @@
   ],
   "country": "Chile",
   "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "NRC Somalia: Monthly Programme Update (November 2026)",
-  "url": "https://reliefweb.int/report/somalia/nrc-somalia-monthly-programme-update-november-2026",
-  "time": "2026-12-21T03:05:57+00:00",
-  "brief": "Country: Somalia Source: Norwegian Refugee Council Please refer to the attached file. HIGHLIGHTS Food insecurity and malnutrition – Despite the reduced risk of Famine in southern Somalia, 5.3 million people face acute food insecurity (IPC 3+), with most major IDP settlements…",
-  "ai_summary": "The",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1394,19 +1407,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-  "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-20T21:06:14+00:00",
-  "brief": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-  "ai_summary": "The UK has warned Saudi Arabia that its diplomats must obey the law, following a report that",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
