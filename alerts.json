@@ -1,20 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-  "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-  "time": "2026-12-21T01:19:57+00:00",
-  "brief": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
   "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
   "time": "2026-12-21T00:51:23+00:00",
@@ -1345,6 +1331,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Fourth baby dies from severe cold in Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+  "time": "2026-12-20T16:02:09+00:00",
+  "brief": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
@@ -2251,17 +2251,17 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Burkina Faso: Disease Outbreak News: Yellow fever - WHO African Region (18 December 2026)",
-  "url": "https://reliefweb.int/report/burkina-faso/disease-outbreak-news-yellow-fever-who-african-region-18-december-2026",
-  "time": "2026-12-19T02:03:07+00:00",
-  "brief": "Countries: Burkina Faso, Cameroon, Central African Republic, Côte d'Ivoire, Ghana, Guinea, Liberia, Nigeria, South Sudan, Togo Source: World Health Organization Situation at a glance Yellow fever transmission continues in the WHO African Region with recent or ongoing outbreaks…",
+  "title": "Disease Outbreak News: Mpox clade Ia, Germany (18 December 2026)",
+  "url": "https://reliefweb.int/report/germany/disease-outbreak-news-mpox-clade-ia-germany-18-december-2026",
+  "time": "2026-12-19T02:03:08+00:00",
+  "brief": "Countries: Germany, World Source: World Health Organization Situation at a glance On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
-  "country": "Burkina Faso",
-  "region": "Africa"
+  "country": "Germany",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
