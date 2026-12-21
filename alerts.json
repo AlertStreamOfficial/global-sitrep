@@ -140,6 +140,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "Fresh appeal over death of Belfast publican killed as he removed bomb from bar",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.independent.co.uk/news/uk/home-news/belfast-john-francis-lavery-bar-lisburn-road-b3105966.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1oqTU_oO9rbWpBVwHOTlKg",
+  "time": "2026-12-20T23:57:27+00:00",
+  "brief": "John Francis Lavery is believed to have been in the process of removing the bomb from the premises when it went off.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Students narrowly escape university fire in Hama, Syria",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
@@ -326,6 +339,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Turkey denies reports of F-16 fighter jets bombing Somali forces | 1news.az",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://1news.az/en/news/20261220234005205-Turkey-denies-reports-of-F-16-fighter-jets-bombing-Somali-forces&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2U9sJBw2id3xiownppWJKx",
+  "time": "2026-12-20T21:32:04+00:00",
+  "brief": "Reports that F-16 fighter jets of the Turkish Armed Forces mistakenly struck Somalia's federal forces are not true. As 1news.az reports, ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Turkey",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -947,19 +973,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Putin Army Chases Out Zelensky's Troops, Bombs Supply Routes In Major Offensive",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DHXJsmfio9CY&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2JAF33b4nKpPF5HtENZy0e",
-  "time": "2026-12-20T17:40:32+00:00",
-  "brief": "'Russians Coming': Putin Army Chases Out Zelensky's Troops, Bombs Supply Routes In Major Offensive. @timesofindia 195 likes 2.5K views 4h ago.",
-  "ai_summary": "According to a Times of India report, Russian forces have chased",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "aj-all",
   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
@@ -972,19 +985,6 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Car bomb rips through Iranian city leaving 'multiple dead' - sparking fears of assassination",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thesun.co.uk/news/41460323/car-bombs-rock-iran-dead-assassination-fears/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw22yTGqpkfHNSygVvWt0JJ-",
-  "time": "2026-12-20T17:39:04+00:00",
-  "brief": "SEVERAL people have been killed after a car bomb ripped through a city just outside Iran's capital, reports say. Two blasts erupted in...",
-  "ai_summary": "Several people were reportedly killed when",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1587,7 +1587,7 @@
   "url": "https://reliefweb.int/report/afghanistan/afghanistan-assisted-afghan-returnees-pakistan-iran-and-other-countries-13-december-19-december-2026",
   "time": "2026-12-20T11:03:24+00:00",
   "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan, Tajikistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "This UNHCR update reports on Afghan returnees who received assistance after returning from P",
   "tags": [
    "CONFLICT",
    "REGIONAL"
