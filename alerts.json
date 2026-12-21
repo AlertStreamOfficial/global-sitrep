@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-21T23:31:11+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until the last update on 21/12/2026. The flood reportedly caused no deaths and no displacements.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Why Canada is asking citizens to keep cash on hand",
   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
@@ -1892,20 +1906,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-21T12:41:01+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until the last update on 21/12/2026. The flood reportedly caused no deaths and no displacements.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026",
   "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-51-14-20-december-2026",
@@ -2724,7 +2724,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, potentially affecting about 20,000 people at MMI IV. The event was rated green on the alert scale.",
   "tags": [
    "SURGE",
    "REGIONAL"
