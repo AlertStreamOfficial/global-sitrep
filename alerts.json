@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+  "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T11:21:05+00:00",
+  "brief": "The bills must still pass the House and be signed by US President Donald Trump before becoming law.",
+  "ai_summary": "China has threatened to take \"measures\" against US laws that would restrict exports of AI chips. The bills must still pass the House and be signed by President Donald Trump before they can become law.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "DR Congo: ERM 2026 FG - versions - Dec 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/erm-2026-fg-versions-dec-2026",
@@ -108,6 +122,19 @@
   "region": "Oceania"
  },
  {
+  "feed": "bbc-world",
+  "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T10:22:56+00:00",
+  "brief": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "WFP Lebanon Country Brief - December 2026",
   "url": "https://reliefweb.int/report/lebanon/wfp-lebanon-country-brief-december-2026",
@@ -136,7 +163,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Road crash in UAE’s Sharjah kills 12",
+  "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
   "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
   "time": "2026-12-21T10:11:01+00:00",
   "brief": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
@@ -152,7 +179,7 @@
   "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
   "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
   "time": "2026-12-21T10:09:12+00:00",
-  "brief": "Egypt culture ministry says \"the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts\".",
+  "brief": "Egypt Culture Ministry says 'the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts.'",
   "ai_summary": "Egyptian singer Mohamed Mounir, described as an iconic figure in Egypt, has",
   "tags": [
    "SURGE"
@@ -193,7 +220,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-17-december-2026-rrm-displacement-data",
   "time": "2026-12-21T09:37:58+00:00",
   "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "A",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -247,7 +274,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.keralakaumudi.com/en/kerala/crime/man-hits-wife-and-mother-in-law-with-hammer-ends-life-in-kollam-1839498&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2o-Co_Bh_JU7UH02VVLDK0",
   "time": "2026-12-21T09:28:03+00:00",
   "brief": "The local residents said that after attacking Saritha and Leela, Prasad committed suicide by hanging. ... RELATED TOPICS: KOLLAM, SUICIDE , ATTACK , ...",
-  "ai_summary": "",
+  "ai_summary": "A man named Prasad attacked his wife, Saritha, and his mother-in-law, Leela",
   "tags": [
    "TERRORISM"
   ],
@@ -325,7 +352,7 @@
   "url": "https://reliefweb.int/report/jordan/unhcr-jordan-participatory-assessment-report-january-july-2026",
   "time": "2026-12-21T09:03:10+00:00",
   "brief": "Country: Jordan Source: UN High Commissioner for Refugees Please refer to the attached file. Introduction Between January and July 2026, UNHCR conducted a Participatory Assessment (PA) to ensure that refugee voices continue to inform protection risk analysis, programming…",
-  "ai_summary": "",
+  "ai_summary": "The UN High Commissioner for Refugees (UNHCR) conducted a Participat",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2201,7 +2228,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
   "time": "2026-12-19T16:00:43+00:00",
   "brief": "On 19/12/2026, a forest fire started in Australia, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 19/12/2026, according to the excerpt. The excerpt gives no further details, such as the fire's size, cause, or current status, and it ends with the same date, 19/12/2026, which leaves its duration unclear.",
   "tags": [
    "SURGE",
    "REGIONAL"
