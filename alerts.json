@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+  "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+  "time": "2026-12-21T15:01:11+00:00",
+  "brief": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use.…",
+  "ai_summary": "Passwords stolen by infostealer malware can remain usable for months or even years after the infection has been remediated, according to an article by Specops Software. The article examines why these credentials remain a lasting threat and how organizations can detect exposed passwords and prevent their continued use.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
@@ -2345,7 +2358,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
   "time": "2026-12-19T16:01:11+00:00",
   "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification labeled \"Green\" was reported for",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2821,19 +2834,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "bleeping",
-  "title": "1Password links November security breach to fake job interview",
-  "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-  "time": "2026-12-18T08:13:51+00:00",
-  "brief": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-  "ai_summary": "1Password says attackers who stole customer data in a November breach first infected a developer's personal computer with malware. The infection occurred during a fake job interview.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
