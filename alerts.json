@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T09:41:29+00:00",
+  "brief": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+  "ai_summary": "Ukraine says fresh strikes on the Crimean Bridge, which it calls Putin's bridge, have halted r",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Yemen SLSC Situation Update - 17 December 2026 - RRM Displacement Data",
   "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-17-december-2026-rrm-displacement-data",
@@ -19,7 +32,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-16-december-2026-dtm-displacement-data",
   "time": "2026-12-21T09:36:06+00:00",
   "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Shelter, Land and Site Coordination (SLSC) Cluster",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -111,7 +124,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://bronx.news12.com/2026/12/20/fireworks-cause-bomb-scare-near-port-authority-bus-terminal-in-midtown-manhattan/171RW9lVSJSbZ2SyPl0ftX&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1UtKG4WiiJo8Dg6e-k1fYv",
   "time": "2026-12-21T09:03:22+00:00",
   "brief": "The NYPD said its bomb squad responded to the scene and found no threat. The item turned out to be fireworks. No one was injured.",
-  "ai_summary": "",
+  "ai_summary": "Fireworks caused a bomb scare near the Port Authority Bus Terminal",
   "tags": [
    "TERRORISM"
   ],
@@ -502,19 +515,6 @@
   "region": "Asia"
  },
  {
-  "feed": "bbc-world",
-  "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T06:32:34+00:00",
-  "brief": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-  "ai_summary": "Ukraine says fresh strikes on the Crimean Bridge, which it calls Putin's bridge, have halted r",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "Cuba: Humanitarian Action for Children 2027 - Latin America and Caribbean Region",
   "url": "https://reliefweb.int/report/cuba/humanitarian-action-children-2027-latin-america-and-caribbean-region",
@@ -611,6 +611,19 @@
   "region": "Asia"
  },
  {
+  "feed": "ga-terror",
+  "title": "Pakistan condemns deadly attack on its nationals in Iran - TRT World",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.trtworld.com/article/f32e46966bd5&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Jp9dE6XAq4731AMMuSaMX",
+  "time": "2026-12-21T05:59:09+00:00",
+  "brief": "Jordan executes nine over terrorism offences, including deadly church attack .",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "Afghanistan: Humanitarian Update, November 2026",
   "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-update-november-2026",
@@ -665,7 +678,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Four Seasons singer Frankie Valli has died aged 92",
+  "title": "Four Seasons singer Frankie Valli dies aged 92",
   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-21T05:35:00+00:00",
   "brief": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
@@ -833,6 +846,19 @@
    "SURGE"
   ],
   "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Jewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.middleeasteye.net/news/jewish-settlers-wound-five-palestinians-including-11-year-old-boy-latest-west-bank-attack&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3jSqwkDeSVSO7VW9u_NVOt",
+  "time": "2026-12-21T04:40:47+00:00",
+  "brief": "... attack ... Palestinian National Council Chairman Rouhi Fattouh said attacks by extremist settler gangs “reflect an escalating organized terrorist ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Palestine",
   "region": "Middle East"
  },
  {
@@ -1681,19 +1707,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "Jordan executes nine convicted of ' terrorist ' crimes - Al Jazeera",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3FQcH60G61uGdZ8tZ12XWh",
-  "time": "2026-12-20T18:25:06+00:00",
-  "brief": "Jordan has executed nine people convicted of terrorism -related crimes, including three men behind the deadly Karak church attack and a man convicted ...",
-  "ai_summary": "Jordan has executed nine people convicted of terrorism-related crimes, including three men responsible for the deadly Karak church attack. The excerpt is cut off, so it does not provide further details about the other executions.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Jordan",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Storm to cause 'problems with Christmas travel' in the US",
   "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
@@ -1706,19 +1719,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Two teenagers remanded in custody over alleged plot to attack La France insoumise's Paris ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.letemps.ch/en/world/france/two-teenagers-remanded-in-custody-over-alleged-plot-to-attack-la-france-insoumise-s-paris-headquarters&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw18pzTOU8BRXnbauArokCL-",
-  "time": "2026-12-20T18:00:57+00:00",
-  "brief": "... terrorist \"plan of action\". The two young men have been charged with ... attack , there must necessarily have been preparatory acts . Now, were ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
