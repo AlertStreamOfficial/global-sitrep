@@ -1,5 +1,73 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
+  "time": "2026-12-21T08:02:21+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
+  "time": "2026-12-21T08:01:58+00:00",
+  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 18/12/2026 and was reported as continuing until 20/12/2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
+  "time": "2026-12-21T08:00:24+00:00",
+  "brief": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 19 December 2026, according to the notification. The excerpt indicates the fire was ongoing until 20 December 2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "China confirms three MERS cases to WHO",
+  "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+  "time": "2026-12-21T07:58:16+00:00",
+  "brief": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
+  "ai_summary": "China's National Disease Control and Prevention Administration has notified the World Health Organization of three confirmed cases of MERS (Middle East Respiratory Syndrome). The report marks China's notification of these three confirmed infections to the UN agency.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "How Israel turned Jordan’s water scarcity into political dependency",
+  "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+  "time": "2026-12-21T07:58:14+00:00",
+  "brief": "Decades of water appropriation and unequal agreements have compounded Jordan’s natural water scarcity.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "thn",
   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
@@ -412,7 +480,7 @@
   "url": "https://reliefweb.int/report/world/locust-watch-seasonal-precipitation-predictions-desert-locust-winter-and-spring-breeding-areas-january-june-2027-19-december-2026",
   "time": "2026-12-21T03:50:59+00:00",
   "brief": "Countries: World, Algeria, Chad, Djibouti, Egypt, Eritrea, Ethiopia, India, Iran (Islamic Republic of), Libya, Mali, Mauritania, Morocco, Niger, Oman, Pakistan, Saudi Arabia, Somalia, Sudan, Tunisia, Yemen Source: Food and Agriculture Organization of the United Nations Please…",
-  "ai_summary": "",
+  "ai_summary": "The Food and Agriculture Organization of the United Nations published a Loc",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -842,48 +910,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-21T00:01:19+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
-  "time": "2026-12-21T00:01:13+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 18/12/2026 and was reported as continuing until 20/12/2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
-  "time": "2026-12-21T00:00:27+00:00",
-  "brief": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 19 December 2026, according to the notification. The excerpt indicates the fire was ongoing until 20 December 2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
@@ -1159,33 +1185,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-  "time": "2026-12-20T20:47:08+00:00",
-  "brief": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
-  "ai_summary": "Jerusalem's Latin Patriarch, Cardinal Pizzaballa, led a pre-Christmas Mass in Gaza amid the ongoing war. The excerpt confirms that he presided over the Mass in Gaza, but it provides no further details about the event.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Local New York governments sue Trump over Lake Ontario name change",
-  "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-  "time": "2026-12-20T20:40:02+00:00",
-  "brief": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-  "ai_summary": "Local New York governments have s",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
