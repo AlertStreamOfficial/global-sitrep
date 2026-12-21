@@ -1,5 +1,33 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Yemen SLSC Situation Update - 17 December 2026 - RRM Displacement Data",
+  "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-17-december-2026-rrm-displacement-data",
+  "time": "2026-12-21T09:37:58+00:00",
+  "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen SLSC Situation Update - 16 December 2026 - DTM Displacement Data",
+  "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-16-december-2026-dtm-displacement-data",
+  "time": "2026-12-21T09:36:06+00:00",
+  "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
@@ -149,7 +177,7 @@
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
   "time": "2026-12-21T08:33:36+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 19/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
   "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 19/12/2026 as of the last update. The flood caused no deaths and no displacements.",
   "tags": [
    "SURGE",
@@ -219,7 +247,7 @@
   "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
   "time": "2026-12-21T08:03:43+00:00",
   "brief": "Taking charge of rationing under the US blockade could further shrink the Islamic Republic’s support base.",
-  "ai_summary": "",
+  "ai_summary": "According to the headline, Iran's security establishment",
   "tags": [
    "SURGE"
   ],
@@ -438,7 +466,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cm5yy343pdw5o&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2LfeZw1SovSOs9U73u0fHw",
   "time": "2026-12-21T06:45:15+00:00",
   "brief": "The 38th anniversary of the bombing is commemorated on both sides of the Atlantic just weeks before a criminal trial is due to start.",
-  "ai_summary": "",
+  "ai_summary": "The 38th anniversary",
   "tags": [
    "TERRORISM"
   ],
@@ -545,7 +573,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-21T06:10:07+00:00",
   "brief": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-  "ai_summary": "",
+  "ai_summary": "Equatorial Guinea's President Mbasogo's son has been freed after repaying money tied to a plane sale. The excerpt notes that several members of the president's family have faced embezzlement trials in recent years.",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -876,20 +904,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Bi-Weekly Market Report, Issue 319: First Half – December 2026",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-bi-weekly-market-report-issue-319-first-half-december-2026",
-  "time": "2026-12-21T03:58:40+00:00",
-  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file. Key Highlights Market Overview Afghanistan's markets entered the winter season with mixed price movements during the first half of December. While prices of most staple food commodities changed…",
-  "ai_summary": "The World Food Programme's Bi-Weekly Market Report for Af",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
@@ -901,20 +915,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Locust Watch: Seasonal precipitation predictions in the Desert Locust winter and spring breeding areas (January – June 2027) (19 December 2026)",
-  "url": "https://reliefweb.int/report/world/locust-watch-seasonal-precipitation-predictions-desert-locust-winter-and-spring-breeding-areas-january-june-2027-19-december-2026",
-  "time": "2026-12-21T03:50:59+00:00",
-  "brief": "Countries: World, Algeria, Chad, Djibouti, Egypt, Eritrea, Ethiopia, India, Iran (Islamic Republic of), Libya, Mali, Mauritania, Morocco, Niger, Oman, Pakistan, Saudi Arabia, Somalia, Sudan, Tunisia, Yemen Source: Food and Agriculture Organization of the United Nations Please…",
-  "ai_summary": "The Food and Agriculture Organization of the United Nations (FAO)",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Algeria",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
