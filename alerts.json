@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "European railway operator Eurostar discloses data breach",
+  "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+  "time": "2026-12-21T11:38:02+00:00",
+  "brief": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+  "ai_summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, has disclosed a data breach in which hackers stole the information of an undisclosed number of customers. The company has not said how many customers were affected.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "DR Congo: ERM 2026 Cadre d'analyse Dec 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/erm-2026-cadre-danalyse-dec-2026",
@@ -193,7 +206,7 @@
   "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
   "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
   "time": "2026-12-21T10:09:12+00:00",
-  "brief": "Egypt culture ministry says \"the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts\".",
+  "brief": "Egypt Culture Ministry says 'the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts.'",
   "ai_summary": "Egyptian singer Mohamed Mounir, described as an iconic figure in Egypt, has",
   "tags": [
    "SURGE"
@@ -2802,19 +2815,6 @@
   "time": "2026-12-17T19:48:21+00:00",
   "brief": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.…",
   "ai_summary": "A critical flaw in the JSON.parse() function in Node.js 26 allows a remote, unauthenticated attacker who can send JSON to an application to crash it. A privately reported exploit, reproduced by the Node.js security team, also ran code on the server.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Redis suffers security breach exposing customer database backups",
-  "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-  "time": "2026-12-17T19:24:00+00:00",
-  "brief": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-  "ai_summary": "Redis has",
   "tags": [
    "CYBER"
   ],
