@@ -1,6 +1,19 @@
 [
  {
   "feed": "aj-all",
+  "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
+  "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
+  "time": "2026-12-21T10:09:12+00:00",
+  "brief": "This is a breaking news story.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Egypt",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
   "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
   "time": "2026-12-21T09:47:43+00:00",
@@ -228,17 +241,17 @@
  },
  {
   "feed": "aj-all",
-  "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+  "title": "Probe into Beirut blast arrests former military officials",
   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
   "time": "2026-12-21T08:28:59+00:00",
-  "brief": "Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.",
+  "brief": "Judge leading highly-sensitive probe into 2020 port explosion orders four former senior military officials be detained.",
   "ai_summary": "A judge leading the investigation into the 2020 Beirut port explosion has issued arrest warrants for former senior military officials, according to the report's excerpt. The headline specifically names a warrant for Lebanon's former army chief in connection with the blast.",
   "tags": [
    "SURGE",
    "CONFLICT"
   ],
-  "country": "Lebanon",
-  "region": "Middle East"
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1207,20 +1220,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-  "time": "2026-12-21T00:51:23+00:00",
-  "brief": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
-  "ai_summary": "Hezbollah leader Naim Qassem says Israel has killed 10,000 people and wounded at least 30,000 over less than two years. The figures are Qassem's own claims, as reported in the headline and excerpt.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
