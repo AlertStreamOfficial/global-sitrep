@@ -1,5 +1,61 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Ukraine Health Cluster Partner Emergency Response to Attacks, as of 30 November 2026",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-partner-emergency-response-attacks-30-november-2026",
+  "time": "2026-12-21T12:16:33+00:00",
+  "brief": "Country: Ukraine Source: Health Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
+  "time": "2026-12-21T12:13:02+00:00",
+  "brief": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+  "ai_summary": "North Korea has carried out six nuclear tests and is estimated to have around 60 warheads. Its missiles can reach the United States, according to the report on its growing nuclear and missile arsenal.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "North Korea",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Door to Gaza is open’: French FM calls on Israel to lift blockade",
+  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
@@ -315,6 +371,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "Yemen — Weekly Mobility and Needs Monitoring (13 – 19 December 2026)",
+  "url": "https://reliefweb.int/report/yemen/yemen-weekly-mobility-and-needs-monitoring-13-19-december-2026",
+  "time": "2026-12-21T10:33:28+00:00",
+  "brief": "Country: Yemen Source: International Organization for Migration Please refer to the attached Infographic. From 1 January to 19 December 2026, IOM Yemen DTM tracked 74,315 households (HH) (445,890 Individuals) who experienced displacement at least once. Between 13 and 19 December…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Ukraine — Displacement and Return Report — General Population Survey Round 26 (October–December 2026)",
   "url": "https://reliefweb.int/report/ukraine/ukraine-displacement-and-return-report-general-population-survey-round-26-october-december-2026",
   "time": "2026-12-21T10:33:05+00:00",
@@ -355,10 +425,10 @@
  },
  {
   "feed": "reliefweb",
-  "title": "WFP Lebanon Country Brief - December 2026",
+  "title": "WFP Lebanon Country Brief, December 2026",
   "url": "https://reliefweb.int/report/lebanon/wfp-lebanon-country-brief-december-2026",
   "time": "2026-12-21T10:15:19+00:00",
-  "brief": "Country: Lebanon Source: World Food Programme Please refer to the attached file. To sustain assistance over a longer period and maximize the use of available resources, WFP reduced the number of Syrian refugees receiving cash assistance from 280,000 to 243,000 refugees, covering…",
+  "brief": "Countries: Lebanon, Syrian Arab Republic Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS To sustain assistance over a longer period and maximize the use of available resources, WFP reduced the number of Syrian refugees receiving cash assistance…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -678,7 +748,7 @@
   "title": "Probe into Beirut blast arrests former military officials",
   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
   "time": "2026-12-21T08:28:59+00:00",
-  "brief": "Judge leading highly sensitive probe into 2020 port explosion orders four former senior military officials be detained.",
+  "brief": "Judge leading probe into 2020 port explosion orders several former senior military officials detained.",
   "ai_summary": "A judge leading the investigation into the 2020 Beirut port explosion has issued arrest warrants for former senior military officials, according to the report's excerpt. The headline specifically names a warrant for Lebanon's former army chief in connection with the blast.",
   "tags": [
    "SURGE",
@@ -891,20 +961,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Benin: Humanitarian Action for Children 2027 - West and Central Africa Region",
-  "url": "https://reliefweb.int/report/benin/humanitarian-action-children-2027-west-and-central-africa-region",
-  "time": "2026-12-21T06:47:45+00:00",
-  "brief": "Countries: Benin, Cabo Verde, Congo, Côte d'Ivoire, Equatorial Guinea, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Mauritania, Sao Tome and Principe, Senegal, Sierra Leone, Togo Source: UN Children's Fund Please refer to the attached file. HIGHLIGHTS Humanitarian needs…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Benin",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Lockerbie anniversary marked ahead of suspected bomb maker's trial - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cm5yy343pdw5o&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2LfeZw1SovSOs9U73u0fHw",
@@ -916,20 +972,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: The Netherlands renews Multi-Year Core support to UNDP",
-  "url": "https://reliefweb.int/report/world/netherlands-renews-multi-year-core-support-undp",
-  "time": "2026-12-21T06:40:09+00:00",
-  "brief": "Countries: World, Netherlands Source: UN Development Programme New York – The Government of the Netherlands has reaffirmed its longstanding partnership with the United Nations Development Programme (UNDP) and is committing EUR 47 million in regular (core) resources for…",
-  "ai_summary": "The Government of the Netherlands has reaffirmed its long",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Netherlands",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -972,19 +1014,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-  "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-  "time": "2026-12-21T06:15:49+00:00",
-  "brief": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
-  "ai_summary": "Kashmir's papier-mache",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
   "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
@@ -997,21 +1026,6 @@
   ],
   "country": "Equatorial Guinea",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-  "time": "2026-12-21T06:05:33+00:00",
-  "brief": "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
-  "ai_summary": "Viral tests of OpenAI's G",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1038,19 +1052,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Judge gets emotional freeing man wrongly jailed for 16 years",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
-  "time": "2026-12-21T05:39:29+00:00",
-  "brief": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
-  "ai_summary": "A judge in Tennessee overturned the murder conviction of Andrew Hayes, who had been wrongly jailed for 16 years, and delivered an emotional speech while doing so. The excerpt does not provide further details about the case or the circumstances of the release.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
