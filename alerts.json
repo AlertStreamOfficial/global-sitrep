@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "LastPass warns of new phishing attacks targeting master passwords",
+  "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+  "time": "2026-12-21T16:01:21+00:00",
+  "brief": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+  "ai_summary": "LastPass is warning users about a phishing campaign that uses messages disguised as security notifications to target their master passwords and multi-factor authentication (MFA) codes. The excerpt does not provide further details about the campaign.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "China vows measures against US laws to restrict AI chip exports",
   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
@@ -2438,19 +2451,6 @@
   "time": "2026-12-18T11:13:35+00:00",
   "brief": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip…",
   "ai_summary": "The Apache Software Foundation has fixed 39 security vulnerabilities in Apache Traffic Server, an open-source caching proxy used in front of websites and content delivery networks. Two of the most serious flaws, both rated CVSS 3.1 10.0, allow attackers to smuggle hidden requests past the proxy, and a third causes the proxy to skip certain checks.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-  "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-  "time": "2026-12-18T10:20:40+00:00",
-  "brief": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-  "ai_summary": "Deloitte, one of the world's largest accounting firms, disclosed that attackers stole the payroll data of nearly 390,000 employees in a September hack. The breach was revealed earlier in the week.",
   "tags": [
    "CYBER"
   ],
