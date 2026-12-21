@@ -19,13 +19,27 @@
   "url": "https://reliefweb.int/report/world/netherlands-renews-multi-year-core-support-undp",
   "time": "2026-12-21T06:40:09+00:00",
   "brief": "Countries: World, Netherlands Source: UN Development Programme New York – The Government of the Netherlands has reaffirmed its longstanding partnership with the United Nations Development Programme (UNDP) and is committing EUR 47 million in regular (core) resources for…",
-  "ai_summary": "",
+  "ai_summary": "The Government of the Netherlands has renewed its multi-year core support to the United Nations Development Programme (UNDP), reaffirming a longstanding partnership. The Netherlands is committing EUR 47 million in regular (core) resources to UNDP.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": "Netherlands",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Malaysia’s PM under pressure after coalition partner quits",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+  "time": "2026-12-21T06:39:41+00:00",
+  "brief": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Malaysia",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -73,7 +87,7 @@
   "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
   "time": "2026-12-21T06:15:49+00:00",
   "brief": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
-  "ai_summary": "",
+  "ai_summary": "Kashmir's papier-mache",
   "tags": [
    "SURGE"
   ],
@@ -107,20 +121,6 @@
    "REGIONAL"
   ],
   "country": "Bangladesh",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Update, November 2026",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-update-november-2026",
-  "time": "2026-12-21T05:58:37+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Afghanistan Humanitarian Fund helps to restore homes for flood-affected families in Ghor : Two years after devastating floods in Ghor Province, families are…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
   "region": "Asia"
  },
  {
@@ -360,7 +360,7 @@
   "url": "https://reliefweb.int/report/bangladesh/integrated-nutrition-survey-kurigram-district-bangladesh-may-2026",
   "time": "2026-12-21T03:30:45+00:00",
   "brief": "Country: Bangladesh Sources: Action Against Hunger, Government of Bangladesh Please refer to the attached file. EXECUTIVE SUMMARY The SMART Nutrition Survey was conducted across all nine upazilas of Kurigram District to assess the nutritional situation of children aged 6-59…",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -515,6 +515,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: Cientos de miles de personas atrapadas y sin atención médica por los combates y el bloqueo en Carrefour, Haití",
+  "url": "https://reliefweb.int/report/haiti/cientos-de-miles-de-personas-atrapadas-y-sin-atencion-medica-por-los-combates-y-el-bloqueo-en-carrefour-haiti",
+  "time": "2026-12-21T02:47:04+00:00",
+  "brief": "Country: Haiti Source: Médecins Sans Frontières La intensificación de la violencia armada y el uso de drones explosivos han dejado aislada la zona desde principios de diciembre, con un saldo de al menos 300 víctimas mortales. Ante el cierre total de los servicios quirúrgicos,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -1171,20 +1185,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-  "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-  "time": "2026-12-20T20:19:08+00:00",
-  "brief": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
