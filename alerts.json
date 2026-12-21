@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+  "time": "2026-12-21T00:51:23+00:00",
+  "brief": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+  "ai_summary": "Hezbollah leader Naim Qassem says Israel has killed 10,000 people and wounded at least 30,000 over less than two years. The figures are Qassem's own claims, as reported in the headline and excerpt.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "reliefweb",
   "title": "AFG: Earthquake - 12-2026 - Afghanistan-Parwan Earthquake 2026 (2026-12-19)",
   "url": "https://reliefweb.int/report/afghanistan/afg-earthquake-12-2026-afghanistan-parwan-earthquake-2026-2026-12-19",
@@ -12,6 +26,21 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Cyberattack targets Libya’s government websites, disrupts services",
+  "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+  "time": "2026-12-21T00:37:47+00:00",
+  "brief": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+  "ai_summary": "A cyberattack has targeted Libya's government websites and disrupted services, according to the headline. Technical teams are investigating the incident, and its origins and full impact remain unclear.",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "CYBER"
+  ],
+  "country": "Libya",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -346,7 +375,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://1news.az/en/news/20261220234005205-Turkey-denies-reports-of-F-16-fighter-jets-bombing-Somali-forces&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2U9sJBw2id3xiownppWJKx",
   "time": "2026-12-20T21:32:04+00:00",
   "brief": "Reports that F-16 fighter jets of the Turkish Armed Forces mistakenly struck Somalia's federal forces are not true. As 1news.az reports, ...",
-  "ai_summary": "",
+  "ai_summary": "Turkey has denied reports that its F-16 fighter jets mistak",
   "tags": [
    "TERRORISM"
   ],
@@ -1329,32 +1358,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Hidden In Plain Sight | True Crime Reports",
-  "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-  "time": "2026-12-20T15:58:26+00:00",
-  "brief": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
-  "ai_summary": "A house fire led to the discovery of a 32-year-old man. He says his parents hid him away for nearly 20 years.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-  "time": "2026-12-20T15:57:23+00:00",
-  "brief": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
-  "ai_summary": "Reuters reported, based on its investigation, that Israel has allegedly provided funds to anti-Hamas militias operating in Gaza. The headline frames this as Israel funding Palestinian militias to fight Hamas, though the excerpt describes the funding as alleged.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2638,7 +2641,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.9 struck Indonesia on December 18, 2026, at 07:06 UTC, at a depth of 104.467 km. It was rated green and potentially affected about 510 thousand people at Modified Mercalli Intensity (MMI) IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
