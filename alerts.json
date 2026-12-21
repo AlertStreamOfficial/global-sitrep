@@ -15,19 +15,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
-  "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
-  "time": "2026-12-21T10:09:12+00:00",
-  "brief": "This is a breaking news story.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Egypt",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
   "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
   "time": "2026-12-21T09:47:43+00:00",
@@ -444,6 +431,19 @@
   "region": "Oceania"
  },
  {
+  "feed": "ga-terror",
+  "title": "Fresh appeal for information over death of publican killed as he removed bomb | ITV News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.itv.com/news/2026-12-20/fresh-appeal-for-information-over-death-of-publican-killed-as-he-removed-bomb&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0ZaP9WbjSaojqfjDLc-D81",
+  "time": "2026-12-21T07:18:52+00:00",
+  "brief": "Jack Lavery, owner of Lavery's Bar in Belfast, died as the bomb he was carrying out of the premises exploded on December 21 1971.",
+  "ai_summary": "A fresh appeal for information has been made about the death of Jack Lavery, owner of Lavery's Bar in Belfast",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Myanmar Situation Analysis: [07/12/2026] - [13/12/2026]",
   "url": "https://reliefweb.int/report/myanmar/myanmar-situation-analysis-07122026-13122026",
@@ -491,7 +491,7 @@
   "url": "https://reliefweb.int/report/pakistan/unhcr-iom-joint-border-monitoring-report-29-inflows-islamic-republic-iran-1-mar-17-dec-2026",
   "time": "2026-12-21T07:03:11+00:00",
   "brief": "Countries: Pakistan, Iran (Islamic Republic of) Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UNHCR-IOM Joint Border Monitoring Report #29 covers in",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -656,7 +656,7 @@
   "url": "https://reliefweb.int/report/bangladesh/unhcr-bangladesh-operational-update-october-2026",
   "time": "2026-12-21T06:03:10+00:00",
   "brief": "Countries: Bangladesh, Myanmar Source: UN High Commissioner for Refugees Please refer to the attached file. REGISTRATION & BIOMETRIC IDENTIFICATION EXERCISE: The Biometric Identification Exercise (BIE) remained paused in all camps (since 15 September) though some Camp-in-Charge…",
-  "ai_summary": "",
+  "ai_summary": "The UNHCR",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1222,6 +1222,20 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+  "time": "2026-12-21T00:51:23+00:00",
+  "brief": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+  "ai_summary": "Hezbollah leader Naim Qassem says Israel has killed 10,000 people and wounded at least 30,000 in less than two years. The headline attributes this claim to Qassem, and the excerpt does not independently verify the figures.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Counter- Terrorism Committee concludes follow-up visit to the Republic of North Macedonia",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.un.org/securitycouncil/ctc/fr/node/83099&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3xtEbGGLjo6Sd1ySd-PQQ-",
@@ -1430,19 +1444,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Turkey denies reports of F-16 fighter jets bombing Somali forces | 1news.az",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://1news.az/en/news/20261220234005205-Turkey-denies-reports-of-F-16-fighter-jets-bombing-Somali-forces&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2U9sJBw2id3xiownppWJKx",
-  "time": "2026-12-20T21:32:04+00:00",
-  "brief": "Reports that F-16 fighter jets of the Turkish Armed Forces mistakenly struck Somalia's federal forces are not true. As 1news.az reports, ...",
-  "ai_summary": "Turkey has denied reports that its F-16 fighter jets mistak",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Turkey",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2176,7 +2177,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
   "time": "2026-12-19T16:01:11+00:00",
   "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire",
   "tags": [
    "SURGE",
    "REGIONAL"
