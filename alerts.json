@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "France’s foreign minister briefly visits Gaza",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+  "time": "2026-12-21T16:47:53+00:00",
+  "brief": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
+  "ai_summary": "France's foreign minister made a brief visit to Gaza. The visit took place alongside a convoy of seven trucks carrying aid to Palestinian families.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Greenland's PM says plan made in case he was seized by US",
   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
@@ -1159,20 +1173,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "French FM enters Gaza, calls on Israel to lift blockade",
-  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-  "time": "2026-12-21T12:12:28+00:00",
-  "brief": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
-  "ai_summary": "French Foreign Minister Jean-Noel Barrot has called on Israel to lift its blockade of Ga",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
   "time": "2026-12-21T12:12:28+00:00",
@@ -1184,6 +1184,20 @@
   ],
   "country": "North Korea",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "French FM enters Gaza, calls on Israel to lift blockade",
+  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+  "time": "2026-12-21T12:12:28+00:00",
+  "brief": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+  "ai_summary": "French Foreign Minister Jean-Noel Barrot has called on Israel to lift its blockade of Ga",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1702,19 +1716,6 @@
    "SURGE"
   ],
   "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
-  "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
-  "time": "2026-12-21T10:11:01+00:00",
-  "brief": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
-  "ai_summary": "A road crash in Sharjah, UAE, killed 12 people, according to the headline. Sharjah police said at least 31 people were injured in the highway accident, 11 of them seriously.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Arab Emirates",
   "region": "Middle East"
  },
  {
@@ -2426,7 +2427,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
   "time": "2026-12-19T16:01:11+00:00",
   "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in South Sudan, Central African Republic, on 17/12/2026, according to the notification. The excerpt indicates the fire continued until 19/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
