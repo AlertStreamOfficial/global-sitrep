@@ -13,19 +13,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-  "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-  "time": "2026-12-21T14:34:22+00:00",
-  "brief": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "China threatens measures against US laws to restrict AI chip exports",
   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
@@ -1596,6 +1583,20 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Probe into Beirut blast arrests former military officials",
+  "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+  "time": "2026-12-21T08:28:59+00:00",
+  "brief": "Judge leading investigation into 2020 port explosion orders several former senior military officials detained.",
+  "ai_summary": "A judge leading the investigation into the 2020 Beirut port explosion has ordered the detention of several former senior military officials. The headline frames this development as an arrest of former military officials in the probe into the blast.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
