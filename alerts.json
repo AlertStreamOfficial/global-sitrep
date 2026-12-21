@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T22:52:24+00:00",
+  "brief": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+  "ai_summary": "The headline reports that the US Congress has passed AI chip export restrictions following an Nvidia scandal.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-21T22:46:57+00:00",
@@ -39,20 +53,6 @@
   ],
   "country": "Colombia",
   "region": "South America"
- },
- {
-  "feed": "bbc-world",
-  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T22:31:20+00:00",
-  "brief": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-  "ai_summary": "The headline reports that the US Congress has passed AI chip export restrictions following an Nvidia scandal.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
