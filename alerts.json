@@ -1,10 +1,24 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: ERM 2026 Cadre d'analyse Dec 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/erm-2026-cadre-danalyse-dec-2026",
+  "time": "2026-12-21T11:34:33+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-21T11:21:05+00:00",
-  "brief": "The bills must still pass the House and be signed by US President Donald Trump before becoming law.",
+  "brief": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
   "ai_summary": "China has threatened to take \"measures\" against US laws that would restrict exports of AI chips. The bills must still pass the House and be signed by President Donald Trump before they can become law.",
   "tags": [
    "SURGE",
@@ -179,7 +193,7 @@
   "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
   "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
   "time": "2026-12-21T10:09:12+00:00",
-  "brief": "Egypt Culture Ministry says 'the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts.'",
+  "brief": "Egypt culture ministry says \"the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts\".",
   "ai_summary": "Egyptian singer Mohamed Mounir, described as an iconic figure in Egypt, has",
   "tags": [
    "SURGE"
@@ -566,7 +580,7 @@
  },
  {
   "feed": "reliefweb",
-  "title": "occupied Palestinian territory (oPt) Situation Analysis: [30/11/2026] - [06/12/2026]",
+  "title": "occupied Palestinian territory (oPt) Situation Analysis: (30/11/2026 - 06/12/2026)",
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-opt-situation-analysis-30112026-06122026",
   "time": "2026-12-21T07:33:01+00:00",
   "brief": "Country: occupied Palestinian territory Source: Data Friendly Space Please refer to the attached file. Executive Summary The Occupied Palestinian Territories face a catastrophic humanitarian crisis marked by severe food insecurity, mass displacement, and the near-collapse of…",
@@ -619,7 +633,7 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Myanmar Situation Analysis: [07/12/2026] - [13/12/2026]",
+  "title": "Myanmar Situation Analysis: (07/12/2026 - 13/12/2026)",
   "url": "https://reliefweb.int/report/myanmar/myanmar-situation-analysis-07122026-13122026",
   "time": "2026-12-21T07:13:10+00:00",
   "brief": "Country: Myanmar Source: Data Friendly Space Please refer to the attached file. Executive Summary Myanmar faces a protracted humanitarian emergency characterized by widespread displacement, ongoing armed conflict, severe economic deterioration, and compounding natural disasters.…",
@@ -633,7 +647,7 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Myanmar Situation Analysis: [30/11/2026] - [06/12/2026]",
+  "title": "Myanmar Situation Analysis: (30/11/2026 - 06/12/2026)",
   "url": "https://reliefweb.int/report/myanmar/myanmar-situation-analysis-30112026-06122026",
   "time": "2026-12-21T07:13:07+00:00",
   "brief": "Country: Myanmar Source: Data Friendly Space Please refer to the attached file. Executive Summary Myanmar faces a protracted humanitarian emergency characterized by widespread displacement, ongoing armed conflict, severe economic deterioration, and compounding natural disasters.…",
@@ -942,20 +956,6 @@
   ],
   "country": "Burundi",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "India: Subseasonal-to-Seasonal (S2S) System for Climate Action: A Technical Review (November 2026)",
-  "url": "https://reliefweb.int/report/india/subseasonal-seasonal-s2s-system-climate-action-technical-review-november-2026",
-  "time": "2026-12-21T05:28:55+00:00",
-  "brief": "Country: India Sources: CGIAR, International Water Management Institute Please refer to the attached file. Authors Surya Kiran Guniganti, National Researcher, International Water Management Institute (IWMI), Delhi, India Giriraj Amarnath, Research Group Leader - Water Data for…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -2059,16 +2059,16 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Golan: There will not be a 'Netanyahu intifada' | The Times of Israel",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog_entry/golan-there-will-not-be-a-netanyahu-intifada/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1PIxB9rw7GIZ0I2R8-QOe3",
-  "time": "2026-12-20T11:22:24+00:00",
-  "brief": "The second, which saw Palestinian terror groups kill hundreds of Israelis in suicide bombings and other attacks, flared between 2000 and 2005 and is ...",
+  "title": "Taliban suicide bomber kills four at NATO base in Afghanistan | Middle East News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/taliban-suicide-bomber-kills-four-at-nato-base-in-afghanistan-2562931&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3uxgMlpmi5LaImUKcqjQ_g",
+  "time": "2026-12-20T10:05:45+00:00",
+  "brief": "Taliban suicide bomber kills four at NATO base in Afghanistan ... It follows a suicide attack on the German consulate in the northern ...",
   "ai_summary": "",
   "tags": [
    "TERRORISM"
   ],
-  "country": "Israel",
-  "region": "Middle East"
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "gdacs",
@@ -2403,7 +2403,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
   "time": "2026-12-18T22:44:32+00:00",
   "brief": "On 12/18/2026 10:28:12 PM, an earthquake occurred in Mariana Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:112.588km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.6 with a depth of 112.588 km struck the Mariana Islands on December 18, 2026, at 22:28 UTC. The excerpt notes the quake could affect an area listed as \"unknown,\" and no further impact details are provided.",
   "tags": [
    "SURGE",
    "REGIONAL"
