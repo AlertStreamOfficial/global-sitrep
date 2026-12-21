@@ -340,6 +340,32 @@
   "region": "North America"
  },
  {
+  "feed": "bbc-world",
+  "title": "Four Seasons singer Frankie Valli has died aged 92",
+  "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T05:35:00+00:00",
+  "brief": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+  "ai_summary": "Frankie Valli, the lead singer of the Four Seasons, has died at the age of 92. The American singer rose to fame in the 1960s and 1970s and was known for hits including \"Oh What a Night\" and \"Can't Take My Eyes Off You.\"",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+  "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T05:29:11+00:00",
+  "brief": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Burundi",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "India: Subseasonal-to-Seasonal (S2S) System for Climate Action: A Technical Review (November 2026)",
   "url": "https://reliefweb.int/report/india/subseasonal-seasonal-s2s-system-climate-action-technical-review-november-2026",
@@ -381,11 +407,24 @@
   "region": "South America"
  },
  {
+  "feed": "bbc-world",
+  "title": "European investigators to help Serbia establish cause of deadly explosion",
+  "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T05:14:59+00:00",
+  "brief": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+  "ai_summary": "A team from Eurojust will help Serbian prosecutors establish the cause of a deadly explosion by comparing it with suspected sabotage and drone attacks elsewhere in Europe. The excerpt does not say when the explosion occurred or how many people were killed.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "WFP Cambodia Country Brief, December 2026",
   "url": "https://reliefweb.int/report/cambodia/wfp-cambodia-country-brief-december-2026",
   "time": "2026-12-21T05:07:49+00:00",
-  "brief": "Country: Cambodia Source: World Food Programme Please refer to the attached file.",
+  "brief": "Country: Cambodia Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP and FAO launched a monthly Food Security and Nutrition monitor to strengthen early identification of emerging food security and nutrition risks associated with El Niño and…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -602,7 +641,7 @@
   "url": "https://reliefweb.int/report/bangladesh/integrated-nutrition-survey-kurigram-district-bangladesh-may-2026",
   "time": "2026-12-21T03:30:45+00:00",
   "brief": "Country: Bangladesh Sources: Action Against Hunger, Government of Bangladesh Please refer to the attached file. EXECUTIVE SUMMARY The SMART Nutrition Survey was conducted across all nine upazilas of Kurigram District to assess the nutritional situation of children aged 6-59…",
-  "ai_summary": "",
+  "ai_summary": "The Integrated",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -951,14 +990,15 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’",
+  "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
   "time": "2026-12-21T00:00:00+00:00",
-  "brief": "IRGC commander warns 'appropriate action will be taken' as crippling port restrictions hammer Tehran's economy.",
+  "brief": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
   "ai_summary": "Iranian Foreign Minister Abbas Araghchi said",
   "tags": [
    "SURGE",
-   "CONFLICT"
+   "CONFLICT",
+   "POLITICS"
   ],
   "country": "Iran",
   "region": "Middle East"
@@ -1709,6 +1749,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Wanted PKK suicide bomber captured in central Turkey - Yeni Şafak English",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/turkiye/wanted-pkk-suicide-bomber-captured-in-central-turkey-2462791&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2p_QfAVTHtq4QMLD1n18KE",
+  "time": "2026-12-20T16:52:34+00:00",
+  "brief": "Previously on Monday, a PKK terrorist was caught preparing a bomb attack and a large quantity of explosives were seized in the southern Turkish ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Turkey",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Jordan hangs nine people convicted of terrorism offenses - Taipei Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.taipeitimes.com/News/world/archives/2026/12/21/2003869854&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw18xopacl3ktOopNk-a9QAd",
   "time": "2026-12-20T16:48:31+00:00",
@@ -1995,19 +2048,6 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Russia fired more than 3,200 munitions at Ukraine in one week, according to Zelenskyy",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://shelter.in.ua/en/war-in-ukraine/russia-fired-more-than-3-200-munitions-at-ukraine-in-one-week-according-to-zelenskyy&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0pZCG-RPcWgNzpyx9BVqv7",
-  "time": "2026-12-20T09:44:33+00:00",
-  "brief": "Over the course of this week, Russian forces have fired more than 3200 munitions at Ukraine—including about 2200 attack ... suicide bombers ”. War in ...",
-  "ai_summary": "According to Zelenskyy, Russian forces fired more than 3,200 munitions at Ukra",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
