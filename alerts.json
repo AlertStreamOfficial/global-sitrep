@@ -1,6 +1,34 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-21T08:33:36+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 19/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 19/12/2026 as of the last update. The flood caused no deaths and no displacements.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+  "time": "2026-12-21T08:24:17+00:00",
+  "brief": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
+  "ai_summary": "A ship caught fire at a Yemeni port following reported Saudi-led coalition strikes targeting the Houthis. The excerpt describes these strikes as reported, and no further details about the cause or extent of the damage are provided.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611",
   "time": "2026-12-21T08:06:13+00:00",
@@ -28,16 +56,16 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "title": "Green forest fire notification in South Sudan, Ethiopia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
   "time": "2026-12-21T08:02:21+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "brief": "On 18/12/2026, a forest fire started in South Sudan, Ethiopia, until 18/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
-  "country": "Ethiopia",
+  "country": "South Sudan",
   "region": "Africa"
  },
  {
@@ -106,20 +134,6 @@
   ],
   "country": "North Korea",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-21T07:26:23+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 19/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 19/12/2026 as of the last update. The flood caused no deaths and no displacements.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -358,7 +372,7 @@
   "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-21T05:29:11+00:00",
   "brief": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-  "ai_summary": "",
+  "ai_summary": "Burundi has dismissed rebel claims about drone attac",
   "tags": [
    "SURGE"
   ],
@@ -655,7 +669,7 @@
   "url": "https://reliefweb.int/report/lebanon/lebanon-six-months-ceasefire-115000-children-still-displaced-israeli-attacks-continue",
   "time": "2026-12-21T03:20:43+00:00",
   "brief": "Country: Lebanon Source: Save the Children BEIRUT, 21 December 2026 - Six months after a renewed ceasefire was announced in Lebanon on 19 June, thousands of children are still unable to return home, with continued Israeli forces' attacks, destroyed villages and unexploded…",
-  "ai_summary": "",
+  "ai_summary": "Save the Children reported from",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -990,15 +1004,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+  "title": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
   "time": "2026-12-21T00:00:00+00:00",
-  "brief": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+  "brief": "IRGC commander warns 'appropriate action will be taken' as crippling port restrictions hammer Tehran's economy.",
   "ai_summary": "Iranian Foreign Minister Abbas Araghchi said",
   "tags": [
    "SURGE",
-   "CONFLICT",
-   "POLITICS"
+   "CONFLICT"
   ],
   "country": "Iran",
   "region": "Middle East"
@@ -1121,19 +1134,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-  "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-  "time": "2026-12-20T22:28:58+00:00",
-  "brief": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
-  "ai_summary": "Authorities report that the death toll from a coal mine explosion in West Bengal, India, has risen to 50 as rescue efforts enter their final phase. A week after the blast, officials have urged families of missing miners to prepare for the worst.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
