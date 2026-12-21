@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+  "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+  "time": "2026-12-21T21:02:55+00:00",
+  "brief": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "How drought relief in Zambia is healing hidden scars",
   "url": "https://reliefweb.int/report/zambia/how-drought-relief-zambia-healing-hidden-scars",
@@ -354,7 +367,7 @@
   "url": "https://reliefweb.int/map/world/2026-hurricane-season-june-november-dg-echo-daily-map-21122026",
   "time": "2026-12-21T19:17:26+00:00",
   "brief": "Country: World Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "The European Commission's Directorate-General",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2820,19 +2833,6 @@
   "time": "2026-12-18T17:44:35+00:00",
   "brief": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited…",
   "ai_summary": "Mitel confirmed that threat actors are exploiting eight vulnerabilities in its MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) products, including critical remote code execution bugs. The disclosure came days after Mitel released an updated hardening script to help customers reduce their exposure.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-  "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-  "time": "2026-12-18T15:00:10+00:00",
-  "brief": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot…",
-  "ai_summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when users have good intentions. According to the excerpt, Anaconda argues that organizations need automated security testing and continuously updated guardrails to govern chatbot behavior.",
   "tags": [
    "CYBER"
   ],
