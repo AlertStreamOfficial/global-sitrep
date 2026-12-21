@@ -13,20 +13,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-  "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-  "time": "2026-12-21T08:37:50+00:00",
-  "brief": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
-  "ai_summary": "Two more ships were reportedly attacked in the Strait of Hormuz, according to the headline. Iranian Foreign Minister Abbas Araghchi said Iran won't \"kneel before the enemy\" despite US pressure.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "gdacs",
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
@@ -45,11 +31,10 @@
   "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
   "time": "2026-12-21T08:28:59+00:00",
-  "brief": "Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.",
+  "brief": "This is a breaking news story.",
   "ai_summary": "A judge leading the investigation into the 2020 Beirut port explosion has issued arrest warrants for former senior military officials, according to the report's excerpt. The headline specifically names a warrant for Lebanon's former army chief in connection with the blast.",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "SURGE"
   ],
   "country": "Lebanon",
   "region": "Middle East"
@@ -1081,6 +1066,20 @@
    "SURGE"
   ],
   "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+  "time": "2026-12-20T23:32:15+00:00",
+  "brief": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Lebanon",
   "region": "Middle East"
  },
  {
