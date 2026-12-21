@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+  "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T04:56:57+00:00",
+  "brief": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+  "ai_summary": "Over 120 migrants were found on a Thai island, prompting a trafficking investigation. According to the excerpt, the foreigners had paid smugglers to reach Malaysia but were instead taken to a camp in Thailand.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Malaysia",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel suspected in Iranian scientist assassination",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+  "time": "2026-12-21T04:47:03+00:00",
+  "brief": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
@@ -14,6 +40,48 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Yemen Food Security Update, November 2026",
+  "url": "https://reliefweb.int/report/yemen/wfp-yemen-food-security-update-november-2026",
+  "time": "2026-12-21T04:20:31+00:00",
+  "brief": "Country: Yemen Source: World Food Programme Please refer to the attached Infographic. Highlights: ▪ Household food consumption continued to deteriorate in GoY-controlled areas for the seventh consecutive month amid depleting coping capacity, reaching its worst level on record in…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Somalia - Estimated Malnutrition Situation (GAM) Projection: April - June 2025 Projection Update",
+  "url": "https://reliefweb.int/map/somalia/somalia-estimated-malnutrition-situation-gam-projection-april-june-2025-projection-update",
+  "time": "2026-12-21T04:04:53+00:00",
+  "brief": "Country: Somalia Source: Food Security and Nutrition Analysis Unit - Somalia Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Somalia",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Bi-Weekly Market Report, Issue 319: First Half – December 2026",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-bi-weekly-market-report-issue-319-first-half-december-2026",
+  "time": "2026-12-21T03:58:40+00:00",
+  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file. Key Highlights Market Overview Afghanistan's markets entered the winter season with mixed price movements during the first half of December. While prices of most staple food commodities changed…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "bleeping",
   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
@@ -25,6 +93,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Locust Watch: Seasonal precipitation predictions in the Desert Locust winter and spring breeding areas (January – June 2027) (19 December 2026)",
+  "url": "https://reliefweb.int/report/world/locust-watch-seasonal-precipitation-predictions-desert-locust-winter-and-spring-breeding-areas-january-june-2027-19-december-2026",
+  "time": "2026-12-21T03:50:59+00:00",
+  "brief": "Countries: World, Algeria, Chad, Djibouti, Egypt, Eritrea, Ethiopia, India, Iran (Islamic Republic of), Libya, Mali, Mauritania, Morocco, Niger, Oman, Pakistan, Saudi Arabia, Somalia, Sudan, Tunisia, Yemen Source: Food and Agriculture Organization of the United Nations Please…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -92,19 +174,6 @@
   "region": "South America"
  },
  {
-  "feed": "bbc-world",
-  "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
-  "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T03:07:43+00:00",
-  "brief": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
-  "ai_summary": "Over 120 migrants were found on a Thai island, prompting a trafficking investigation. According to the excerpt, the foreigners had paid smugglers to reach Malaysia but were instead taken to a camp in Thailand.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Malaysia",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "OpenAI says it paused use of model after it began training ‘daughter’",
   "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
@@ -118,6 +187,34 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Paraguay: inundaciones por la crecida de los ríos Paraná y Paraguay Informe de situación n.º 8 (al 17 de diciembre de 2026)",
+  "url": "https://reliefweb.int/report/paraguay/paraguay-inundaciones-por-la-crecida-de-los-rios-parana-y-paraguay-informe-de-situacion-no-8-al-17-de-diciembre-de-2026",
+  "time": "2026-12-21T03:02:49+00:00",
+  "brief": "Country: Paraguay Sources: Adventist Development and Relief Agency International, Caritas, Habitat for Humanity, Plan International, UN Country Team in Paraguay Please refer to the attached file. Este informe fue elaborado por el sistema de Naciones Unidas en Paraguay con los…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Paraguay",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Paraguay: Floods caused by the rising of the Paraná and Paraguay rivers | Situation Report No. 8 (as of 17 December 2026)",
+  "url": "https://reliefweb.int/report/paraguay/paraguay-floods-caused-rising-parana-and-paraguay-rivers-situation-report-no-8-17-december-2026",
+  "time": "2026-12-21T02:57:38+00:00",
+  "brief": "Country: Paraguay Sources: Adventist Development and Relief Agency International, Caritas, Habitat for Humanity, Plan International, UN Country Team in Paraguay Please refer to the attached file. This report was prepared by the United Nations system in Paraguay in collaboration…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Paraguay",
+  "region": "South America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Stanford student charged with rape is back in class - many on campus want to know why",
   "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
@@ -129,6 +226,34 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: Cientos de miles de personas atrapadas y sin atención médica por los combates y el bloqueo en Carrefour, Haití",
+  "url": "https://reliefweb.int/report/haiti/cientos-de-miles-de-personas-atrapadas-y-sin-atencion-medica-por-los-combates-y-el-bloqueo-en-carrefour-haiti",
+  "time": "2026-12-21T02:47:04+00:00",
+  "brief": "Country: Haiti Source: Médecins Sans Frontières La intensificación de la violencia armada y el uso de drones explosivos han dejado aislada la zona desde principios de diciembre, con un saldo de al menos 300 víctimas mortales. Ante el cierre total de los servicios quirúrgicos,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: MSF calls for protection of civilians in rapidly evolving crisis in Carrefour, Port-au-Prince",
+  "url": "https://reliefweb.int/report/haiti/haiti-msf-calls-protection-civilians-rapidly-evolving-crisis-carrefour-port-au-prince",
+  "time": "2026-12-21T02:41:12+00:00",
+  "brief": "Country: Haiti Source: Médecins Sans Frontières Responding to the humanitarian situation in Carrefour, MSF's Country Coordinator in Haiti, Maxime Seaynaeve, said: \"We are very worried. Hundreds of thousands of people, including our colleagues and their families, are trapped in…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -157,6 +282,34 @@
   ],
   "country": "Saudi Arabia",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Somalia: Explosive Ordnance Risk Briefing (December 2026)",
+  "url": "https://reliefweb.int/report/somalia/somalia-explosive-ordnance-risk-briefing-december-2026",
+  "time": "2026-12-21T02:20:19+00:00",
+  "brief": "Country: Somalia Source: iMMAP Inc. Please refer to the attached file. iMMAP Somalia is pleased to share the first Risk Brief on explosive hazards in Somalia and how they interact with other ongoing crises. This brief informs coordination actors that several areas remain…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Somalia",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: The Revised Imminent DREF at One Year: An Operational Performance Analysis (June 2025 - July 2026)",
+  "url": "https://reliefweb.int/report/world/revised-imminent-dref-one-year-operational-performance-analysis-june-2025-july-2026",
+  "time": "2026-12-21T02:20:03+00:00",
+  "brief": "Country: World Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. 1. Introduction Since May 2021, the IFRC has supported National Societies in acting ahead of impending hazards through the Anticipatory Pillar of the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -254,6 +407,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "Bundling Climate-Resilient Seeds, Climate Advisories and Agro-Advisories to Improve Paddy Yield: A Pilot in Nagollagama, Kurunegala District, Sri Lanka - Technical Report (December 2026)",
+  "url": "https://reliefweb.int/report/sri-lanka/bundling-climate-resilient-seeds-climate-advisories-and-agro-advisories-improve-paddy-yield-pilot-nagollagama-kurunegala-district-sri-lanka-technical-report-december-2026",
+  "time": "2026-12-21T00:49:01+00:00",
+  "brief": "Country: Sri Lanka Sources: CGIAR, International Water Management Institute Please refer to the attached file. Authors Niranga Alahacoon, Regional Researcher – Remote Sensing and Disaster Risk Specialist, International Water Management Institute (IWMI), Colombo, Sri Lanka.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sri Lanka",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Counter- Terrorism Committee concludes follow-up visit to the Republic of North Macedonia",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.un.org/securitycouncil/ctc/fr/node/83099&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3xtEbGGLjo6Sd1ySd-PQQ-",
@@ -265,6 +432,20 @@
   ],
   "country": "North Macedonia",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "AFG: Earthquake - 12-2026 - Afghanistan-Parwan Earthquake 2026 (2026-12-19)",
+  "url": "https://reliefweb.int/report/afghanistan/afg-earthquake-12-2026-afghanistan-parwan-earthquake-2026-2026-12-19",
+  "time": "2026-12-21T00:38:39+00:00",
+  "brief": "Country: Afghanistan Sources: Afghan Red Crescent Society, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description A Relatively Strong Earthquake Shakes Kabul and Several Provinces Across the Country According to…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -279,6 +460,48 @@
    "CYBER"
   ],
   "country": "Libya",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Dominican Rep.: DOM: Epidemia - 12-2026 - Brote de dengue #2 (2026-12-20)",
+  "url": "https://reliefweb.int/report/dominican-republic/dom-epidemia-12-2026-brote-de-dengue-2-2026-12-20",
+  "time": "2026-12-21T00:36:20+00:00",
+  "brief": "Country: Dominican Republic Sources: Cruz Roja Dominicana, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Descripción República Dominicana enfrenta un repunte acelerado de dengue durante el último trimestre de 2026. Hasta la…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Dominican Republic",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Republic of the Congo - Floods 2026: Likouala, and Brazzaville - DREF Operational Update (MDRCG030)",
+  "url": "https://reliefweb.int/report/congo/republic-congo-floods-2026-likouala-and-brazzaville-dref-operational-update-mdrcg030",
+  "time": "2026-12-21T00:32:56+00:00",
+  "brief": "Country: Congo Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 06-12-2026 What happened, where and when? Between 9 and 10 October 2026, heavy rainfall caused flooding in several…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Chad: The relocation of refugees puts pressure on essential services in Metché camp",
+  "url": "https://reliefweb.int/report/chad/relocation-refugees-puts-pressure-essential-services-metche-camp",
+  "time": "2026-12-21T00:31:50+00:00",
+  "brief": "Countries: Chad, Sudan Source: Médecins Sans Frontières In eastern Chad , the relocation of Sudanese refugees from the Adré transit site, approximately five kilometres from the Sudanese border, to Metché camp is raising new concerns. As thousands of people continue to arrive,…",
+  "ai_summary": "Sudanese refugees are being relocated from the Adré transit site, about five kilometres from the Sudanese border in eastern Chad, to Metché camp, and Médecins Sans Frontières says the move is raising new concerns. The excerpt notes that thousands of people continue to arrive, and the headline states that this relocation is putting pressure on essential services in Metché camp.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
   "region": "Africa"
  },
  {
@@ -308,6 +531,20 @@
   ],
   "country": "Spain",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sri Lanka: Assessment of Flooded Areas in the Villu System Using Drone-Based Data for Flood Mitigation Planning and Solutions - Technical Report (December 2026)",
+  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-assessment-flooded-areas-villu-system-using-drone-based-data-flood-mitigation-planning-and-solutions-technical-report-december-2026",
+  "time": "2026-12-21T00:27:24+00:00",
+  "brief": "Country: Sri Lanka Sources: CGIAR, Disaster Management Centre of Sri Lanka, International Water Management Institute Please refer to the attached file. Authors Niranga Alahacoon , Regional Researcher – Remote Sensing and Disaster Risk Specialist, International Water Management…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sri Lanka",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -443,6 +680,62 @@
    "SURGE"
   ],
   "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: Situational Analysis of Patients with Amputation in the Gaza Strip (December 2026)",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/situational-analysis-patients-amputation-gaza-strip-december-2026",
+  "time": "2026-12-20T23:45:26+00:00",
+  "brief": "Countries: occupied Palestinian territory, Italy Source: World Health Organization Please refer to the attached file. Thousands of people with amputations in Gaza face years of waiting for prosthetic care, WHO warns Jerusalem, 18 December 2026 –. According to Ministry of Health…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/who-chief-concludes-dr-congo-visit-urgent-appeal-peace-stop-ebola",
+  "time": "2026-12-20T23:40:57+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: World Health Organization Dr Tedros calls for humanitarian truces, welcomes expansion of vaccine trial and pays tribute to frontline health workers World Health Organization (WHO) Director-General, Dr Tedros Adhanom Ghebreyesus,…",
+  "ai_summary": "WHO Director-General Dr Tedros Adhanom Ghebreyesus concluded his visit to the",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Benin: Key Message Update - Harvests improve market supply; insecurity in north, high fuel costs limit food access (November 2026 - May 2027)",
+  "url": "https://reliefweb.int/report/benin/benin-key-message-update-harvests-improve-market-supply-insecurity-north-high-fuel-costs-limit-food-access-november-2026-may-2027",
+  "time": "2026-12-20T23:38:21+00:00",
+  "brief": "Country: Benin Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Stressed (IPC Phase 2) outcomes are expected to persist in conflict-affected areas of the north through May 2027, with populations in Crisis (IPC Phase 3) in Alibori,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Benin",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Response To Evacuated Families in Tripoli, Lebanon - DREF Final Report (MDRLB020)",
+  "url": "https://reliefweb.int/report/lebanon/response-evacuated-families-tripoli-lebanon-dref-final-report-mdrlb020",
+  "time": "2026-12-20T23:33:28+00:00",
+  "brief": "Country: Lebanon Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 08-02-2026 What happened, where and when? Tripoli, Lebanon is facing an acute and rapidly worsening urban hazard…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
   "region": "Middle East"
  },
  {
@@ -1125,20 +1418,6 @@
    "TERRORISM"
   ],
   "country": "Jordan",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-  "time": "2026-12-20T18:25:29+00:00",
-  "brief": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
-  "ai_summary": "Protests against the Eisenkot government in Israel have intensified, according to a Jer",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -1835,7 +2114,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
   "time": "2026-12-19T16:01:11+00:00",
   "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification labeled \"green\" concerns South Sudan",
   "tags": [
    "SURGE",
    "REGIONAL"
