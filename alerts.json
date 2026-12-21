@@ -95,6 +95,19 @@
   "region": "Asia"
  },
  {
+  "feed": "ga-terror",
+  "title": "Mali Military Drone Strike Kills 10 Civilians, Including Children, Near Mauritania Border",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arise.tv/mali-military-drone-strike-kills-10-civilians-including-children-near-mauritania-border/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0g9SaSmA5-KpxCFHz2uo-d",
+  "time": "2026-12-21T06:23:54+00:00",
+  "brief": "The attack took place in the northern Taoudenit region on ... Deadly Suicide Bombing In Pakistan Kills 12 Civilians, Including Six Children ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Mali",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
   "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
@@ -1828,6 +1841,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "Lanka Army official arrested in connection with 2019 Easter Sunday bombings",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailyexcelsior.com/lanka-army-official-arrested-in-connection-with-2019-easter-sunday-bombings/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1kbfhxqgazFbWJm91rfYTA",
+  "time": "2026-12-20T15:35:31+00:00",
+  "brief": "Nine suicide bombers belonging to the local Islamist extremist group National Thawheed Jamaat, linked to ISIS, carried out coordinated attacks on ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -1972,32 +1998,6 @@
   "region": "Europe"
  },
  {
-  "feed": "ga-terror",
-  "title": "Domestic Dispute Turns Deadly: Man Kills Wife, Injures Son, Commits Suicide - Rediff.com",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://m.rediff.com/news/report/man-kills-wife-with-axe-injures-son-in-bareilly-dies-by-suicide/20261220.htm&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw38VXhc5IRb8iVGj4qDbQDn",
-  "time": "2026-12-20T09:31:29+00:00",
-  "brief": "Following the argument, his father picked up an axe and attacked his mother and brother. After the attack , Santosh allegedly hanged himself inside a ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Sri Lanka army official arrested in connection with 2019 Easter Sunday bombings",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehindu.com/news/international/sri-lanka-army-official-arrested-in-connection-with-2019-easter-sunday-bombings/article71837727.ece&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3Fu_O7w0O3-rFGcSQTFsnN",
-  "time": "2026-12-20T09:21:53+00:00",
-  "brief": "... attacked churches and tourist hotels in 2019. Also read: The inside story of the 9 suicide bombers behind Sri Lanka's savage Easter attacks.",
-  "ai_summary": "A Sri Lankan army",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Sri Lanka",
-  "region": "Asia"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034665",
@@ -2127,7 +2127,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
   "time": "2026-12-19T16:01:11+00:00",
   "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 19/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification was issued for South Sud",
   "tags": [
    "SURGE",
    "REGIONAL"
