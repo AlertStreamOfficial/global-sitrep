@@ -32,7 +32,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
   "time": "2026-12-21T04:47:03+00:00",
   "brief": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
-  "ai_summary": "",
+  "ai_summary": "Iranian officials are investigating what they describe as the \"targeted assassination\" of two people outside Tehran.",
   "tags": [
    "SURGE"
   ],
@@ -2485,20 +2485,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034598",
-  "time": "2026-12-18T12:00:25+00:00",
-  "brief": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "A forest fire began in Ethiopia, South Sudan, on 16/12/2026, according to the notification. The excerpt indicates the fire lasted until 18/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "cisa",
   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -3125,6 +3111,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034529",
+  "time": "2026-12-16T20:02:06+00:00",
+  "brief": "On 16/12/2026, a forest fire started in Australia, until 17/12/2026.",
+  "ai_summary": "A forest fire began in Australia on 16/12/2026 and continued until 17/12/2026. The information is presented as a \"green\" forest fire notification, but no further details about the fire's size, cause, or impact are provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "gdacs",
