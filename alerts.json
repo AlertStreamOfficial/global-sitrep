@@ -1,5 +1,47 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-21T12:41:01+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (the last update). The flood reportedly caused no deaths and no displacements.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+  "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T12:40:14+00:00",
+  "brief": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+  "ai_summary": "China has threatened to take \"measures\" against US laws that would restrict exports of AI chips. The bills must still pass the House and be signed by President Donald Trump before they can become law.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026",
+  "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-51-14-20-december-2026",
+  "time": "2026-12-21T12:37:15+00:00",
+  "brief": "Countries: Indonesia, Malaysia, Philippines Source: ASEAN Coordinating Centre for Humanitarian Assistance Please refer to the attached Infographic. REGIONAL SUMMARY: During the fifty-first week of 2026, a total of 77 disasters were reported across ASEAN region, including…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
   "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
@@ -31,7 +73,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbs17.com/news/ap-french-prosecutor-says-2-arrested-over-a-foiled-attack-plot-targets-included-politicians/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Y8Mj802ysv3ZkFTpfgEMf",
   "time": "2026-12-21T12:24:57+00:00",
   "brief": "PARIS (AP) — France's national anti- terrorism prosecutor said Monday authorities have thwarted preparations for a potential attack , ...",
-  "ai_summary": "",
+  "ai_summary": "French's national anti-terrorism prosecutor said on Monday that authorities had thwarted preparations for a potential attack. According to the headline, two people were arrested in connection with the foiled plot, and its targets included politicians.",
   "tags": [
    "TERRORISM"
   ],
@@ -71,7 +113,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw24g2IX7l0mrMlQNF82CKsD",
   "time": "2026-12-21T12:14:18+00:00",
   "brief": "\"Following the terrorist attack at the Reko Diq Project on Dec. 4, 2026, Barrick, as Operator of the Reko Diq Project, has timely issued a notice of ...",
-  "ai_summary": "",
+  "ai_summary": "Canad",
   "tags": [
    "TERRORISM"
   ],
@@ -196,7 +238,7 @@
   "title": "Nepal: Rasuwa Flood Situation Report No. 14 (As of 16 December 2026)",
   "url": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-situation-report-no-14-16-december-2026",
   "time": "2026-12-21T11:45:30+00:00",
-  "brief": "Country: Nepal Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident Coordinator in Nepal Please refer to the attached file. HIGHLIGHTS ● The Government of Nepal has published the Post Disaster Needs Assessment (PDNA) for the Rasuwa–Bhotekoshi flood of 26…",
+  "brief": "Country: Nepal Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident Coordinator in Nepal Please refer to the attached file. HIGHLIGHTS The Government of Nepal has published the Post Disaster Needs Assessment (PDNA) for the Rasuwa–Bhotekoshi flood of 26…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -324,18 +366,18 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-  "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T11:21:05+00:00",
-  "brief": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-  "ai_summary": "China has threatened to take \"measures\" against US laws that would restrict exports of AI chips. The bills must still pass the House and be signed by President Donald Trump before they can become law.",
+  "feed": "reliefweb",
+  "title": "QRCS, YHF join hands to support Yemen’s primary health care facilities [EN/AR]",
+  "url": "https://reliefweb.int/report/yemen/qrcs-yhf-join-hands-support-yemens-primary-health-care-facilities-enar",
+  "time": "2026-12-21T11:23:06+00:00",
+  "brief": "Country: Yemen Source: Qatar Red Crescent Society Please refer to the attached files. December 21st, 2026 ― Doha, Qatar: In coordination with the United Nations Office for the Coordination of Humanitarian Affairs (OCHA), the representation office of Qatar Red Crescent Society…",
+  "ai_summary": "",
   "tags": [
-   "SURGE",
-   "POLITICS"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "China",
-  "region": "Asia"
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -778,20 +820,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-21T08:33:36+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (the last update). The flood reportedly caused no deaths and no displacements.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Jordan executes three men over deadly church attack - Red Lake Nation News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.redlakenationnews.com/story/2026/12/21/news/jordan-executes-three-men-over-deadly-church-attack/144844.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1il_u5q8QHhETDjvqiYV0G",
@@ -1077,20 +1105,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Cuba: Humanitarian Action for Children 2027 - Latin America and Caribbean Region",
-  "url": "https://reliefweb.int/report/cuba/humanitarian-action-children-2027-latin-america-and-caribbean-region",
-  "time": "2026-12-21T06:26:36+00:00",
-  "brief": "Countries: Cuba, Antigua and Barbuda, Argentina, Barbados, Belize, Bolivia (Plurinational State of), Brazil, Chile, Costa Rica, Dominica, Dominican Republic, Ecuador, El Salvador, Grenada, Guatemala, Guyana, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "bbc-world",
   "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
   "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
@@ -1129,20 +1143,6 @@
   ],
   "country": "Equatorial Guinea",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR Bangladesh - Operational Update October 2026",
-  "url": "https://reliefweb.int/report/bangladesh/unhcr-bangladesh-operational-update-october-2026",
-  "time": "2026-12-21T06:03:10+00:00",
-  "brief": "Countries: Bangladesh, Myanmar Source: UN High Commissioner for Refugees Please refer to the attached file. REGISTRATION & BIOMETRIC IDENTIFICATION EXERCISE: The Biometric Identification Exercise (BIE) remained paused in all camps (since 15 September) though some Camp-in-Charge…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1410,7 +1410,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/davos-alarmed-over-terrorist-attack-tip-off-2598347&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1nVwCI1-o03fNjEFUoe60o",
   "time": "2026-12-21T02:31:47+00:00",
   "brief": "The security measures were increased as Switzerland police received a tip-off saying a terrorist attack may hit the city during WEC. In addition to ...",
-  "ai_summary": "",
+  "ai_summary": "Swiss police received a tip-off that a terrorist attack might target Davos during the World Economic Forum (WEC, as written in the excerpt), prompting increased security measures. The excerpt is truncated, so no further details about the threat or response are available.",
   "tags": [
    "TERRORISM"
   ],
