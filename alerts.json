@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+  "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T15:23:05+00:00",
+  "brief": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Canada",
+  "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Clustr santé Tchad: rapport de réunion de coordination mensuelle_03122026",
+  "url": "https://reliefweb.int/report/chad/clustr-sante-tchad-rapport-de-reunion-de-coordination-mensuelle03122026",
+  "time": "2026-12-21T15:22:16+00:00",
+  "brief": "Country: Chad Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
   "feed": "bleeping",
   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
@@ -11,6 +38,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Flight 103 bombing still demands justice | Syracuse Post-Standard - Roanoke Times",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://roanoke.com/opinion/column/article_b8797ecd-9b53-531d-ac28-dceec4e20f46.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3awMM4C-4elIIp_C-rmZXi",
+  "time": "2026-12-21T14:53:47+00:00",
+  "brief": "Monday marked 38 years since a terrorist bomb exploded in a luggage compartment of Pan Am Flight 103 over Lockerbie, Scotland, killing all 259 ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -44,7 +84,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
   "time": "2026-12-21T14:34:22+00:00",
   "brief": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
-  "ai_summary": "",
+  "ai_summary": "Russia has rejected any links to deadly explosions at a factory in Baric, Serbia, as",
   "tags": [
    "SURGE"
   ],
@@ -64,19 +104,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-  "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T14:29:03+00:00",
-  "brief": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Canada",
-  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -256,6 +283,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Slovak Police Detain Suspect Over Bombing Plot - NAMPA",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nampa.org/text/23095689&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1I5bcWUaSTtITcGM0c-IT3",
+  "time": "2026-12-21T13:35:48+00:00",
+  "brief": "Slovak Police Detain Suspect Over Bombing Plot. NAMPA / Sputnik. 2026-12-21. MOSCOW, December 21 (RIA Novosti) - Slovak police said on Monday that ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Ukraine, in the spotlight at the G20, and the latest bombings in Crimea - Atalayar",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.atalayar.com/en/politics/ukraine-in-the-spotlight-at-the-g20-and-the-latest-bombings-in-crimea/20261221134154231427.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1PKjn6ZuDJJXLSxyJk7uMd",
   "time": "2026-12-21T13:34:25+00:00",
@@ -426,6 +466,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "'Iran Can Build A Nuclear Bomb Within Days': MP's Explosive Claim Sends Shockwaves Across US",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DeMhLXdKXD7E&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0ypiGtiNajisv7oH_I-PSu",
+  "time": "2026-12-21T12:58:14+00:00",
+  "brief": "'We can build an atomic bomb right now. It is not difficult for us.' Iranian MP Ebrahim Rezaei has delivered a startling nuclear warning to ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1161,6 +1214,19 @@
   "region": "Asia"
  },
  {
+  "feed": "ga-terror",
+  "title": "Today in History: December 21, Pan Am Flight 103 bombing over Lockerbie | National News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mankatofreepress.com/news/state_national_news/today-in-history-december-21-pan-am-flight-103-bombing-over-lockerbie/article_2b1580ce-8d72-56b5-90cb-84d23a741bde.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw12TO-RerYQ-305xH7rQtyE",
+  "time": "2026-12-21T11:01:38+00:00",
+  "brief": "21, the 355th day of 2026. There are 10 days left in the year. Today in history: On Dec. 21, 1988, a terrorist bomb exploded aboard New York- ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
   "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
@@ -1346,20 +1412,6 @@
   ],
   "country": "Egypt",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Italy weekly sea arrivals update - 21 December 2026",
-  "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-21-december-2026",
-  "time": "2026-12-21T10:03:12+00:00",
-  "brief": "Countries: Italy, Algeria, Bangladesh, Eritrea, Greece, Libya, Pakistan, Somalia, Sudan, Tunisia, Türkiye, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1781,32 +1833,6 @@
   "region": "Asia"
  },
  {
-  "feed": "ga-terror",
-  "title": "Today in History: December 21, Pan Am Flight 103 bombing over Lockerbie | News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tribdem.com/news/today-in-history-december-21-pan-am-flight-103-bombing-over-lockerbie/article_c91f92f5-e1a9-457a-a42e-a30cafd7e1ff.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw03YquZL425AlbbHr1WGVJH",
-  "time": "2026-12-21T05:06:36+00:00",
-  "brief": "On Dec. 21, 1988, a terrorist bomb exploded aboard New York-bound Pan Am Flight 103 over Lockerbie, Scotland, killing all 259 people aboard and 11 ...",
-  "ai_summary": "On December 21, 1988, a terrorist bomb exploded aboard New York-bound Pan Am Flight 103 over Lockerbie, Scotland. The explosion killed all 259 people aboard and 11 others on the ground.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ukraine Bombs Putin's Crimea Bridge With 200+ Drones. Suspending Rail Traffic - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/mXM9Y3twHBY&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1GL_uPi1IT7CZvjysijkjn",
-  "time": "2026-12-21T05:06:18+00:00",
-  "brief": "Ukraine launches a massive drone attack on Russia's Crimea Bridge, disrupting rail traffic as footage of the reported strike emerges.",
-  "ai_summary": "A YouTube video headline and excerpt report that Ukraine launched a massive dr",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
@@ -1818,19 +1844,6 @@
   ],
   "country": "Malaysia",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Who Set Off Deadly World's Fair Bomb ? #shorts - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/shorts/IP2U4scq4GI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1ELFErMN1AiuKpE2LKvk5K",
-  "time": "2026-12-21T04:44:53+00:00",
-  "brief": "Who Set Off Deadly World's Fair Bomb ? #shorts. 195. 1. Share. Video unavailable. This content isn't available. Skip video.",
-  "ai_summary": "The page is a YouTube Shorts video titled \"Who Set Off De",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bleeping",
@@ -1857,19 +1870,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Three killed, dozens injured in bombing at Moscow restaurant - New Age",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newagebd.net/post/europe/308461/articlelist/48/diaspora&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1mV_z35kBGtcTbDPJBpASI",
-  "time": "2026-12-21T03:01:01+00:00",
-  "brief": "A bomb attached to a scooter outside a Moscow apartment block killed General Igor Kirillov, head of the Russian army's chemical weapons division, and ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
