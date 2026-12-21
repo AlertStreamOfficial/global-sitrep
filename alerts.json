@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T22:31:20+00:00",
+  "brief": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+  "ai_summary": "The headline reports that the US Congress has passed AI chip export restrictions following an Nvidia scandal.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
@@ -19,20 +33,6 @@
   "time": "2026-12-21T21:55:59+00:00",
   "brief": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
   "ai_summary": "The U.S. House has voted to tighten restrictions on AI chip exports to China amid a scandal involving Nvidia, according to the headline.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T21:43:20+00:00",
-  "brief": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-  "ai_summary": "The headline reports that the US Congress has passed AI chip export restrictions following an Nvidia scandal.",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -1600,7 +1600,7 @@
   "url": "https://reliefweb.int/report/central-african-republic/obo-137-former-combatants-turn-their-backs-armed-violence-through-cvr-program",
   "time": "2026-12-21T13:50:12+00:00",
   "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic In Obo, in Haut-Mbomou Prefecture, the ninth cohort of MINUSCA’s Community Violence Reduction (CVR) Program brought together 300 participants, including…",
-  "ai_summary": "",
+  "ai_summary": "The UN Multidimensional Integrated Stabilization Mission in the Central African",
   "tags": [
    "CONFLICT",
    "REGIONAL"
