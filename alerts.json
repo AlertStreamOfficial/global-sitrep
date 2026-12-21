@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Syrian Arab Republic — Population Mobility and Baseline Assessment — Round 21 (01–31 October 2026)",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-population-mobility-and-baseline-assessment-round-21-01-31-october-2026",
+  "time": "2026-12-21T13:58:21+00:00",
+  "brief": "Countries: Syrian Arab Republic, Jordan, Lebanon, Türkiye Source: International Organization for Migration Please refer to the attached file. Since the transition of power on 8 December 2024, the Syrian Arab Republic (hereafter referred to as Syria) has experienced substantial…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
   "title": "World: ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
   "url": "https://reliefweb.int/report/world/icrc-and-africa-cdc-highlight-widening-gap-between-law-and-reality-healthcare-conflict",
   "time": "2026-12-21T13:54:00+00:00",
@@ -47,13 +61,26 @@
   "url": "https://reliefweb.int/report/sudan/more-food-more-jobs-more-hope-world-bank-expands-support-sudanese-families",
   "time": "2026-12-21T13:43:34+00:00",
   "brief": "Country: Sudan Source: World Bank US$240 million in new and additional financing will help families meet urgent needs, support young people to earn a living, and help farmers restore food production. WASHINGTON, December 21, 2026 – For millions of families in Sudan, the ongoing…",
-  "ai_summary": "",
+  "ai_summary": "The World Bank announced US$240 million in new and additional financing for Sudan, dated December 21,",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+  "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+  "time": "2026-12-21T13:40:58+00:00",
+  "brief": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -603,7 +630,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/pittsburgh/news/somerset-county-traffic-stop-fbi-terrorist-watchlist/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2iQhHxLhe5aP34PsTeEYSt",
   "time": "2026-12-21T11:52:18+00:00",
   "brief": "Police said the two were on the FBI's terrorist watchlist and were wanted for questioning by the agency's Miami field office. ... Terrorism . © 2026 CBS ...",
-  "ai_summary": "",
+  "ai_summary": "Police in Somerset County arrested two people during a traffic stop, stating that both were on the FBI's terrorist watchlist and were wanted for questioning by the agency's Miami field office. The excerpt does not provide further details about the arrests or the individuals involved.",
   "tags": [
    "TERRORISM"
   ],
@@ -1049,20 +1076,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Italy weekly sea arrivals update - 21 December 2026",
-  "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-21-december-2026",
-  "time": "2026-12-21T10:03:12+00:00",
-  "brief": "Countries: Italy, Algeria, Bangladesh, Eritrea, Greece, Libya, Pakistan, Somalia, Sudan, Tunisia, Türkiye, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Saudi's Worst Night? Houthis Bomb 3 Power Stations: Emergency Warning Issued for ... - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DUV8ukEBBF9o&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1XKw-cUkB_omBpbhWAqq0h",
@@ -1364,19 +1377,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran’s security establishment is taking over rationing and losing cover",
-  "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
-  "time": "2026-12-21T08:03:43+00:00",
-  "brief": "Taking charge of rationing under the US blockade could further shrink the Islamic Republic’s support base.",
-  "ai_summary": "According to the headline, Iran's security establishment",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
