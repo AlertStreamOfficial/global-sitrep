@@ -1,19 +1,5 @@
 [
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Bi-Weekly Market Report, Issue 319: First Half – December 2026",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-bi-weekly-market-report-issue-319-first-half-december-2026",
-  "time": "2026-12-21T03:58:40+00:00",
-  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file. Key Highlights Market Overview Afghanistan's markets entered the winter season with mixed price movements during the first half of December. While prices of most staple food commodities changed…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
@@ -25,20 +11,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Locust Watch: Seasonal precipitation predictions in the Desert Locust winter and spring breeding areas (January – June 2027) (19 December 2026)",
-  "url": "https://reliefweb.int/report/world/locust-watch-seasonal-precipitation-predictions-desert-locust-winter-and-spring-breeding-areas-january-june-2027-19-december-2026",
-  "time": "2026-12-21T03:50:59+00:00",
-  "brief": "Countries: World, Algeria, Chad, Djibouti, Egypt, Eritrea, Ethiopia, India, Iran (Islamic Republic of), Libya, Mali, Mauritania, Morocco, Niger, Oman, Pakistan, Saudi Arabia, Somalia, Sudan, Tunisia, Yemen Source: Food and Agriculture Organization of the United Nations Please…",
-  "ai_summary": "The Food and Agriculture Organization of the United Nations (FAO) published a Loc",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Algeria",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -120,7 +92,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "OpenAI says it paused use of model that trained ‘daughter’",
+  "title": "OpenAI says it paused use of model after it began training ‘daughter’",
   "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
   "time": "2026-12-21T03:03:25+00:00",
   "brief": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
@@ -130,34 +102,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Paraguay: inundaciones por la crecida de los ríos Paraná y Paraguay Informe de situación n.º 8 (al 17 de diciembre de 2026)",
-  "url": "https://reliefweb.int/report/paraguay/paraguay-inundaciones-por-la-crecida-de-los-rios-parana-y-paraguay-informe-de-situacion-no-8-al-17-de-diciembre-de-2026",
-  "time": "2026-12-21T03:02:49+00:00",
-  "brief": "Country: Paraguay Sources: Adventist Development and Relief Agency International, Caritas, Habitat for Humanity, Plan International, UN Country Team in Paraguay Please refer to the attached file. Este informe fue elaborado por el sistema de Naciones Unidas en Paraguay con los…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Paraguay",
-  "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Paraguay: Floods caused by the rising of the Paraná and Paraguay rivers | Situation Report No. 8 (as of 17 December 2026)",
-  "url": "https://reliefweb.int/report/paraguay/paraguay-floods-caused-rising-parana-and-paraguay-rivers-situation-report-no-8-17-december-2026",
-  "time": "2026-12-21T02:57:38+00:00",
-  "brief": "Country: Paraguay Sources: Adventist Development and Relief Agency International, Caritas, Habitat for Humanity, Plan International, UN Country Team in Paraguay Please refer to the attached file. This report was prepared by the United Nations system in Paraguay in collaboration…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Paraguay",
-  "region": "South America"
  },
  {
   "feed": "bbc-world",
@@ -171,34 +115,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Cientos de miles de personas atrapadas y sin atención médica por los combates y el bloqueo en Carrefour, Haití",
-  "url": "https://reliefweb.int/report/haiti/cientos-de-miles-de-personas-atrapadas-y-sin-atencion-medica-por-los-combates-y-el-bloqueo-en-carrefour-haiti",
-  "time": "2026-12-21T02:47:04+00:00",
-  "brief": "Country: Haiti Source: Médecins Sans Frontières La intensificación de la violencia armada y el uso de drones explosivos han dejado aislada la zona desde principios de diciembre, con un saldo de al menos 300 víctimas mortales. Ante el cierre total de los servicios quirúrgicos,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: MSF calls for protection of civilians in rapidly evolving crisis in Carrefour, Port-au-Prince",
-  "url": "https://reliefweb.int/report/haiti/haiti-msf-calls-protection-civilians-rapidly-evolving-crisis-carrefour-port-au-prince",
-  "time": "2026-12-21T02:41:12+00:00",
-  "brief": "Country: Haiti Source: Médecins Sans Frontières Responding to the humanitarian situation in Carrefour, MSF's Country Coordinator in Haiti, Maxime Seaynaeve, said: \"We are very worried. Hundreds of thousands of people, including our colleagues and their families, are trapped in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -227,20 +143,6 @@
   ],
   "country": "Saudi Arabia",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: The Revised Imminent DREF at One Year: An Operational Performance Analysis (June 2025 - July 2026)",
-  "url": "https://reliefweb.int/report/world/revised-imminent-dref-one-year-operational-performance-analysis-june-2025-july-2026",
-  "time": "2026-12-21T02:20:03+00:00",
-  "brief": "Country: World Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. 1. Introduction Since May 2021, the IFRC has supported National Societies in acting ahead of impending hazards through the Anticipatory Pillar of the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -351,20 +253,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "AFG: Earthquake - 12-2026 - Afghanistan-Parwan Earthquake 2026 (2026-12-19)",
-  "url": "https://reliefweb.int/report/afghanistan/afg-earthquake-12-2026-afghanistan-parwan-earthquake-2026-2026-12-19",
-  "time": "2026-12-21T00:38:39+00:00",
-  "brief": "Country: Afghanistan Sources: Afghan Red Crescent Society, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description A Relatively Strong Earthquake Shakes Kabul and Several Provinces Across the Country According to…",
-  "ai_summary": "A relatively strong earthquake struck Afghanistan on December 19, 2026, centered in Parwan",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Cyberattack targets Libya’s government websites, disrupts services",
   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
@@ -377,48 +265,6 @@
    "CYBER"
   ],
   "country": "Libya",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Dominican Rep.: DOM: Epidemia - 12-2026 - Brote de dengue #2 (2026-12-20)",
-  "url": "https://reliefweb.int/report/dominican-republic/dom-epidemia-12-2026-brote-de-dengue-2-2026-12-20",
-  "time": "2026-12-21T00:36:20+00:00",
-  "brief": "Country: Dominican Republic Sources: Cruz Roja Dominicana, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Descripción República Dominicana enfrenta un repunte acelerado de dengue durante el último trimestre de 2026. Hasta la…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Dominican Republic",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Republic of the Congo - Floods 2026: Likouala, and Brazzaville - DREF Operational Update (MDRCG030)",
-  "url": "https://reliefweb.int/report/congo/republic-congo-floods-2026-likouala-and-brazzaville-dref-operational-update-mdrcg030",
-  "time": "2026-12-21T00:32:56+00:00",
-  "brief": "Country: Congo Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 06-12-2026 What happened, where and when? Between 9 and 10 October 2026, heavy rainfall caused flooding in several…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Chad: The relocation of refugees puts pressure on essential services in Metché camp",
-  "url": "https://reliefweb.int/report/chad/relocation-refugees-puts-pressure-essential-services-metche-camp",
-  "time": "2026-12-21T00:31:50+00:00",
-  "brief": "Countries: Chad, Sudan Source: Médecins Sans Frontières In eastern Chad , the relocation of Sudanese refugees from the Adré transit site, approximately five kilometres from the Sudanese border, to Metché camp is raising new concerns. As thousands of people continue to arrive,…",
-  "ai_summary": "Sudanese refugees are being relocated from the Adré transit site, about five kilometres from the Sudanese border, to Metché camp in eastern Chad, and according to Médecins Sans Frontières this move is raising new concerns as thousands continue to arrive. The relocation is placing pressure on essential services at Metché camp.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
   "region": "Africa"
  },
  {
@@ -583,62 +429,6 @@
    "SURGE"
   ],
   "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Situational Analysis of Patients with Amputation in the Gaza Strip (December 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/situational-analysis-patients-amputation-gaza-strip-december-2026",
-  "time": "2026-12-20T23:45:26+00:00",
-  "brief": "Countries: occupied Palestinian territory, Italy Source: World Health Organization Please refer to the attached file. Thousands of people with amputations in Gaza face years of waiting for prosthetic care, WHO warns Jerusalem, 18 December 2026 –. According to Ministry of Health…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/who-chief-concludes-dr-congo-visit-urgent-appeal-peace-stop-ebola",
-  "time": "2026-12-20T23:40:57+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: World Health Organization Dr Tedros calls for humanitarian truces, welcomes expansion of vaccine trial and pays tribute to frontline health workers World Health Organization (WHO) Director-General, Dr Tedros Adhanom Ghebreyesus,…",
-  "ai_summary": "WHO Director-General Dr Tedros Adhanom Ghebreyes",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Benin: Key Message Update - Harvests improve market supply; insecurity in north, high fuel costs limit food access (November 2026 - May 2027)",
-  "url": "https://reliefweb.int/report/benin/benin-key-message-update-harvests-improve-market-supply-insecurity-north-high-fuel-costs-limit-food-access-november-2026-may-2027",
-  "time": "2026-12-20T23:38:21+00:00",
-  "brief": "Country: Benin Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Stressed (IPC Phase 2) outcomes are expected to persist in conflict-affected areas of the north through May 2027, with populations in Crisis (IPC Phase 3) in Alibori,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Benin",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Response To Evacuated Families in Tripoli, Lebanon - DREF Final Report (MDRLB020)",
-  "url": "https://reliefweb.int/report/lebanon/response-evacuated-families-tripoli-lebanon-dref-final-report-mdrlb020",
-  "time": "2026-12-20T23:33:28+00:00",
-  "brief": "Country: Lebanon Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 08-02-2026 What happened, where and when? Tripoli, Lebanon is facing an acute and rapidly worsening urban hazard…",
-  "ai_summary": "The IFRC's DREF",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
   "region": "Middle East"
  },
  {
@@ -1391,20 +1181,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) – China",
-  "url": "https://reliefweb.int/report/china/disease-outbreak-news-middle-east-respiratory-syndrome-mers-china",
-  "time": "2026-12-20T18:03:04+00:00",
-  "brief": "Country: China Source: World Health Organization On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV)…",
-  "ai_summary": "On 18 December 2026, China's National Disease Control and Prevention Administration notified the World Health Organization of three laboratory-",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Houthis Attack Saudi Power Plant In Jazan: 3 Stations Bombed - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DjQjyYetU5wY&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0QTI4M2e2T9QEf4X2g_3hP",
@@ -1837,34 +1613,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Assisted Afghan Returnees from Pakistan, Iran and other countries (from 13 December to 19 December 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-assisted-afghan-returnees-pakistan-iran-and-other-countries-13-december-19-december-2026",
-  "time": "2026-12-20T11:03:24+00:00",
-  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan, Tajikistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Egypt: New Arrivals from Sudan as of 17 December 2026",
-  "url": "https://reliefweb.int/report/egypt/egypt-new-arrivals-sudan-17-december-2026",
-  "time": "2026-12-20T11:03:11+00:00",
-  "brief": "Countries: Egypt, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Egypt",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "After Bondi, what lessons could Australia learn from Scotland's Dunblane massacre",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theaustralian.com.au/nation/after-bondi-what-lessons-could-australia-learn-from-scotlands-dunblane-massacre/news-story/60fbc44ae275575770098b175643e215&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw12sHvv9_zmg_btVsoWha9B",
@@ -1955,34 +1703,6 @@
   ],
   "country": "Sri Lanka",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
-  "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
-  "time": "2026-12-20T09:02:03+00:00",
-  "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of…",
-  "ai_summary": "The UN Office for the Coordination of Human",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "2027 Somalia PSEA Action Plan",
-  "url": "https://reliefweb.int/report/somalia/2027-somalia-psea-action-plan",
-  "time": "2026-12-20T08:36:49+00:00",
-  "brief": "Country: Somalia Source: UN Country Team in Somalia Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
