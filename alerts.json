@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+  "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T17:47:35+00:00",
+  "brief": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+  "ai_summary": "A storm is forecast to bring rain, snow, and powerful winds to the US this week, as millions of people travel for Christmas. The headline indicates that the storm could cause travel disruption during the holiday period.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Travel Advisory- United Arab Emirates December 2026 - US Embassy in Abu Dhabi",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://ae.usembassy.gov/travel-advisory-united-arab-emirates-december-2026/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw14avUNmQuv_Yv6AF_fSuwl",
@@ -24,19 +38,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Sudan gold mine collapse kills at least 30 people",
-  "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-  "time": "2026-12-21T17:32:06+00:00",
-  "brief": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
-  "ai_summary": "A gold mine collapse in Sudan has killed at least 30 people, according to the headline. The Sudanese Mineral Resources Company says the deadly incident occurred after a ladder inside the shaft broke.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -127,20 +128,6 @@
   "ai_summary": "Greenland's Prime Minister Jens-Frederik Nielsen says a plan was put in place in case he was seized by the US. He said the plan was prompted by fears of a similar operation after the US capture of Venezuela's leader.",
   "tags": [
    "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-  "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T16:45:04+00:00",
-  "brief": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-  "ai_summary": "A storm is forecast to bring rain, snow, and powerful winds to the US this week, as millions of people travel for Christmas. The headline indicates that the storm could cause travel disruption during the holiday period.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
   ],
   "country": "United States",
   "region": "North America"
@@ -1704,6 +1691,19 @@
   ],
   "country": "United Arab Emirates",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+  "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+  "time": "2026-12-21T10:43:05+00:00",
+  "brief": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
