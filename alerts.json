@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+  "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T14:07:48+00:00",
+  "brief": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+  "ai_summary": "Israel's new prime minister, Eisenkot, is set to meet",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
   "title": "China and EU criticise US move to restrict AI chip exports",
   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-22T14:04:29+00:00",
@@ -11,6 +25,89 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan Winterization Guidance November 2026",
+  "url": "https://reliefweb.int/report/sudan/sudan-winterization-guidance-november-2026",
+  "time": "2026-12-22T14:02:47+00:00",
+  "brief": "Country: Sudan Source: Shelter Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan ESK Standardization Guidelines November 2026",
+  "url": "https://reliefweb.int/report/sudan/sudan-esk-standardization-guidelines-november-2026",
+  "time": "2026-12-22T14:01:18+00:00",
+  "brief": "Country: Sudan Source: Shelter Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Final Evaluation Report: ‘Integrated Protection Support to Vulnerable Households impacted by the Ukraine Conflict 2025-2027’",
+  "url": "https://reliefweb.int/report/ukraine/final-evaluation-report-integrated-protection-support-vulnerable-households-impacted-ukraine-conflict-2025-2027",
+  "time": "2026-12-22T13:53:59+00:00",
+  "brief": "Country: Ukraine Source: Catholic Agency for Overseas Development Please refer to the attached file. This Evaluation Report is for the Final Evaluation of the Depaul Ukraine (DPU)/CAFOD/Development and Peace – Caritas Canada (DPCC); Global Affairs Canada IHA Project – Integrated…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+  "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+  "time": "2026-12-22T13:45:41+00:00",
+  "brief": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+  "ai_summary": "Iran is undergoing another shutdown amid energy woes and a flu outbreak. Sanctions are adding to the country's economic turmoil, and energy shortages, which contribute to air pollution, are also challenging its people.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli students shave heads in solidarity with detained Palestinian",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+  "time": "2026-12-22T13:36:17+00:00",
+  "brief": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli drone strike kills three in central Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+  "time": "2026-12-22T13:36:01+00:00",
+  "brief": "This is a breaking news story.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -40,6 +137,34 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "Chad: West and Central Africa: Latest Events at a glance (15–21 December 2026)",
+  "url": "https://reliefweb.int/report/chad/west-and-central-africa-latest-events-glance-15-21-december-2026",
+  "time": "2026-12-22T13:10:13+00:00",
+  "brief": "Countries: Chad, Democratic Republic of the Congo, Ghana Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Chad: Afrique de l’Ouest et centrale : Derniers événements en bref (du 15 au 21 décembre 2026)",
+  "url": "https://reliefweb.int/report/chad/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-15-au-21-decembre-2026",
+  "time": "2026-12-22T13:09:18+00:00",
+  "brief": "Countries: Chad, Democratic Republic of the Congo, Ghana Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Myanmar Regime Bombs Kill 24 as Coup Leader Preaches Christmas Peace",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.irrawaddy.com/news/burma/myanmar-regime-bombs-kill-24-as-coup-leader-preaches-christmas-peace.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2OMMGopk6x8jbJagRj8GZb",
@@ -64,6 +189,20 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen Emergency - UNHCR External Update #10 - 22 December 2026",
+  "url": "https://reliefweb.int/report/yemen/yemen-emergency-unhcr-external-update-10-22-december-2026",
+  "time": "2026-12-22T13:03:33+00:00",
+  "brief": "Countries: Yemen, Djibouti, Somalia Source: UN High Commissioner for Refugees Please refer to the attached file. Highlights ▪ Hostilities continue to force families to flee, with an estimated 412,0001 people newly internally displaced across Yemen since 1 August. Since 15…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -146,6 +285,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Liberia Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/liberia/wfp-liberia-country-brief-december-2026",
+  "time": "2026-12-22T12:45:55+00:00",
+  "brief": "Country: Liberia Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Liberia",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Major Xbox outage stops some gamers from logging in and playing games",
   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
@@ -186,6 +339,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "UNICEF Cameroon Humanitarian Flash Update No. 6 (Cholera Outbreak), 23 October to 18 December 2026",
+  "url": "https://reliefweb.int/report/cameroon/unicef-cameroon-humanitarian-flash-update-no-6-cholera-outbreak-23-october-18-december-2026",
+  "time": "2026-12-22T12:39:49+00:00",
+  "brief": "Country: Cameroon Source: UN Children's Fund Please refer to the attached file. Highlights Cholera transmission continues in the Far North and North regions, although the epidemiological trend is declining. Confirmed cases have been reported in 20 health districts, with four…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cameroon",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Iran Fires Two Missiles At Ship Near U.S. Ally After Bombing American Base In Kuwait",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DYWsRqm72jEc&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1SYW-iQBYez4R0jkSsIwQf",
@@ -212,6 +379,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: Rapport d'évaluation rapide des besoins de santé de la Reproduction et VBG dans la zone de santé d'UVIRA, Est de la RDCongo, Décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/rapport-devaluation-rapide-des-besoins-de-sante-de-la-reproduction-et-vbg-dans-la-zone-de-sante-duvira-est-de-la-rdcongo-decembre-2026",
+  "time": "2026-12-22T12:34:51+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: United Nations Population Fund Please refer to the attached file. Depuis décembre 2025, la dégradation de la situation sécuritaire au Sud-Kivu, notamment à Uvira, a provoqué d'importants mouvements de population et accru la…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
@@ -224,6 +405,34 @@
   ],
   "country": "Italy",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Cash Working Group Partners Operational Presence, 3W (January–September 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-cash-working-group-partners-operational-presence-3w-january-september-2026",
+  "time": "2026-12-22T12:33:28+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Cash Working Group Monitoring Dashboard (January–September 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-cash-working-group-monitoring-dashboard-january-september-2026",
+  "time": "2026-12-22T12:31:06+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -346,17 +555,59 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-  "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T12:11:00+00:00",
-  "brief": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-  "ai_summary": "Israel's new prime minister, Eisenkot, is set to meet",
+  "feed": "reliefweb",
+  "title": "UNHCR Tchad | Afflux des Réfugiés du Soudan | Statistiques de l'enregistrement individuel biométrique (21 déc. 2026)",
+  "url": "https://reliefweb.int/report/chad/unhcr-tchad-afflux-des-refugies-du-soudan-statistiques-de-lenregistrement-individuel-biometrique-21-dec-2026",
+  "time": "2026-12-22T12:03:49+00:00",
+  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
   "tags": [
-   "SURGE",
-   "POLITICS"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "Israel",
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNHCR Chad I CORE Sudan Emergency Situation (21 December 2026)",
+  "url": "https://reliefweb.int/report/chad/unhcr-chad-i-core-sudan-emergency-situation-21-december-2026",
+  "time": "2026-12-22T12:03:28+00:00",
+  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNHCR Tchad I CORE Situation d'urgence des Réfugiés Soudanais (21 déc. 2026)",
+  "url": "https://reliefweb.int/report/chad/unhcr-tchad-i-core-situation-durgence-des-refugies-soudanais-21-dec-2026",
+  "time": "2026-12-22T12:03:18+00:00",
+  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen Situation: Displacement overview",
+  "url": "https://reliefweb.int/report/yemen/yemen-situation-displacement-overview-0",
+  "time": "2026-12-22T12:03:10+00:00",
+  "brief": "Countries: Yemen, Djibouti, Somalia Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
   "region": "Middle East"
  },
  {
@@ -562,6 +813,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "Fiji: WFP Pacific Islands Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/fiji/wfp-pacific-islands-country-brief-december-2026",
+  "time": "2026-12-22T11:45:35+00:00",
+  "brief": "Country: Fiji Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Fiji",
+  "region": "Oceania"
+ },
+ {
   "feed": "bbc-world",
   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
@@ -640,6 +905,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Cameroon Operational Presence | 3W (Who does What Where) January to September 2026",
+  "url": "https://reliefweb.int/report/cameroon/cameroon-operational-presence-3w-who-does-what-where-january-september-2026",
+  "time": "2026-12-22T11:10:07+00:00",
+  "brief": "Country: Cameroon Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cameroon",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "MCSO: Suspicious bag outside of Monroe County Jail leads to bomb squad response",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.whec.com/top-news/police-scene-monday-night-near-monroe-county-jail/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2Eonl4BwcamJSuoPN8LpBU",
@@ -666,6 +945,20 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: DG ECHO ERCC Analytical Brief: El Niño – 4th Update (18 December 2026)",
+  "url": "https://reliefweb.int/report/world/dg-echo-ercc-analytical-brief-el-nino-4th-update-18-december-2026",
+  "time": "2026-12-22T10:50:57+00:00",
+  "brief": "Country: World Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached file. Highlights: Very strong El Niño conditions have been present since August-October 2026. The current El Niño phase is…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Uganda",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -761,6 +1054,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 21 December 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-21-december-2026",
+  "time": "2026-12-22T10:05:50+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Niger, Nigeria, World Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "bleeping",
   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
@@ -786,6 +1093,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Bangladesh: Multi-Hazard Risk Analysis",
+  "url": "https://reliefweb.int/report/bangladesh/bangladesh-multi-hazard-risk-analysis",
+  "time": "2026-12-22T10:01:50+00:00",
+  "brief": "Country: Bangladesh Source: UN Resident Coordinator in Bangladesh Please refer to the attached file. The Multi-Hazard Risk Analysis of Climate-Related Disasters in Bangladesh (2014–2025) provides a comprehensive, district-level assessment of climate-related disaster risks across…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1144,20 +1465,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-  "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-  "time": "2026-12-22T08:14:20+00:00",
-  "brief": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
-  "ai_summary": "Kuwait has condemned Iranian attacks after Iran's Islamic Revolutionary Guard Corps (IRGC) said it targeted a US Patriot missile defence system. The excerpt reports only the IRGC's claim that it targeted the system, and does not provide further details about the attack's outcome.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Kuwait",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Concrete evidence exposes Delhi-Kabul terror nexus - Newspaper - DAWN.COM",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2052971&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2HaP2QpJZE48xVYkJaLIni",
@@ -1184,19 +1491,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "MERS cases confirmed in China: Here’s what you need to know",
-  "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-  "time": "2026-12-22T07:55:59+00:00",
-  "brief": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
-  "ai_summary": "Three people in Urumqi, China, have been infected with MERS, according to the report. The UN health agency has advised against imposing travel restrictions on China.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "India bans foreigners from joining anti-government protests",
   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
@@ -1209,19 +1503,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Famine to hit several areas of South Sudan imminently, experts warn",
-  "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-  "time": "2026-12-22T07:43:20+00:00",
-  "brief": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
-  "ai_summary": "Experts warn that famine is imminent in several areas of South Sudan. The Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
