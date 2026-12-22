@@ -1,5 +1,33 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026",
+  "time": "2026-12-22T07:06:38+00:00",
+  "brief": "Country: Syrian Arab Republic Sources: Government of the Syrian Arab Republic, UN Children's Fund, World Health Organization Please refer to the attached file. SITUATION OVERVIEW Since Situation Report No. 4 for the Syria polio outbreak response, the number of confirmed cases of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNICEF Niger Humanitarian Situation Report No. 3, 30 September 2026",
+  "url": "https://reliefweb.int/report/niger/unicef-niger-humanitarian-situation-report-no-3-30-september-2026",
+  "time": "2026-12-22T07:04:53+00:00",
+  "brief": "Country: Niger Source: UN Children's Fund Please refer to the attached file. Highlights In July and August 2026, 87,822 children under five were admitted for severe acute malnutrition treatment, including 14,079 (16 per cent) with medical complications. Inpatient admissions were…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Niger",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -60,7 +88,7 @@
   "url": "https://reliefweb.int/report/bangladesh/bangladesh-people-need-calculation-and-targeting-guidance",
   "time": "2026-12-22T05:53:41+00:00",
   "brief": "Country: Bangladesh Sources: CARE, UN Resident Coordinator in Bangladesh Please refer to the attached file. The Bangladesh People in Need (PiN) Calculation and Targeting Guidance provides a structured, evidence-based approach to assessing humanitarian needs and identifying…",
-  "ai_summary": "",
+  "ai_summary": "The Bangladesh People in Need (PiN) Calculation",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -74,7 +102,7 @@
   "url": "https://reliefweb.int/report/world/risk-resilience-shaping-future-dual-use-research-one-health-four-scenarios-2040",
   "time": "2026-12-22T05:39:27+00:00",
   "brief": "Country: World Source: World Health Organization Please refer to the attached file. New foresight report explores future of dual-use research From risk to resilience – shaping the future of dual-use research in One Health. Four scenarios for 2040 Geneva – Rapid advances in the…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization has released a new foresight report, \"From risk to resilience: shaping the future of dual",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -593,20 +621,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: Public Health Situation Analysis: El Niño in the Americas, 2026-2027 (Updated 19 December, 2026)",
-  "url": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-19-december-2026",
-  "time": "2026-12-22T03:03:18+00:00",
-  "brief": "Countries: World, Bolivia (Plurinational State of), Brazil, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Paraguay, Peru Source: Pan American Health Organization Please refer to the attached file. CONTEXT In June 2026, oceanic and atmospheric…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bolivia",
-  "region": "South America"
- },
- {
   "feed": "aj-all",
   "title": "UN Security Council recommends Catherine Pollard as interim chief",
   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
@@ -618,20 +632,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR Afghanistan Situation Regional Update November 2026",
-  "url": "https://reliefweb.int/report/afghanistan/unhcr-afghanistan-situation-regional-update-november-2026",
-  "time": "2026-12-22T03:03:08+00:00",
-  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Kazakhstan, Kyrgyzstan, Pakistan, Tajikistan, Turkmenistan, Uzbekistan Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT In Afghanistan, tensions along the Afghanistan–Pakistan…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "thn",
