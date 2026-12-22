@@ -28,6 +28,19 @@
   "region": "Africa"
  },
  {
+  "feed": "thn",
+  "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+  "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+  "time": "2026-12-22T12:01:04+00:00",
+  "brief": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034690",
@@ -96,6 +109,19 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "thn",
+  "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+  "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+  "time": "2026-12-22T12:00:00+00:00",
+  "brief": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security,…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -3007,32 +3033,6 @@
   "time": "2026-12-18T05:21:43+00:00",
   "brief": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw…",
   "ai_summary": "ServiceNow has released updates for three security flaws in its AI Platform, including a critical-rated sandbox escape vulnerability, tracked as CVE-2026-138442 (CVSS 9.3), that could allow arbitrary code execution on an affected instance. The headline further states that this bug is being exploited in attacks to enable unauthenticated code execution.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-  "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-  "time": "2026-12-18T05:21:26+00:00",
-  "brief": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of…",
-  "ai_summary": "SonicWall has released security fixes for a critical vulnerability, tracked as CVE-2026-152654 (CVSS score 9.8), affecting its SMA 1000 Series appliances. The company warned of suspected exploitation attempts targeting the flaw in the wild.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-  "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-  "time": "2026-12-18T05:18:19+00:00",
-  "brief": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13…",
-  "ai_summary": "Broadcom released updates on Thursday to fix 13 security vulnerabilities across VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical flaws that could allow arbitrary code execution on the system. The headline adds that these critical flaws could enable VM escape on hosts.",
   "tags": [
    "CYBER"
   ],
