@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Humanitarian Action for Children 2027 - Mozambique",
+  "url": "https://reliefweb.int/report/mozambique/humanitarian-action-children-2027-mozambique",
+  "time": "2026-12-22T04:25:34+00:00",
+  "brief": "Country: Mozambique Source: UN Children's Fund Please refer to the attached file. HIGHLIGHTS Protracted conflict, recurrent climate shocks and disease outbreaks continue to drive humanitarian needs across Mozambique. In 2027, an estimated 2.1 million people,1 including 1.2…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mozambique",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Humanitarian Action for Children 2027 - Niger",
   "url": "https://reliefweb.int/report/niger/humanitarian-action-children-2027-niger",
   "time": "2026-12-22T04:23:20+00:00",
@@ -445,7 +459,7 @@
   "url": "https://reliefweb.int/report/sudan/sudan-emergency-and-resilience-plan-2026-2028-2027-update",
   "time": "2026-12-22T02:17:47+00:00",
   "brief": "Country: Sudan Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Synopsis (short abstract) The Sudan remains one of the world's most severe hunger and displacement crises, with ongoing conflict, high food and agricultural input…",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -643,20 +657,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNRWA Occupied Palestinian Territory Emergency Appeal 2027",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/unrwa-occupied-palestinian-territory-emergency-appeal-2027",
-  "time": "2026-12-22T00:20:24+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Relief and Works Agency for Palestine Refugees in the Near East Please refer to the attached file. Executive summary The United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA) is urgently seeking…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
