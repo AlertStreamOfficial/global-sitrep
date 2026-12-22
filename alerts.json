@@ -1,6 +1,34 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Sudan: Test",
+  "url": "https://reliefweb.int/report/sudan/test",
+  "time": "2026-12-22T00:27:40+00:00",
+  "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Test",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Sirens sound as Kuwait comes under Iranian attack",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+  "time": "2026-12-22T00:20:07+00:00",
+  "brief": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+  "ai_summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats. The headline attributes the attack on Kuwait to Iran.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Kuwait",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
   "title": "oPt: UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 21 December 2026",
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-21-december-2026",
   "time": "2026-12-22T00:16:49+00:00",
@@ -141,11 +169,11 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: IRGC claims Kuwait attack; three Iranians killed in Iraq",
+  "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
   "time": "2026-12-22T00:00:00+00:00",
-  "brief": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike in its south.",
-  "ai_summary": "",
+  "brief": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+  "ai_summary": "The Islamic Revolutionary Guard Corps (IRGC) claims it targeted Patriot missiles at a air base in Kuwait, according to the report. Separately, Iraq has condemned a deadly drone strike south of Baghdad that killed three Iranians.",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -168,7 +196,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Who is Saddam Haftar, the new military commander of east Libya?",
+  "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
   "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
   "time": "2026-12-21T23:42:12+00:00",
   "brief": "Son of powerful commander of Libya's eastern military forces eyes presidency amid efforts to reunify country.",
@@ -677,7 +705,7 @@
   "url": "https://reliefweb.int/report/zambia/how-drought-relief-zambia-healing-hidden-scars",
   "time": "2026-12-21T20:42:27+00:00",
   "brief": "Country: Zambia Source: United Nations Population Fund WESTERN PROVINCE, Zambia – For Mayani Soko, a prolonged drought stoked conflict at home in Muyaukelwam, in Zambia’s Nalolo District: A lack of food on the table fuelled stress in the household, and arguments with her husband…",
-  "ai_summary": "",
+  "ai_summary": "A United Nations Population Fund report from Western",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1412,19 +1440,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Serbian police arrest former PM and eight others over corruption",
-  "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
-  "time": "2026-12-21T16:08:26+00:00",
-  "brief": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
-  "ai_summary": "Serbian police have arrested a former prime minister and eight others in a corruption probe. The detainees are being held on suspicion of abuse of office, money laundering, and tax evasion.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "Ukraine: Rehabilitation Technical Working Group (RTWG) - Meeting Minutes, December 18, 2026 [EN/UK]",
   "url": "https://reliefweb.int/report/ukraine/ukraine-rehabilitation-technical-working-group-rtwg-meeting-minutes-december-18-2026-enuk",
@@ -1853,20 +1868,6 @@
    "REGIONAL"
   ],
   "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Beni: Why is trust proving so hard to rebuild? Community perceptions, rumours and expectations",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations",
-  "time": "2026-12-21T13:20:05+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Summary In Beni, Ebola is widely known and perceived as a serious threat. Yet the response is struggling to win people over. Our survey of 283 people in 28 neighbourhoods, conducted…",
-  "ai_summary": "Mercy Corps reports that in",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
   "region": "Africa"
  },
  {
@@ -2739,7 +2740,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
   "time": "2026-12-19T05:16:58+00:00",
   "brief": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.5 and depth 35 km struck Guatemala on December 19, 2026, at 04:56 UTC, potentially affecting about 950 thousand people at MMI IV. The excerpt gives the local time as 4:56:46 AM on 12/19/2026, and the headline labels the alert level as green.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2939,7 +2940,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.9 struck Indonesia on December 18, 2026, at 07:06 UTC, at a depth of 104.467 km. It was rated green and potentially affected about 510 thousand people at MMI IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
