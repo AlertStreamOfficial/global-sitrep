@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "World: Epidemic and emerging disease alerts in the Pacific as of 22 December 2026",
+  "url": "https://reliefweb.int/map/world/epidemic-and-emerging-disease-alerts-pacific-22-december-2026",
+  "time": "2026-12-22T09:23:44+00:00",
+  "brief": "Countries: World, American Samoa, Australia, French Polynesia (France), Germany, Guam, Kiribati, Marshall Islands, Micronesia (Federated States of), New Caledonia (France), New Zealand, Papua New Guinea, Samoa, Tonga, Vanuatu, Wallis and Futuna (France) Source: Pacific Community…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Samoa",
+  "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
   "title": "South Sudan: Humanitarian Coordinator announces US$5 million to avert famine in three counties",
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-coordinator-announces-us5-million-avert-famine-three-counties",
   "time": "2026-12-22T09:20:42+00:00",
@@ -143,7 +157,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034690",
   "time": "2026-12-22T08:01:23+00:00",
   "brief": "On 18/12/2026, a forest fire started in South Sudan, Central African Republic, until 21/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, starting on 18 December 2026 and lasting until 21 December 2026. The notification is labeled \"Green,\" but the excerpt does not explain what this classification means or provide details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -362,7 +376,7 @@
   "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-izmir-november-2026",
   "time": "2026-12-22T07:04:58+00:00",
   "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "A UN High Commissioner for Refugees (UNH",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -446,7 +460,7 @@
   "url": "https://reliefweb.int/report/turkiye/turkiye-gbv-sub-sector-dashboard-national-november-2026",
   "time": "2026-12-22T07:04:09+00:00",
   "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The GBV Sub-Sector Dashboard for Tür",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -576,20 +590,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar",
-  "time": "2026-12-22T06:18:10+00:00",
-  "brief": "Country: Yemen Sources: Action for Humanity, Adventist Development and Relief Agency International, CARE, Danish Refugee Council, Dorcas, Geneva Call, Helpcode Italia Onlus, Humanity & Inclusion, International Rescue Committee, Norwegian Refugee Council, Oxfam, Polish…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -2751,7 +2751,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
   "time": "2026-12-19T05:16:58+00:00",
   "brief": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.5 and depth 35 km struck Guatemala on December 19, 2026, at 04:56 UTC, with a green alert rating. It potentially affected about 950,000 people at MMI IV intensity.",
   "tags": [
    "SURGE",
    "REGIONAL"
