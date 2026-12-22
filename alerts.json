@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "DR Congo: COD: Inondation - 12-2026 - Les inondations dans la ville de Kinshasa en République Démocratique du Congo (2026-12-22)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22",
+  "time": "2026-12-22T01:54:19+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: Croix-Rouge de la RDC, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description Dans la nuit du 19 au 20 décembre 2026, une pluie diluvienne s'est abattue sur la…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Rwanda BVD Readiness 2026 - DREF Final Report (MDRRW027)",
   "url": "https://reliefweb.int/report/rwanda/rwanda-bvd-readiness-2026-dref-final-report-mdrrw027",
   "time": "2026-12-22T01:48:15+00:00",
@@ -40,20 +54,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Six-storey building collapses in Konya, Turkiye",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
-  "time": "2026-12-22T01:31:01+00:00",
-  "brief": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
-  "ai_summary": "A six-storey apartment building collapsed in Konya, Turkiye, killing one person and leaving six others rescued alive. The collapse occurred in the central part of the country.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1456,6 +1456,19 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+  "time": "2026-12-21T16:51:09+00:00",
+  "brief": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Greenland's PM says plan made in case he was seized by US",
   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
@@ -1843,20 +1856,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict",
-  "url": "https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict",
-  "time": "2026-12-21T13:31:08+00:00",
-  "brief": "Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are…",
-  "ai_summary": "The International Committee of the Red Cross reports a",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
