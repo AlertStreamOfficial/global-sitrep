@@ -1,5 +1,32 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 21 December 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-21-december-2026",
+  "time": "2026-12-22T10:05:50+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, Burkina Faso, Cameroon, Central African Republic, Chad, Mali, Niger, Nigeria, World Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "bleeping",
+  "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+  "time": "2026-12-22T10:05:05+00:00",
+  "brief": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+  "ai_summary": "Apple has released security updates to fix a high-severity zero-day vulnerability in its MobileBackup component. According to the excerpt, the flaw was exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Democratic Republic of Congo",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
@@ -40,6 +67,19 @@
   ],
   "country": "Bangladesh",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+  "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+  "time": "2026-12-22T09:56:59+00:00",
+  "brief": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
+  "ai_summary": "An Argentine court will announce its verdict in the trial over Diego Maradona's 2020 death. Three doctors, two nurses, and",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Argentina",
+  "region": "South America"
  },
  {
   "feed": "aj-all",
@@ -156,7 +196,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-22T09:13:47+00:00",
   "brief": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-  "ai_summary": "",
+  "ai_summary": "Nigeria has closed its border crossings following an influx of Arabs expelled from Niger. According to auth",
   "tags": [
    "SURGE"
   ],
@@ -580,7 +620,7 @@
   "url": "https://reliefweb.int/report/turkiye/turkiye-intersectoral-cbi-assistance-dashboard-november-2026",
   "time": "2026-12-22T07:04:50+00:00",
   "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN High Commiss",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -651,20 +691,6 @@
   "time": "2026-12-22T07:03:57+00:00",
   "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
   "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Türkiye: Economic Empowerment Sector Dashboard - National - November 2026",
-  "url": "https://reliefweb.int/report/turkiye/turkiye-economic-empowerment-sector-dashboard-national-november-2026",
-  "time": "2026-12-22T07:03:46+00:00",
-  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "A national-level Economic Empowerment Sector Dashboard for Türkiye, dated",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1109,19 +1135,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-  "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
-  "time": "2026-12-22T02:00:14+00:00",
-  "brief": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
-  "ai_summary": "A jailed Azerbaijani journalist has died in custody, and prosecutors have opened an investigation into the death. The justice ministry has listed acute cardiovascular failure as the preliminary cause of death.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2819,19 +2832,6 @@
   "time": "2026-12-18T22:41:27+00:00",
   "brief": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
   "ai_summary": "Quest Diagnostics, a clinical laboratory company, has confirmed that a data breach first disclosed in October exposed the personal and medical information of approximately 2.45 million people. The excerpt does not provide further details about the breach's cause, timing of discovery, or the specific types of data involved.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "FreshBooks takes accounting platform offline after security threat",
-  "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-  "time": "2026-12-18T21:11:31+00:00",
-  "brief": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-  "ai_summary": "FreshBooks, a cloud-based accounting and invoicing platform, took its systems offline on Thursday after detecting a security threat. The outage left customers unable to access their accounts for more than 24 hours.",
   "tags": [
    "CYBER"
   ],
