@@ -1,6 +1,34 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-22T08:24:04+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (last update). The flood caused no deaths and no displacements.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green notification for tropical cyclone EIGHT-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+  "time": "2026-12-22T08:20:34+00:00",
+  "brief": "From 22/12/2026 to 22/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) EIGHT-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
   "time": "2026-12-22T08:01:37+00:00",
@@ -98,18 +126,17 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-22T07:52:33+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (last update). The flood caused no deaths and no displacements.",
+  "feed": "aj-all",
+  "title": "MERS cases confirmed in China: Here’s what you need to know",
+  "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+  "time": "2026-12-22T07:55:59+00:00",
+  "brief": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+  "ai_summary": "Three people have been infected with MERS in Urumqi, China, according to the report. The UN health agency has advised against imposing travel restrictions on China.",
   "tags": [
-   "SURGE",
-   "REGIONAL"
+   "SURGE"
   ],
-  "country": "Italy",
-  "region": "Europe"
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -239,6 +266,20 @@
   "title": "Türkiye: Intersectoral CBI Assistance Dashboard - November 2026",
   "url": "https://reliefweb.int/report/turkiye/turkiye-intersectoral-cbi-assistance-dashboard-november-2026",
   "time": "2026-12-22T07:04:50+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Inter-Sector Response - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-inter-sector-response-november-2026",
+  "time": "2026-12-22T07:04:40+00:00",
   "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
   "ai_summary": "",
   "tags": [
@@ -496,20 +537,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Ebola in DRC: Health promotion efforts hampered by shortcomings in the international response",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-drc-health-promotion-efforts-hampered-shortcomings-international-response",
-  "time": "2026-12-22T05:34:58+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Médecins Sans Frontières Butembo, December 2026. A city of two million people in North Kivu, many people with Ebola die at home without ever reaching a specialised treatment facility. Rumours about the disease are widespread,…",
-  "ai_summary": "A",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
   "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
@@ -610,7 +637,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034691",
   "time": "2026-12-22T04:01:34+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 21/12/2026.",
+  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
   "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and continued until 21/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that classification means.",
   "tags": [
    "SURGE",
@@ -995,7 +1022,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pressherald.com/2026/12/21/umaine-employee-reportedly-suspended-following-bomb-threat/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2L-VnzQJfTZ-aQlS286OAp",
   "time": "2026-12-22T00:01:57+00:00",
   "brief": "UMaine employee reportedly suspended following bomb threat. A university employee allegedly brought prop dynamite to the Orono campus and ...",
-  "ai_summary": "",
+  "ai_summary": "A University of Maine employee has reportedly been suspended following a bomb threat, according to the Portland Press Herald. The employee allegedly brought prop dynamite to the Orono campus, though the excerpt is cut off and does not provide further details.",
   "tags": [
    "TERRORISM"
   ],
@@ -1055,20 +1082,6 @@
   ],
   "country": "Libya",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Iraq condemns drone strike amid suspicion of assassination",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-  "time": "2026-12-21T23:38:01+00:00",
-  "brief": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
-  "ai_summary": "Iraq has condemned a drone strike on a vehicle in southern Iraq, which is suspected to be an assassination. Kataib Hezbollah has blamed the \"Zionist-American enemy\" for the attack.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2567,20 +2580,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034665",
-  "time": "2026-12-20T04:02:13+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 17/12/2026 and was reported to last until 21/12/2026. The source describes it as a green forest fire notification, but it provides no further details on its size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
   "time": "2026-12-20T01:17:39+00:00",
@@ -2612,7 +2611,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034645",
   "time": "2026-12-19T16:02:05+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 21/12/2026.",
+  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
   "ai_summary": "A forest fire began in the Central African Republic on 17/12/2026 and lasted until 21/12/2026. The notification is categorized as \"green,\" but the headline and excerpt provide no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
@@ -2626,7 +2625,7 @@
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034644",
   "time": "2026-12-19T16:01:15+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
   "ai_summary": "A forest fire began in South Sudan on 17/12/2026 and was reported as lasting until 21/12/2026. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, location, or impact.",
   "tags": [
    "SURGE",
@@ -2762,7 +2761,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, potentially affecting about 20,000 people at MMI IV. The event was given a green alert level in the headline.",
   "tags": [
    "SURGE",
    "REGIONAL"
