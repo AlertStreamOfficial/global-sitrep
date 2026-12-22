@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-22T09:33:55+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 people displaced.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "World: Epidemic and emerging disease alerts in the Pacific as of 22 December 2026",
   "url": "https://reliefweb.int/map/world/epidemic-and-emerging-disease-alerts-pacific-22-december-2026",
@@ -42,6 +56,19 @@
   "region": "Africa"
  },
  {
+  "feed": "bbc-world",
+  "title": "Singapore jails man who punched passenger for reclining seat on flight",
+  "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T09:11:43+00:00",
+  "brief": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Singapore",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "GIEWS Country Brief: Azerbaijan 22 - December - 2026",
   "url": "https://reliefweb.int/report/azerbaijan/giews-country-brief-azerbaijan-22-december-2026",
@@ -80,20 +107,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-22T08:24:04+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 people displaced.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -348,7 +361,7 @@
   "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-national-november-2026",
   "time": "2026-12-22T07:05:17+00:00",
   "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN High Commissioner for Refug",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -362,7 +375,7 @@
   "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-marmara-november-2026",
   "time": "2026-12-22T07:05:08+00:00",
   "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "A UN High Commissioner for Refugees (UNHCR) Protection Sector Dashboard for the",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2119,19 +2132,6 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-  "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T13:01:36+00:00",
-  "brief": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-  "ai_summary": "Lance Henriksen, the US actor known for Aliens and The Terminator, has died at age 86. He also starred in Steven Spielberg's 1977 film Close Encounters of the Third Kind.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bleeping",
   "title": "Nestlé data breach exposed information of 1 million accounts",
   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
@@ -2331,19 +2331,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Man hits wife and mother-in-law with hammer in Kollam, dies by suicide - KERALA - CRIME",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.keralakaumudi.com/en/kerala/crime/man-hits-wife-and-mother-in-law-with-hammer-ends-life-in-kollam-1839498&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2o-Co_Bh_JU7UH02VVLDK0",
-  "time": "2026-12-21T09:28:03+00:00",
-  "brief": "The local residents said that after attacking Saritha and Leela, Prasad committed suicide by hanging. ... RELATED TOPICS: KOLLAM, SUICIDE , ATTACK , ...",
-  "ai_summary": "A man named Prasad attacked his wife, Saritha, and his mother-in-law, Leela",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Blast wounds 13 in Pakistani city on edge after huge suicide attack | Asia News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/blast-wounds-13-in-pakistani-city-on-edge-after-huge-suicide-attack-2509228&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0Xli9UAcBT2nWR8FVJDmNv",
   "time": "2026-12-21T09:09:00+00:00",
@@ -2475,19 +2462,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Turkey condemns suicide bombings in Niger | Africa News - Yeni Şafak English",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/turkey-condemns-suicide-bombings-in-niger-3413180&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw20ezBXWeVj_IPMCfHykWre",
-  "time": "2026-12-20T23:23:51+00:00",
-  "brief": "Turkey on Wednesday condemned triple suicide attacks in southeast Niger late Monday. \"We learned with sorrow that a suicide attack perpetrated in ...",
-  "ai_summary": "Turkey on Wednesday condemned triple suicide attacks that struck southeast Niger late on Monday. The excerpt is truncated, so no further details about the attacks, casualties, or perpetrators can be confirmed.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Turkey",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "Three suicide bombers kill 18 people in northeast Nigeria's Maiduguri | Africa News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/three-suicide-bombers-kill-18-people-in-northeast-nigerias-maiduguri-3114880&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0wkNkWiHMkmYO2iSx0zJQj",
   "time": "2026-12-20T22:56:08+00:00",
@@ -2498,6 +2472,32 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Suicide car attack claims multiple lives in Afghanistan | Middle East News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/suicide-car-attack-claims-multiple-lives-in-afghanistan-3415256&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw21rupLPQq42QhUP83YLXKG",
+  "time": "2026-12-20T22:08:55+00:00",
+  "brief": "Bomber targets civilians during visit by Afghan president to Jalalabad city ... At least 18 people were killed in a suicide car bombing in Afghanistan's ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "55 killed as suicide bombing hits Shia tent in Baghdad | Middle East News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/55-killed-as-suicide-bombing-hits-shia-tent-in-baghdad-2547892&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2bpye8olrB6ybBoo8sPyDJ",
+  "time": "2026-12-20T21:21:53+00:00",
+  "brief": "... suicide bomb attack in the city's northern al-Shaab district in Baghdad, Iraq. No group claimed responsibility for the attack. At least 55 people ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
