@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-22T07:13:51+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (last update). The flood reportedly caused 0 deaths and 0 displaced people.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026",
   "url": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026",
@@ -42,18 +56,18 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-22T06:43:43+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (last update). The flood reportedly caused 0 deaths and 0 displaced people.",
+  "feed": "reliefweb",
+  "title": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years [EN/AR]",
+  "url": "https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar",
+  "time": "2026-12-22T06:18:10+00:00",
+  "brief": "Country: Yemen Sources: Action for Humanity, Adventist Development and Relief Agency International, CARE, Danish Refugee Council, Dorcas, Geneva Call, Helpcode Italia Onlus, Humanity & Inclusion, International Rescue Committee, Norwegian Refugee Council, Oxfam, Polish…",
+  "ai_summary": "",
   "tags": [
-   "SURGE",
+   "CONFLICT",
    "REGIONAL"
   ],
-  "country": "Italy",
-  "region": "Europe"
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -109,6 +123,20 @@
   ],
   "country": "Canada",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: Ebola in DRC: Health promotion efforts hampered by shortcomings in the international response",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-drc-health-promotion-efforts-hampered-shortcomings-international-response",
+  "time": "2026-12-22T05:34:58+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: Médecins Sans Frontières Butembo, December 2026. A city of two million people in North Kivu, many people with Ebola die at home without ever reaching a specialised treatment facility. Rumours about the disease are widespread,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -591,34 +619,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Plan of Action for Emergency, Resilience and Development 2025–2027 (2027 Update)",
-  "url": "https://reliefweb.int/report/yemen/yemen-plan-action-emergency-resilience-and-development-2025-2027-2027-update",
-  "time": "2026-12-22T03:10:33+00:00",
-  "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Synopsis (short abstract) Yemen faces one of the world’s largest food security crises as protracted conflict, economic decline, regional instability, climate shocks,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Monthly Report on the Implementation of Epidemic Intelligence in the Americas - Health Emergency Information and Risk Assessment Unit (HIM) - November 2026",
-  "url": "https://reliefweb.int/report/world/monthly-report-implementation-epidemic-intelligence-americas-health-emergency-information-and-risk-assessment-unit-him-november-2026",
-  "time": "2026-12-22T03:03:26+00:00",
-  "brief": "Country: World Source: Pan American Health Organization Please refer to the attached file. C. Public health events managed During November 2026, a total of 13 new events pertaining to 11 Member States were managed for the Americas Region (Table 2), of which 11 were…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -2003,7 +2003,7 @@
  },
  {
   "feed": "thn",
-  "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+  "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
   "time": "2026-12-21T12:29:54+00:00",
   "brief": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up…",
