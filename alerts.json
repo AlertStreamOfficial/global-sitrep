@@ -1,5 +1,45 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+  "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T03:36:05+00:00",
+  "brief": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+  "ai_summary": "A storm is forecast to bring rain, snow, and powerful winds to the US this week, as millions of people travel for Christmas. The headline indicates that the storm could cause travel disruption during the holiday period.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "India Tears Into Pakistan Over Terrorism , Flags Balochistan's Worsening Crisis - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DJS0UdXrJAJg&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0DJaUJKV0j6ooOaBNXfry3",
+  "time": "2026-12-22T03:30:50+00:00",
+  "brief": "... terrorism as an instrument of state policy, questioned its handling of the Reko Diq attack and warned that its own policies have pushed ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+  "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+  "time": "2026-12-22T03:24:09+00:00",
+  "brief": "Revised document sets out rules for Claude when working with other AI systems.",
+  "ai_summary": "Anthropic has updated its Claude \"constitution,\" a document meant to curb AI misuse. The revised document sets out rules for how Claude should behave when working with other AI systems.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "UN Security Council recommends Catherine Pollard as interim chief",
   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
@@ -32,7 +72,7 @@
   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
   "time": "2026-12-22T02:39:40+00:00",
   "brief": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
-  "ai_summary": "",
+  "ai_summary": "Apple released new versions of iOS and iPadOS on Monday to fix a vulnerability, tracked as CVE-2026-145459 with a CVSS score of 7.0, that it said may have been exploited in sophisticated attacks. The flaw affects MobileBackup and could allow arbitrary code execution.",
   "tags": [
    "CYBER"
   ],
@@ -194,7 +234,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22",
   "time": "2026-12-22T01:54:19+00:00",
   "brief": "Country: Democratic Republic of the Congo Sources: Croix-Rouge de la RDC, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description Dans la nuit du 19 au 20 décembre 2026, une pluie diluvienne s'est abattue sur la…",
-  "ai_summary": "",
+  "ai_summary": "A report dated",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -497,7 +537,7 @@
   "url": "https://reliefweb.int/report/sudan/who-scales-emergency-health-response-violence-drives-mass-displacement-sudans-blue-nile-state",
   "time": "2026-12-22T00:00:30+00:00",
   "brief": "Country: Sudan Source: World Health Organization 21 December 2026, Khartoum, Sudan – As escalating violence forces tens of thousands to flee their homes in Blue Nile State, the World Health Organization (WHO) is scaling up its emergency health response, deploying staff and…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization (WHO)",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1235,19 +1275,6 @@
   "region": "Asia"
  },
  {
-  "feed": "ga-terror",
-  "title": "US House adopts ban on prediction markets for war and terrorism - TradingView",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47W0VJ:0-us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2R9yrAYZZe0q-vUr3dGlq3",
-  "time": "2026-12-21T20:01:15+00:00",
-  "brief": "US House adopts ban on prediction markets for war and terrorism . Dec 21, 2026, 11:31 GMT-8.",
-  "ai_summary": "The US House has adopted a ban on prediction markets related to war and terrorism,",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "aj-all",
   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
@@ -1288,19 +1315,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-  "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-  "time": "2026-12-21T19:35:52+00:00",
-  "brief": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
-  "ai_summary": "Survivors are returning to the Sudanese town of al-Hilaliya amid",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "reliefweb",
   "title": "World: 2026 Hurricane Season (June – November) - DG ECHO Daily Map | 21/12/2026",
   "url": "https://reliefweb.int/map/world/2026-hurricane-season-june-november-dg-echo-daily-map-21122026",
@@ -1326,20 +1340,6 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-  "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T19:12:03+00:00",
-  "brief": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-  "ai_summary": "A storm is forecast to bring rain, snow, and powerful winds to the US this week, as millions of people travel for Christmas. The headline indicates that the storm could cause travel disruption during the holiday period.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2977,7 +2977,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.9 struck Indonesia at a depth of 104.467 km on December 18, 2026, at 07:06 UTC, with an alert level of green. The event potentially affected about 510 thousand people at Modified Mercalli Intensity (MMI) IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
