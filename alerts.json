@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "oPt: Humanitarian Action for Children 2027 - State of Palestine: Gaza Strip and West Bank",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/humanitarian-action-children-2027-state-palestine-gaza-strip-and-west-bank",
+  "time": "2026-12-22T05:26:50+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Children's Fund Please refer to the attached file. Appeal highlights In the State of Palestine, 3.6 million people, including 1.6 million children, require humanitarian assistance. Persistent violence, displacement, economic…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Humanitarian Action for Children 2027 - Ukraine",
   "url": "https://reliefweb.int/report/ukraine/humanitarian-action-children-2027-ukraine",
   "time": "2026-12-22T05:24:54+00:00",
@@ -26,6 +40,19 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UN appoints caretaker chief as search for Guterres successor stalls",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+  "time": "2026-12-22T05:11:45+00:00",
+  "brief": "Catherine Pollard will serve as caretaker UN secretary-general from January 1.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -563,20 +590,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Central African Republic: Residual elections mark a step towards completing the electoral cycle",
-  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-residual-elections-mark-step-towards-completing-electoral-cycle",
-  "time": "2026-12-22T02:33:01+00:00",
-  "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic Residual legislative, regional and municipal elections were held on Sunday, 20 December 2026, in the Central African Republic. Nearly 331,000 voters…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -1162,19 +1175,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Manchester United go rock bottom of the Premier League",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-  "time": "2026-12-21T21:28:35+00:00",
-  "brief": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
-  "ai_summary": "Manchester United have dropped to the bottom of the Premier League table. Al Jazeera's",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
