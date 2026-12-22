@@ -250,6 +250,48 @@
  },
  {
   "feed": "reliefweb",
+  "title": "Southeast Türkiye: Inter-Sector Dashboard - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/southeast-turkiye-inter-sector-dashboard-november-2026",
+  "time": "2026-12-22T07:04:30+00:00",
+  "brief": "Country: Türkiye Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Health Sector Dashboard - National - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-health-sector-dashboard-national-november-2026",
+  "time": "2026-12-22T07:04:19+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: GBV Sub-Sector Dashboard - National - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-gbv-sub-sector-dashboard-national-november-2026",
+  "time": "2026-12-22T07:04:09+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Türkiye: Education Sector Dashboard - National - November 2026",
   "url": "https://reliefweb.int/report/turkiye/turkiye-education-sector-dashboard-national-november-2026",
   "time": "2026-12-22T07:03:57+00:00",
@@ -431,7 +473,7 @@
   "url": "https://reliefweb.int/report/bangladesh/bangladesh-people-need-calculation-and-targeting-guidance",
   "time": "2026-12-22T05:53:41+00:00",
   "brief": "Country: Bangladesh Sources: CARE, UN Resident Coordinator in Bangladesh Please refer to the attached file. The Bangladesh People in Need (PiN) Calculation and Targeting Guidance provides a structured, evidence-based approach to assessing humanitarian needs and identifying…",
-  "ai_summary": "",
+  "ai_summary": "The Bangladesh People in Need (P",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -479,48 +521,6 @@
    "POLITICS"
   ],
   "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Humanitarian Action for Children 2027 - State of Palestine: Gaza Strip and West Bank",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/humanitarian-action-children-2027-state-palestine-gaza-strip-and-west-bank",
-  "time": "2026-12-22T05:26:50+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Children's Fund Please refer to the attached file. Appeal highlights In the State of Palestine, 3.6 million people, including 1.6 million children, require humanitarian assistance. Persistent violence, displacement, economic…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Humanitarian Action for Children 2027 - Ukraine",
-  "url": "https://reliefweb.int/report/ukraine/humanitarian-action-children-2027-ukraine",
-  "time": "2026-12-22T05:24:54+00:00",
-  "brief": "Country: Ukraine Source: UN Children's Fund Please refer to the attached file. Appeal highlights The escalation and evolution of warfare in Ukraine is devastating the lives of children and young people each day. UNICEF continues to call for an end to attacks that kill and injure…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Humanitarian Action for Children 2027 - Yemen",
-  "url": "https://reliefweb.int/report/yemen/humanitarian-action-children-2027-yemen",
-  "time": "2026-12-22T05:23:14+00:00",
-  "brief": "Country: Yemen Source: UN Children's Fund Please refer to the attached file. Appeal highlights The humanitarian crisis in Yemen is placing millions of children at increasing risk of acute malnutrition, disease, displacement, disrupted education and violence. An estimated 22.3…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
   "region": "Middle East"
  },
  {
