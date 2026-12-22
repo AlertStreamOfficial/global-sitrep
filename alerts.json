@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+  "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+  "time": "2026-12-22T09:01:11+00:00",
+  "brief": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+  "ai_summary": "The US Department of Justice has charged two French nationals with involvement in the ShinyHunters extortion group and with operating the BreachForums cybercrime forum. The announcement identifies the two men as members of ShinyHunters and as the operators of BreachForums.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Iran security chief Rezaei vows revenge against country's enemies after bombing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/middle-east/iran-news/article-918960&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0_pYO0QsBwlYOsW_zo_NmU",
@@ -56,16 +69,16 @@
  },
  {
   "feed": "aj-all",
-  "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+  "title": "Iran’s IRGC says it hit US Patriot missile site at Kuwait military base",
   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
   "time": "2026-12-22T08:14:20+00:00",
-  "brief": "Iran's Islamic Revolutionary Guard Corps (IRGC) said it targeted a United States Patriot missile defence system.",
+  "brief": "Kuwait says air defences engage missiles and drones.",
   "ai_summary": "Iran's Revolutionary Guard (IRGC) claims it struck a US Patriot missile site at a military base in Kuwait. Kuwait says its air defences are engaging missiles and drones.",
   "tags": [
    "SURGE",
    "CONFLICT"
   ],
-  "country": "Kuwait",
+  "country": "Iran",
   "region": "Middle East"
  },
  {
@@ -180,6 +193,20 @@
   "region": "Asia"
  },
  {
+  "feed": "bbc-world",
+  "title": "India bans foreigners from joining anti-government protests",
+  "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T07:46:08+00:00",
+  "brief": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Famine to hit several areas of South Sudan imminently, experts warn",
   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
@@ -219,6 +246,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026",
+  "time": "2026-12-22T07:06:38+00:00",
+  "brief": "Country: Syrian Arab Republic Sources: Government of the Syrian Arab Republic, UN Children's Fund, World Health Organization Please refer to the attached file. SITUATION OVERVIEW Since Situation Report No. 4 for the Syria polio outbreak response, the number of confirmed cases of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "As the AfD enters power, some in eastern Germany organise to resist",
   "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
@@ -230,6 +271,216 @@
   ],
   "country": "Germany",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Southeast Türkiye Protection Sector Achievements - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/southeast-turkiye-protection-sector-achievements-november-2026",
+  "time": "2026-12-22T07:05:25+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Protection Sector Dashboard - National - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-national-november-2026",
+  "time": "2026-12-22T07:05:17+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Protection Sector Dashboard - Marmara - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-marmara-november-2026",
+  "time": "2026-12-22T07:05:08+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Protection Sector Dashboard - Izmir - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-izmir-november-2026",
+  "time": "2026-12-22T07:04:58+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNICEF Niger Humanitarian Situation Report No. 3, 30 September 2026",
+  "url": "https://reliefweb.int/report/niger/unicef-niger-humanitarian-situation-report-no-3-30-september-2026",
+  "time": "2026-12-22T07:04:53+00:00",
+  "brief": "Country: Niger Source: UN Children's Fund Please refer to the attached file. Highlights In July and August 2026, 87,822 children under five were admitted for severe acute malnutrition treatment, including 14,079 (16 per cent) with medical complications. Inpatient admissions were…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Niger",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Intersectoral CBI Assistance Dashboard - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-intersectoral-cbi-assistance-dashboard-november-2026",
+  "time": "2026-12-22T07:04:50+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Inter-Sector Response - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-inter-sector-response-november-2026",
+  "time": "2026-12-22T07:04:40+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Southeast Türkiye: Inter-Sector Dashboard - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/southeast-turkiye-inter-sector-dashboard-november-2026",
+  "time": "2026-12-22T07:04:30+00:00",
+  "brief": "Country: Türkiye Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Health Sector Dashboard - National - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-health-sector-dashboard-national-november-2026",
+  "time": "2026-12-22T07:04:19+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: GBV Sub-Sector Dashboard - National - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-gbv-sub-sector-dashboard-national-november-2026",
+  "time": "2026-12-22T07:04:09+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Education Sector Dashboard - National - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-education-sector-dashboard-national-november-2026",
+  "time": "2026-12-22T07:03:57+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Economic Empowerment Sector Dashboard - National - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-economic-empowerment-sector-dashboard-national-november-2026",
+  "time": "2026-12-22T07:03:46+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: CP Sub-Sector Dashboard - National - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-cp-sub-sector-dashboard-national-november-2026",
+  "time": "2026-12-22T07:03:37+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Basic Needs Sector Dashboard - National - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-basic-needs-sector-dashboard-national-november-2026",
+  "time": "2026-12-22T07:03:27+00:00",
+  "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Türkiye: Southeast Basic Needs Sector Dashboard - Field - November 2026",
+  "url": "https://reliefweb.int/report/turkiye/turkiye-southeast-basic-needs-sector-dashboard-field-november-2026",
+  "time": "2026-12-22T07:03:19+00:00",
+  "brief": "Country: Türkiye Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -285,6 +536,34 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years [EN/AR]",
+  "url": "https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar",
+  "time": "2026-12-22T06:18:10+00:00",
+  "brief": "Country: Yemen Sources: Action for Humanity, Adventist Development and Relief Agency International, CARE, Danish Refugee Council, Dorcas, Geneva Call, Helpcode Italia Onlus, Humanity & Inclusion, International Rescue Committee, Norwegian Refugee Council, Oxfam, Polish…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: On the Sidelines of Doha Forum 2026: Qatar Charity and International Medical Corps Sign Agreements to Strengthen Healthcare and Humanitarian Cooperation [EN/AR]",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/sidelines-doha-forum-2026-qatar-charity-and-international-medical-corps-sign-agreements-strengthen-healthcare-and-humanitarian-cooperation-enar",
+  "time": "2026-12-22T06:16:36+00:00",
+  "brief": "Country: occupied Palestinian territory Source: Qatar Charity Please refer to the attached files. Qatar Charity (QC) signed several agreements with International Medical Corps (IMC) on the sidelines of Doha Forum to help sustain access to healthcare in the Gaza Strip and broaden…",
+  "ai_summary": "Qatar Charity signed several agreements with International Medical Corps on the sidelines of the Doha Forum 2026 to help sustain access to healthcare in the Gaza Strip and broaden related humanitarian cooperation. The source is listed as Qatar Charity, and the full details are in the attached files.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Qatar",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Why cleaning human waste in Pakistan is a question of caste",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
@@ -309,6 +588,34 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Bangladesh: People in Need Calculation and Targeting Guidance",
+  "url": "https://reliefweb.int/report/bangladesh/bangladesh-people-need-calculation-and-targeting-guidance",
+  "time": "2026-12-22T05:53:41+00:00",
+  "brief": "Country: Bangladesh Sources: CARE, UN Resident Coordinator in Bangladesh Please refer to the attached file. The Bangladesh People in Need (PiN) Calculation and Targeting Guidance provides a structured, evidence-based approach to assessing humanitarian needs and identifying…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: From risk to resilience – shaping the future of dual-use research in One Health. Four scenarios for 2040",
+  "url": "https://reliefweb.int/report/world/risk-resilience-shaping-future-dual-use-research-one-health-four-scenarios-2040",
+  "time": "2026-12-22T05:39:27+00:00",
+  "brief": "Country: World Source: World Health Organization Please refer to the attached file. New foresight report explores future of dual-use research From risk to resilience – shaping the future of dual-use research in One Health. Four scenarios for 2040 Geneva – Rapid advances in the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Canada",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -471,20 +778,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-  "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T03:36:05+00:00",
-  "brief": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-  "ai_summary": "A storm is forecast to bring rain, snow, and powerful winds to the US this week, as millions of people travel for Christmas. The headline indicates that the storm could cause travel disruption during the holiday period.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -751,6 +1044,19 @@
   "region": "Asia"
  },
  {
+  "feed": "bbc-world",
+  "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+  "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T00:34:03+00:00",
+  "brief": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Canada",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/ckjrrdenepp5o&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2HD7heBE-4e_gv46OFpEtG",
@@ -868,6 +1174,19 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+  "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T23:06:49+00:00",
+  "brief": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+  "ai_summary": "A hydropower project is threatening one of India's richest biodiversity hotspots, the Western Ghats. According to the excerpt, the push for clean energy is raising concerns about the future of forests and communities in the region.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1618,19 +1937,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-  "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T15:23:05+00:00",
-  "brief": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-  "ai_summary": "The city of Rochester",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
   "feed": "thn",
   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
@@ -1892,19 +2198,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-  "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T12:15:31+00:00",
-  "brief": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
-  "ai_summary": "The creators of *",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Japan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "A woman walks past a damaged portion of a house near the Crime Investigation Department ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/a-woman-walks-past-a-damaged-portion-of-a-house-near-the-crime-investigation-department-building-in-karachi-pakistan/dGFnOnJldXRlcnMuY29tLDIwMTA6bmV3c21sX0dNMUU2QkcxODFQMDE%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMTA6bmV3c21sX0dNMUU2QkcxNko0MDE%26position%3D1&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1ciacdf0TEaQjaqrPyH3js",
@@ -1998,20 +2291,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-  "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T10:43:28+00:00",
-  "brief": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-  "ai_summary": "A lorry collided with a bus on a highway in Sharjah, UAE, killing twelve people. The excerpt notes that this is the third road accident with multiple casualties in the UAE in six weeks.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United Arab Emirates",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Who Was Nagina Kechki? BLF Woman Killed in Pasni Attack Was Being Prepared for ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://balochistanpulse.com/nagina-kechki-blf-pasni-attack/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3K71A620d-gMzd_PVOhdCP",
@@ -2049,19 +2328,6 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-  "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T09:28:34+00:00",
-  "brief": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-  "ai_summary": "The UK has warned Saudi Arabia that its diplomats must obey the law, following a report that",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2104,19 +2370,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-  "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T07:25:04+00:00",
-  "brief": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-  "ai_summary": "Coroner has ruled that William Tyrrell, the toddler at the centre of one of Australia's biggest cold cases, is dead. He vanished in 2014 while playing with his sister and foster mother, and his body has never been found.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
   "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
   "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-21T06:24:40+00:00",
@@ -2126,59 +2379,6 @@
    "SURGE"
   ],
   "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-  "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T06:10:07+00:00",
-  "brief": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-  "ai_summary": "Equatorial Guinea's President Mbasogo's son has been freed after repaying money tied to a plane sale. The excerpt notes that several members of the president's family have faced embezzlement trials in recent years.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Equatorial Guinea",
-  "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-  "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T05:29:11+00:00",
-  "brief": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-  "ai_summary": "Burundi has dismissed rebel claims about drone attac",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Burundi",
-  "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "China detains 60 people in diseased pork scandal",
-  "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T05:06:46+00:00",
-  "brief": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-  "ai_summary": "China has detained 60 people over a pork scandal, according to the headline. An excerpt reports that sick and dying pigs were sold to slaughterhouses at a discount in Harbin, as found by a local newspaper.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-  "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T04:56:57+00:00",
-  "brief": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-  "ai_summary": "Over 120 migrants were found on a Thai island, prompting a trafficking investigation. According to the excerpt, the foreigners had paid smugglers to reach Malaysia but were instead taken to a camp in Thailand.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Malaysia",
   "region": "Asia"
  },
  {
@@ -2196,16 +2396,16 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-  "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T03:20:39+00:00",
-  "brief": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-  "ai_summary": "Tens of thousands of Hezbollah supporters staged a mass protest in central Beirut. In a televised speech, the group's leader, Naim Qassem, called for the expulsion of the US ambassador.",
+  "title": "Many at Stanford want to know why a student charged with rape returned to class",
+  "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T02:48:47+00:00",
+  "brief": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+  "ai_summary": "",
   "tags": [
    "SURGE"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2231,6 +2431,33 @@
    "TERRORISM"
   ],
   "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "We're optimistic about the new Spanish government",
+  "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T00:27:51+00:00",
+  "brief": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+  "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T00:12:22+00:00",
+  "brief": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+  "ai_summary": "Drones are reportedly ferrying heroin across the border from Pakistan into India's Punjab, and families there are losing children to drug overdoses. The headline also describes the region as gripped by fear and addiction.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
   "region": "Asia"
  },
  {
@@ -2273,6 +2500,20 @@
   "region": "Africa"
  },
  {
+  "feed": "bbc-world",
+  "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+  "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T16:23:27+00:00",
+  "brief": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+  "ai_summary": "Hezbollah supporters protested in Beirut amid a stand-off with the Lebanese government. According to AFP, citing an unnamed security source, more than 150,000 people took part in the protest.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -2312,6 +2553,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+  "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T00:16:54+00:00",
+  "brief": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -2519,6 +2774,19 @@
   "region": "Africa"
  },
  {
+  "feed": "bbc-world",
+  "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+  "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-19T00:16:22+00:00",
+  "brief": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
@@ -2552,19 +2820,6 @@
   "time": "2026-12-18T21:11:31+00:00",
   "brief": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
   "ai_summary": "FreshBooks, a cloud-based accounting and invoicing platform, took its systems offline on Thursday after detecting a security threat. The outage left customers unable to access their accounts for more than 24 hours.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-  "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-  "time": "2026-12-18T20:12:09+00:00",
-  "brief": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-  "ai_summary": "Two major Polish energy companies, Orlen and Tauron, have been hit by cyberattacks that disrupted their operations and may have compromised data. The attacks reportedly disrupted gas station sales.",
   "tags": [
    "CYBER"
   ],
