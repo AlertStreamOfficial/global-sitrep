@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Major Xbox outage stops some gamers from logging in and playing games",
+  "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T15:01:38+00:00",
+  "brief": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+  "ai_summary": "A major Xbox outage is preventing some gamers from logging in and playing games. Xbox said it is investigating the problem and working to restore normal service as soon as possible.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Burkina Faso: Compte rendu de la réunion mensuelle du Cluster Education Novembre 2026",
   "url": "https://reliefweb.int/report/burkina-faso/compte-rendu-de-la-reunion-mensuelle-du-cluster-education-novembre-2026",
@@ -12,6 +25,32 @@
   ],
   "country": "Burkina Faso",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+  "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+  "time": "2026-12-22T14:54:23+00:00",
+  "brief": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Chilean police use water cannons against river pollution protesters",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
+  "time": "2026-12-22T14:46:32+00:00",
+  "brief": "Chilean police use water cannons against river pollution protesters",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -80,19 +119,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "bbc-world",
-  "title": "Major Xbox outage stops some gamers from logging in and playing games",
-  "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T14:22:21+00:00",
-  "brief": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-  "ai_summary": "A major Xbox outage is preventing some gamers from logging in and playing games. Xbox said it is investigating the problem and working to restore normal service as soon as possible.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -189,6 +215,20 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: ICRC calls for protection of medical facilities as hostilities put strain on hospitals",
+  "url": "https://reliefweb.int/report/yemen/yemen-icrc-calls-protection-medical-facilities-hostilities-put-strain-hospitals",
+  "time": "2026-12-22T13:46:41+00:00",
+  "brief": "Country: Yemen Source: International Committee of the Red Cross Sana'a, Yemen (ICRC) - Over the past weeks, medical facilities, ambulances and health-care workers across parts of Yemen have been affected by a series of incidents, with devastating impact on the delivery of…",
+  "ai_summary": "Over recent weeks, medical facilities, ambulances, and health-care workers in parts of Yemen have been affected by a series of incidents that have had a devastating impact on health-care delivery, according to the International Committee of the Red Cross (ICRC). The ICRC is calling for the protection of medical facilities as hostilities strain hospitals in the country.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -416,6 +456,20 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Impact of HIV/AIDS on household vulnerability and poverty in Viet Nam",
+  "url": "https://reliefweb.int/report/viet-nam/impact-hivaids-household-vulnerability-and-poverty-viet-nam",
+  "time": "2026-12-22T13:03:32+00:00",
+  "brief": "Country: Viet Nam Source: UN Development Programme Please refer to the attached file. Introduction The HIV/AIDS epidemic is at an early and concentrated stage in Viet Nam. Nevertheless, the country is at risk of entering a stage of a more expanded HIV/AIDS epidemic and is…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -901,20 +955,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen Situation: Displacement overview",
-  "url": "https://reliefweb.int/report/yemen/yemen-situation-displacement-overview-0",
-  "time": "2026-12-22T12:03:10+00:00",
-  "brief": "Countries: Yemen, Djibouti, Somalia Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
@@ -1115,20 +1155,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Fiji: WFP Pacific Islands Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/fiji/wfp-pacific-islands-country-brief-december-2026",
-  "time": "2026-12-22T11:45:35+00:00",
-  "brief": "Country: Fiji Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Fiji",
-  "region": "Oceania"
  },
  {
   "feed": "bbc-world",
@@ -1570,7 +1596,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.palestinechronicle.com/todays-headlines-iran-attacks-us-base-gaza-apartment-bombed-monitor-and-intimidate/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2N8q4-qgtHOWj61h_kWUHX",
   "time": "2026-12-22T09:41:17+00:00",
   "brief": "Read the latest headlines and summaries from today's coverage by The Palestine Chronicle, bringing you the day's top stories.",
-  "ai_summary": "",
+  "ai_summary": "The Palestine Chronicle's daily roundup reports",
   "tags": [
    "TERRORISM"
   ],
@@ -1631,19 +1657,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-  "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-  "time": "2026-12-22T09:25:20+00:00",
-  "brief": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Man previously convicted in fatal mail bomb case now charged with trying to set wife on fire - WBAY",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wbay.com/2026/12/21/man-previously-convicted-fatal-mail-bomb-case-now-charged-with-trying-set-wife-fire/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3KtUDTPuFIB_mRWNeu9jse",
@@ -1681,21 +1694,6 @@
   ],
   "country": "Singapore",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-  "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-  "time": "2026-12-22T09:07:35+00:00",
-  "brief": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
-  "ai_summary": "Saudi-led coalition forces struck Houthi targets as fighting intensified around the besieged Yemeni city of Taiz, while the UN warned of famine there. UNICEF said 12.2 million children in Yemen need humanitarian aid.",
-  "tags": [
-   "SURGE",
-   "POLITICS",
-   "REGIONAL"
-  ],
-  "country": "Saudi Arabia",
-  "region": "Middle East"
  },
  {
   "feed": "bleeping",
