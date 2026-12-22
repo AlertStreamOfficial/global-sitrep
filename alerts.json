@@ -14,6 +14,20 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Israeli attacks kill five Palestinians across Gaza",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+  "time": "2026-12-22T17:15:14+00:00",
+  "brief": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+  "ai_summary": "Israeli fire and air strikes killed five Palestinians, including two women, and wounded 18 others in Gaza. The excerpt does not provide further details about the circumstances, locations, or perpetrators beyond the attacks themselves.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Iran vows 'decisive' response to deadly attack on its nationals in Iraq - Anadolu Ajansı",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://aa.com.tr/en/middle-east/iran-vows-decisive-response-to-deadly-attack-on-its-nationals-in-iraq/4167668&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw397I0IEoQqaLu2gLXKy5Io",
@@ -1710,19 +1724,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
-  "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
-  "time": "2026-12-22T11:52:13+00:00",
-  "brief": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
-  "ai_summary": "India has barred holders of Overseas Citizen of India cards and other foreign nationals from taking part in strikes and antigovernment protests. The headline and excerpt do not give further details, such as the legal basis, scope, or effective date of the restriction.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
