@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+  "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+  "time": "2026-12-22T11:11:31+00:00",
+  "brief": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+  "ai_summary": "Ivanti suspended all of its IT Service Management (ITSM) cloud environments on Monday in response to an AI-powered cyberattack. The attack first affected Ivanti's Washington (WAZ) data center region.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
   "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
@@ -2544,19 +2557,6 @@
   "tags": [
    "SURGE",
    "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-  "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-  "time": "2026-12-18T22:41:27+00:00",
-  "brief": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-  "ai_summary": "Quest Diagnostics, a clinical laboratory company, has confirmed that a data breach first disclosed in October exposed the personal and medical information of approximately 2.45 million people. The excerpt does not provide further details about the breach's cause, timing of discovery, or the specific types of data involved.",
-  "tags": [
-   "CYBER"
   ],
   "country": null,
   "region": "Global"
