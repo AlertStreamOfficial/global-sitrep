@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Humanitarian Action for Children 2027 - Yemen",
+  "url": "https://reliefweb.int/report/yemen/humanitarian-action-children-2027-yemen",
+  "time": "2026-12-22T05:23:14+00:00",
+  "brief": "Country: Yemen Source: UN Children's Fund Please refer to the attached file. Appeal highlights The humanitarian crisis in Yemen is placing millions of children at increasing risk of acute malnutrition, disease, displacement, disrupted education and violence. An estimated 22.3…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Humanitarian Action for Children 2027 - Syrian Arab Republic",
   "url": "https://reliefweb.int/report/syrian-arab-republic/humanitarian-action-children-2027-syrian-arab-republic",
   "time": "2026-12-22T05:07:34+00:00",
@@ -11,20 +25,6 @@
    "REGIONAL"
   ],
   "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-  "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-  "time": "2026-12-22T05:00:41+00:00",
-  "brief": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -40,6 +40,20 @@
   ],
   "country": "Bangladesh",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Humanitarian Action for Children 2027 - Ethiopia",
+  "url": "https://reliefweb.int/report/ethiopia/humanitarian-action-children-2027-ethiopia",
+  "time": "2026-12-22T04:45:32+00:00",
+  "brief": "Country: Ethiopia Source: UN Children's Fund Please refer to the attached file. Highlights In 2027, conflict in Tigray, Amhara and Afar regions, coupled with continued displacement, insecurity and disruptions to basic services, will heighten humanitarian needs and protection…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -215,7 +229,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034690",
   "time": "2026-12-22T04:01:16+00:00",
   "brief": "On 18/12/2026, a forest fire started in South Sudan, Central African Republic, until 21/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, beginning on 18 December 2026 and lasting until 21 December 2026. The headline identifies the notification as a \"green\" forest fire alert, but the excerpt provides no further details on the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -378,7 +392,7 @@
   "url": "https://reliefweb.int/report/world/monthly-report-implementation-epidemic-intelligence-americas-health-emergency-information-and-risk-assessment-unit-him-november-2026",
   "time": "2026-12-22T03:03:26+00:00",
   "brief": "Country: World Source: Pan American Health Organization Please refer to the attached file. C. Public health events managed During November 2026, a total of 13 new events pertaining to 11 Member States were managed for the Americas Region (Table 2), of which 11 were…",
-  "ai_summary": "",
+  "ai_summary": "The Pan American Health Organization's Health Emergency Information and",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -562,34 +576,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Serbia: Barič Explosion - DREF Operation (MDRRS017)",
-  "url": "https://reliefweb.int/report/serbia/serbia-baric-explosion-dref-operation-mdrrs017",
-  "time": "2026-12-22T02:23:49+00:00",
-  "brief": "Country: Serbia Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 12-12-2026 What happened, where and when? In the early hours of Saturday, 12 December 2026 (first information…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: Emergency and Resilience Plan 2026–2028 (2027 Update)",
-  "url": "https://reliefweb.int/report/sudan/sudan-emergency-and-resilience-plan-2026-2028-2027-update",
-  "time": "2026-12-22T02:17:47+00:00",
-  "brief": "Country: Sudan Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Synopsis (short abstract) The Sudan remains one of the world's most severe hunger and displacement crises, with ongoing conflict, high food and agricultural input…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1253,6 +1239,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+  "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+  "time": "2026-12-21T20:59:07+00:00",
+  "brief": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
