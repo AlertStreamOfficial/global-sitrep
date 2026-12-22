@@ -14,6 +14,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "SpaceX catches Starship booster, part one of double catch",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+  "time": "2026-12-22T02:33:04+00:00",
+  "brief": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+  "ai_summary": "SpaceX successfully caught its Super Heavy booster during the 16th test flight of Starship. The headline indicates this was part one of a double catch, though the excerpt does not provide details on the second catch.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Central African Republic: Residual elections mark a step towards completing the electoral cycle",
   "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-residual-elections-mark-step-towards-completing-electoral-cycle",
@@ -40,6 +53,20 @@
   ],
   "country": "Malta",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Eisenkot leaves for first meeting with President Trump",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+  "time": "2026-12-22T02:26:20+00:00",
+  "brief": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -180,6 +207,19 @@
   "region": "Europe"
  },
  {
+  "feed": "ga-terror",
+  "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes - BBC",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/ckjrrdenepp5o&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2HD7heBE-4e_gv46OFpEtG",
+  "time": "2026-12-22T00:21:27+00:00",
+  "brief": "... terrorism motivated by hate. Gendron has said he killed people at the Buffalo supermarket in 2022 \"because they were black\". All 10 who were ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "UNRWA Occupied Palestinian Territory Emergency Appeal 2027",
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/unrwa-occupied-palestinian-territory-emergency-appeal-2027",
@@ -220,6 +260,32 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Outrage as Canada refuses to extradite terrorist convicted of bombing a Paris synagogue ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailymail.com/news/article-16386165/Canada-refuses-extradition-Paris-synagogue-bomber.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw39Jfkcg3gIUCGLddEEJtUB",
+  "time": "2026-12-22T00:16:09+00:00",
+  "brief": "... terrorism charges in absentia and sentenced him to life in prison. France's Anti- Terrorist Prosecutor's Office, known as PNAT, said it made a ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Canada",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Travel Advisory: Trinidad and Tobago December 2026",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://tt.usembassy.gov/travel-advisory-trinidad-and-tobago-december-2026/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3WMxBu-jrBraYIk-cR-Ai0",
+  "time": "2026-12-22T00:14:17+00:00",
+  "brief": "U.S. citizens in Trinidad and Tobago are advised to take similar precautions. Terrorism . There is risk of terrorist violence, including terrorist ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Trinidad and Tobago",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "gdacs",
@@ -415,6 +481,19 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "US bars entry to 'far-left terrorists ' who broke into Israeli defense firm",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jta.org/2026/12/21/united-states/us-bars-entry-to-far-left-terrorists-who-broke-into-israeli-defense-firm&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0UQr4z4r1sdhszjuk2Yr7R",
+  "time": "2026-12-21T23:35:03+00:00",
+  "brief": "Noting that Palestine Action had been designated a terrorist organization by the U.S. in August, the State Department in a statement accused the group ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -1079,32 +1158,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "US House adopts bill to ban prediction market betting on war, terrorism | The Jerusalem Post",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/international/article-918923&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1hRA4VGc4uYY003Gcc0sD1",
-  "time": "2026-12-21T19:59:37+00:00",
-  "brief": "Online betting on war, terrorism , assassination ban adopted by US House with bipartisan support. While Polymarket's unregulated offshore platform ...",
-  "ai_summary": "The US House has adopted a bill banning online betting on war, terrorism, and assassination, with bipartisan support. The excerpt also notes that Polymarket operates as an unregulated offshore platform, though it is cut off and does not provide further detail.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "The Terrorist Context Missing From International Coverage of Hezbollah's Protests | HonestReporting",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://honestreporting.com/the-terrorist-context-missing-from-international-coverage-of-hezbollahs-protests/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3iq81OoOTa_aLeIUcNiNvM",
-  "time": "2026-12-21T19:59:23+00:00",
-  "brief": "... terrorist organization that seeks to destabilize Lebanon in order to pursue its terrorist goals. ... The obscuring of Hezbollah's terrorism designation ...",
-  "ai_summary": "The Hon",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "Sean Kirst: On 38th anniversary of the bombing of Pam Am Flight 103, a mom says her ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://centralcurrent.org/sean-kirst-on-38th-anniversary-of-the-bombing-of-pam-am-flight-103-a-mom-says-her-daughter-is-with-me-all-the-time/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2xXT4Ugl3vQ0xlMAbbdXpQ",
   "time": "2026-12-21T19:59:11+00:00",
@@ -1115,32 +1168,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "US House adopts ban on prediction markets for war and terrorism | Tacoma News Tribune",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenewstribune.com/news/business/article318670172.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2Tpuair59q0k8YE051m8ok",
-  "time": "2026-12-21T19:58:29+00:00",
-  "brief": "... popular prediction markets from allowing bets on terrorism , assassination, war, US military operations or similar activities.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "US House adopts ban on prediction markets for war and terrorism - 92.7 FM WHTC | Holland",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://whtc.com/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1mhsTrUNPrWdNffILsJUqC",
-  "time": "2026-12-21T19:49:19+00:00",
-  "brief": "... popular prediction markets from allowing bets on terrorism , ​assassination, war, US military operations or sim...",
-  "ai_summary": "The US House has adopted a measure that would bar popular prediction markets from allowing bets on terrorism, assassination, war, US military operations, or similar events. The headline identifies the action as a ban on prediction markets tied to war and terrorism, and the excerpt is truncated, so no further details about the measure are available.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1472,21 +1499,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-  "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-  "time": "2026-12-21T18:26:21+00:00",
-  "brief": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-  "ai_summary": "Trump said Iran has been given",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
@@ -1525,19 +1537,6 @@
   ],
   "country": "Belarus",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Sudan gold mine collapse kills at least 30 people",
-  "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-  "time": "2026-12-21T17:32:06+00:00",
-  "brief": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
-  "ai_summary": "A gold mine collapse in Sudan has killed at least 30 people, according to the headline. The Sudanese Mineral Resources Company said the deadly incident occurred after a ladder inside the shaft broke.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
