@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-  "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-  "time": "2026-12-22T03:40:06+00:00",
-  "brief": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
-  "ai_summary": "A jury found Payton Gendron guilty of hate crimes in the 2022 Buffalo supermarket attack in New York. He was convicted of killing 10 Black people, and",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
@@ -1150,7 +1137,7 @@
   "url": "https://reliefweb.int/report/zambia/how-drought-relief-zambia-healing-hidden-scars",
   "time": "2026-12-21T20:42:27+00:00",
   "brief": "Country: Zambia Source: United Nations Population Fund WESTERN PROVINCE, Zambia – For Mayani Soko, a prolonged drought stoked conflict at home in Muyaukelwam, in Zambia’s Nalolo District: A lack of food on the table fuelled stress in the household, and arguments with her husband…",
-  "ai_summary": "",
+  "ai_summary": "A United Nations Population Fund report from Western Province, Z",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1328,6 +1315,20 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+  "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+  "time": "2026-12-21T20:00:50+00:00",
+  "brief": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+  "ai_summary": "The US has imposed travel restrictions on four members of the UK-based pro-Palestine group Palestine Action. A cofounder of the group accuses the US government of seeking to influence the UK appeal of the group's members.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
