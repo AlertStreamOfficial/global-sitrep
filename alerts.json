@@ -1,6 +1,19 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+  "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T17:24:24+00:00",
+  "brief": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+  "ai_summary": "Johannesburg's mayor has cut services to the Nigerian diplomatic mission over an unpaid bill. The city is cash-strapped, with less than 14 days of operating cash, and faces pressure to raise revenue.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-22T17:17:06+00:00",
@@ -12,20 +25,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli attacks kill five Palestinians across Gaza",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-  "time": "2026-12-22T17:15:14+00:00",
-  "brief": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
-  "ai_summary": "Israeli fire and air strikes killed five Palestinians, including two women, and wounded 18 others in Gaza. The excerpt does not provide further details about the circumstances, locations, or perpetrators beyond the attacks themselves.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -153,7 +152,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://abc7.com/post/iraq-attack-today-iran-blames-usa-rare-drone-strike-dhi-qar-killed-3-iranians-iraqi-amid-ongoing-war/20187954/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3VllBGtR2J9dk6bN5q0N76",
   "time": "2026-12-22T16:33:00+00:00",
   "brief": "The Iranian Foreign Ministry said in a statement Tuesday that three Iranians were killed along with an Iraqi citizen in a \" terrorist attack by ...",
-  "ai_summary": "",
+  "ai_summary": "Iran's Foreign Ministry stated Tuesday that three Iranians and an Iraqi citizen were killed in a \"terrorist attack\" that it attributed to the United States. The headline describes the incident as a rare drone strike in Iraq.",
   "tags": [
    "TERRORISM"
   ],
@@ -556,7 +555,7 @@
   "url": "https://reliefweb.int/report/world/unhcr-mmc-collaboration-stronger-evidence-better-protection-along-routes",
   "time": "2026-12-22T15:03:10+00:00",
   "brief": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. The UN Refugee Agency (UNHCR) and the Mixed Migration Centre (MMC) are working together to build a richer, route -level understanding of mixed movements.",
-  "ai_summary": "",
+  "ai_summary": "The UN Refugee Agency (UNHCR) and the Mixed Migration Centre (MMC) are collaborating to develop a more detailed, route-level understanding of mixed movements. The headline indicates that this partnership aims to produce stronger evidence and better protection along migration routes.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -813,7 +812,7 @@
   "url": "https://reliefweb.int/report/madagascar/madagascar-drought-assessment-dref-operational-mdrmg028-22-december-2026",
   "time": "2026-12-22T13:59:28+00:00",
   "brief": "Country: Madagascar Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date when the trigger was met 01-09-2026 What happened, where and when? The Grand Sud of Madagascar is facing an El…",
-  "ai_summary": "",
+  "ai_summary": "The International",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1293,7 +1292,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailysabah.com/world/mid-east/iran-vows-revenge-over-suspected-us-assassinations-in-iraq&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0McOeuWKHx_ymZlyyAVMPz",
   "time": "2026-12-22T12:53:10+00:00",
   "brief": "In a statement, Iran's Foreign Ministry said Tehran \"strongly condemns the terrorist attack by criminal Americans on a vehicle on the Basra ...",
-  "ai_summary": "",
+  "ai_summary": "Iran has vowed \"revenge\" over suspected U.S. assassinations in Iraq, according to",
   "tags": [
    "TERRORISM"
   ],
@@ -1724,6 +1723,19 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+  "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+  "time": "2026-12-22T11:52:13+00:00",
+  "brief": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -2329,20 +2341,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-  "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T17:59:27+00:00",
-  "brief": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-  "ai_summary": "A large mosaic has been unearthed at the school where Aristotle taught",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Greece",
-  "region": "Europe"
  },
  {
   "feed": "thn",
