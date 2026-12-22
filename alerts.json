@@ -212,7 +212,7 @@
   "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-izmir-november-2026",
   "time": "2026-12-22T07:04:58+00:00",
   "brief": "Countries: Türkiye, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN High Commissioner for Ref",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1739,6 +1739,20 @@
   "region": "Europe"
  },
  {
+  "feed": "bbc-world",
+  "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+  "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-21T17:38:19+00:00",
+  "brief": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Pakistan Under Attack? |Major Revelations About Suicide Bomber Training & the Alleged Plot",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DiCoc73ZxRlk&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3QFK8Waxv7sqLmTNrS0Btp",
@@ -2483,19 +2497,6 @@
    "TERRORISM"
   ],
   "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-  "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T00:12:22+00:00",
-  "brief": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-  "ai_summary": "Drones are reportedly ferrying heroin across the border from Pakistan into India's Punjab, and families there are losing children to drug overdoses. The headline adds that the situation has left the region gripped by fear and addiction.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
   "region": "Asia"
  },
  {
