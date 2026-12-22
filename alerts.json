@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "World: Abusive Governments Seek to Defund UN Rights Investigations",
+  "url": "https://reliefweb.int/report/world/abusive-governments-seek-defund-un-rights-investigations",
+  "time": "2026-12-22T02:38:16+00:00",
+  "brief": "Country: World Source: Human Rights Watch Russia, China, Israel and Others Attack Core United Nations Function Louis Charbonneau As negotiations on the United Nations budget heat up in the General Assembly’s administrative and budgetary committee, several abusive governments…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Central African Republic: Residual elections mark a step towards completing the electoral cycle",
   "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-residual-elections-mark-step-towards-completing-electoral-cycle",
   "time": "2026-12-22T02:33:01+00:00",
@@ -19,7 +33,7 @@
   "url": "https://reliefweb.int/report/malta/no-one-answering-maltas-systematic-non-assistance-costs-lives-sea",
   "time": "2026-12-22T02:30:51+00:00",
   "brief": "Countries: Malta, World Source: SOS Méditerranée Overnight from Thursday 17 to Friday 18 December, a rubber boat was wrecked on the rocks of Cala Maluk, in Lampedusa. At least 19 people died: nine women, nine children and a teenage boy. Others are still missing. That same day,…",
-  "ai_summary": "",
+  "ai_summary": "Overnight from December 17 to 18, a rubber boat was wrecked on the rocks of Cala Maluk in Lampedusa, killing at least 19 people, including nine women, nine children, and a teenage boy, with others still missing. The excerpt, citing SOS Méditerranée, links these deaths to Malta's systematic non-assistance at sea, though the excerpt is cut off before giving the details of that claim.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -255,7 +269,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034689",
   "time": "2026-12-22T00:01:36+00:00",
   "brief": "On 18/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Sudan on 18/12/2026 and continued until 21/12/2026. The notification is labeled \"Green,\" but the provided text does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1765,6 +1779,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+  "url": "https://reliefweb.int/report/south-sudan/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action-0",
+  "time": "2026-12-21T14:33:05+00:00",
+  "brief": "Country: South Sudan Sources: Food and Agriculture Organization of the United Nations, UN Children's Fund, World Food Programme Urgent food, nutrition and livelihood assistance are needed to prevent famine and save lives ahead of the lean season, when the crisis could worsen.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Boko Haram Gathers in Adamawa Ahead of Christmas Attacks as Dzuruk Village Burns",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://truthnigeria.com/2026/12/boko-haram-gathers-in-adamawa-ahead-of-christmas-attacks-as-dzuruk-village-burns/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2WsE952Sotq9W775NMvuFB",
@@ -1778,20 +1806,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Bangladesh Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/bangladesh/wfp-bangladesh-country-brief-december-2026",
-  "time": "2026-12-21T14:19:49+00:00",
-  "brief": "Countries: Bangladesh, Myanmar Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP sustained essential food and nutrition assistance for 1.2 million Rohingya refugees in Cox’s Bazar and Bhasan Char, highlighting the need for continued donor…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Three die by suicide in separate incidents in Waluj area - www.lokmattimes.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lokmattimes.com/aurangabad/three-die-by-suicide-in-separate-incidents-in-waluj-area-a001/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3R9i17TIH6OODGbcOme6B6",
@@ -1803,20 +1817,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Syrian Arab Republic — Population Mobility and Baseline Assessment — Round 21 (01–31 October 2026)",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-population-mobility-and-baseline-assessment-round-21-01-31-october-2026",
-  "time": "2026-12-21T13:58:21+00:00",
-  "brief": "Countries: Syrian Arab Republic, Jordan, Lebanon, Türkiye Source: International Organization for Migration Please refer to the attached file. Since the transition of power on 8 December 2024, the Syrian Arab Republic (hereafter referred to as Syria) has experienced substantial…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2726,7 +2726,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 at a depth of 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, and was given a green alert rating. It potentially affected about 20 thousand people at Modified Mercalli Intensity (MMI) IV.",
   "tags": [
    "SURGE",
    "REGIONAL"
