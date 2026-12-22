@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+  "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+  "time": "2026-12-22T07:33:08+00:00",
+  "brief": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH),…",
+  "ai_summary": "The U.S. Department of Justice",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
@@ -362,7 +375,7 @@
   "url": "https://reliefweb.int/report/colombia/humanitarian-action-children-2027-colombia",
   "time": "2026-12-22T04:45:11+00:00",
   "brief": "Country: Colombia Source: UN Children's Fund Please refer to the attached file. Appeal highlights Colombia faces overlapping humanitarian crises, driven by intensifying armed conflict, climate-related hazards and the consequences of the 7.4-magnitude earthquake that occurred in…",
-  "ai_summary": "",
+  "ai_summary": "UNICEF",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -404,7 +417,7 @@
   "url": "https://reliefweb.int/report/niger/humanitarian-action-children-2027-niger",
   "time": "2026-12-22T04:23:20+00:00",
   "brief": "Country: Niger Source: UN Children's Fund Please refer to the attached file. HIGHLIGHTS In 2027, 3.4 million1 people in the Niger, including approximately 2.1 million children, require urgent assistance due to insecurity, climate-induced crises and migration challenges. Among…",
-  "ai_summary": "",
+  "ai_summary": "The UN Children's Fund's *",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3058,19 +3071,6 @@
   "time": "2026-12-17T19:48:21+00:00",
   "brief": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.…",
   "ai_summary": "A critical flaw in the JSON.parse() function in Node.js 26 allows a remote, unauthenticated attacker who can send JSON to an application to crash it. A privately reported exploit, reproduced by the Node.js security team, also ran code on the server.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-  "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-  "time": "2026-12-17T18:55:47+00:00",
-  "brief": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.…",
-  "ai_summary": "The new",
   "tags": [
    "CYBER"
   ],
