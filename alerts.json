@@ -53,6 +53,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "thn",
+  "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+  "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "time": "2026-12-22T17:42:41+00:00",
+  "brief": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in…",
+  "ai_summary": "The World Wide Web Consortium (W3C) reset every account password after an attacker breached its network through its public HTML validator and copied its store of hashed account passwords, according to the organization. The excerpt is cut off, so details such as how the attacker got in and when the breach occurred are not available.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
@@ -64,6 +77,19 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
+ },
+ {
+  "feed": "thn",
+  "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+  "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "time": "2026-12-22T17:31:20+00:00",
+  "brief": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by…",
+  "ai_summary": "Researchers have disclosed a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies, which is used to steal access to Microsoft 365 accounts even when multi-factor authentication is enabled. The excerpt indicates the discovery was reported by researchers, but its remaining details are not included.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -3021,32 +3047,6 @@
   ],
   "country": "Indonesia",
   "region": "Asia"
- },
- {
-  "feed": "thn",
-  "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-  "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-  "time": "2026-12-18T06:04:58+00:00",
-  "brief": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no…",
-  "ai_summary": "1Password reported that an attacker who began with a fake job interview used a stol",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-  "time": "2026-12-18T06:00:54+00:00",
-  "brief": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a…",
-  "ai_summary": "Acronis said this week that attackers have used two additional high-severity privilege escalation flaws in its Acronis Backup plugin for cPanel & WHM in limited, targeted attacks. The excerpt notes that such flaws let an attacker who already holds a foothold on the system gain higher privileges.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "cisa",
