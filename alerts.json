@@ -1,5 +1,46 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Humanitarian Action for Children 2027 - Bolivarian Republic of Venezuela",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/humanitarian-action-children-2027-bolivarian-republic-venezuela",
+  "time": "2026-12-22T02:48:42+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Source: UN Children's Fund Please refer to the attached file. Appeal highlights Children and families in the Bolivarian Republic of Venezuela continue to face significant and overlapping humanitarian needs, driven by persistent…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
+  "feed": "thn",
+  "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+  "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+  "time": "2026-12-22T02:39:40+00:00",
+  "brief": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Abusive Governments Seek to Defund UN Rights Investigations",
+  "url": "https://reliefweb.int/report/world/abusive-governments-seek-defund-un-rights-investigations",
+  "time": "2026-12-22T02:38:16+00:00",
+  "brief": "Country: World Source: Human Rights Watch Russia, China, Israel and Others Attack Core United Nations Function Louis Charbonneau As negotiations on the United Nations budget heat up in the General Assembly’s administrative and budgetary committee, several abusive governments…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "SpaceX catches Starship booster, part one of double catch",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
@@ -8,6 +49,60 @@
   "ai_summary": "SpaceX successfully caught its Super Heavy booster during the 16th test flight of Starship. The headline indicates this was part one of a double catch, though the excerpt does not provide details about the second catch.",
   "tags": [
    "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Central African Republic: Residual elections mark a step towards completing the electoral cycle",
+  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-residual-elections-mark-step-towards-completing-electoral-cycle",
+  "time": "2026-12-22T02:33:01+00:00",
+  "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic Residual legislative, regional and municipal elections were held on Sunday, 20 December 2026, in the Central African Republic. Nearly 331,000 voters…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "No one answering: Malta's systematic non-assistance costs lives at sea",
+  "url": "https://reliefweb.int/report/malta/no-one-answering-maltas-systematic-non-assistance-costs-lives-sea",
+  "time": "2026-12-22T02:30:51+00:00",
+  "brief": "Countries: Malta, World Source: SOS Méditerranée Overnight from Thursday 17 to Friday 18 December, a rubber boat was wrecked on the rocks of Cala Maluk, in Lampedusa. At least 19 people died: nine women, nine children and a teenage boy. Others are still missing. That same day,…",
+  "ai_summary": "Overnight from December 17 to 18, a rubber boat was wrecked on the rocks of Cala Maluk in Lampedusa, killing at least 19 people, including nine women, nine children, and a teenage boy, with others still missing. The headline attributes these deaths to Malta's systematic non-assistance at sea, though the excerpt is cut off before giving details on that claim.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Malta",
+  "region": "Europe"
+ },
+ {
+  "feed": "thn",
+  "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+  "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+  "time": "2026-12-22T02:28:11+00:00",
+  "brief": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "thn",
+  "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+  "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+  "time": "2026-12-22T02:26:28+00:00",
+  "brief": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate…",
+  "ai_summary": "Click (formerly ClickDimensions), a marketing automation platform, has taken its service offline as a precaution after reports of \"unauthorized abuse\" of customer application secrets affecting 18 tenants. The company says its technical teams are investigating the incident.",
+  "tags": [
+   "CYBER"
   ],
   "country": null,
   "region": "Global"
@@ -27,6 +122,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "Serbia: Barič Explosion - DREF Operation (MDRRS017)",
+  "url": "https://reliefweb.int/report/serbia/serbia-baric-explosion-dref-operation-mdrrs017",
+  "time": "2026-12-22T02:23:49+00:00",
+  "brief": "Country: Serbia Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 12-12-2026 What happened, where and when? In the early hours of Saturday, 12 December 2026 (first information…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
@@ -40,6 +149,20 @@
   "region": "Africa"
  },
  {
+  "feed": "reliefweb",
+  "title": "Argentina: ARG: Inundación pluvial / riada - 10-2026 - Inundaciones Cuenca del Plata y temporales por El Niño #4 (2026-12-21)",
+  "url": "https://reliefweb.int/report/argentina/arg-inundacion-pluvial-riada-10-2026-inundaciones-cuenca-del-plata-y-temporales-por-el-nino-4-2026-12-21",
+  "time": "2026-12-22T02:03:35+00:00",
+  "brief": "Country: Argentina Sources: Cruz Roja Argentina, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Fuentes para datos marcados como Otros Gobierno: parte de la AFE del 21/12/2026 07:30 (Formosa: 10.750, estimación de la AFE sin…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
   "feed": "aj-all",
   "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
   "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
@@ -51,6 +174,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: COD: Inondation - 12-2026 - Les inondations dans la ville de Kinshasa en République Démocratique du Congo (2026-12-22)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22",
+  "time": "2026-12-22T01:54:19+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: Croix-Rouge de la RDC, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description Dans la nuit du 19 au 20 décembre 2026, une pluie diluvienne s'est abattue sur la…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Rwanda BVD Readiness 2026 - DREF Final Report (MDRRW027)",
+  "url": "https://reliefweb.int/report/rwanda/rwanda-bvd-readiness-2026-dref-final-report-mdrrw027",
+  "time": "2026-12-22T01:48:15+00:00",
+  "brief": "Countries: Rwanda, Democratic Republic of the Congo, Uganda Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date when the trigger was met 15-05-2026 What happened, where and when? The ongoing…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Rwanda",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Lebanon Civil Unrest 2026 - DREF Operation (MDRLB021)",
+  "url": "https://reliefweb.int/report/lebanon/lebanon-civil-unrest-2026-dref-operation-mdrlb021",
+  "time": "2026-12-22T01:44:27+00:00",
+  "brief": "Country: Lebanon Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 08-12-2026 What happened, where and when? On 8 December 2026, Lebanon experienced a sharp nationwide escalation of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -81,6 +246,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "'Teenagers who were isolated': Police in France arrest two teens planning terror attack",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newstalkzb.co.nz/on-air/holiday-breakfast/audio/catherine-field-france-correspondent-on-police-stopping-a-terror-attack-plot/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1-3-a81h062wE1smWA3l-z",
+  "time": "2026-12-22T01:24:05+00:00",
+  "brief": "Catherine Field: France correspondent on police stopping a terror attack plot - Holiday Breakfast ... She told Andrew Dickens one of the teenagers, was ...",
+  "ai_summary": "French police have arrested two teenagers accused of planning a terror attack, according to a headline describing them",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Poland detains four suspected of Russia-linked arson plots",
   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
@@ -96,6 +274,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Pakistan says investigation links India and Afghanistan to mining camp attack - ABC News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-22/pakistan-mine-attack-investigation-india-afghanistan/107527212&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3G8hh2UZbVllsNOFpIXsI_",
+  "time": "2026-12-22T00:58:54+00:00",
+  "brief": "Pakistan has sought international support for designating the Baloch Liberation Army as a terrorist organisation. abc.net.au/news/pakistan-mine- attack ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/ckjrrdenepp5o&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2HD7heBE-4e_gv46OFpEtG",
   "time": "2026-12-22T00:21:27+00:00",
@@ -106,6 +297,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNRWA Occupied Palestinian Territory Emergency Appeal 2027",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/unrwa-occupied-palestinian-territory-emergency-appeal-2027",
+  "time": "2026-12-22T00:20:24+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Relief and Works Agency for Palestine Refugees in the Near East Please refer to the attached file. Executive summary The United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA) is urgently seeking…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -119,6 +324,20 @@
    "CONFLICT"
   ],
   "country": "Kuwait",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 21 December 2026",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-21-december-2026",
+  "time": "2026-12-22T00:16:49+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Children's Fund Please refer to the attached file. Highlights The update highlights the worsening winter emergency in Gaza: heavy rain and strong winds damaged or destroyed shelters at 510 displacement sites , affecting about…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
   "region": "Middle East"
  },
  {
@@ -260,6 +479,20 @@
   "region": "Africa"
  },
  {
+  "feed": "reliefweb",
+  "title": "WHO scales up emergency health response as violence drives mass displacement in Sudan’s Blue Nile State",
+  "url": "https://reliefweb.int/report/sudan/who-scales-emergency-health-response-violence-drives-mass-displacement-sudans-blue-nile-state",
+  "time": "2026-12-22T00:00:30+00:00",
+  "brief": "Country: Sudan Source: World Health Organization 21 December 2026, Khartoum, Sudan – As escalating violence forces tens of thousands to flee their homes in Blue Nile State, the World Health Organization (WHO) is scaling up its emergency health response, deploying staff and…",
+  "ai_summary": "The World Health Organization (WHO) reported on 21 December 2026 that escalating viol",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
@@ -357,6 +590,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Catherine Field: France correspondent on police stopping a terror attack plot - Holiday Breakfast",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.iheart.com/podcast/75437914/episode/352736287/%3Fembed%3Dtrue%26pname%3Dnewstalkzb_web%26sc%3Dpodcast_episode_embed&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3I2g1RRnN-WXS6yrbs7gYf",
+  "time": "2026-12-21T23:22:50+00:00",
+  "brief": "... terrorist. Field says these were isolated ... Catherine Field: France correspondent on police stopping a terror attack plot - Holiday Breakfast.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Burke says terror threat level has escalated further - AFR",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afr.com/politics/federal/new-us-attack-subs-risk-years-long-delivery-delay-20261222-p61o39&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1pIGhlcbiiAXWUVo0CzjEY",
   "time": "2026-12-21T23:05:44+00:00",
@@ -447,6 +693,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Colombia: Flash Update 01 - Desplazamiento masivo y restricciones a la movilidad en comunidades indígenas de Nuquí (Chocó) - 21 de diciembre de 2026",
+  "url": "https://reliefweb.int/report/colombia/colombia-flash-update-01-desplazamiento-masivo-y-restricciones-la-movilidad-en-comunidades-indigenas-de-nuqui-choco-21-de-diciembre-de-2026",
+  "time": "2026-12-21T22:36:43+00:00",
+  "brief": "Country: Colombia Sources: El Equipo Humanitario País Colombia, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Este Flash Update es producido por OCHA Colombia en colaboración con los socios humanitarios del ELC Chocó. Comprende el…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Colombia",
+  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -777,6 +1037,34 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "How drought relief in Zambia is healing hidden scars",
+  "url": "https://reliefweb.int/report/zambia/how-drought-relief-zambia-healing-hidden-scars",
+  "time": "2026-12-21T20:42:27+00:00",
+  "brief": "Country: Zambia Source: United Nations Population Fund WESTERN PROVINCE, Zambia – For Mayani Soko, a prolonged drought stoked conflict at home in Muyaukelwam, in Zambia’s Nalolo District: A lack of food on the table fuelled stress in the household, and arguments with her husband…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Zambia",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Venezuela - El Niño 2026–2027: panorama general (Diciembre de 2026)",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-el-nino-2026-2027-panorama-general-diciembre-de-2026",
+  "time": "2026-12-21T20:41:30+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. PANORAMA GENERAL El fenómeno de El Niño es uno de los principales impulsores de variabilidad climática en Venezuela y suele…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Congress votes to ban prediction market bets on war, terrorism , assassinations",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2SpPWp-wSzy3ESHiMCUHUh",
@@ -998,6 +1286,20 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: 2026 Hurricane Season (June – November) - DG ECHO Daily Map | 21/12/2026",
+  "url": "https://reliefweb.int/map/world/2026-hurricane-season-june-november-dg-echo-daily-map-21122026",
+  "time": "2026-12-21T19:17:26+00:00",
+  "brief": "Country: World Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1224,19 +1526,6 @@
   "region": "Europe"
  },
  {
-  "feed": "ga-terror",
-  "title": "Qatar, Kuwait, Bahrain stand with Saudi Arabia after Houthi attacks - Arab News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.com/middle-east/qatar-kuwait-bahrain-stand-with-saudi-arabia-after-houthi-attacks-3017315&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3xNHlnUdNvdlvbLdP40E9W",
-  "time": "2026-12-21T18:33:47+00:00",
-  "brief": "... terrorist attacks that targeted civilian sites and vital facilities, and added that they were a threat to the security and stability of the region.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Qatar",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
@@ -1248,32 +1537,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pakistan blames India, Afghanistan for Reko Diq mine attack - Anadolu Ajansı",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://aa.com.tr/en/asia-pacific/pakistan-blames-india-afghanistan-for-reko-diq-mine-attack/4166453&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2VvIntqGFCpKVB4NwdEDe7",
-  "time": "2026-12-21T18:33:03+00:00",
-  "brief": "“This was an act of Indian transnational terrorism that was being handled from Afghanistan.” It was, he said, a complex terrorist attack , with cross- ...",
-  "ai_summary": "Pakistan has blamed India and Afghanist",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Reko Diq Attack Facilitated by India and Afghanistan, Foreign Secretary Confirms - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DkioygKemC9c&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1U5LcIwedUK3W5rCYKCXu3",
-  "time": "2026-12-21T18:32:39+00:00",
-  "brief": "... #india #afghanistan #pakistan #foreign secretary #balochistan #pakistan news #breaking news #ary news Reko Diq Attack ... Terrorist Groups Operating ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1355,6 +1618,34 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "Ukraine: Rehabilitation Technical Working Group (RTWG) - Meeting Minutes, December 18, 2026 [EN/UK]",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-rehabilitation-technical-working-group-rtwg-meeting-minutes-december-18-2026-enuk",
+  "time": "2026-12-21T16:08:18+00:00",
+  "brief": "Country: Ukraine Source: World Health Organization Please refer to the attached files. Chairs: World Health Organization (WHO), Momentum Wheels for Humanity Ukraine (MWH) Participants: Momentum Wheels for Humanity, CF ‘ZDOROVI’, Central Project Management Agency (CPVA), GAR, CO…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNHCR Romania Ukraine Refugee Situation Weekly Update #227 - 21 December 2026",
+  "url": "https://reliefweb.int/report/romania/unhcr-romania-ukraine-refugee-situation-weekly-update-227-21-december-2026",
+  "time": "2026-12-21T16:03:30+00:00",
+  "brief": "Countries: Romania, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. Highlights On 15 December, UNHCR Romania marked the 75th anniversary of the 1951 Convention relating to the Status of Refugees with a high-level dialogue hosted by the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Romania",
+  "region": "Europe"
+ },
+ {
   "feed": "bleeping",
   "title": "LastPass warns of new phishing attacks targeting master passwords",
   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
@@ -1421,6 +1712,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "Tchad : Rapport réunion mensuelle du cluster santé 3 décembre 2026 de 10h00- 12h00 salle réunion World Vision/en ligne",
+  "url": "https://reliefweb.int/report/chad/tchad-rapport-reunion-mensuelle-du-cluster-sante-3-decembre-2026-de-10h00-12h00-salle-reunion-world-visionen-ligne",
+  "time": "2026-12-21T15:22:16+00:00",
+  "brief": "Country: Chad Sources: Health Cluster, World Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
@@ -1484,6 +1789,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan: Humanitarian Coordinator calls for urgent action to avert famine in Jonglei State",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-coordinator-calls-urgent-action-avert-famine-jonglei-state",
+  "time": "2026-12-21T14:59:41+00:00",
+  "brief": "Country: South Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Juba, 21 December 2026 – The Humanitarian Coordinator for South Sudan, Toily Kurbanov, has expressed grave concern over the famine risk announcement in Nyirol,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2752,45 +3071,6 @@
   "time": "2026-12-17T18:55:47+00:00",
   "brief": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.…",
   "ai_summary": "The new",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-  "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-  "time": "2026-12-17T14:55:00+00:00",
-  "brief": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows…",
-  "ai_summary": "The PHP development team has fix",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-  "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-  "time": "2026-12-17T14:49:19+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single…",
-  "ai_summary": "Cybersecurity researchers have disclosed a new software supply chain attack vector that could let attackers deliver malicious code into Fortune 500 companies through their AI agents, without compromising a single system. The headline indicates that AI agents at Fortune 500 firms downloaded researcher-planted packages in a supply chain experiment.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-  "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-  "time": "2026-12-17T14:24:20+00:00",
-  "brief": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also…",
-  "ai_summary": "A new algorithm for breaking elliptic curve cryptography, the math behind Bitcoin and Ethereum signatures, has been published. Its author",
   "tags": [
    "CYBER"
   ],
