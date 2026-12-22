@@ -1,5 +1,61 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
+  "time": "2026-12-22T20:01:34+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+  "time": "2026-12-22T20:01:18+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 19/12/2026 and was active until 21/12/2026, according to the excerpt. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Cameroon",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034718",
+  "time": "2026-12-22T20:01:04+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Cameroon, until 22/12/2026.",
+  "ai_summary": "A forest fire started in Cameroon on 19/12/2026 and continued until 22/12/2026. The information is presented as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Cameroon",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
+  "time": "2026-12-22T20:00:56+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 22/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 19/12/2026 and continuing until 22/12/2026. The notification is labeled \"green,\" but the provided information does not explain what that designation means or give further details about the fire.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -11,35 +67,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Can the war in Sudan widen into a regional conflict?",
-  "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-  "time": "2026-12-22T19:40:30+00:00",
-  "brief": "Fighting spreads across the country causing more deaths and displacement.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: French FM visits Gaza crossing",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-  "time": "2026-12-22T19:39:23+00:00",
-  "brief": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -595,20 +622,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034707",
-  "time": "2026-12-22T16:02:06+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and was reported as lasting until 22/12/2026. The information comes from a notification with the headline \"Green forest fire notification,\" but no further details about its location, size, or cause are provided.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "reliefweb",
   "title": "WFP Mauritania Country Brief, December 2026",
   "url": "https://reliefweb.int/report/mauritania/wfp-mauritania-country-brief-december-2026",
@@ -624,73 +637,17 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034706",
-  "time": "2026-12-22T16:01:48+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 22/12/2026.",
-  "ai_summary": "",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
+  "time": "2026-12-22T16:01:24+00:00",
+  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 21/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 17/12/2026 and was reported as active through 21/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
-  "country": "South Sudan",
+  "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034705",
-  "time": "2026-12-22T16:01:38+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
-  "ai_summary": "A forest fire in South Sudan was reported as starting on 17 December 2026, according to the notification. The excerpt indicates the fire lasted until 22 December 2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034704",
-  "time": "2026-12-22T16:01:14+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 17/12/2026 and lasted until 22/12/2026, according to the notification. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, location within the country, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
-  "time": "2026-12-22T16:01:05+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-  "time": "2026-12-22T16:00:45+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 19/12/2026 and was active until 21/12/2026, according to the excerpt. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -1454,6 +1411,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Israeli drone strike kills three in central Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+  "time": "2026-12-22T13:36:01+00:00",
+  "brief": "At least three separate Israeli attacks have killed five people across Gaza since dawn on Tuesday.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Three Iranians killed in drone strike in Iraq - Financial Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f%3Fsyn-25a6b1a6%3D1&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3Y_WQGSffZUW73vxlqLq2W",
@@ -1465,6 +1436,20 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+  "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+  "time": "2026-12-22T13:31:45+00:00",
+  "brief": "Critics say the visit's aim is 'whitewashing' the image of Israel's new government as Gaza faces continued attacks.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2723,6 +2708,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
+  "time": "2026-12-20T16:01:53+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 17/12/2026 and continued until 21/12/2026, according to a notification headlined \"Green forest fire notification in South Sudan.\" The source does not provide details on the fire's size, cause, location within the country, or damage.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
