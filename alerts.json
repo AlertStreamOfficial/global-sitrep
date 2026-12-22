@@ -26,6 +26,33 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+  "time": "2026-12-22T15:22:51+00:00",
+  "brief": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Senegal",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+  "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T15:18:27+00:00",
+  "brief": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "World: UCPM and CEMS activations for wildfires: 2026 season overview - DG ECHO Daily Map | 22/12/2026",
   "url": "https://reliefweb.int/map/world/ucpm-and-cems-activations-wildfires-2026-season-overview-dg-echo-daily-map-22122026",
@@ -52,6 +79,19 @@
   ],
   "country": "Burkina Faso",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+  "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+  "time": "2026-12-22T15:06:08+00:00",
+  "brief": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+  "ai_summary": "The United States has approved a $12 billion sale of a ballistic warning system to Saudi Arabia. The excerpt notes that Riyadh has faced a barrage of attacks from Yemen-based Houthis, which has raised questions about its air defences.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -100,7 +140,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
   "time": "2026-12-22T14:46:32+00:00",
   "brief": "Chilean police use water cannons against river pollution protesters",
-  "ai_summary": "",
+  "ai_summary": "Chil",
   "tags": [
    "SURGE"
   ],
@@ -370,7 +410,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctvnews.ca/canada/article/lone-actor-terrorism-in-canada-driven-by-isolation-likely-to-persist-historian-says/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0qE7T7CUJMMjqPAL6WV9WB",
   "time": "2026-12-22T13:38:30+00:00",
   "brief": "Political and ideological violence carried out by lone individuals became the dominant form of terrorism in Canada over the last few decades and ...",
-  "ai_summary": "",
+  "ai_summary": "According to a",
   "tags": [
    "TERRORISM"
   ],
@@ -1445,11 +1485,37 @@
  },
  {
   "feed": "ga-terror",
+  "title": "DG ISPR Presents Evidence of India-Afghanistan Nexus Behind Reko Diq Attack",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://thediplomaticinsight.com/dg-ispr-presents-evidence-india-afghanistan-nexus-reko-diq-attack/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1_bsDO8k28mwiCB7PaPmdV",
+  "time": "2026-12-22T11:04:38+00:00",
+  "brief": "... attack on the Reko Diq mining project in Balochistan, calling the ... suicide bomber . One Pakistani soldier was also martyred during the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Iran's Evolving Threat Landscape and the Convergence of Terrorism , Organized Crime and ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hstoday.us/subject-matter-areas/counterterrorism/irans-evolving-threat-landscape-and-the-convergence-of-terrorism/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1p2lPmEjC9mqEJ0yTiCsA4",
   "time": "2026-12-22T11:04:26+00:00",
   "brief": "Iran's Evolving Threat Landscape and the Convergence of Terrorism , Organized Crime and Critical Infrastructure Threats · Attacks on Regional and Global ...",
   "ai_summary": "The text is framed around Iran's evolving threat landscape and the convergence of terror",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Trump Officials Feared Iran Could Use a Dirty Bomb Against Them in the U.S., Report Says",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://mx.ibtimes.com/trump-officials-iran-dirty-bomb-threat-8026&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1jrDKbL_OUMvZ6tr66o4In",
+  "time": "2026-12-22T10:59:10+00:00",
+  "brief": "... attack inside the U.S. using a weapon such as a dirty bomb , according to a new report. CNN reported that the administration never received ...",
+  "ai_summary": "",
   "tags": [
    "TERRORISM"
   ],
@@ -1616,32 +1682,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-  "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-  "time": "2026-12-22T09:56:59+00:00",
-  "brief": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-  "ai_summary": "An Argentine court is set to announce its verdict in the trial over Diego Maradona's 2020 death. Three doctors, two",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Argentina",
-  "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-  "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-  "time": "2026-12-22T09:51:07+00:00",
-  "brief": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Canada",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1868,6 +1908,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Reko Diq Attack : Handlers Were Based in Afghanistan's Nimroz Province, DG ISPR Reveals",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://balochistanpulse.com/reko-diq-attack-afghanistan-handlers-dg-ispr/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1uPf-nYLHhETbZPJme_GTE",
+  "time": "2026-12-22T04:56:01+00:00",
+  "brief": "... attack remained in contact with their handlers based in Afghanistan's ... He linked the funding to the April 2022 suicide bombing at Karachi ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Winter Weather May Impact Seattle, Washington Travel, December 21st",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://caintravel.com/winter-weather-may-impact-seattle-washington-travel-december-21st/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0OLIRZBVoflLwF2XjlJC7v",
   "time": "2026-12-22T04:53:47+00:00",
@@ -2054,6 +2107,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Policemen march with the flag-draped caskets of their colleagues before their funeral prayer ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/policemen-march-with-the-flag-draped-caskets-of-their-colleagues-before-their-funeral-prayer-at-the-police-headquarters-in-karachi/dGFnOnJldXRlcnMuY29tLDIwMTE6bmV3c21sX0dNMUU3QkgxTE1JMDE%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMTE6bmV3c21sX0dNMUU3QzkxTUhBMDE%26position%3D2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2afvxy9tfpb4zPazFAeTCD",
+  "time": "2026-12-21T20:13:39+00:00",
+  "brief": "Three suspected suicide bombers riding in a vehicle blew themselves up ... Two policemen were killed in the attack. REUTERS/Athar Hussain ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Sources say a senior Taliban intelligence official has been killed following an internal clash ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/8am.media/photos/sources-say-a-senior-taliban-intelligence-official-has-been-killed-following-an-/1675493447953698/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1jscEx5Zb_G1FjYdT8Orp7",
   "time": "2026-12-21T20:09:26+00:00",
@@ -2064,6 +2130,19 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Opec Boss Rounds on Oil Speculators - Islam web - English - إسلام ويب",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.islamweb.net/en/article/35240/Opec-Boss-Rounds-on-Oil-Speculators&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1w8ehUPjObm1_lyheX4pR_",
+  "time": "2026-12-21T19:50:02+00:00",
+  "brief": "Even if the US did attack Iraq, experience of previous conflicts ... US confirms Syria suicide bomber was American. WORLD HEADLINES. 27762 ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "bleeping",
@@ -2212,6 +2291,19 @@
   "region": "North America"
  },
  {
+  "feed": "ga-terror",
+  "title": "Suicide bomber kills 10 in Afghan city of Jalalabad | Asia News - Yeni Şafak English",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/suicide-bomber-kills-10-in-afghan-city-of-jalalabad-3435982&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3D-oKFwchfB7lvJuBC68gU",
+  "time": "2026-12-21T16:28:54+00:00",
+  "brief": "Afghan policemen inspect the site of a suicide attack in Jalalabad city, Afghanistan. A suicide bomber blew himself up in the Afghan city of ...",
+  "ai_summary": "A suicide bomber killed 10 people in the Afghan city of Jalalabad, according to a report from Yeni Şafak English. The excerpt shows Afghan policemen inspecting the site of the attack, which it describes as a suicide bombing in Jalalabad city.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "bleeping",
   "title": "LastPass warns of new phishing attacks targeting master passwords",
   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
@@ -2356,58 +2448,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Three die by suicide in separate incidents in Waluj area - www.lokmattimes.com",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lokmattimes.com/aurangabad/three-die-by-suicide-in-separate-incidents-in-waluj-area-a001/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3R9i17TIH6OODGbcOme6B6",
-  "time": "2026-12-21T14:13:08+00:00",
-  "brief": "... Violent protests in Dublin after children stabbed in knife ... suicide in separate incidents in Waluj area | Three die by suicide in ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Suicide attacks kill at least 50 in south Iraqi city | Middle East News - Yeni Şafak English",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/suicide-attacks-kill-at-least-15-in-south-iraqi-city-2793590&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3GmxmqnZ2LZiFOQdN-xkOu",
-  "time": "2026-12-21T13:55:54+00:00",
-  "brief": "Suicide bombers attacked a restaurant and a police checkpoint on a ... No group immediately claimed responsibility, but the attack occurred ...",
-  "ai_summary": "Suicide attacks in a south Iraq",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Foreign Secretary, DG ISPR vow to bring all facilitators of Reko Diq attack to justice",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://sabahnews.net/english/news/foreign-secretary-dg-ispr-vow-to-bring-all-facilitators-of-reko-diq-attack-to-justice/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0yaGXyZEH5bH8XNKjnJeSM",
-  "time": "2026-12-21T13:44:42+00:00",
-  "brief": "Foreign Secretary, DG ISPR vow to bring all facilitators of Reko Diq attack to justice. ... One of the terrorists was a vehicle-borne suicide bomber , he ...",
-  "ai_summary": "Pakistan's Foreign Secretary and the",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Afghanistan: Suicide car bombing injures foreign troops | Middle East News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/afghanistan-suicide-car-bombing-injures-foreign-troops-2793702&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1yF5Bpff8H-0dK0eRNh4Ri",
-  "time": "2026-12-21T13:07:57+00:00",
-  "brief": "At least four Romanian soldiers have been wounded in a Taliban-claimed suicide car bombing in southern Afghanistan on Friday, officials said. ... attack ...",
-  "ai_summary": "At least four Romanian soldiers were wounded in a suicide car bombing in southern Afghanistan on Friday, according to officials. The Taliban claimed responsibility for the attack.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "Nestlé data breach exposed information of 1 million accounts",
   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
@@ -2419,19 +2459,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Daesh claims suicide bombing outside ministry in Kabul | Asia News - Yeni Şafak English",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/daesh-claims-suicide-bombing-outside-ministry-in-kabul-3413584&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0jBx5mY4Z5E8I9aK2Q2b2o",
-  "time": "2026-12-21T12:43:10+00:00",
-  "brief": "An Afghan policeman keeps watch near the site of a suicide attack in Kabul, Afghanistan. Daesh has claimed responsibility for a suicide bombing at ...",
-  "ai_summary": "Daesh has claimed responsibility for a suicide bombing outside a ministry in",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -2471,19 +2498,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "A woman walks past a damaged portion of a house near the Crime Investigation Department ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/a-woman-walks-past-a-damaged-portion-of-a-house-near-the-crime-investigation-department-building-in-karachi-pakistan/dGFnOnJldXRlcnMuY29tLDIwMTA6bmV3c21sX0dNMUU2QkcxODFQMDE%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMTA6bmV3c21sX0dNMUU2QkcxNko0MDE%26position%3D1&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1ciacdf0TEaQjaqrPyH3js",
-  "time": "2026-12-21T12:09:37+00:00",
-  "brief": "... suicide bomb attack . A suspected Pakistan Taliban suicide car bombing demolished a crime investigation department compound where senior militants ...",
-  "ai_summary": "A woman walks past a damaged",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "gdacs",
@@ -2590,20 +2604,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "We're optimistic about the new Spanish government",
-  "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T00:27:51+00:00",
-  "brief": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-  "ai_summary": "Some people believe the new Spanish government will benefit the economy, while others argue it leans too far to the right. The headline states that the speakers are optimistic about the new administration.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Spain",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
