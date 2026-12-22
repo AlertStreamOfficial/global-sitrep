@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Judges to deliver verdict in trial over Maradona's death",
+  "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T15:23:32+00:00",
+  "brief": "The court will rule whether six members of Maradona's medical team were criminally responsible for his death.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: UCPM and CEMS activations for wildfires: 2026 season overview - DG ECHO Daily Map | 22/12/2026",
+  "url": "https://reliefweb.int/map/world/ucpm-and-cems-activations-wildfires-2026-season-overview-dg-echo-daily-map-22122026",
+  "time": "2026-12-22T15:17:22+00:00",
+  "brief": "Country: World Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Burkina Faso: Situation de la réponse en Education Janvier-Septembre 2026",
   "url": "https://reliefweb.int/report/burkina-faso/situation-de-la-reponse-en-education-janvier-septembre-2026",
@@ -12,32 +39,6 @@
   ],
   "country": "Burkina Faso",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-  "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-  "time": "2026-12-22T15:06:08+00:00",
-  "brief": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-  "ai_summary": "The US has approved a $12 billion sale of a ballistic warning system to Saudi Arabia. The excerpt notes that Riyadh has faced an onslaught of attacks from Yemen-based Houthis, which has raised questions about its air defence.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Major Xbox outage stops some gamers from logging in and playing games",
-  "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T15:01:38+00:00",
-  "brief": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-  "ai_summary": "A major Xbox outage is preventing some gamers from logging in and playing games. Xbox said it is investigating the problem and working to restore normal service as soon as possible.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -73,7 +74,7 @@
   "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
   "time": "2026-12-22T14:54:23+00:00",
   "brief": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
-  "ai_summary": "",
+  "ai_summary": "The Spanish Supreme Court has upheld the conviction of former football chief Luis Rubiales over",
   "tags": [
    "SURGE"
   ],
@@ -1046,20 +1047,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "UNHCR Chad I CORE Sudan Emergency Situation (21 December 2026)",
-  "url": "https://reliefweb.int/report/chad/unhcr-chad-i-core-sudan-emergency-situation-21-december-2026",
-  "time": "2026-12-22T12:03:28+00:00",
-  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
-  "region": "Africa"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
@@ -1449,7 +1436,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hstoday.us/subject-matter-areas/counterterrorism/irans-evolving-threat-landscape-and-the-convergence-of-terrorism/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1p2lPmEjC9mqEJ0yTiCsA4",
   "time": "2026-12-22T11:04:26+00:00",
   "brief": "Iran's Evolving Threat Landscape and the Convergence of Terrorism , Organized Crime and Critical Infrastructure Threats · Attacks on Regional and Global ...",
-  "ai_summary": "",
+  "ai_summary": "The text is framed around Iran's evolving threat landscape and the convergence of terror",
   "tags": [
    "TERRORISM"
   ],
@@ -1629,6 +1616,19 @@
   ],
   "country": "Argentina",
   "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+  "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+  "time": "2026-12-22T09:51:07+00:00",
+  "brief": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Canada",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
