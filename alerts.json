@@ -14,6 +14,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "Chad: West and Central Africa: Latest Events at a glance (15–21 December 2026)",
+  "url": "https://reliefweb.int/report/chad/west-and-central-africa-latest-events-glance-15-21-december-2026",
+  "time": "2026-12-22T13:10:13+00:00",
+  "brief": "Countries: Chad, Democratic Republic of the Congo, Ghana Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Chad: Afrique de l’Ouest et centrale : Derniers événements en bref (du 15 au 21 décembre 2026)",
   "url": "https://reliefweb.int/report/chad/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-15-au-21-decembre-2026",
   "time": "2026-12-22T13:09:18+00:00",
@@ -37,6 +51,19 @@
    "TERRORISM"
   ],
   "country": "Myanmar",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "China warns the US over threats to Cuba. What can it do?",
+  "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
+  "time": "2026-12-22T13:05:01+00:00",
+  "brief": "Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together.",
+  "ai_summary": "China has warned the US over threats against Cuba, and the two countries are long-standing allies. According to the excerpt, a US fuel blockade on Cuba has pushed Beijing and Havana closer together.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
   "region": "Asia"
  },
  {
@@ -159,6 +186,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+  "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T12:42:34+00:00",
+  "brief": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1212,20 +1253,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ethiopia: Volunteers reconnect separated family members",
-  "url": "https://reliefweb.int/report/ethiopia/ethiopia-volunteers-reconnect-separated-family-members",
-  "time": "2026-12-22T09:03:03+00:00",
-  "brief": "Country: Ethiopia Source: International Committee of the Red Cross In refugee and displaced people sites across the country, volunteers from the Ethiopian Red Cross Society (ERCS) bring hope and relief to families who have been separated by conflict. With ICRC’s support, they…",
-  "ai_summary": "Volunteers from the Ethiopian Red Cross Society, with support from the ICRC, work in refugee and displaced people sites across Ethiopia to reconnect families separated by conflict. The excerpt is cut off, so further details about how this work is carried out are not available.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
@@ -1464,6 +1491,19 @@
   "region": "Africa"
  },
  {
+  "feed": "bbc-world",
+  "title": "Inside the fight to stop Ebola spreading in DR Congo",
+  "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T07:35:32+00:00",
+  "brief": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
@@ -1501,19 +1541,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-  "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-  "time": "2026-12-22T07:02:18+00:00",
-  "brief": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2590,20 +2617,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "We're optimistic about the new Spanish government",
-  "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T00:27:51+00:00",
-  "brief": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-  "ai_summary": "Some people expect the new Spanish government to benefit the economy, while others criticize it as too right wing. The headline states that the writer's organization is optimistic about the new Spanish government.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Spain",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
