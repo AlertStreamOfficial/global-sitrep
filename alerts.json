@@ -1,5 +1,61 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: Rapport d'évaluation rapide des besoins de santé de la Reproduction et VBG dans la zone de santé d'UVIRA, Est de la RDCongo, Décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/rapport-devaluation-rapide-des-besoins-de-sante-de-la-reproduction-et-vbg-dans-la-zone-de-sante-duvira-est-de-la-rdcongo-decembre-2026",
+  "time": "2026-12-22T12:34:51+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: United Nations Population Fund Please refer to the attached file. Depuis décembre 2025, la dégradation de la situation sécuritaire au Sud-Kivu, notamment à Uvira, a provoqué d'importants mouvements de population et accru la…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-22T12:34:36+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 people displaced.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Cash Working Group Partners Operational Presence, 3W (January–September 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-cash-working-group-partners-operational-presence-3w-january-september-2026",
+  "time": "2026-12-22T12:33:28+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Cash Working Group Monitoring Dashboard (January–September 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-cash-working-group-monitoring-dashboard-january-september-2026",
+  "time": "2026-12-22T12:31:06+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
@@ -24,6 +80,88 @@
   ],
   "country": "Germany",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+  "time": "2026-12-22T12:15:54+00:00",
+  "brief": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
+  "ai_summary": "A migrant rescued from an uninhabited Thai island told Al Jazeera that they were kidnapped, beaten, and held for ransom at a traffickers' detention camp there. The account, as reported by Al Jazeera, describes the migrant's ordeal at the camp.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+  "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+  "time": "2026-12-22T12:15:24+00:00",
+  "brief": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+  "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+  "time": "2026-12-22T12:13:59+00:00",
+  "brief": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen's war.",
+  "ai_summary": "Two brothers are fighting for opposing sides in Yemen's war, yet they keep in touch by phone and maintain their family ties. The report describes them as loving siblings who remain close despite being on enemy lines.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+  "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+  "time": "2026-12-22T12:12:37+00:00",
+  "brief": "Residents fear mass displacement as soldiers seize homes.",
+  "ai_summary": "Israeli forces have besieged the Balata camp and arrested dozens of people in raids across the West Bank. Residents fear mass displacement as soldiers seize homes.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+  "time": "2026-12-22T12:12:33+00:00",
+  "brief": "The bodies of three Iranian nationals killed in a drone strike in southern Iraq have arrived in Iran",
+  "ai_summary": "Three Iranian nationals were killed in a drone strike in southern Iraq, and their bodies have arrived in Iran. The headline and excerpt do not state who carried out the strike, when it occurred, or the circumstances surrounding it.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+  "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T12:11:00+00:00",
+  "brief": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -148,6 +286,32 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+  "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T11:56:42+00:00",
+  "brief": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+  "ai_summary": "The US Federal Trade Commission has sued Roblox and its CEO, accusing the gaming platform of making \"empty promises\" about child safety. According to the excerpt, the agency alleges that Roblox prioritised revenue over child safety.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+  "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+  "time": "2026-12-22T11:52:13+00:00",
+  "brief": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
+  "ai_summary": "India has barred holders of Overseas Citizen of India cards and other foreign nationals from taking part in strikes and antigovernment protests. The headline and excerpt do not give further details, such as the legal basis, scope, or effective date of the restriction.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -381,20 +545,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-22T10:04:11+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-  "ai_summary": "A green flood alert was issued for Italy, with a flood beginning on 17/12/2026 and lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 people displaced.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "Bangladesh: Multi-Hazard Risk Analysis",
   "url": "https://reliefweb.int/report/bangladesh/bangladesh-multi-hazard-risk-analysis",
@@ -574,7 +724,7 @@
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-coordinator-announces-us5-million-avert-famine-three-counties",
   "time": "2026-12-22T09:20:42+00:00",
   "brief": "Country: South Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Bor, 22 December 2026 – Having arrived in Jonglei State, affected by the prolonged drought and conflict, the Humanitarian Coordinator for South Sudan, Toily…",
-  "ai_summary": "",
+  "ai_summary": "On December 22",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -840,34 +990,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 21 Dec 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-21-dec-2026",
-  "time": "2026-12-22T08:30:35+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Nigeria, Uganda Source: Africa Centres for Disease Control and Prevention Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 20 Dec 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-20-dec-2026",
-  "time": "2026-12-22T08:25:41+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Nigeria, Uganda Source: Africa Centres for Disease Control and Prevention Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "gdacs",
   "title": "Green notification for tropical cyclone EIGHT-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
@@ -892,20 +1014,6 @@
    "TERRORISM"
   ],
   "country": "Mozambique",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Côte d'Ivoire: Bulletin de surveillance pastorale sur la région nord de la Côte d’Ivoire N°13 (Octobre-Novembre 2026)",
-  "url": "https://reliefweb.int/report/cote-divoire/bulletin-de-surveillance-pastorale-sur-la-region-nord-de-la-cote-divoire-ndeg13-octobre-novembre-2026",
-  "time": "2026-12-22T08:20:01+00:00",
-  "brief": "Country: Côte d'Ivoire Source: Action contre la Faim France Please refer to the attached file. POINTS SAILLANTS • Pâturages moyens à suffisants à la suite de l’installation progressive de la saison sèche • Eau insuffisante à Poulo ; pannes des forages à Niellé et Togolokaye •…",
-  "ai_summary": "Action contre",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Côte d'Ivoire",
   "region": "Africa"
  },
  {
@@ -1147,47 +1255,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
-  "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-  "time": "2026-12-22T05:06:16+00:00",
-  "brief": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-  "time": "2026-12-22T05:05:02+00:00",
-  "brief": "The death toll from flash floods in Ecuador has more than doubled to 19.",
-  "ai_summary": "Flash floods in Ecuador have killed 19 people, according to reports, with the death toll more than doubling. The search for additional flood victims is ongoing.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ecuador",
-  "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-  "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-  "time": "2026-12-22T05:00:41+00:00",
-  "brief": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Winter Weather May Impact Seattle, Washington Travel, December 21st",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://caintravel.com/winter-weather-may-impact-seattle-washington-travel-december-21st/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0OLIRZBVoflLwF2XjlJC7v",
@@ -1199,21 +1266,6 @@
   ],
   "country": "Turkey",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-  "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-  "time": "2026-12-22T04:15:33+00:00",
-  "brief": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
-  "ai_summary": "Australia's spy agency attributes recent cyberattacks to \"opportunistic\" criminals. Prime Minister Anthony Albanese has pledged to protect consumers and businesses and keep supply chains running.",
-  "tags": [
-   "SURGE",
-   "POLITICS",
-   "CYBER"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -1243,19 +1295,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Palestinian man saves puppy after Israeli demolition",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
-  "time": "2026-12-22T03:58:42+00:00",
-  "brief": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
-  "ai_summary": "A Palestinian man rescued a puppy trapped under the rubble of a home that Israel demolished in the Occupied West Bank. The headline and excerpt do not provide further details about the event.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "New York mass shooter convicted of hate crimes, may face death penalty - Al Jazeera",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw11fjp72CPzwThEs_xAmITR",
@@ -1277,19 +1316,6 @@
   "ai_summary": "A 28-year-old man is in custody on multiple charges, including making",
   "tags": [
    "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-  "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-  "time": "2026-12-22T03:40:06+00:00",
-  "brief": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
-  "ai_summary": "A jury found Payton Gendron guilty of hate crimes for killing 10 Black people in a 2022 attack at a",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
@@ -1542,20 +1568,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-  "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T22:44:35+00:00",
-  "brief": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-  "ai_summary": "Israeli strikes in Gaza killed seven people, according to health officials, after Eisenkot met with the Board of Peace. Israel's military said it was targeting Hamas fighters, and one strike killed a child sheltering in a closed UN office building.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2460,19 +2472,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T09:41:29+00:00",
-  "brief": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-  "ai_summary": "Ukraine says fresh strikes on the Crimean Bridge, which it calls Putin's bridge, have halted r",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
