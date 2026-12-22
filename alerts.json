@@ -26,6 +26,20 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+  "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+  "time": "2026-12-22T14:37:56+00:00",
+  "brief": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Major Xbox outage stops some gamers from logging in and playing games",
   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
@@ -654,7 +668,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034689",
   "time": "2026-12-22T12:01:05+00:00",
   "brief": "On 18/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Sudan on 18/12/2026 and was reported as lasting until 21/12/2026. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -681,7 +695,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034690",
   "time": "2026-12-22T12:01:00+00:00",
   "brief": "On 18/12/2026, a forest fire started in South Sudan, Central African Republic, until 21/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, beginning on 18 December 2026 and lasting until 21 December 2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1467,20 +1481,6 @@
    "REGIONAL"
   ],
   "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "The German government risks losing the public on foreign policy",
-  "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
-  "time": "2026-12-22T08:18:29+00:00",
-  "brief": "The political centre has lost the language of peace to the fringes on the right and left.",
-  "ai_summary": "The headline states that the",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Germany",
   "region": "Europe"
  },
  {
@@ -2306,7 +2306,7 @@
   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-21T00:27:51+00:00",
   "brief": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-  "ai_summary": "",
+  "ai_summary": "Some people believe the new Spanish government will benefit the economy, while others argue it leans too far to the right. The headline states that the speakers are optimistic about the new administration.",
   "tags": [
    "SURGE",
    "POLITICS"
