@@ -1,5 +1,33 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Rwanda BVD Readiness 2026 - DREF Final Report (MDRRW027)",
+  "url": "https://reliefweb.int/report/rwanda/rwanda-bvd-readiness-2026-dref-final-report-mdrrw027",
+  "time": "2026-12-22T01:48:15+00:00",
+  "brief": "Countries: Rwanda, Democratic Republic of the Congo, Uganda Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date when the trigger was met 15-05-2026 What happened, where and when? The ongoing…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Rwanda",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Lebanon Civil Unrest 2026 - DREF Operation (MDRLB021)",
+  "url": "https://reliefweb.int/report/lebanon/lebanon-civil-unrest-2026-dref-operation-mdrlb021",
+  "time": "2026-12-22T01:44:27+00:00",
+  "brief": "Country: Lebanon Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 08-12-2026 What happened, where and when? On 8 December 2026, Lebanon experienced a sharp nationwide escalation of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -12,6 +40,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Six-storey building collapses in Konya, Turkiye",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+  "time": "2026-12-22T01:31:01+00:00",
+  "brief": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+  "ai_summary": "A six-storey apartment building collapsed in Konya, Turkiye, killing one person and leaving six others rescued alive. The collapse occurred in the central part of the country.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1414,19 +1456,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
-  "time": "2026-12-21T16:51:09+00:00",
-  "brief": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Greenland's PM says plan made in case he was seized by US",
   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
@@ -1830,20 +1859,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Taliban must halt forced evictions in Kabul’s predominantly Shia-Hazara neighbourhood",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-taliban-must-halt-forced-evictions-kabuls-predominantly-shia-hazara-neighbourhood",
-  "time": "2026-12-21T13:28:15+00:00",
-  "brief": "Country: Afghanistan Source: Amnesty International The Taliban must immediately halt the ongoing forced eviction of residents of a predominantly Shia-Hazara neighbourhood in Afghanistan’s capital Kabul and end the arbitrary arrest and detention of those resisting eviction,…",
-  "ai_summary": "Amnesty International has called on the Taliban to immediately halt the ongoing forced e",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "Four Seasons singer Frankie Valli dies aged 92",
   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
@@ -1855,20 +1870,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
-  "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
-  "time": "2026-12-21T13:24:30+00:00",
-  "brief": "Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field…",
-  "ai_summary": "Médecins Sans Frontières (MSF) strongly condemned a drone attack on a crowded market and a nearby football field in N",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
