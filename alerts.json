@@ -15,6 +15,47 @@
  },
  {
   "feed": "reliefweb",
+  "title": "DR Congo: RAPPORT DE LA RÉUNION MENSUELLE DU GROUPE DE TRAVAIL SANTÉ SEXUELLE ET REPRODUCTIVE (GT SSR/DMU): Analyse des indicateurs clés de Janvier à Octobre 2026 – SUD-KIVU",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/rapport-de-la-reunion-mensuelle-du-groupe-de-travail-sante-sexuelle-et-reproductive-gt-ssrdmu-analyse-des-indicateurs-cles-de-janvier-octobre-2026-sud-kivu",
+  "time": "2026-12-22T09:29:58+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: United Nations Population Fund Please refer to the attached file.",
+  "ai_summary": "A report from the United Nations Population Fund",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+  "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+  "time": "2026-12-22T09:26:52+00:00",
+  "brief": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
+  "ai_summary": "Hundreds of flights were cancelled as a storm disrupted pre-Christmas travel across the US. Heavy snow in the Pacific Northwest snarled Christmas travel and knocked out power for hundreds of thousands of people in Seattle.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+  "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+  "time": "2026-12-22T09:25:20+00:00",
+  "brief": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
   "title": "World: Epidemic and emerging disease alerts in the Pacific as of 22 December 2026",
   "url": "https://reliefweb.int/map/world/epidemic-and-emerging-disease-alerts-pacific-22-december-2026",
   "time": "2026-12-22T09:23:44+00:00",
@@ -67,6 +108,21 @@
   ],
   "country": "Singapore",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+  "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+  "time": "2026-12-22T09:07:35+00:00",
+  "brief": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+  "ai_summary": "Saudi-led coalition forces struck Houthi targets as fighting intensified around the besieged Yemeni city of Taiz, while the UN warned of famine there. UNICEF said 12.2 million children in Yemen need humanitarian aid.",
+  "tags": [
+   "SURGE",
+   "POLITICS",
+   "REGIONAL"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -247,6 +303,19 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Concrete evidence exposes Delhi-Kabul terror nexus - Newspaper - DAWN.COM",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2052971&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2HaP2QpJZE48xVYkJaLIni",
+  "time": "2026-12-22T07:59:53+00:00",
+  "brief": "One of the terrorists was a vehicle-borne suicide bomber , he added. The remaining three terrorists were neutralised during the final phase of the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -538,20 +607,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Türkiye: Southeast Basic Needs Sector Dashboard - Field - November 2026",
-  "url": "https://reliefweb.int/report/turkiye/turkiye-southeast-basic-needs-sector-dashboard-field-november-2026",
-  "time": "2026-12-22T07:03:19+00:00",
-  "brief": "Country: Türkiye Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "aj-all",
   "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
   "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
@@ -583,7 +638,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DDiPh1O1D1Sk&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2dQJvjzvm8T0CFGKk_kvdy",
   "time": "2026-12-22T07:02:00+00:00",
   "brief": "A car bomb near Tehran kills Iranian scientist Reza Shahrabi Farahani, reportedly linked to Iran's alleged chemical weapons programme.",
-  "ai_summary": "",
+  "ai_summary": "A car bomb near Tehran",
   "tags": [
    "TERRORISM"
   ],
@@ -696,6 +751,19 @@
    "POLITICS"
   ],
   "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Winter Weather May Impact Seattle, Washington Travel, December 21st",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://caintravel.com/winter-weather-may-impact-seattle-washington-travel-december-21st/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0OLIRZBVoflLwF2XjlJC7v",
+  "time": "2026-12-22T04:53:47+00:00",
+  "brief": "Suicide bombers target Istanbul airport. Read More · View All. Services. Corporate Travel · Travel Program ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Turkey",
   "region": "Middle East"
  },
  {
@@ -1018,6 +1086,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "3 policemen killed in a suicide attack - Galaxy Television",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.galaxytvonline.com/news/foreign-news/3-policemen-killed-in-a-suicide-attack&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2pT5T8jBmEUlHerxOTD3OU",
+  "time": "2026-12-22T01:25:09+00:00",
+  "brief": "A group of about 10 assailants, including four suicide bombers , had tried to infiltrate a Federal Police helicopter base in Al-Areej. Read alsoIsraeli ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "'Teenagers who were isolated': Police in France arrest two teens planning terror attack",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newstalkzb.co.nz/on-air/holiday-breakfast/audio/catherine-field-france-correspondent-on-police-stopping-a-terror-attack-plot/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1-3-a81h062wE1smWA3l-z",
   "time": "2026-12-22T01:24:05+00:00",
@@ -1027,20 +1108,6 @@
    "TERRORISM"
   ],
   "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Poland detains four suspected of Russia-linked arson plots",
-  "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
-  "time": "2026-12-22T01:12:23+00:00",
-  "brief": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
-  "ai_summary": "Polish authorities have detained four people",
-  "tags": [
-   "SURGE",
-   "TERRORISM"
-  ],
-  "country": "Poland",
   "region": "Europe"
  },
  {
@@ -1083,20 +1150,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Sirens sound as Kuwait comes under Iranian attack",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-  "time": "2026-12-22T00:20:07+00:00",
-  "brief": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
-  "ai_summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats. The headline attributes the attack on Kuwait to Iran, though the excerpt itself does not name the source of the threats.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Kuwait",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Outrage as Canada refuses to extradite terrorist convicted of bombing a Paris synagogue ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailymail.com/news/article-16386165/Canada-refuses-extradition-Paris-synagogue-bomber.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw39Jfkcg3gIUCGLddEEJtUB",
@@ -1134,20 +1187,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran war live: Rezaei vows ‘painful revenge’ after deadly strike in Iraq",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-  "time": "2026-12-22T00:00:00+00:00",
-  "brief": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1950,6 +1989,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "Civilian deaths in Afghanistan hit record as suicide attacks surge | Asia News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/civilian-deaths-in-afghanistan-hit-record-as-suicide-attacks-surge-3436421&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2Ct0GSWsuA9vKPFP7UMcBa",
+  "time": "2026-12-21T15:10:44+00:00",
+  "brief": "Afghan security forces arrive at the site of gunfire and attack in Jalalabad city, Afghanistan July 11, 2018. ... suicide attacks claimed by Daesh, the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "thn",
   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
@@ -2065,6 +2117,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Suicide attacks kill at least 50 in south Iraqi city | Middle East News - Yeni Şafak English",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/suicide-attacks-kill-at-least-15-in-south-iraqi-city-2793590&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3GmxmqnZ2LZiFOQdN-xkOu",
+  "time": "2026-12-21T13:55:54+00:00",
+  "brief": "Suicide bombers attacked a restaurant and a police checkpoint on a ... No group immediately claimed responsibility, but the attack occurred ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2408,19 +2473,6 @@
   "region": "Africa"
  },
  {
-  "feed": "ga-terror",
-  "title": "Suicide bomber wounds three in attack on NATO convoy in Afghanistan | Asia News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/suicide-bomber-wounds-three-in-attack-on-nato-convoy-in-afghanistan-2793311&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1REDwqSYtUVsmpedhWfVg5",
-  "time": "2026-12-21T01:45:07+00:00",
-  "brief": "A suicide bomber attacked a convoy from the NATO-led Resolute Support mission in Afghanistan on Monday, wounding at least three civilians, ...",
-  "ai_summary": "A suicide bomber attacked a NATO-led Resolute Support mission convoy in Afghanistan on Monday, wounding at least three civilians. The excerpt is truncated, so no further details about the attack, perpetrators, or aftermath are available.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "We're optimistic about the new Spanish government",
   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
@@ -2446,58 +2498,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Taliban claim responsibility for suicide blast in Afghan capital Kabul | Asia News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/taliban-claim-responsibility-for-suicide-blast-in-afghan-capital-kabul-3499876&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0x0dpYoRP7ewaJxKghRZRH",
-  "time": "2026-12-20T23:52:27+00:00",
-  "brief": "Afghan security forces keep watch at the site of a suicide attack in Kabul, Afghanistan. The Taliban claimed responsibility for a suicide bomber ...",
-  "ai_summary": "The Taliban have claimed responsibility for a suicide bombing in Kabul, Afghanistan, according to a news report. The excerpt shows Afghan security forces keeping watch at the attack site, and it states that the Taliban claimed responsibility for a suicide bomber's attack.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Three suicide bombers kill 18 people in northeast Nigeria's Maiduguri | Africa News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/three-suicide-bombers-kill-18-people-in-northeast-nigerias-maiduguri-3114880&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0wkNkWiHMkmYO2iSx0zJQj",
-  "time": "2026-12-20T22:56:08+00:00",
-  "brief": "Three suicide bombers kill 18 people in northeast Nigeria's Maiduguri ... Damian Chukwu, Borno state police commissioner, on Saturday said the attack ...",
-  "ai_summary": "Three suicide bombers killed 18 people in Maiduguri, in northeast N",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Suicide car attack claims multiple lives in Afghanistan | Middle East News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/suicide-car-attack-claims-multiple-lives-in-afghanistan-3415256&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw21rupLPQq42QhUP83YLXKG",
-  "time": "2026-12-20T22:08:55+00:00",
-  "brief": "Bomber targets civilians during visit by Afghan president to Jalalabad city ... At least 18 people were killed in a suicide car bombing in Afghanistan's ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "55 killed as suicide bombing hits Shia tent in Baghdad | Middle East News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/55-killed-as-suicide-bombing-hits-shia-tent-in-baghdad-2547892&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2bpye8olrB6ybBoo8sPyDJ",
-  "time": "2026-12-20T21:21:53+00:00",
-  "brief": "... suicide bomb attack in the city's northern al-Shaab district in Baghdad, Iraq. No group claimed responsibility for the attack. At least 55 people ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
