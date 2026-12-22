@@ -2203,7 +2203,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
   "time": "2026-12-21T12:01:21+00:00",
   "brief": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Sudan on 18/12/2026 and lasted until 20/12/2026, according to a notification with the headline \"Green forest fire notification in South Sudan.\" The excerpt provides no further details about the fire's size, cause, location within the country, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2553,20 +2553,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
-  "time": "2026-12-20T16:01:53+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 17/12/2026 and was reported as lasting until 20/12/2026. The headline identifies the item as a green forest fire notification, but the excerpt provides no further details about the fire's size, location within the country, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -2578,6 +2564,20 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034665",
+  "time": "2026-12-20T04:02:13+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 17 December 2026 and was set to last until 21 December 2026. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, location, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
