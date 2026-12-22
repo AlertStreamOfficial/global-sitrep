@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Humanitarian Action for Children 2027 - Ukraine",
+  "url": "https://reliefweb.int/report/ukraine/humanitarian-action-children-2027-ukraine",
+  "time": "2026-12-22T05:24:54+00:00",
+  "brief": "Country: Ukraine Source: UN Children's Fund Please refer to the attached file. Appeal highlights The escalation and evolution of warfare in Ukraine is devastating the lives of children and young people each day. UNICEF continues to call for an end to attacks that kill and injure…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Humanitarian Action for Children 2027 - Yemen",
   "url": "https://reliefweb.int/report/yemen/humanitarian-action-children-2027-yemen",
   "time": "2026-12-22T05:23:14+00:00",
@@ -25,6 +39,47 @@
    "REGIONAL"
   ],
   "country": "Syria",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
+  "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+  "time": "2026-12-22T05:06:16+00:00",
+  "brief": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+  "time": "2026-12-22T05:05:02+00:00",
+  "brief": "The death toll from flash floods in Ecuador has more than doubled to 19.",
+  "ai_summary": "Flash floods in Ecuador have killed 19 people, a toll that has more than doubled. The search for additional victims is ongoing.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+  "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+  "time": "2026-12-22T05:00:41+00:00",
+  "brief": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -401,6 +456,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "World: Public Health Situation Analysis: El Niño in the Americas, 2026-2027 (Updated 19 December, 2026)",
+  "url": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-19-december-2026",
+  "time": "2026-12-22T03:03:18+00:00",
+  "brief": "Countries: World, Bolivia (Plurinational State of), Brazil, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Paraguay, Peru Source: Pan American Health Organization Please refer to the attached file. CONTEXT In June 2026, oceanic and atmospheric…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Bolivia",
+  "region": "South America"
+ },
+ {
   "feed": "aj-all",
   "title": "UN Security Council recommends Catherine Pollard as interim chief",
   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
@@ -507,34 +576,6 @@
    "REGIONAL"
   ],
   "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "No one answering: Malta's systematic non-assistance costs lives at sea",
-  "url": "https://reliefweb.int/report/malta/no-one-answering-maltas-systematic-non-assistance-costs-lives-sea",
-  "time": "2026-12-22T02:30:51+00:00",
-  "brief": "Countries: Malta, World Source: SOS Méditerranée Overnight from Thursday 17 to Friday 18 December, a rubber boat was wrecked on the rocks of Cala Maluk, in Lampedusa. At least 19 people died: nine women, nine children and a teenage boy. Others are still missing. That same day,…",
-  "ai_summary": "Overnight from December 17 to 18, a rubber boat was wrecked on the rocks at Cala Maluk in Lampedusa, killing at least 19 people, including nine women, nine children, and a teenage boy, with others still missing. The headline attributes these deaths to Malta's systematic non-assistance at sea, though the excerpt is truncated and does not detail Malta's response.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Malta",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Uganda: Belgium’s contribution through the Special Fund for Emergency and Resilience Activities (SFERA), 15 Dec 2026",
-  "url": "https://reliefweb.int/report/uganda/uganda-belgiums-contribution-through-special-fund-emergency-and-resilience-activities-sfera-15-dec-2026",
-  "time": "2026-12-22T02:29:50+00:00",
-  "brief": "Countries: Uganda, Belgium Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Synopsis (short abstract) The September–December 2026 seasonal outlook issued by the Government of Uganda’s Department of Meteorological Services…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Uganda",
   "region": "Africa"
  },
  {
@@ -1188,19 +1229,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-  "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-  "time": "2026-12-21T21:21:22+00:00",
-  "brief": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
-  "ai_summary": "Israeli authorities have ordered residents of Anata, near Jerusalem, to demolish their own homes and businesses by January 7. Residents say the structures were built with Palestinian permits.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Jordan hangs nine convicted of terrorism offences | The Daily Star",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thedailystar.net/news/world/news/jordan-hangs-nine-convicted-terrorism-offences-4365141&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Ms6d7wyqzKuvaKwjQkMP9",
@@ -1211,20 +1239,6 @@
    "TERRORISM"
   ],
   "country": "Jordan",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Four people killed in drone attack on Iraq highway",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-  "time": "2026-12-21T21:05:29+00:00",
-  "brief": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
-  "ai_summary": "At least four people were killed in an explosion involving a",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iraq",
   "region": "Middle East"
  },
  {
@@ -1239,19 +1253,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-  "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-  "time": "2026-12-21T20:59:07+00:00",
-  "brief": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -1547,7 +1548,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.scottishnews.com/articles/remembering-the-lockerbie-disaster-38-years-on-as-families-hope-us-court-case-will-finally-bring-justice&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Tt5CkBdHcF8fyNJWJYvGq",
   "time": "2026-12-21T18:49:02+00:00",
   "brief": "December 21 marks the 38th anniversary of the Lockerbie disaster, in which 270 people were killed when a bomb exploded in the hold of Pan Am ...",
-  "ai_summary": "",
+  "ai_summary": "The Lock",
   "tags": [
    "TERRORISM"
   ],
