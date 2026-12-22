@@ -193,6 +193,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Yemen: Plan of Action for Emergency, Resilience and Development 2025–2027 (2027 Update)",
+  "url": "https://reliefweb.int/report/yemen/yemen-plan-action-emergency-resilience-and-development-2025-2027-2027-update",
+  "time": "2026-12-22T03:10:33+00:00",
+  "brief": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Synopsis (short abstract) Yemen faces one of the world’s largest food security crises as protracted conflict, economic decline, regional instability, climate shocks,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "UN Security Council recommends Catherine Pollard as interim chief",
   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
@@ -655,20 +669,6 @@
   ],
   "country": "Trinidad and Tobago",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "WHO scales up emergency health response as violence drives mass displacement in Sudan’s Blue Nile State",
-  "url": "https://reliefweb.int/report/sudan/who-scales-emergency-health-response-violence-drives-mass-displacement-sudans-blue-nile-state",
-  "time": "2026-12-22T00:00:30+00:00",
-  "brief": "Country: Sudan Source: World Health Organization 21 December 2026, Khartoum, Sudan – As escalating violence forces tens of thousands to flee their homes in Blue Nile State, the World Health Organization (WHO) is scaling up its emergency health response, deploying staff and…",
-  "ai_summary": "The World Health Organization (WHO)",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1363,7 +1363,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://centralcurrent.org/sean-kirst-on-38th-anniversary-of-the-bombing-of-pam-am-flight-103-a-mom-says-her-daughter-is-with-me-all-the-time/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2xXT4Ugl3vQ0xlMAbbdXpQ",
   "time": "2026-12-21T19:59:11+00:00",
   "brief": "A Central New York mom remembers her daughter, Suzanne Miazga, who was killed 38 years ago today in the terrorist bombing of Pan Am Flight 103 ...",
-  "ai_summary": "",
+  "ai_summary": "A Central New",
   "tags": [
    "TERRORISM"
   ],
@@ -2762,7 +2762,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
   "time": "2026-12-19T06:19:00+00:00",
   "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.7 and depth 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, potentially affecting 20 thousand people at MMI IV. The alert was classified as green.",
   "tags": [
    "SURGE",
    "REGIONAL"
