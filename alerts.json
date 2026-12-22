@@ -1,5 +1,47 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T12:47:12+00:00",
+  "brief": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+  "ai_summary": "The headline reports that the US Congress has passed AI chip export restrictions following an Nvidia scandal.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Liberia Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/liberia/wfp-liberia-country-brief-december-2026",
+  "time": "2026-12-22T12:45:55+00:00",
+  "brief": "Country: Liberia Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Liberia",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNICEF Cameroon Humanitarian Flash Update No. 6 (Cholera Outbreak), 23 October to 18 December 2026",
+  "url": "https://reliefweb.int/report/cameroon/unicef-cameroon-humanitarian-flash-update-no-6-cholera-outbreak-23-october-18-december-2026",
+  "time": "2026-12-22T12:39:49+00:00",
+  "brief": "Country: Cameroon Source: UN Children's Fund Please refer to the attached file. Highlights Cholera transmission continues in the Far North and North regions, although the epidemiological trend is declining. Confirmed cases have been reported in 20 health districts, with four…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cameroon",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "DR Congo: Rapport d'évaluation rapide des besoins de santé de la Reproduction et VBG dans la zone de santé d'UVIRA, Est de la RDCongo, Décembre 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/rapport-devaluation-rapide-des-besoins-de-sante-de-la-reproduction-et-vbg-dans-la-zone-de-sante-duvira-est-de-la-rdcongo-decembre-2026",
@@ -79,6 +121,32 @@
    "CYBER"
   ],
   "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+  "time": "2026-12-22T12:15:54+00:00",
+  "brief": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
+  "ai_summary": "A migrant rescued from an uninhabited Thai island told Al Jazeera that they were kidnapped, beaten, and held for ransom at a traffickers' detention camp there. The account, given to Al Jazeera, describes the ordeal the migrant endured before being rescued.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+  "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+  "time": "2026-12-22T12:15:24+00:00",
+  "brief": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
   "region": "Europe"
  },
  {
@@ -326,20 +394,6 @@
   ],
   "country": "Fiji",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T11:42:30+00:00",
-  "brief": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-  "ai_summary": "The headline reports that the US Congress has passed AI chip export restrictions following an Nvidia scandal.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -949,34 +1003,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/africa-cdc-and-who-high-level-joint-mission-supports-drc-government-strengthening-ebola-response-coordination-and-scaling-village-centered-response",
-  "time": "2026-12-22T08:48:38+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Africa Centres for Disease Control and Prevention Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Gaza floods: Israel’s restrictions leave over half a million children without safe shelter",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-floods-israels-restrictions-leave-over-half-million-children-without-safe-shelter",
-  "time": "2026-12-22T08:41:00+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Save the Children GAZA, 8 November 2026 – Gaza's first winter storm flooded around 70,000 tents in a single day this weekend, forcing families to flee waterlogged camps in the night, as Civil Defence received more than 1,500…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Tehran says US behind ' terrorist ' attack that killed 3 Iranians in Iraq | The Times of Israel",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog_entry/tehran-says-us-behind-terrorist-attack-that-killed-3-iranians-in-iraq/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0qH0NBj2on_U2aZdVsXwS3",
@@ -1266,33 +1292,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
-  "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-  "time": "2026-12-22T05:06:16+00:00",
-  "brief": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-  "time": "2026-12-22T05:05:02+00:00",
-  "brief": "The death toll from flash floods in Ecuador has more than doubled to 19.",
-  "ai_summary": "Flash floods in Ecuador have killed 19 people, with the death toll more than doubling from earlier reports. Search efforts for missing flood victims are ongoing.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ecuador",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -2020,7 +2019,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenationalnews.com/news/us/2026/12/21/lockerbie-remembrance-syracuse-pan-am/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2RPbxZ9qkBq-H5ZAtKnp6i",
   "time": "2026-12-21T18:30:35+00:00",
   "brief": "Trial for suspected bomb maker Abu Agila Al Marimi expected to begin in January.",
-  "ai_summary": "",
+  "ai_summary": "A US university held a rem",
   "tags": [
    "TERRORISM"
   ],
