@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Humanitarian Action for Children 2027 - Bolivarian Republic of Venezuela",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/humanitarian-action-children-2027-bolivarian-republic-venezuela",
+  "time": "2026-12-22T02:48:42+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Source: UN Children's Fund Please refer to the attached file. Appeal highlights Children and families in the Bolivarian Republic of Venezuela continue to face significant and overlapping humanitarian needs, driven by persistent…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
   "title": "World: Abusive Governments Seek to Defund UN Rights Investigations",
   "url": "https://reliefweb.int/report/world/abusive-governments-seek-defund-un-rights-investigations",
   "time": "2026-12-22T02:38:16+00:00",
@@ -12,6 +26,19 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "SpaceX catches Starship booster, part one of double catch",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+  "time": "2026-12-22T02:33:04+00:00",
+  "brief": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -40,6 +67,20 @@
   ],
   "country": "Malta",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Eisenkot leaves for first meeting with President Trump",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+  "time": "2026-12-22T02:26:20+00:00",
+  "brief": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -1472,21 +1513,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-  "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-  "time": "2026-12-21T18:26:21+00:00",
-  "brief": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
@@ -1525,19 +1551,6 @@
   ],
   "country": "Belarus",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Sudan gold mine collapse kills at least 30 people",
-  "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-  "time": "2026-12-21T17:32:06+00:00",
-  "brief": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
-  "ai_summary": "A gold mine collapse in Sudan has killed at least 30 people, according to the headline. The Sudanese Mineral Resources Company says the deadly incident occurred after a ladder inside the shaft broke.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1777,20 +1790,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
-  "url": "https://reliefweb.int/report/south-sudan/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action-0",
-  "time": "2026-12-21T14:33:05+00:00",
-  "brief": "Country: South Sudan Sources: Food and Agriculture Organization of the United Nations, UN Children's Fund, World Food Programme Urgent food, nutrition and livelihood assistance are needed to prevent famine and save lives ahead of the lean season, when the crisis could worsen.…",
-  "ai_summary": "Famine is projected in three areas of South Sudan, according to a joint call from the Food and Agriculture Organization of the United Nations, the UN Children's Fund, and the World Food Programme. The agencies say urgent food, nutrition, and livelihood assistance is needed to prevent famine ahead of the lean season, when the crisis could worsen.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2940,7 +2939,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
   "time": "2026-12-18T07:26:33+00:00",
   "brief": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake with a magnitude of 5.9 and a depth of 104.467 km struck Indonesia on December 18, 2026, at 07:06 UTC. It potentially affected about 510 thousand people at Modified Mercalli Intensity (MMI) IV, according to the alert.",
   "tags": [
    "SURGE",
    "REGIONAL"
