@@ -1,5 +1,18 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Maradona’s medical team sentenced over football legend’s death",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+  "time": "2026-12-22T21:34:26+00:00",
+  "brief": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
@@ -11,6 +24,20 @@
    "CONFLICT"
   ],
   "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+  "time": "2026-12-22T21:31:52+00:00",
+  "brief": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Spain",
   "region": "Europe"
  },
  {
@@ -27,6 +54,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Are Hezbollah protests an existential fight?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+  "time": "2026-12-22T21:26:19+00:00",
+  "brief": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
@@ -38,6 +78,19 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Blackouts and high prices dim Christmas in Cuba",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+  "time": "2026-12-22T21:21:46+00:00",
+  "brief": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
+  "ai_summary": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas. The headline frames these conditions as dimming the holiday for people there.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -58,7 +111,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0Xi374XUD1EkhADIjoyJU4",
   "time": "2026-12-22T21:17:01+00:00",
   "brief": "... bombing in Milan, died on Dec. 7 at his home in Avellino, in southern Italy. He was 85. His death was reported by Italian state radio, RAI, and in ...",
-  "ai_summary": "",
+  "ai_summary": "Fran",
   "tags": [
    "TERRORISM"
   ],
@@ -123,8 +176,8 @@
   "title": "Trump picks energy official Jarrod Agen as new White House comms director",
   "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
   "time": "2026-12-22T20:57:10+00:00",
-  "brief": "White communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
-  "ai_summary": "",
+  "brief": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
+  "ai_summary": "Former energy official Jarrod Agen has been picked by President Trump to become the White House communications director, succeeding Steven Cheung. The excerpt notes that the role focuses on long-term strategy.",
   "tags": [
    "SURGE"
   ],
@@ -157,6 +210,19 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "SpaceX makes historic double catch of Starship rocket",
+  "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T20:13:34+00:00",
+  "brief": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -219,7 +285,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.premiumtimesng.com/news/top-news/934193-updated-nigeria-links-seven-individuals-four-companies-to-terrorism-financing.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3CilAeTUp5HNq8uj7yqq9U",
   "time": "2026-12-22T20:01:24+00:00",
   "brief": "The Nigerian government has linked seven individuals and four companies to terrorism financing networks associated with Ansaru, Indigenous People ...",
-  "ai_summary": "",
+  "ai_summary": "The Nigerian government has linked seven individuals and four companies to terrorism financing networks associated",
   "tags": [
    "TERRORISM"
   ],
@@ -983,19 +1049,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Diego Maradona: The people’s anti-colonial footballer",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-  "time": "2026-12-22T16:03:58+00:00",
-  "brief": "Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.",
-  "ai_summary": "Al Jazeera's Ahmed Ghoneim examines Diego Maradona's anti-colon",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "WFP Mauritania Country Brief, December 2026",
   "url": "https://reliefweb.int/report/mauritania/wfp-mauritania-country-brief-december-2026",
@@ -1079,20 +1132,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "India’s coal mine disaster: Families clash with government over delays",
-  "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-  "time": "2026-12-22T15:55:13+00:00",
-  "brief": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
-  "ai_summary": "An explosion at an Indian coal mine has left 58 people missing and 36 bodies recovered, according to the government. Families are clashing with authorities over delays, and the disaster has renewed calls to end private-sector involvement in coal mining.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Teenager convicted of terrorism offences | West Midlands Police",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.westmidlands.police.uk/news/west-midlands/news/news/2026/december/teenager-convicted-of-terrorism-offences/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1qynjelW8vBgd3mgUiDbgz",
@@ -1117,19 +1156,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-  "time": "2026-12-22T15:50:33+00:00",
-  "brief": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
-  "ai_summary": "Five babies have died from hypothermia in Gaza in six weeks, according to the report. The deaths have occurred amid continued Israeli restrictions on aid to the territory.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1263,19 +1289,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-  "time": "2026-12-22T15:22:51+00:00",
-  "brief": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Senegal",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Tehran Blames U.S. for Drone Strike in Iraq That Killed Iranian Nationals | Democracy Now!",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.democracynow.org/2026/12/22/headlines/tehran_blames_us_for_drone_strike_in_iraq_that_killed_iranian_nationals&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3X4HrQjfzb9zWZIAWmUbho",
@@ -1336,7 +1349,7 @@
   "url": "https://reliefweb.int/report/burkina-faso/compte-rendu-de-la-reunion-mensuelle-du-cluster-education-novembre-2026",
   "time": "2026-12-22T14:57:02+00:00",
   "brief": "Country: Burkina Faso Source: Education Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Education Cluster published a report on its monthly meeting for November 2026, cov",
   "tags": [
    "CONFLICT",
    "REGIONAL"
