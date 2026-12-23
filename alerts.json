@@ -28,20 +28,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "aj-all",
-  "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-  "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-  "time": "2026-12-23T00:18:25+00:00",
-  "brief": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
-  "ai_summary": "Russian strikes hit Kyiv and Zaporizhzhia in Ukraine ahead of a planned Christmas ceasefire. Officials report one person was killed in a ballistic missile attack on Kyiv and six others were hurt or killed in strikes on Zaporizhzhia.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
@@ -938,6 +924,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+  "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+  "time": "2026-12-22T18:34:17+00:00",
+  "brief": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
