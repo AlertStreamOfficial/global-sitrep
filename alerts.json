@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+  "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+  "time": "2026-12-23T08:30:49+00:00",
+  "brief": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #51, Date: 14 to 20 Dec 2026",
+  "url": "https://reliefweb.int/report/south-sudan/who-weekly-situation-update-ongoing-health-emergency-events-south-sudan-week-51-date-14-20-dec-2026",
+  "time": "2026-12-23T08:25:50+00:00",
+  "brief": "Countries: South Sudan, Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Please refer to the attached file. Priority Actions ▸ Roll out the ICG-approved yellow fever reactive campaign, 758,900 doses for 683,694 people (9 months to 60 years) in…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
@@ -120,6 +147,34 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+  "time": "2026-12-23T07:55:34+00:00",
+  "brief": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
+  "ai_summary": "The Christmas tree in Beirut's Martyrs' Square was set on fire during ongoing protests, which prompted an emergency response. The excerpt does not say who set the tree alight, what caused the protests, or what damage resulted.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+  "time": "2026-12-23T07:55:25+00:00",
+  "brief": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -559,7 +614,7 @@
   "url": "https://reliefweb.int/report/world/management-response-mid-term-external-review-un-water-2030-strategy",
   "time": "2026-12-23T03:57:54+00:00",
   "brief": "Country: World Source: UN Water Please refer to the attached file. 26 October 2026 The Mid-term External Review of the UN-Water 2030 Strategy , conducted between June and December 2025, assessed the relevance, effectiveness and progress of the UN-Water 2030 Strategy. The Review…",
-  "ai_summary": "",
+  "ai_summary": "The UN-Water management response, dated 26 October 2026, addresses the Mid-term External Review of the UN-Water 2030 Str",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -748,26 +803,12 @@
   "url": "https://reliefweb.int/report/peru/heavy-rains-and-floods-associated-el-nino-phenomenon-peru-situational-report-no-1-december-22nd-2026",
   "time": "2026-12-23T02:55:01+00:00",
   "brief": "Country: Peru Source: Plan International Please refer to the attached file. Piura city: heavy rain caused urban flooding and left standing water, including in El Chilcal, Ignacio Merino and Veintiséis de Octubre. Medio Piura: heavy rain has cut access to communities, leaving…",
-  "ai_summary": "",
+  "ai_summary": "Plan International's Situational Report No. 1, dated December 22, 2026, covers heavy rains and floods in Peru associated with the El Niño phenomenon. In Piura city, heavy rain caused urban flooding and standing water in several districts, including El Chilcal, Ignacio Merino, and Veintiséis de Octubre, while in Medio Piura it has cut access to communities.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": "Peru",
-  "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Paraguay: Fuertes lluvias e inundaciones asociadas a El Niño en Paraguay - Informe de situación N.º4 (22 de diciembre de 2026)",
-  "url": "https://reliefweb.int/report/paraguay/paraguay-fuertes-lluvias-e-inundaciones-asociadas-el-nino-en-paraguay-informe-de-situacion-no4-22-de-diciembre-de-2026",
-  "time": "2026-12-23T02:40:08+00:00",
-  "brief": "Country: Paraguay Source: Plan International Please refer to the attached file. La emergencia se agravó el fin de semana del 19 y 20 de diciembre. El conteo del Gobierno subió a 34.593 familias (unas 172.965 personas) el 19 dic: 1.763 familias más en dos días. Asunción: el río…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Paraguay",
   "region": "South America"
  },
  {
@@ -1001,10 +1042,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+  "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
   "time": "2026-12-23T00:00:00+00:00",
-  "brief": "Trump says no immediate new action on Iran after Eisenkot talks, but a decision looms if Tehran does not surrender.",
+  "brief": "The IRGC Navy said passage through the strait failed despite the tankers being escorted by US combat aircraft.",
   "ai_summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says four Iranians were killed in an attack in Iraq. The IRGC has warned that the United States will receive a \"harsh response.\"",
   "tags": [
    "SURGE",
@@ -1118,20 +1159,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-  "time": "2026-12-22T22:55:17+00:00",
-  "brief": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Hoax bomb forces 250 to evacuate Philadelphia apartment building - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dm9MCVyWesYw&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1OnVBsEbqvAm6jn4A-fEb_",
@@ -1143,19 +1170,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-  "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-  "time": "2026-12-22T22:36:31+00:00",
-  "brief": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-  "ai_summary": "The US has approved a $12 billion ballist",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2697,19 +2711,6 @@
   "time": "2026-12-21T15:10:41+00:00",
   "brief": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An…",
   "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-  "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-  "time": "2026-12-21T15:01:11+00:00",
-  "brief": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use.…",
-  "ai_summary": "Passwords stolen by infostealer malware can remain usable for months or even years after the infection has been remediated, according to an article by Specops Software. The article examines why these credentials remain a lasting threat and how organizations can detect exposed passwords and prevent their continued use.",
   "tags": [
    "CYBER"
   ],
