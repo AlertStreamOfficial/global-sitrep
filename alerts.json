@@ -55,6 +55,20 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "‘Toyflation’ hits Christmas gift prices in US",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+  "time": "2026-12-23T20:01:07+00:00",
+  "brief": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
@@ -446,7 +460,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jurist.org/news/2026/12/us-house-passes-bill-banning-prediction-market-bets-on-war-and-death/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1WpQXiQ0n94UQx2HeUT5kD",
   "time": "2026-12-23T17:44:55+00:00",
   "brief": "... terrorism , assassination, US military operations or an individual's death. The House approved the bill by voice vote, sending it to President ...",
-  "ai_summary": "",
+  "ai_summary": "The U.S. House of Representatives passed a bill by voice vote that",
   "tags": [
    "TERRORISM"
   ],
@@ -1173,7 +1187,7 @@
   "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-23122026",
   "time": "2026-12-23T15:17:22+00:00",
   "brief": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "An explosion occurred at the Prva Iskra Expl",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1399,7 +1413,7 @@
   "url": "https://reliefweb.int/report/chad/tchad-bilan-de-la-reponse-humanitaire-janvier-septembre-2026",
   "time": "2026-12-23T14:32:55+00:00",
   "brief": "Country: Chad Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Les neuf premiers mois de 2026 ont été marqués par la persistance des crises humanitaires au Tchad, notamment la poursuite des arrivées de réfugiés et de retournés du…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Human",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1486,19 +1500,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
-  "time": "2026-12-23T14:16:50+00:00",
-  "brief": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
