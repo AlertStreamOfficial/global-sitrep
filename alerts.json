@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-  "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-  "time": "2026-12-23T05:14:58+00:00",
-  "brief": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
-  "ai_summary": "Germany has arrested two Latvian men over an alleged arson plot against a drone parts company. According to police, the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
-  "tags": [
-   "SURGE",
-   "TERRORISM"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "World: Regional Call to Action: Early Action and Response, Protecting Health and Dignity - Pacific Super El Niño Early Action and Response 2026-2027",
   "url": "https://reliefweb.int/report/world/regional-call-action-early-action-and-response-protecting-health-and-dignity-pacific-super-el-nino-early-action-and-response-2026-2027",
@@ -984,6 +970,19 @@
   ],
   "country": "Italy",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+  "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+  "time": "2026-12-22T21:09:30+00:00",
+  "brief": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
+  "ai_summary": "The UN has increased its 2027 aid appeal to $4.6 billion for the occupied West Bank and Gaza. The increase is attributed to Israeli restrictions that are raising the cost of delivering aid.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1966,7 +1965,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034690",
   "time": "2026-12-22T12:01:00+00:00",
   "brief": "On 18/12/2026, a forest fire started in South Sudan, Central African Republic, until 21/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in South Sudan and the Central African Republic, starting on 18/12/2026 and lasting until 21/12/2026. The notification is labeled \"green,\" but the provided information does not explain what that designation means or give further details about the fire.",
   "tags": [
    "SURGE",
    "REGIONAL"
