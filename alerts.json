@@ -1,17 +1,45 @@
 [
  {
-  "feed": "reliefweb",
-  "title": "World: Help shape what works at scale: An open call for solutions to persistent humanitarian problems",
-  "url": "https://reliefweb.int/report/world/help-shape-what-works-scale-open-call-solutions-persistent-humanitarian-problems",
-  "time": "2026-12-23T11:50:04+00:00",
-  "brief": "Country: World Sources: ELRHA, International Rescue Committee Knowing what works is not always enough. Promising solutions often fail to reach people affected by crisis – not because they don't work, but because too many barriers stand between demonstrated potential and impact…",
-  "ai_summary": "",
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034722",
+  "time": "2026-12-23T12:01:41+00:00",
+  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 18 December 2026 and was set to last until 23 December 2026. The notification is labeled \"Green,\" but the provided text does not explain what that designation means.",
   "tags": [
-   "CONFLICT",
+   "SURGE",
    "REGIONAL"
   ],
-  "country": "United Kingdom",
-  "region": "Europe"
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
+  "time": "2026-12-23T12:01:26+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 22/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 19/12/2026 and continuing until 22/12/2026. The notification is labeled \"green,\" but the provided text does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+  "time": "2026-12-23T12:01:13+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 19/12/2026, according to the excerpt. The excerpt indicates the fire was active until 21/12/2026, and the headline describes it as a green forest fire notification.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -28,20 +56,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Bringing disease prevention closer to people: WHO’s 2026 community engagement achievements in Afghanistan",
-  "url": "https://reliefweb.int/report/afghanistan/bringing-disease-prevention-closer-people-whos-2026-community-engagement-achievements-afghanistan",
-  "time": "2026-12-23T11:44:04+00:00",
-  "brief": "Country: Afghanistan Source: World Health Organization 22 December 2026, Kabul, Afghanistan – More than 146 000 people, nearly half of them women, received essential health information through WHO-supported community engagement activities in Afghanistan in 2026, while online…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "In the Media: Thomas Renard on Risks Posed by AI to European Security",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://icct.nl/multimedia/media-thomas-renard-risks-posed-ai-european-security&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2WZ5Bgb7CTEpkgjCpPJDG6",
@@ -53,34 +67,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "GIEWS Country Brief: Democratic Republic of the Congo 23-December-2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
-  "time": "2026-12-23T11:33:50+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. FOOD SECURITY SNAPSHOT • Cereal production affected by ongoing conflict and population displacements • Prices of maize and imported rice…",
-  "ai_summary": "The FAO's GIEWS",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Forum des Ongi RDC: La protection des civils et l'accès humanitaire doivent être garantis alors que la situation s'aggrave au Sud-Kivu (Le 16 décembre 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/forum-des-ongi-rdc-la-protection-des-civils-et-lacces-humanitaire-doivent-etre-garantis-alors-que-la-situation-saggrave-au-sud-kivu-le-16-decembre-2026",
-  "time": "2026-12-23T11:24:51+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Forum des ONGI en RDC Please refer to the attached file. Le Forum des ONG internationales en RDC est profondément préoccupé par l'escalade des hostilités dans la province du Sud-Kivu, dans l'est de la République démocratique du…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -110,34 +96,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Forum des Ongi RDC: Humanitarian access and civilian protection must be guaranteed in South Kivu (December 18th 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/forum-des-ongi-rdc-humanitarian-access-and-civilian-protection-must-be-guaranteed-south-kivu-december-18th-2026",
-  "time": "2026-12-23T11:20:44+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Forum des ONGI en RDC Please refer to the attached file. The International NGO Forum in the DRC (FONGI) is deeply concerned by the escalation of hostilities in South Kivu Province, in the eastern Democratic Republic of the Congo.…",
-  "ai_summary": "The International NGO Forum in the DRC (FONGI) has expressed deep conc",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Cambodia Situation Report No.3 (El Nino 2026-2027 Preparedness), December 2026",
-  "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
-  "time": "2026-12-23T11:11:41+00:00",
-  "brief": "Country: Cambodia Source: UN Children's Fund Please refer to the attached file. SITUATION HIGHLIGHTS: Historical data and forecast The World Meteorological Organization’s (WMO) latest seasonal outlook projects El Niño to peak in December – January, but its impact will continue…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cambodia",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
@@ -162,34 +120,6 @@
   ],
   "country": "Belgium",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
-  "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
-  "time": "2026-12-23T11:06:58+00:00",
-  "brief": "Country: Bangladesh Source: World Bank WASHINGTON, December 22, 2026 — The World Bank Group’s Board of Executive Directors today approved two projects totaling $378 million to help Bangladesh strengthen its capacity to detect and respond to health emergencies and improve…",
-  "ai_summary": "The World",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Egypt Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/egypt/wfp-egypt-country-brief-december-2026",
-  "time": "2026-12-23T11:05:08+00:00",
-  "brief": "Country: Egypt Source: World Food Programme Please refer to the attached file. IN NUMBERS 191,000 people assisted in November (60% female) USD 2.1M cash transferred in November USD 15M required in the next six months (December 2026 – May 2027) KEY HIGHLIGHTS As part of the 16…",
-  "ai_summary": "The World Food Programme's December 2",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Egypt",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -217,20 +147,6 @@
    "POLITICS"
   ],
   "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Humanitarian Needs and Response Plan (YHNRP) 2026 - Funding Status (21 December 2026) [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-needs-and-response-plan-yhnrp-2026-funding-status-21-december-2026-enar",
-  "time": "2026-12-23T10:55:39+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) published a funding status update for Yemen's 2",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
   "region": "Middle East"
  },
  {
@@ -396,20 +312,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "“I hadn’t lived this peacefully in a long time”: In Ukraine, Olena’s story of finding support after abuse",
-  "url": "https://reliefweb.int/report/ukraine/i-hadnt-lived-peacefully-long-time-ukraine-olenas-story-finding-support-after-abuse",
-  "time": "2026-12-23T10:09:23+00:00",
-  "brief": "Country: Ukraine Source: United Nations Population Fund Please refer to the attached file. UKRAINE – For Olena*, peace now comes from ordinary things. “I watch television for as long as I want, whatever programme I want. I look at what I like on my phone,” she said. For a long…",
-  "ai_summary": "In Ukraine, a woman named Olena, whose",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "War Department Completes Exercise to Strengthen U.S. Government Preparedness for ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hstoday.us/subject-matter-areas/emergency-preparedness/war-department-completes-exercise-to-bolster-u-s-government-preparedness-to-attribute-nuclear-attacks/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0Pmz-_4_jHPAN-5eZ3vxHA",
@@ -453,34 +355,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: ES/NFI Cluster Winterization Capacity (as of 15 December 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-esnfi-cluster-winterization-capacity-15-december-2026",
-  "time": "2026-12-23T10:06:18+00:00",
-  "brief": "Country: Afghanistan Sources: CCCM Cluster, Housing, Land, and Property Area of Responsibility, International Organization for Migration, Shelter Cluster, UN High Commissioner for Refugees Please refer to the attached Infographic. The document provides a detailed overview of the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Winterization Response Dashboard (As of 15 December 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-winterization-response-dashboard-15-december-2026",
-  "time": "2026-12-23T10:04:04+00:00",
-  "brief": "Country: Afghanistan Sources: CCCM Cluster, Housing, Land, and Property Area of Responsibility, International Organization for Migration, Shelter Cluster, UN High Commissioner for Refugees Please refer to the attached Infographic. Afghanistan Winterization Response Dashboard…",
-  "ai_summary": "The Afghanistan Win",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "thn",
   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
@@ -492,90 +366,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Myanmar Humanitarian Access Snapshot - November 2026",
-  "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-access-snapshot-november-2026",
-  "time": "2026-12-23T09:54:25+00:00",
-  "brief": "Country: Myanmar Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) has published a Myanmar Humanitarian Access",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Myanmar",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: A restored health clinic brings hope for women and newborns in Gaza",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/restored-health-clinic-brings-hope-women-and-newborns-gaza",
-  "time": "2026-12-23T09:52:26+00:00",
-  "brief": "Country: occupied Palestinian territory Source: United Nations Population Fund Please refer to the attached file. GAZA STRIP, State of Palestine – “I came here for medical tests to make sure my baby and I are healthy,” said Doaa while visiting Al-Hurriya healthcare centre in…",
-  "ai_summary": "A United Nations Population Fund report says a restored health cl",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Strengthening health security through law: Namibia advances implementation of the International Health Regulations",
-  "url": "https://reliefweb.int/report/namibia/strengthening-health-security-through-law-namibia-advances-implementation-international-health-regulations",
-  "time": "2026-12-23T09:48:49+00:00",
-  "brief": "Country: Namibia Source: World Health Organization When a public health threat emerges, who is responsible to report? Who is the mandated authority to intervene, and how can different sectors work together to protect communities? These are among the critical questions Namibia is…",
-  "ai_summary": "Namibia is advancing its implementation of the International Health Regulations to strengthen health security through legal frameworks, according to a World Health Organization report. The excerpt raises key questions about who must report public health threats, who holds the authority to intervene, and how different sectors can collaborate to protect communities.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Namibia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Kenya completes 42 days with no new Ebola cases",
-  "url": "https://reliefweb.int/report/kenya/kenya-completes-42-days-no-new-ebola-cases",
-  "time": "2026-12-23T09:47:01+00:00",
-  "brief": "Country: Kenya Source: World Health Organization **Nairobi—**Kenya today completed its 42-day countdown after the last confirmed case of Ebola caused by Bundibugyo virus was discharged from treatment. No new cases have been reported during the countdown period of heightened…",
-  "ai_summary": "Kenya has completed a 42-day countdown with no new Ebola cases, following the discharge of the last confirmed patient infected with the Bundibugyo strain of the virus. The announcement, attributed to the World Health Organization, marks the end of the heightened monitoring period.",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "WHO strengthens preparedness for public health emergencies at nine points of entry in Yemen",
-  "url": "https://reliefweb.int/report/yemen/who-strengthens-preparedness-public-health-emergencies-nine-points-entry-yemen",
-  "time": "2026-12-23T09:44:46+00:00",
-  "brief": "Country: Yemen Source: World Health Organization 22 December 2026, Aden, Yemen – The World Health Organization (WHO), with funding from the Pandemic Fund and in coordination with Yemen’s Ministry of Public Health and Population, is supporting efforts to strengthen public health…",
-  "ai_summary": "On 22 December 2026 in Aden, Yemen, the World",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Pakistan: listening to communities affected by “El Niño-driven drought to protect and save lives",
-  "url": "https://reliefweb.int/report/pakistan/pakistan-listening-communities-affected-el-nino-driven-drought-protect-and-save-lives",
-  "time": "2026-12-23T09:37:39+00:00",
-  "brief": "Country: Pakistan Source: World Health Organization 17 December 2026, Pakistan – “We must travel miles to hospitals in Umerkot district, as our local hospital does not have a doctor. This is costly and adds to the hardships we are already experiencing as our livelihoods are…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -591,20 +381,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Preparing for future pandemics by addressing human, animal and environmental health in Pakistan",
-  "url": "https://reliefweb.int/report/pakistan/preparing-future-pandemics-addressing-human-animal-and-environmental-health-pakistan",
-  "time": "2026-12-23T09:35:19+00:00",
-  "brief": "Country: Pakistan Source: World Health Organization 17 December 2026, Pakistan – “Currently, we are doing 1,000 tests per year in this laboratory, but with these new systems, we are expecting to drastically improve our diagnostic capacity, and the validation of results will…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
@@ -616,20 +392,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: WHO warns of mounting health risks as exceptional El Niño event hits the Eastern Mediterranean Region",
-  "url": "https://reliefweb.int/report/world/who-warns-mounting-health-risks-exceptional-el-nino-event-hits-eastern-mediterranean-region",
-  "time": "2026-12-23T09:30:30+00:00",
-  "brief": "Country: World Source: World Health Organization 23 December 2026, Cairo, Egypt – Health risks associated with an exceptionally strong El Niño event are already emerging across the Eastern Mediterranean Region, with flooding, drought and outbreaks of climate-sensitive diseases…",
-  "ai_summary": "The World Health Organization warned from Cairo on 23 December 2026 that health ris",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Egypt",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -854,48 +616,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034722",
-  "time": "2026-12-23T08:02:11+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 18 December 2026 and was set to last until 23 December 2026. The notification is labeled \"Green,\" but the provided text does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-  "time": "2026-12-23T08:01:48+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 19/12/2026, according to the excerpt. The excerpt indicates the fire was active until 21/12/2026, and the headline describes it as a green forest fire notification.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
-  "time": "2026-12-23T08:01:32+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 22/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 19/12/2026 and continuing until 22/12/2026. The notification is labeled \"green,\" but the provided text does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
