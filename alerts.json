@@ -1,5 +1,47 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+  "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T10:59:03+00:00",
+  "brief": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: Humanitarian Needs and Response Plan (YHNRP) 2026 - Funding Status (21 December 2026) [EN/AR]",
+  "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-needs-and-response-plan-yhnrp-2026-funding-status-21-december-2026-enar",
+  "time": "2026-12-23T10:55:39+00:00",
+  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+  "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T10:54:54+00:00",
+  "brief": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+  "ai_summary": "Democrats have vowed to block the reported s",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Financial services giant Voya discloses data breach affecting advisors",
   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
@@ -11,19 +53,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli attacks kill at least four people in Gaza",
-  "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-  "time": "2026-12-23T10:39:05+00:00",
-  "brief": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
-  "ai_summary": "Israeli attacks have killed at least four people in Gaza, according to the headline. Hamas accuses the US-led Board of Peace of ignoring the killings, while Israel demands that Hamas disarm within three months.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -482,7 +511,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+  "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T08:04:26+00:00",
   "brief": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
@@ -750,21 +779,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-  "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T06:15:28+00:00",
-  "brief": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "Why ancient Greece and Rome still matter to the European far right",
   "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
@@ -870,20 +884,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: UNHCR Regional Bureau for Asia and the Pacific Fact Sheet - December 2026",
-  "url": "https://reliefweb.int/report/afghanistan/unhcr-regional-bureau-asia-and-pacific-fact-sheet-december-2026",
-  "time": "2026-12-23T05:03:13+00:00",
-  "brief": "Countries: Afghanistan, Bangladesh, Myanmar Source: UN High Commissioner for Refugees Please refer to the attached file. ASIA AND THE PACIFIC: AT A GLANCE The humanitarian landscape across Asia and the Pacific remains fragile. Protracted conflicts, large-scale returns and…",
-  "ai_summary": "The UN",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1042,6 +1042,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+  "time": "2026-12-23T02:55:23+00:00",
+  "brief": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "FG designates seven individuals, four entities linked to IPOB, ISWAP, Ansaru as terrorism financiers",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thecable.ng/fg-designates-seven-individuals-four-entities-linked-to-ipob-iswap-ansaru-as-terrorism-financiers/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw22D2MrknXDV2VSiZ2vwqYS",
@@ -1067,19 +1080,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-  "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T01:08:35+00:00",
-  "brief": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-  "ai_summary": "Democrats have vowed to block the reported s",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
