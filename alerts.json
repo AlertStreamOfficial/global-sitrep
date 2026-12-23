@@ -1,5 +1,33 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Preparing for future pandemics by addressing human, animal and environmental health in Pakistan",
+  "url": "https://reliefweb.int/report/pakistan/preparing-future-pandemics-addressing-human-animal-and-environmental-health-pakistan",
+  "time": "2026-12-23T09:35:19+00:00",
+  "brief": "Country: Pakistan Source: World Health Organization 17 December 2026, Pakistan – “Currently, we are doing 1,000 tests per year in this laboratory, but with these new systems, we are expecting to drastically improve our diagnostic capacity, and the validation of results will…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: WHO warns of mounting health risks as exceptional El Niño event hits the Eastern Mediterranean Region",
+  "url": "https://reliefweb.int/report/world/who-warns-mounting-health-risks-exceptional-el-nino-event-hits-eastern-mediterranean-region",
+  "time": "2026-12-23T09:30:30+00:00",
+  "brief": "Country: World Source: World Health Organization 23 December 2026, Cairo, Egypt – Health risks associated with an exceptionally strong El Niño event are already emerging across the Eastern Mediterranean Region, with flooding, drought and outbreaks of climate-sensitive diseases…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Egypt",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
@@ -18,8 +46,22 @@
   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T09:23:59+00:00",
-  "brief": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+  "brief": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
   "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+  "time": "2026-12-23T09:22:23+00:00",
+  "brief": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+  "ai_summary": "Russia carried out deadly strikes on Kyiv and Zaporizhzhia, killing civilians and devastating residential areas. The attacks came ahead of a Christmas ceasefire.",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -153,7 +195,7 @@
   "title": "Displacement Tracking Matrix | Afghanistan | Flow Monitoring Update | 6–19 Dec. 2026, (Data updated as of 9:00 pm on 19 Dec)",
   "url": "https://reliefweb.int/report/afghanistan/displacement-tracking-matrix-afghanistan-flow-monitoring-update-6-19-dec-2026-data-updated-900-pm-19-dec",
   "time": "2026-12-23T08:11:33+00:00",
-  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan Source: International Organization for Migration Please refer to the attached file. The International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) in Afghanistan implements Flow Monitoring (FM)…",
+  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan Source: International Organization for Migration Please refer to the attached Infographic. The International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) in Afghanistan implements Flow…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -838,20 +880,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen: Yémen : le CICR appelle à protéger les structures médicales alors que les hostilités mettent les hôpitaux à rude épreuve",
-  "url": "https://reliefweb.int/report/yemen/yemen-le-cicr-appelle-proteger-les-structures-medicales-alors-que-les-hostilites-mettent-les-hopitaux-rude-epreuve",
-  "time": "2026-12-23T03:07:08+00:00",
-  "brief": "Country: Yemen Source: International Committee of the Red Cross Sanaa (CICR) – Au cours des dernières semaines, une série d’incidents a affecté des structures médicales, des ambulances et des personnels de santé dans différentes régions du Yémen, avec des conséquences…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Netanyahu is bombing … While Eisenkot discusses the Iran move with Trump, Mossad ... - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DTSGU2mbcNY4&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0CHPr6jQniNW7bYF7Qlf4J",
@@ -876,20 +904,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Peru: Lluvias intensas e inundaciones asociadas al Fenómeno El Niño en Perú - Reporte de situación N.º 1 (22 de diciembre de 2026)",
-  "url": "https://reliefweb.int/report/peru/lluvias-intensas-e-inundaciones-asociadas-al-fenomeno-el-nino-en-peru-reporte-de-situacion-no-1-22-de-diciembre-de-2026",
-  "time": "2026-12-23T02:59:12+00:00",
-  "brief": "Country: Peru Source: Plan International Please refer to the attached file. Ciudad de Piura: inundaciones urbanas y agua acumulada en zonas como El Chilcal, Ignacio Merino y Veintiséis de Octubre. Medio Piura: las lluvias interrumpieron el acceso a comunidades; algunas están…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Peru",
-  "region": "South America"
  },
  {
   "feed": "aj-all",
@@ -1036,19 +1050,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "SpaceX completes historic double-catch of orbital rocket",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-  "time": "2026-12-23T00:47:26+00:00",
-  "brief": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
-  "ai_summary": "SpaceX has reportedly completed a historic double-catch of its Starship spacecraft, according to the",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
