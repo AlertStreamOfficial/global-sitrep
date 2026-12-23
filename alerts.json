@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+  "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+  "time": "2026-12-23T16:50:51+00:00",
+  "brief": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over…",
+  "ai_summary": "Cybersecurity researchers have reported a large WhatsApp account-theft campaign targeting small and medium businesses in the Asia-Pacific region, particularly Southeast Asia. According to the excerpt, a single or small group of threat actors is taking over accounts via a single corrupted agent, and the malware is described as stealing WhatsApp Web sessions, browser cookies, and saved passwords.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Kuwait arrests two, foils al-Qaeda, ISIS-linked terror plots | The Jerusalem Post",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/middle-east/article-919166&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0jghy5ZKKxOh8yc_shyGyL",
@@ -18,37 +31,11 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.trtworld.com/article/7b312170785f&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw20D7QK7NG6a-ijN5btPwcq",
   "time": "2026-12-23T16:39:08+00:00",
   "brief": "Kuwait has said that it had thwarted a terrorist plot to attack ... terrorist acts .” It added that the necessary legal measures had been taken ...",
-  "ai_summary": "",
+  "ai_summary": "Kuwait says it has thwarted a terrorist plot by Daesh to attack religious gatherings. According to the excerpt, the government stated that necessary legal measures have been taken.",
   "tags": [
    "TERRORISM"
   ],
   "country": "Kuwait",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "People in Lebanon adapt to protests and road closures",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-  "time": "2026-12-23T16:38:11+00:00",
-  "brief": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-  "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-  "time": "2026-12-23T16:34:23+00:00",
-  "brief": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
-  "ai_summary": "Masked settlers have carried out attacks and home demolitions in the West Bank alongside plans for \"Greater Jerusalem\" settlement expansion, according to the headline and excerpt. The excerpt states that these measures are squeezing Palestinians living in the West Bank.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -78,6 +65,19 @@
   "region": "Asia"
  },
  {
+  "feed": "ga-terror",
+  "title": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1BuSwpspl6RleakMEs3Odf",
+  "time": "2026-12-23T16:17:23+00:00",
+  "brief": "The NYPD Launched a Terrorism Investigation. The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
   "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
@@ -89,6 +89,32 @@
   ],
   "country": "Spain",
   "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Pakistan Armed Forces' Firm Resolve | Strong Warning Against Cross-Border Terrorism ! 24 News HD",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DMwRFFnKYwg4&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3G_Mrj6F7gFKnKfqFkmHyw",
+  "time": "2026-12-23T16:11:44+00:00",
+  "brief": "Pakistan Armed Forces' Firm Resolve | Strong Warning Against Cross-Border Terrorism ! 24 News HD 24 News HD Is One Of The Leading News Channels Of ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+  "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+  "time": "2026-12-23T16:09:00+00:00",
+  "brief": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -469,6 +495,19 @@
   "region": "Africa"
  },
  {
+  "feed": "ga-terror",
+  "title": "Florida Governor Directs Ramped-Up Enforcement of Foreign Country of Concern and ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hklaw.com/en/insights/publications/2026/12/florida-governor-directs-ramped-up-enforcement-of-foreign-country&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1Tm9N0I_CZCNCETOLSrZwE",
+  "time": "2026-12-23T14:53:55+00:00",
+  "brief": "... Terrorism Organizations,\" June 30, 2026, and \"Foreign Countries of Concern and the States,\" November 10, 2025. Key Enforcement Directives.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Argentine president mocks opposition members of parliament",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
@@ -602,6 +641,19 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Kuwait Foils Terrorist Plot Targeting Religious Gatherings - Asharq Al-Awsat",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.aawsat.com/gulf/5356038-kuwait-foils-terrorist-plot-targeting-religious-gatherings&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3EQzTjOSVchnv731rGFNjd",
+  "time": "2026-12-23T14:08:37+00:00",
+  "brief": "Kuwait announced on Wednesday that it had foiled a terrorist plot targeting religious gatherings of “one of the country's religious sects” and ...",
+  "ai_summary": "Kuwait announced on Wednesday that it had foiled a terrorist plot targeting religious gatherings of \"one of the country's religious sects.\" The excerpt is cut off, so no further details about the plot, suspects, or outcome are available.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Kuwait",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -1562,6 +1614,47 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+  "time": "2026-12-23T10:27:45+00:00",
+  "brief": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
+  "ai_summary": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government. The headline reports that children were killed in the attack, and the figures come from the Taliban government rather than an",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+  "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+  "time": "2026-12-23T10:26:58+00:00",
+  "brief": "The airport becomes a second hub for international flights from Lebanon.",
+  "ai_summary": "The first commercial flight has departed from Rene Mouawad airport in Lebanon. The airport is becoming a second hub for international flights from the country.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Terrorism Financing: Nigeria Sanctions Seven Individuals, Four Companies Linked to ... - PRNigeria",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://prnigeria.com/2026/12/22/terrorism-financing-nigeria/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2aRzTxLk1ywA-iOp3a8x4D",
+  "time": "2026-12-23T10:26:11+00:00",
+  "brief": "The Nigeria Sanctions Committee (NSC) has designated seven individuals and four corporate entities over alleged links to terrorist organisations ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Philippines Bombing - The Herald Journal",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hjnews.com/news/national/philippines-bombing/image_b14b6cac-8aad-5691-9b83-9dbfdc2d5f99.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1F67sg5zs_cjIM04uCi9cu",
@@ -1669,58 +1762,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Teenager convicted of terrorism offences | Counter Terror Business",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://counterterrorbusiness.com/news/23122026/teenager-convicted-terrorism-offences&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2jLm__X-zgjSjTtsIdRBvX",
-  "time": "2026-12-23T09:22:50+00:00",
-  "brief": "A teenager from the West Midlands has been convicted of possessing and sharing terrorism material following an investigation by Counter Terrorism ...",
-  "ai_summary": "A teenager from the West Midlands has been convicted of possessing and sharing terrorism material, following an investigation by Counter Terrorism Policing. No further details about the case, such as the teenager's name, sentencing, or the specific material involved, are provided.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Lone-actor terrorism in Canada driven by isolation likely to persist, historian says",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://ground.news/article/lone-actor-terrorism-in-canada-driven-by-isolation-likely-to-persist-historian-says&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0gEidpVy0ihSYjofsd2VCZ",
-  "time": "2026-12-23T09:19:19+00:00",
-  "brief": "The book notes that every terrorism -related death in Canada since the Air India bombing occurred in attacks by individuals outside organized plots or ...",
-  "ai_summary": "A historian's book reports that lone-actor terrorism in Can",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pakistan claims killing 19 terrorists in strikes on Afghanistan - Anadolu Ajansı",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://aa.com.tr/en/asia-pacific/pakistan-claims-killing-19-terrorists-in-strikes-on-afghanistan/4167998&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3g6KEWPEkxLbytEL4kckgU",
-  "time": "2026-12-23T09:13:43+00:00",
-  "brief": "Pakistan on Wednesday claimed to have killed 19 terrorists in “calibrated” strikes targeting hideouts and safe havens of the banned Tehreek-e-Taliban ...",
-  "ai_summary": "Pakistan claimed on Wednesday to have killed 19 terrorists in \"calibrated\" strikes on hideouts and safe havens of the banned Tehreek-e-Taliban (TTP). The strikes were reported as targeting sites in Afghanistan, according to the headline, though the excerpt is cut off before providing further details.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Russia's main reinsurer reports losses exceeding 4500% on terrorism and sabotage coverage",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://meduza.io/en/news/2026/12/23/russia-s-main-reinsurer-reports-losses-exceeding-4-500-on-terrorism-and-sabotage-coverage&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1_pDCubU5iKgNtJ7LoQ0DD",
-  "time": "2026-12-23T08:58:19+00:00",
-  "brief": "Russia's main reinsurer reports losses exceeding 4,500% on terrorism and sabotage coverage ... Beyond the terrorist attacks, the company also ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
   "title": "Tehran vows 'painful revenge' after US strike kills three Iranians inside Iraq - The Guardian",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0ZmLli8om0xViT1C4vTNOP",
   "time": "2026-12-23T08:57:35+00:00",
@@ -1744,19 +1785,6 @@
   ],
   "country": "Philippines",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "In the news today: top doctor's year-end, lone-actor terrorism , storm cleanup begins",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://medicinehatnews.com/news/national-news/2026/12/22/in-the-news-today-top-doctors-year-end-lone-actor-terrorism-storm-cleanup-begins/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1__wKAHtSxydsKzmOU5qgQ",
-  "time": "2026-12-23T08:39:20+00:00",
-  "brief": "Hewitt says loneliness, social isolation and extreme material online are amplifying the dangers, but he stresses terrorism is not an existential ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bleeping",
@@ -2542,19 +2570,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Ex-BLA commander Sharif Jatoi makes revelations about Mahrang Baloch - ARY News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://arynews.tv/ex-bla-commander-sharif-jatoi-makes-revelations-about-mahrang-baloch&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw22-Z9Ea1g8KMeoI6RrqpTu",
-  "time": "2026-12-22T10:54:41+00:00",
-  "brief": "... suicide bombers for attacks against Pakistan. According to ... According to Sharif Jatoi, Aslam Achu was killed in a suicide attack in 2018.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
@@ -2911,32 +2926,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Your Post-Quantum Migration Needs Five Deadlines",
-  "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-  "time": "2026-12-21T11:30:00+00:00",
-  "brief": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-  "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-  "time": "2026-12-21T07:27:23+00:00",
-  "brief": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "North Korea",
-  "region": "Asia"
  },
  {
   "feed": "gdacs",
