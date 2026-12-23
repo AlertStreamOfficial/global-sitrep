@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T10:15:38+00:00",
+  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "“I hadn’t lived this peacefully in a long time”: In Ukraine, Olena’s story of finding support after abuse",
   "url": "https://reliefweb.int/report/ukraine/i-hadnt-lived-peacefully-long-time-ukraine-olenas-story-finding-support-after-abuse",
@@ -61,7 +75,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/restored-health-clinic-brings-hope-women-and-newborns-gaza",
   "time": "2026-12-23T09:52:26+00:00",
   "brief": "Country: occupied Palestinian territory Source: United Nations Population Fund Please refer to the attached file. GAZA STRIP, State of Palestine – “I came here for medical tests to make sure my baby and I are healthy,” said Doaa while visiting Al-Hurriya healthcare centre in…",
-  "ai_summary": "",
+  "ai_summary": "A United Nations Population Fund report says a restored health cl",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -181,20 +195,6 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T09:23:59+00:00",
-  "brief": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
@@ -214,7 +214,7 @@
   "url": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
   "time": "2026-12-23T09:11:30+00:00",
   "brief": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
-  "ai_summary": "",
+  "ai_summary": "Jake Paul",
   "tags": [
    "SURGE"
   ],
