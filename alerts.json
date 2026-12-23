@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-  "time": "2026-12-23T23:08:24+00:00",
-  "brief": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
-  "ai_summary": "American artist Maggie Eileen painted a mural of baby Jesus wearing a Palestinian keffiyeh on the separation wall in Bethlehem. The headline and excerpt describe the artwork but provide no further details about its context or reception.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
   "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
@@ -967,6 +954,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Argentina approves tax breaks to attract AI data centre investment",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+  "time": "2026-12-23T17:36:55+00:00",
+  "brief": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
+  "ai_summary": "Argentina has approved tax breaks to attract investment in AI data centres, a move President Javier Milei hopes will boost the economy ahead of next year's elections. Critics, however, warn that the projects could pose risks to the country's water and energy supplies.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Argentina",
+  "region": "South America"
  },
  {
   "feed": "ga-terror",
