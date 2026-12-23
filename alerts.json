@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+  "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T16:56:28+00:00",
+  "brief": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+  "ai_summary": "Protesters in Beirut have blocked roads and disrupted access to the city's airport as demonstrations against the disarmament of Hezbollah intensify. The headline identifies those involved as Hezbollah supporters.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "thn",
   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -36,6 +49,32 @@
    "TERRORISM"
   ],
   "country": "Kuwait",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "People in Lebanon adapt to protests and road closures",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+  "time": "2026-12-23T16:38:11+00:00",
+  "brief": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+  "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+  "time": "2026-12-23T16:34:23+00:00",
+  "brief": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
+  "ai_summary": "Masked settlers are carrying out raids and attacks in the West Bank, while Israeli authorities are carrying out home demolitions and advancing \"Greater Jerusalem\" settlement plans. According to the excerpt, these actions are squeezing Palestinians living in the West Bank.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
   "region": "Middle East"
  },
  {
@@ -868,19 +907,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-  "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T13:25:05+00:00",
-  "brief": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-  "ai_summary": "Protesters in Beirut have blocked roads and disrupted access to the city's airport as demonstrations against the disarmament of Hezbollah intensify. The headline identifies those involved as Hezbollah supporters.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "aj-all",
   "title": "Kenya’s all-female biker group raise road safety awareness",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
@@ -1612,34 +1638,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-  "time": "2026-12-23T10:27:45+00:00",
-  "brief": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
-  "ai_summary": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government. The headline reports that children were killed in the attack, and the figures come from the Taliban government rather than an",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-  "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
-  "time": "2026-12-23T10:26:58+00:00",
-  "brief": "The airport becomes a second hub for international flights from Lebanon.",
-  "ai_summary": "The first commercial flight has departed from Rene Mouawad airport in Lebanon. The airport is becoming a second hub for international flights from the country.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
