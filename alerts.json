@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Cabo Verde: Cape Verde | Floods: Operation Update #4 (MDRCV005)",
+  "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-operation-update-4-mdrcv005",
+  "time": "2026-12-23T04:14:43+00:00",
+  "brief": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. A. SITUATION ANALYSIS Through this Operations Update, the Cruz Vermelha de Cabo Verde (CVCV), with the support of the IFRC, requests a four-month…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cabo Verde",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "World: Management response to the Mid-term External Review of the UN-Water 2030 Strategy",
   "url": "https://reliefweb.int/report/world/management-response-mid-term-external-review-un-water-2030-strategy",
   "time": "2026-12-23T03:57:54+00:00",
@@ -75,7 +89,7 @@
   "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-key-message-update-persistent-inflation-limits-purchasing-power-despite-new-public-support-initiatives-november-2026-may-2027",
   "time": "2026-12-23T03:32:44+00:00",
   "brief": "Country: Venezuela (Bolivarian Republic of) Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Economic and earthquake-related shocks to livelihoods and purchasing power continue to drive area-level Stressed (IPC Phase 2) outcomes with…",
-  "ai_summary": "",
+  "ai_summary": "A FEWS",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -480,20 +494,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Tonga | NEOC Situation Report 13: National Drought Response 2026",
-  "url": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-13-national-drought-response-2026",
-  "time": "2026-12-23T00:23:17+00:00",
-  "brief": "Country: Tonga Source: Government of Tonga Please refer to the attached file. Response Highlights Tongatapu Water Distribution NDRMO continues to facilitate free water trucking services to communities and households, with recipients bearing only the cost of the water supplied.…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Tonga",
-  "region": "Oceania"
- },
- {
   "feed": "aj-all",
   "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
@@ -567,7 +567,7 @@
   "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
   "time": "2026-12-23T00:00:00+00:00",
-  "brief": "Trump says US has 'no immediate plan' on Iran after Eisenkot talks, but a decision looms if Tehran does not surrender.",
+  "brief": "Trump says no immediate new action on Iran after Eisenkot talks, but a decision looms if Tehran does not surrender.",
   "ai_summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says four Iranians were killed in an attack in Iraq. The IRGC has warned that the United States will receive a \"harsh response.\"",
   "tags": [
    "SURGE",
