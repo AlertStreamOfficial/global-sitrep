@@ -1,5 +1,32 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T18:43:15+00:00",
+  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Kuwait foils Daesh plot targeting religious gatherings - Arab News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.com/middle-east/kuwait-foils-daesh-plot-targeting-religious-gatherings-3017542&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1a5mbSQmBF8ZhGgRlu1S-Z",
+  "time": "2026-12-23T18:35:31+00:00",
+  "brief": "... terrorist attack in the capital Kuwait City, on February 1, 2023. (File ... He had received training in making explosives with the intention of carrying ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Kuwait",
+  "region": "Middle East"
+ },
+ {
   "feed": "bleeping",
   "title": "W3C resets all account passwords after hackers breach its systems",
   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
@@ -13,18 +40,17 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T18:21:04+00:00",
-  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
+  "feed": "ga-terror",
+  "title": "Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harnai and Kech",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2053238&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1yysj2yyDlQEbbxbWkyE6s",
+  "time": "2026-12-23T18:16:07+00:00",
+  "brief": "... terrorists were killed in IBOs in Khyber Pakhtunkhwa and Balochistan. Pakistan recorded a 12 per cent decline in terrorist attacks in November ...",
+  "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "TERRORISM"
   ],
-  "country": "Russia",
-  "region": "Europe"
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -422,6 +448,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Iran vows 'decisive and harsh response' after attack in Iraq - Region - Ahram Online",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.ahram.org.eg/News/586543.aspx&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0qZhpII2chkBSPzDGFlh0n",
+  "time": "2026-12-23T16:04:54+00:00",
+  "brief": "Iran vowed late Tuesday a decisive and harsh response to an attack that killed three Iranians and a pro-Iran commander in Iraq. ... terrorist act , and ...",
+  "ai_summary": "Iran vowed late Tuesday to deliver a \"decisive and harsh response\" to an attack in Iraq that killed three Iranians and a pro-Iran commander. The excerpt describes the attack as a \"terrorist act,\" but it provides no further details about who carried it out or where it occurred beyond Iraq.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Tri-Leisure Centre in Spruce Grove locked down day after bomb threat - CTV News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctvnews.ca/edmonton/article/tri-leisure-centre-in-spruce-grove-locked-down-day-after-bomb-threat/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0pPs33zyrm4Nmypry02eJ6",
   "time": "2026-12-23T16:02:24+00:00",
@@ -745,6 +784,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Pakistan Launches Fresh Strikes In Afghanistan, Claims 19 Terrorists Killed - NDTV",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ndtv.com/world-news/pakistan-launches-fresh-strikes-in-afghanistan-claims-19-terrorists-killed-12503827&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0gJ62d23EedLuwKu9eBXka",
+  "time": "2026-12-23T15:11:15+00:00",
+  "brief": "The minister further said the \"persistent use of Afghan soil as a base for cross-border terrorism poses an unacceptable threat \". 'Operation Ghazab lil ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Nigeria release names of suspected sponsors of terrorism - Who dem be - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/pidgin/articles/cw1mm9pvpk5do&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2TMlFI3JRrh7OWrpbd0PrY",
   "time": "2026-12-23T15:11:10+00:00",
@@ -876,6 +928,19 @@
   ],
   "country": "Argentina",
   "region": "South America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Kuwait arrests suspect over ISIS-linked plot targeting religious gatherings | The National",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenationalnews.com/news/gulf/2026/12/23/kuwait-thwarts-isis-linked-plot-targeting-religious-gatherings-and-arrests-suspect/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3vdkmW9nXqoLUbEOoqIPkx",
+  "time": "2026-12-23T14:37:51+00:00",
+  "brief": "Citizen received explosives training with intention of carrying out terrorist acts , says Interior Ministry. ... attack targeting · NewsMENA · 'Iraqi ...",
+  "ai_summary": "Kuwait's Interior Ministry has arrested a citizen who received explosives training with the intention of carrying out terrorist acts, according to the excerpt. The headline describes the case as an ISIS-linked plot targeting religious gatherings.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Kuwait",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1063,6 +1128,19 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Israel slams Canada's refusal to extradite Paris synagogue bomber - New York Post",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/22/world-news/israel-slams-canadas-refusal-to-extradite-paris-synagogue-bomber/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0CB_6GNt-eXZIM57bqzK_B",
+  "time": "2026-12-23T14:08:11+00:00",
+  "brief": "Diab was sentenced in absentia to life imprisonment in April 2023 for his role in the terrorist attack on the Rue Copernic synagogue, which killed ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1274,6 +1352,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "All those involved in Reko Diq mine attack will be 'fully accounted for', vows Pakistani ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://asianews.network/all-those-involved-in-reko-diq-mine-attack-will-be-fully-accounted-for-vows-pakistani-militarys-top-brass/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1UMI3slJ-4eoGWexEtk_3i",
+  "time": "2026-12-23T13:25:54+00:00",
+  "brief": "Pakistan, presenting intercepted communications and financial links between terrorist outfits and India as evidence, has declared the attack an act of ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1600,19 +1691,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "US Warned of 'Decisive, Harsh response' to Assassination of Iranian Pilgrims in Iraq",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tasnimnews.ir/en/news/2026/12/23/3779237/us-warned-of-decisive-harsh-response-to-assassination-of-iranian-pilgrims-in-iraq&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw03AIKnTnvUsXKHc4xM1ad6",
-  "time": "2026-12-23T12:12:06+00:00",
-  "brief": "In a statement on Tuesday, the IRGC described the attack as another “ terrorist operation” by Washington after its “repeated military and political ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
   "title": "12 DEAD in Pakistan Airstrikes; Taliban Accuses Islamabad of BOMBING Afghan Homes",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DbCnvBpZgw7c&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3gk6IBPsn5CtVd2RacCi_l",
   "time": "2026-12-23T12:10:58+00:00",
@@ -1623,19 +1701,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Ukraine hit by 'massive' Russian attack before Christmas ceasefire - POLITICO",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.politico.eu/article/russia-hits-ukraine-day-before-a-ceasefire/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3Azzp_F2q4EVpTYL3i4wf2",
-  "time": "2026-12-23T12:10:37+00:00",
-  "brief": "... attack on the Ukrainian capital on Dec. 23, 2026. | Vladyslav ... Authorities are treating the blast as a terrorist attack . Dec 11 2 mins ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -1649,32 +1714,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Afghan officials say Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.naharnet.com/stories/en/324639-afghan-officials-say-pakistani-airstrikes-killed-12-civilians-pakistan-says-19-militants-killed&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3rI5UsXt7_G5ia25SYXKsQ",
-  "time": "2026-12-23T12:08:40+00:00",
-  "brief": "It was the second such attack this month, further escalating tensions between the two neighbors. ... terrorist act will be fully accounted for.\" The ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Jihadist attack in northern Mozambique: three Christians killed and fifty abducted",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.ilsole24ore.com/art/jihadist-attack-in-northern-mozambique-three-christians-killed-and-fifty-abducted-AJxukFvC&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3WWgTqbFjYSt_3aSB1fSxZ",
-  "time": "2026-12-23T12:05:48+00:00",
-  "brief": "Jihadist attack in northern Mozambique: three Christians killed and fifty abducted ... The priest reports ' terrorist attacks , the burning of chapels and ...",
-  "ai_summary": "Jihadist militants attacked northern Mozambique, killing three Christians and abducting fifty people. A priest reported terrorist attacks and the burning of chapels in the area.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1849,19 +1888,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan - The Hindu",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw31eCRi9N7HPgF0Wnq3mF7J",
-  "time": "2026-12-23T11:04:17+00:00",
-  "brief": "The perpetrators of this cowardly act will be avenged, God willing,” he said in a post on X. Over three dozen terrorists killed in strike on terror ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
   "title": "Security Service of Ukraine charges 66-year-old in deadly Kyiv car bombing",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://subscription.ukrweekly.com/security-service-of-ukraine-charges-66-year-old-in-deadly-kyiv-car-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3c1gzt2icIesG00j5Yczq_",
   "time": "2026-12-23T11:03:41+00:00",
@@ -1885,32 +1911,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "No Terrorist Attack Will Go Unanswered, Says Defence Minister Khawaja Asif - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D8kYxSDWG4f8&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2MLr_4qLPbIBEZ4C01FnYC",
-  "time": "2026-12-23T10:54:08+00:00",
-  "brief": "khawajaasif #defenceminister #breakingnews #arynews No Terrorist Attack Will Go Unanswered, Says Defence Minister Khawaja Asif Follow the ARY News ...",
-  "ai_summary": "Pakistan's Defence Minister Khawaja Asif stated that no terrorist attack will go un",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Germany foils suspected terrorist plot against engineering company, detains two Latvian nationals",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://hromadske.ua/en/europa/276386-germany-foils-suspected-terrorist-plot-against-engineering-company-detains-two-latvian-nationals&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2UQdra81qh3SxlsdojeG_4",
-  "time": "2026-12-23T10:50:25+00:00",
-  "brief": "Two Latvian nationals have been remanded in custody in Germany on suspicion of preparing a terrorist attack against an engineering company in the ...",
-  "ai_summary": "Two Latvian nationals have been remanded in custody in Germany on suspicion of preparing a terrorist attack against an engineering company. The excerpt is cut off, so the remaining details of the case, including the company's location and the investigation's findings, cannot be confirmed from the information provided.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Germany",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
