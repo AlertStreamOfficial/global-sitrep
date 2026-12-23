@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-23T15:34:50+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. It caused 0 deaths and 3 displaced people, and the alert was classified as green.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
@@ -12,6 +26,45 @@
    "POLITICS"
   ],
   "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Kuwait arrests two suspects over Islamic State, al Qaeda plots - Internazionale",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.internazionale.it/ultime-notizie-reuters/2026/12/23/kuwait-arrests-two-suspects-over-islamic-state-al-qaeda-plots&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3riBHgkkBox5ztAnXWpZgK",
+  "time": "2026-12-23T15:23:44+00:00",
+  "brief": "... attacks on such sites. In 2015, the Gulf Cooperation Council country suffered its deadliest militant attack in decades when a Saudi suicide bomber ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Kuwait",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Kuwait arrests two suspects over Islamic State, al Qaeda plots - Yahoo News Malaysia",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://malaysia.news.yahoo.com/kuwait-arrests-two-suspects-over-151500629.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2nwb5ERPR24rHbpp0dFF0l",
+  "time": "2026-12-23T15:22:11+00:00",
+  "brief": "... attacks on such ​sites. In 2015, the Gulf Cooperation Council ‌country suffered its deadliest militant ​attack in ​decades when a Saudi suicide bomber ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Kuwait",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Kuwait arrests two suspects over Islamic State, al Qaeda plots | Reuters",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=http://mobile.reuters.com/world/middle-east/kuwait-arrests-two-suspects-over-islamic-state-al-qaeda-plots-2026-12-23/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0MGaGyWTHUmNSpSZKyNC0V",
+  "time": "2026-12-23T15:20:05+00:00",
+  "brief": "In ​2015, the Gulf Cooperation Council country ​suffered ⁠its deadliest militant attack in decades when a Saudi suicide bomber blew himself up ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Kuwait",
   "region": "Middle East"
  },
  {
@@ -138,6 +191,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour",
+  "url": "https://reliefweb.int/report/haiti/haiti-humanitarian-partners-call-us601-million-help-families-trapped-and-displaced-carrefour",
+  "time": "2026-12-23T14:18:07+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, 23 December 2026 – Humanitarian partners today launched a US$60.1 million Emergency Response Plan to deliver life-saving food, healthcare, water,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "aj-all",
   "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
@@ -162,6 +229,20 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti : Les partenaires humanitaires lancent un appel de 60,1 millions de dollars pour aider les familles bloquées et déplacées à Carrefour",
+  "url": "https://reliefweb.int/report/haiti/haiti-les-partenaires-humanitaires-lancent-un-appel-de-601-millions-de-dollars-pour-aider-les-familles-bloquees-et-deplacees-carrefour",
+  "time": "2026-12-23T14:15:25+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, le 23 décembre 2026 – Les partenaires humanitaires ont lancé aujourd’hui un Plan de réponse d’urgence de 60,1 millions de dollars américains visant à…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -312,6 +393,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "IDF Bombs Gaza! Hamas Finance Chief Killed In Israel's Major Aerial Assault | Watch",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DxqRb2ZEZgaY&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1go9dKZmjQngqptSK82txH",
+  "time": "2026-12-23T13:33:48+00:00",
+  "brief": "The Israeli military has carried out another airstrike in Gaza, killing a Hamas commander linked to the group's financial network.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Ukrainian journalists identify Russian Su-34 pilots who launched glide bombs at Kharkiv oblast",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://gwaramedia.com/en/ukrainian-journalists-identify-russian-su-34-pilots-who-launched-glide-bombs-at-kharkiv-oblast/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0bP7t69Kz7z6sEctcfEtx-",
   "time": "2026-12-23T13:32:06+00:00",
@@ -373,20 +467,6 @@
    "SURGE"
   ],
   "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-23T13:18:45+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. It caused 0 deaths and 3 displaced people, and the alert was classified as green.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
   "region": "Europe"
  },
  {
@@ -513,6 +593,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "Six killed in suicide blast in Afghan capital - The Sun Malaysia | Latest Trending News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://thesun.my/world/six-killed-in-suicide-blast-in-afghan-capital-KP10799993/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0NHqa1T402rwUprRJrjKF3",
+  "time": "2026-12-23T12:54:16+00:00",
+  "brief": "KABUL: A suicide attack ... Two Russian embassy staff members were killed in a suicide bombing outside their mission in September in another attack ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
@@ -579,6 +672,19 @@
   ],
   "country": "Algeria",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "The bodies of the four Nepalese soldiers killed in a bombing were repatriated to Kathmandu",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://informat.ro/en/international/nepal-repatriates-the-bodies-of-four-soldiers-killed-in-bombing-153470&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3l366VA95X_AIsLWaD7eLT",
+  "time": "2026-12-23T12:24:48+00:00",
+  "brief": "... bombing . Last week, Foreign Minister Shishir Khanal met with UN officials in Syria, Jordan and Israel. Upon returning to Nepal, he said the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -902,34 +1008,6 @@
   ],
   "country": "Belgium",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
-  "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
-  "time": "2026-12-23T11:06:58+00:00",
-  "brief": "Country: Bangladesh Source: World Bank WASHINGTON, December 22, 2026 — The World Bank Group’s Board of Executive Directors today approved two projects totaling $378 million to help Bangladesh strengthen its capacity to detect and respond to health emergencies and improve…",
-  "ai_summary": "On December 22, 2026, the World",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Egypt Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/egypt/wfp-egypt-country-brief-december-2026",
-  "time": "2026-12-23T11:05:08+00:00",
-  "brief": "Country: Egypt Source: World Food Programme Please refer to the attached file. IN NUMBERS 191,000 people assisted in November (60% female) USD 2.1M cash transferred in November USD 15M required in the next six months (December 2026 – May 2027) KEY HIGHLIGHTS As part of the 16…",
-  "ai_summary": "The WFP Egypt Country Brief for December 2026 reports that 191,",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Egypt",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1499,32 +1577,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "No missile, no bomb : Judge's report reconstructs Beirut port explosion - The National News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenationalnews.com/news/mena/2026/12/23/no-missile-no-bomb-judges-report-reconstructs-beirut-port-explosion/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0Voc1EQ74PzrGsBgu4631e",
-  "time": "2026-12-23T06:34:18+00:00",
-  "brief": "No missile, no bomb : Judge's report reconstructs Beirut port explosion. Customs officials requested cargo be re-exported, army declined to take ...",
-  "ai_summary": "A judge's report reconstructs the Beirut port explosion and concludes that no missile or bomb was involved. According to the excer",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Bomb kills a marine and wounds a second outside a southern Philippines church - AP News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://apnews.com/article/philippines-cotabato-bombing-marine-catholic-church-6b8c151e558806473cc3717b4a22bf68&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw20NUl4P0IsCPVCRCzdiFu7",
-  "time": "2026-12-23T06:20:25+00:00",
-  "brief": "An improvised bomb has exploded outside a Catholic church in a southern Philippine city. The blast Tuesday night killed one marine and wounded ...",
-  "ai_summary": "An improvised bomb exploded outside a Catholic church in a southern Philippine city on Tuesday night, killing one marine and wounding a second person. The excerpt is cut off, so no further details about the attack, its perpetrators, or the victims are available.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2653,45 +2705,6 @@
   "region": "North America"
  },
  {
-  "feed": "ga-terror",
-  "title": "US, Russia reach deal on ceasefire in Syria's Aleppo - Islam web - English - إسلام ويب",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.islamweb.net/en/article/210943/US-Russia-reach-deal-on-ceasefire-in-Syrias-Aleppo&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1BM0voDEPhWLaEnjj2YXVM",
-  "time": "2026-12-21T20:39:16+00:00",
-  "brief": "US confirms Syria suicide bomber was American. WORLD HEADLINES. 27762. Egypt's Mubarak denies killing protesters. WORLD HEADLINES. 26615. Bush: Major ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Policemen march with the flag-draped caskets of their colleagues before their funeral prayer ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/policemen-march-with-the-flag-draped-caskets-of-their-colleagues-before-their-funeral-prayer-at-the-police-headquarters-in-karachi/dGFnOnJldXRlcnMuY29tLDIwMTE6bmV3c21sX0dNMUU3QkgxTE1JMDE%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMTE6bmV3c21sX0dNMUU3QzkxTUhBMDE%26position%3D2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2afvxy9tfpb4zPazFAeTCD",
-  "time": "2026-12-21T20:13:39+00:00",
-  "brief": "Three suspected suicide bombers riding in a vehicle blew themselves up ... Two policemen were killed in the attack. REUTERS/Athar Hussain ...",
-  "ai_summary": "Three suspected suicide bombers riding in a vehicle detonated their explosives. Two policemen were",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Opec Boss Rounds on Oil Speculators - Islam web - English - إسلام ويب",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.islamweb.net/en/article/35240/Opec-Boss-Rounds-on-Oil-Speculators&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1w8ehUPjObm1_lyheX4pR_",
-  "time": "2026-12-21T19:50:02+00:00",
-  "brief": "Even if the US did attack Iraq, experience of previous conflicts ... US confirms Syria suicide bomber was American. WORLD HEADLINES. 27762 ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "thn",
   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
@@ -2742,19 +2755,6 @@
   ],
   "country": "Belarus",
   "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Suicide bomber kills 10 in Afghan city of Jalalabad | Asia News - Yeni Şafak English",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/suicide-bomber-kills-10-in-afghan-city-of-jalalabad-3435982&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3D-oKFwchfB7lvJuBC68gU",
-  "time": "2026-12-21T16:28:54+00:00",
-  "brief": "Afghan policemen inspect the site of a suicide attack in Jalalabad city, Afghanistan. A suicide bomber blew himself up in the Afghan city of ...",
-  "ai_summary": "A suicide bomber killed 10 people in the Afghan city of Jalalabad, according to a news report from Yeni Şafak English. The excerpt shows Afghan policemen inspecting the site of the attack, and notes that the bomber blew himself up in the city, though the excerpt is cut off before giving further details.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "gdacs",
