@@ -406,6 +406,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Brazil: Dengue Epidemiological Situation in the Region of the Americas - Epidemiological Week 47, 2026",
+  "url": "https://reliefweb.int/report/brazil/dengue-epidemiological-situation-region-americas-epidemiological-week-47-2026",
+  "time": "2026-12-22T22:33:45+00:00",
+  "brief": "Countries: Brazil, Argentina, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, French Guiana (France), Grenada, Guatemala, Mexico, Paraguay, Peru, Saint Lucia, Saint Vincent and the Grenadines, Suriname, United States Virgin Islands, Venezuela (Bolivarian Republic…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
   "feed": "bleeping",
   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -1210,7 +1224,7 @@
   "url": "https://reliefweb.int/report/yemen/unhcr-seeks-urgent-new-funding-yemens-displacement-numbers-rapidly-soar-enar",
   "time": "2026-12-22T17:33:06+00:00",
   "brief": "Countries: Yemen, Djibouti, Somalia Source: UN High Commissioner for Refugees Please refer to the attached file. GENEVA - UNHCR, the UN Refugee Agency, is urgently seeking $61.5 million to assist hundreds of thousands of people displaced as the fighting in Yemen continues to…",
-  "ai_summary": "",
+  "ai_summary": "UNHCR is urgently seeking $61.5 million to assist hundreds of thousands of people displaced by continuing fighting in Yemen, with the countries listed as Yemen, Djibouti, and Somalia. The announcement, issued from Geneva, notes that displacement numbers in Yemen are rising rapidly.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1716,7 +1730,7 @@
   "url": "https://reliefweb.int/map/world/ucpm-and-cems-activations-wildfires-2026-season-overview-dg-echo-daily-map-22122026",
   "time": "2026-12-22T15:17:22+00:00",
   "brief": "Country: World Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "The DG ECHO Daily Map dated",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1737,20 +1751,6 @@
   ],
   "country": "Burkina Faso",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: UNHCR–MMC Collaboration: Stronger Evidence, Better Protection along Routes",
-  "url": "https://reliefweb.int/report/world/unhcr-mmc-collaboration-stronger-evidence-better-protection-along-routes",
-  "time": "2026-12-22T15:03:10+00:00",
-  "brief": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. The UN Refugee Agency (UNHCR) and the Mixed Migration Centre (MMC) are working together to build a richer, route -level understanding of mixed movements.",
-  "ai_summary": "The UN Refugee Agency (",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
