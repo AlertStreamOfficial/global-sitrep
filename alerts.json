@@ -1,16 +1,59 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-  "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-  "time": "2026-12-23T19:50:40+00:00",
-  "brief": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
-  "ai_summary": "Drone attacks targeted three oil tankers near the port of Basra, Iraq. According to a security official speaking to Al Jazeera, Iraq is currently unable to export oil as the attacks escalate.",
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034731",
+  "time": "2026-12-23T20:01:48+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
+  "ai_summary": "A forest fire began in the Central African Republic on 18/12/2026 and was reported as active through 23/12/2026. The notification is labeled \"Green,\" which is the only additional detail provided, and no information is given about its cause, size, or impact.",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "REGIONAL"
   ],
-  "country": "Iraq",
-  "region": "Middle East"
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034730",
+  "time": "2026-12-23T20:01:44+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 18 December 2026 and lasting until 23 December 2026. The notification is labeled as green, though the source provides no further details on the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ghana",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034729",
+  "time": "2026-12-23T20:01:28+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ghana, until 23/12/2026.",
+  "ai_summary": "A forest fire in Ghana started on 18 December 2026 and continued until 23 December 2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ghana",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+  "time": "2026-12-23T20:01:05+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 19/12/2026 and continued until 21/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -74,7 +117,7 @@
   "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
   "time": "2026-12-23T19:33:44+00:00",
   "brief": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
-  "ai_summary": "",
+  "ai_summary": "Al-Nassr defeated Al-Ahli 3-1 in the Saudi Super Cup final, with Cristiano Ronaldo scoring in the match. The excerpt notes that Ronaldo, a former Manchester United and Real Madrid player, is nearing 1,000 career goals.",
   "tags": [
    "SURGE"
   ],
@@ -205,7 +248,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://aimnews.org/2026/12/22/60248/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw31gpBg0kdJnBD8mavNpa-7",
   "time": "2026-12-23T18:46:17+00:00",
   "brief": "This is the second attack attributed to terrorist groups in Muipite administrative post this month. The first occurred in Muluco village on 9 ...",
-  "ai_summary": "",
+  "ai_summary": "Terrorists reportedly raided a church during a religious gathering in Niassa, according to a report from",
   "tags": [
    "TERRORISM"
   ],
@@ -802,20 +845,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-  "time": "2026-12-23T16:01:36+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 19/12/2026 and continued until 21/12/2026, according to the notification. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire's cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -1474,6 +1503,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
+  "url": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
+  "time": "2026-12-23T14:03:45+00:00",
+  "brief": "Italy's Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City's title tilt.",
+  "ai_summary": "Manchester City manager Maresca has defended goalkeeper Gian",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timeslive.co.za/news/world/2026-12-23-pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1o4eu8BmUaq-ZDDrq_nT0L",
@@ -1854,7 +1896,7 @@
   "title": "Green forest fire notification in Central African Republic, Chad",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
   "time": "2026-12-23T12:01:26+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 22/12/2026.",
+  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026.",
   "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 19 December 2026 and lasting until 22 December 2026. The notification is labeled \"green,\" but the provided information does not explain what that designation means or give further details about the fire.",
   "tags": [
    "SURGE",
@@ -2344,7 +2386,7 @@
   "title": "Green forest fire notification in Cameroon",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034718",
   "time": "2026-12-22T20:01:04+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Cameroon, until 22/12/2026.",
+  "brief": "On 19/12/2026, a forest fire started in Cameroon, until 23/12/2026.",
   "ai_summary": "A forest fire in Cameroon started on 19/12/2026 and lasted until 22/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
   "tags": [
    "SURGE",
@@ -2421,20 +2463,6 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
-  "time": "2026-12-22T16:01:24+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and was reported under a green notification. The excerpt indicates the fire lasted until 22/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
   "time": "2026-12-22T16:00:15+00:00",
   "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
@@ -2503,7 +2531,7 @@
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034689",
   "time": "2026-12-22T12:01:05+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
+  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
   "ai_summary": "A forest fire started in South Sudan on 18/12/2026 and was reported as lasting until 22/12/2026. The source describes it as a green forest fire notification, but it provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
@@ -2558,7 +2586,7 @@
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
   "time": "2026-12-22T12:00:15+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
   "ai_summary": "A forest fire started in South Sudan on 20/12/2026 and continued until 22/12/2026. The source describes it as a green forest fire notification, but it provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
@@ -2925,34 +2953,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
-  "time": "2026-12-20T16:02:06+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 17/12/2026 and was reported to last until 20/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what this classification means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
-  "time": "2026-12-20T16:01:53+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 17 December 2026 and continued until 22 December 2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
