@@ -1783,6 +1783,20 @@
   "region": "Africa"
  },
  {
+  "feed": "cisa",
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "time": "2026-12-23T12:00:00+00:00",
+  "brief": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "thn",
   "title": "Why Helpdesk Verification Has to Work Both Ways",
   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
@@ -3191,20 +3205,6 @@
  },
  {
   "feed": "cisa",
-  "title": "Oxford Instruments Imaris Viewer",
-  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-  "time": "2026-12-17T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS…",
-  "ai_summary": "Oxford Instruments Imaris Viewer versions",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
   "title": "Netis Systems MW5360",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
   "time": "2026-12-17T12:00:00+00:00",
@@ -3216,6 +3216,20 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "cisa",
+  "title": "Oxford Instruments Imaris Viewer",
+  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+  "time": "2026-12-17T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS…",
+  "ai_summary": "Oxford Instruments Imaris Viewer versions",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
@@ -3271,20 +3285,6 @@
    "CYBER"
   ],
   "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens Private Mendix Platform",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
   "region": "Europe"
  },
  {
@@ -3359,6 +3359,20 @@
  },
  {
   "feed": "cisa",
+  "title": "Siemens Polarion",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.…",
+  "ai_summary": "Siemens reports that Polarion versions before V2512 are affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service, or execute arbitrary code. The company has released a new version for Polarion V2506 and recommends updating to the latest version.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
   "title": "Siemens Tecnomatix Plant Simulation",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
   "time": "2026-12-15T12:00:00+00:00",
@@ -3420,20 +3434,6 @@
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
   "ai_summary": "Siemens reported a vulnerability in its debsbom product, where improper checksum verification in the download functionality could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source files.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens Polarion",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.…",
-  "ai_summary": "Siemens reports that Polarion versions before V2512 are affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service, or execute arbitrary code. The company has released a new version for Polarion V2506 and recommends updating to the latest version.",
   "tags": [
    "SURGE",
    "CYBER"
