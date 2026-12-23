@@ -1,5 +1,44 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
+  "time": "2026-12-23T14:16:50+00:00",
+  "brief": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
+  "url": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
+  "time": "2026-12-23T14:03:45+00:00",
+  "brief": "Italy's Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City's title tilt.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
+  "url": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
+  "time": "2026-12-23T14:03:25+00:00",
+  "brief": "Some fans wanted tougher sentences for members of Maradona's medical team convicted on charges related to his death.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
   "feed": "bleeping",
   "title": "Game marketplace itch.io discloses data breach affecting early users",
   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
@@ -11,6 +50,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+  "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
+  "time": "2026-12-23T13:53:39+00:00",
+  "brief": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -492,7 +544,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
   "time": "2026-12-23T11:33:50+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. FOOD SECURITY SNAPSHOT • Cereal production affected by ongoing conflict and population displacements • Prices of maize and imported rice…",
-  "ai_summary": "",
+  "ai_summary": "The FAO's G",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -560,7 +612,7 @@
   "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
   "time": "2026-12-23T11:11:41+00:00",
   "brief": "Country: Cambodia Source: UN Children's Fund Please refer to the attached file. SITUATION HIGHLIGHTS: Historical data and forecast The World Meteorological Organization’s (WMO) latest seasonal outlook projects El Niño to peak in December – January, but its impact will continue…",
-  "ai_summary": "",
+  "ai_summary": "UN",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1241,19 +1293,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-  "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-  "time": "2026-12-23T07:23:19+00:00",
-  "brief": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
-  "ai_summary": "Qatar may buy American LNG to help diversify its gas supplies and hedge against risks associated with the Strait of Hormuz. The excerpt argues that, for long-term economic resilience, Qatar also needs to invest beyond natural gas.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Qatar",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Bomb kills a marine and wounds a second outside a southern Philippines church",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.washingtonpost.com/world/2026/12/23/philippines-cotabato-bombing-marine-catholic-church/198c5e5c-fe94-11f1-80de-af242cb53285_story.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3pZslAw3VTYWBE6UCyW7N4",
@@ -1293,20 +1332,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Pakistan launches deadly air raids on Afghanistan",
-  "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-  "time": "2026-12-23T07:05:53+00:00",
-  "brief": "Pakistan says military hit two sites in Afghanistan's Paktika province, killing 19 members of armed groups.",
-  "ai_summary": "The Afghan Taliban says a Pakistani air strike killed 12 people. The",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Jewish terrorism in America | KPFA",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://kpfa.org/episode/electronic-intifada-radio-december-22-2026/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw35XJVb9tv_QGZzr3DgDO4U",
@@ -1333,20 +1358,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-  "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-  "time": "2026-12-23T06:49:52+00:00",
-  "brief": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-  "ai_summary": "The US military killed two people in a strike on an alleged drug trafficking boat in the Caribbean. Rights groups say the US's continued campaign of such strikes amounts to extrajudicial killing.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "FG Sanctions 7 Persons, 4 Firms Over Terrorism Links - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DHJ1wMq3FTgU&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3SyEdJVE1csnilKt18qmPA",
@@ -1358,19 +1369,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Mexican fisherman says SpaceX is hurting his catch",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-  "time": "2026-12-23T06:43:04+00:00",
-  "brief": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
-  "ai_summary": "A Mexican fisherman claims that repeated SpaceX rocket launches in Texas, across the border from Mexico, are scaring fish away and hurting his catch. The excerpt presents this as the fisherman's own assertion, and no further details about the claim are provided.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Mexico",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2061,34 +2059,6 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
-  "time": "2026-12-22T16:01:24+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and lasted until 22/12/2026. The notification is labeled \"green,\" but the headline and excerpt provide no further details on its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034704",
-  "time": "2026-12-22T16:01:14+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 17 December 2026 and was set to last until 23 December 2026, according to the notification. The notice is labeled \"Green,\" but the provided text does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
   "time": "2026-12-22T16:00:15+00:00",
   "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
@@ -2539,20 +2509,6 @@
   "region": "Asia"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034691",
-  "time": "2026-12-22T04:01:34+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 17/12/2026 and was reported under a green notification. The excerpt indicates the fire lasted until 22/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
@@ -2925,6 +2881,34 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034645",
+  "time": "2026-12-19T16:02:05+00:00",
+  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and was reported as active through 23/12/2026. The notification is categorized as \"green,\" a classification the excerpt does not explain.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
+  "time": "2026-12-19T16:01:11+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034641",
   "time": "2026-12-19T16:01:05+00:00",
@@ -3018,6 +3002,20 @@
   ],
   "country": "Guatemala",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Senegal",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034626",
+  "time": "2026-12-19T04:01:04+00:00",
+  "brief": "On 17/12/2026, a forest fire started in Senegal, until 23/12/2026.",
+  "ai_summary": "A forest fire started in Senegal on 17/12/2026 and continued until 23/12/2026. The source is a notification described by the headline as \"green,\" but no further details about its cause, size, or impact are provided.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Senegal",
+  "region": "Africa"
  },
  {
   "feed": "cisa",
