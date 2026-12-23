@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T18:21:04+00:00",
+  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "COLOMBIA: Impacto de la situación humanitaria entre enero y noviembre de 2026",
   "url": "https://reliefweb.int/report/colombia/colombia-impacto-de-la-situacion-humanitaria-entre-enero-y-noviembre-de-2026",
@@ -505,6 +519,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "Marine killed, colleague hurt in Cotabato City bomb blast - Manila Bulletin",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://mb.com.ph/2026/12/23/marine-killed-colleague-hurt-in-cotabato-city-bomb-blast&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1pnYymhCDV3cSllgYttN1l",
+  "time": "2026-12-23T15:38:51+00:00",
+  "brief": "COTABATO CITY – An improvised bomb exploded outside a Catholic church here on Tuesday night, killing a marine and wounding another who were ...",
+  "ai_summary": "An improvised bomb exploded outside a Catholic church in Cotabato City on Tuesday night, killing one mar",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
   "url": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
@@ -723,7 +750,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
   "time": "2026-12-23T15:03:08+00:00",
   "brief": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
-  "ai_summary": "",
+  "ai_summary": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -877,6 +904,19 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "BRI Urges U.S. Action Over Christmas-Season Bombing of Chin State Church",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bnionline.net/en/news/bri-urges-us-action-over-christmas-season-bombing-chin-state-church&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0Uyhg_UPBHa5TuuSyeGKTW",
+  "time": "2026-12-23T14:22:41+00:00",
+  "brief": "\"We are heartbroken that our brothers and sisters at Duk Imnu United Methodist Church were bombed while preparing to celebrate the birth of Christ,\" ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -1097,7 +1137,7 @@
   "url": "https://reliefweb.int/report/ukraine/massive-attacks-cut-heat-power-and-water-across-ukraine-christmas-putting-children-greater-risk",
   "time": "2026-12-23T13:44:35+00:00",
   "brief": "Country: Ukraine Source: World Vision KYIV, 23 December 2026 – Large-scale missile and drone attacks across Ukraine, just two days before Christmas, have disrupted electricity, heating and water supplies, further increasing the risks facing children during the winter. The…",
-  "ai_summary": "",
+  "ai_summary": "Large-scale missile and drone attacks across Ukraine on 23 December, two",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1130,20 +1170,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T13:37:26+00:00",
-  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1365,7 +1391,7 @@
   "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-46-15-21-nov-2026",
   "time": "2026-12-23T13:03:06+00:00",
   "brief": "Countries: Bangladesh, Myanmar Source: World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "A World Health Organization Weekly Epidemiological Bullet",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1968,19 +1994,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Bomb kills a marine and wounds a second outside a southern Philippines church",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://abcnews.com/International/wireStory/bomb-kills-marine-wounds-southern-philippines-church-139140648&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0NHzMgqKuOFEzha8NFt3xS",
-  "time": "2026-12-23T08:29:09+00:00",
-  "brief": "An improvised bomb has exploded outside a Catholic church in a southern Philippine city. 1:53. Headlines from ABC News LiveCatch up on the ...",
-  "ai_summary": "An improvised bomb exploded outside a Catholic church in a southern",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
   "title": "Fatal abuse case highlights lingering militarist influence in Japan's Self-Defense Forces",
   "url": "https://www.google.com/url?rct=j&sa=t&url=http://eng.chinamil.com.cn/2025xb/O_251451/16507562.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2W-jwNbe5Vy7lBdK_M0Kid",
   "time": "2026-12-23T08:28:16+00:00",
@@ -2004,19 +2017,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Baloch Yakjehti Committee accuses Pakistani forces of civilian bombing , custodial killings",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/world/asia/baloch-yakjehti-committee-accuses-pakistani-forces-of-civilian-bombing-custodial-killings20261223134221/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2BcFCf4te1p8ZsQ0GlcHJa",
-  "time": "2026-12-23T08:19:02+00:00",
-  "brief": "According to The Balochistan Post, 35-year-old Ghulamullah was killed in a Pakistani military bombing in Surab district on December 14. The deceased ...",
-  "ai_summary": "The Baloch Yakjehti Committee has accused Pakistani forces of bombing civil",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "thn",
