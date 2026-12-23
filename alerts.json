@@ -1,5 +1,47 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+  "time": "2026-12-23T00:01:36+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 19/12/2026 and was active until 21/12/2026, according to the excerpt. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
+  "time": "2026-12-23T00:01:17+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 22/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 19/12/2026 and continuing until 22/12/2026. The notification is labeled \"green,\" but the provided information does not explain what that designation means or give further details about the fire.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Argentina",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
+  "time": "2026-12-23T00:00:28+00:00",
+  "brief": "On 22/12/2026, a forest fire started in Argentina, until 22/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -24,6 +66,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 21.12.2026 midnight)",
+  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-21122026-midnight",
+  "time": "2026-12-22T23:23:15+00:00",
+  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sri Lanka",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -169,6 +225,20 @@
    "SURGE"
   ],
   "country": "Argentina",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile",
+  "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile",
+  "time": "2026-12-22T21:33:36+00:00",
+  "brief": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Date: 22 December 2026 Reporting cut-off: Morning, 22 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related water contamination affecting the Estero San…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chile",
   "region": "South America"
  },
  {
@@ -331,6 +401,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "IASC Gender Reference Group Advocacy Brief: Drawing on the Locally Led Earthquake Response in Venezuela",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/iasc-gender-reference-group-advocacy-brief-drawing-locally-led-earthquake-response-venezuela",
+  "time": "2026-12-22T20:44:15+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Sources: CARE, Inter-Agency Standing Committee, UN Women Please refer to the attached files. This advocacy brief looks at the locally led response to the 2026 earthquakes in Venezuela, where women-led organizations were among the first…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Mali's Roads of Life Under Attack - Africa Defense Forum",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://adf-magazine.com/2026/12/malis-roads-of-life-under-attack/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1LjJuECoZn1vdz3beZNVWt",
@@ -451,20 +535,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-  "time": "2026-12-22T20:01:18+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 19/12/2026 and was active until 21/12/2026, according to the excerpt. The headline describes it as a \"green\" forest fire notification, but the provided text does not explain what \"green\" means in this context.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Cameroon",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034718",
   "time": "2026-12-22T20:01:04+00:00",
@@ -475,20 +545,6 @@
    "REGIONAL"
   ],
   "country": "Cameroon",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
-  "time": "2026-12-22T20:00:56+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 22/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 19/12/2026 and continuing until 22/12/2026. The notification is labeled \"green,\" but the provided information does not explain what that designation means or give further details about the fire.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
   "region": "Africa"
  },
  {
@@ -1245,6 +1301,20 @@
   "region": "Africa"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Mauritania Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/mauritania/wfp-mauritania-country-brief-december-2026",
+  "time": "2026-12-22T16:01:51+00:00",
+  "brief": "Country: Mauritania Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mauritania",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034706",
@@ -1341,6 +1411,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Ghana Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/ghana/wfp-ghana-country-brief-december-2026",
+  "time": "2026-12-22T15:44:43+00:00",
+  "brief": "Country: Ghana Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ghana",
+  "region": "Africa"
+ },
+ {
   "feed": "bleeping",
   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
@@ -1406,6 +1490,62 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "World: UCPM and CEMS activations for wildfires: 2026 season overview - DG ECHO Daily Map | 22/12/2026",
+  "url": "https://reliefweb.int/map/world/ucpm-and-cems-activations-wildfires-2026-season-overview-dg-echo-daily-map-22122026",
+  "time": "2026-12-22T15:17:22+00:00",
+  "brief": "Country: World Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Burkina Faso: Situation de la réponse en Education Janvier-Septembre 2026",
+  "url": "https://reliefweb.int/report/burkina-faso/situation-de-la-reponse-en-education-janvier-septembre-2026",
+  "time": "2026-12-22T15:06:40+00:00",
+  "brief": "Country: Burkina Faso Source: Education Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burkina Faso",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: UNHCR–MMC Collaboration: Stronger Evidence, Better Protection along Routes",
+  "url": "https://reliefweb.int/report/world/unhcr-mmc-collaboration-stronger-evidence-better-protection-along-routes",
+  "time": "2026-12-22T15:03:10+00:00",
+  "brief": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. The UN Refugee Agency (UNHCR) and the Mixed Migration Centre (MMC) are working together to build a richer, route -level understanding of mixed movements.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Burkina Faso: Compte rendu de la réunion mensuelle du Cluster Education Novembre 2026",
+  "url": "https://reliefweb.int/report/burkina-faso/compte-rendu-de-la-reunion-mensuelle-du-cluster-education-novembre-2026",
+  "time": "2026-12-22T14:57:02+00:00",
+  "brief": "Country: Burkina Faso Source: Education Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burkina Faso",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
@@ -1417,6 +1557,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Indonesia Country Brief, November 2026",
+  "url": "https://reliefweb.int/report/indonesia/wfp-indonesia-country-brief-november-2026",
+  "time": "2026-12-22T14:41:36+00:00",
+  "brief": "Country: Indonesia Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1458,6 +1612,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "Cluster SLSC - Haiti: Rapport mensuel d'activités - Novembre 2026",
+  "url": "https://reliefweb.int/report/haiti/cluster-slsc-haiti-rapport-mensuel-dactivites-novembre-2026",
+  "time": "2026-12-22T14:25:36+00:00",
+  "brief": "Country: Haiti Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster Please refer to the attached file. En novembre, les alertes ETT 114, 115 et 116 de la Matrice de suivi des déplacements (DTM) de l'OIM ont recensé 8 539 personnes déplacées par les…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "ga-terror",
   "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit - WSJ",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0DYT_p7qROvmei91yzt-2n",
@@ -1471,6 +1639,62 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "SUDAN Shelter and NFI Cluster Cash and Voucher Assistance Guidelines",
+  "url": "https://reliefweb.int/report/sudan/sudan-shelter-and-nfi-cluster-cash-and-voucher-assistance-guidelines-0",
+  "time": "2026-12-22T14:04:49+00:00",
+  "brief": "Country: Sudan Source: Shelter Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan Winterization Guidance November 2026",
+  "url": "https://reliefweb.int/report/sudan/sudan-winterization-guidance-november-2026",
+  "time": "2026-12-22T14:02:47+00:00",
+  "brief": "Country: Sudan Source: Shelter Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan ESK Standardization Guidelines November 2026",
+  "url": "https://reliefweb.int/report/sudan/sudan-esk-standardization-guidelines-november-2026",
+  "time": "2026-12-22T14:01:18+00:00",
+  "brief": "Country: Sudan Source: Shelter Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Madagascar Drought Assessment: DREF Operational (MDRMG028), 22 December 2026",
+  "url": "https://reliefweb.int/report/madagascar/madagascar-drought-assessment-dref-operational-mdrmg028-22-december-2026",
+  "time": "2026-12-22T13:59:28+00:00",
+  "brief": "Country: Madagascar Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date when the trigger was met 01-09-2026 What happened, where and when? The Grand Sud of Madagascar is facing an El…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Madagascar",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Tehran vows 'painful revenge' after US strike kills three Iranians inside Iraq - The Guardian",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0ZmLli8om0xViT1C4vTNOP",
@@ -1481,6 +1705,34 @@
    "TERRORISM"
   ],
   "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Final Evaluation Report: ‘Integrated Protection Support to Vulnerable Households impacted by the Ukraine Conflict 2025-2027’",
+  "url": "https://reliefweb.int/report/ukraine/final-evaluation-report-integrated-protection-support-vulnerable-households-impacted-ukraine-conflict-2025-2027",
+  "time": "2026-12-22T13:53:59+00:00",
+  "brief": "Country: Ukraine Source: Catholic Agency for Overseas Development Please refer to the attached file. This Evaluation Report is for the Final Evaluation of the Depaul Ukraine (DPU)/CAFOD/Development and Peace – Caritas Canada (DPCC); Global Affairs Canada IHA Project – Integrated…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: ICRC calls for protection of medical facilities as hostilities put strain on hospitals",
+  "url": "https://reliefweb.int/report/yemen/yemen-icrc-calls-protection-medical-facilities-hostilities-put-strain-hospitals",
+  "time": "2026-12-22T13:46:41+00:00",
+  "brief": "Country: Yemen Source: International Committee of the Red Cross Sana'a, Yemen (ICRC) - Over the past weeks, medical facilities, ambulances and health-care workers across parts of Yemen have been affected by a series of incidents, with devastating impact on the delivery of…",
+  "ai_summary": "The ICRC has called for the protection of medical facilities in Yemen, where hostilities have strained hospitals. Over recent weeks, medical facilities, ambulances, and health-care workers across parts of the country have been affected by a series of incidents, with a devastating impact on the delivery of health care.",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
   "region": "Middle East"
  },
  {
@@ -1546,6 +1798,48 @@
    "TERRORISM"
   ],
   "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Chad: West and Central Africa: Latest Events at a glance (15–21 December 2026)",
+  "url": "https://reliefweb.int/report/chad/west-and-central-africa-latest-events-glance-15-21-december-2026",
+  "time": "2026-12-22T13:10:13+00:00",
+  "brief": "Countries: Chad, Democratic Republic of the Congo, Ghana Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Chad: Afrique de l’Ouest et centrale : Derniers événements en bref (du 15 au 21 décembre 2026)",
+  "url": "https://reliefweb.int/report/chad/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-15-au-21-decembre-2026",
+  "time": "2026-12-22T13:09:18+00:00",
+  "brief": "Countries: Chad, Democratic Republic of the Congo, Ghana Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen Emergency - UNHCR External Update #10 - 22 December 2026",
+  "url": "https://reliefweb.int/report/yemen/yemen-emergency-unhcr-external-update-10-22-december-2026",
+  "time": "2026-12-22T13:03:33+00:00",
+  "brief": "Countries: Yemen, Djibouti, Somalia Source: UN High Commissioner for Refugees Please refer to the attached file. Highlights ▪ Hostilities continue to force families to flee, with an estimated 412,0001 people newly internally displaced across Yemen since 1 August. Since 15…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
   "region": "Middle East"
  },
  {
@@ -2570,20 +2864,6 @@
   ],
   "country": "Turkey",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
-  "time": "2026-12-19T16:01:11+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
