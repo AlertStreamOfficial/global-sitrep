@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Financial services giant Voya discloses data breach affecting advisors",
+  "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+  "time": "2026-12-23T10:40:05+00:00",
+  "brief": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+  "ai_summary": "Voya Financial disclosed a data breach in which attackers accessed its online portals and stole the personal information of thousands of financial advisors. The excerpt describes Voya as an American financial services company but provides no further details about the breach.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
@@ -19,7 +32,7 @@
   "url": "https://reliefweb.int/report/ukraine/i-hadnt-lived-peacefully-long-time-ukraine-olenas-story-finding-support-after-abuse",
   "time": "2026-12-23T10:09:23+00:00",
   "brief": "Country: Ukraine Source: United Nations Population Fund Please refer to the attached file. UKRAINE – For Olena*, peace now comes from ordinary things. “I watch television for as long as I want, whatever programme I want. I look at what I like on my phone,” she said. For a long…",
-  "ai_summary": "",
+  "ai_summary": "In Ukraine, a woman named Olena, whose",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -91,7 +104,7 @@
   "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-access-snapshot-november-2026",
   "time": "2026-12-23T09:54:25+00:00",
   "brief": "Country: Myanmar Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian Affairs (OCHA) has published a Myanmar Humanitarian Access",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -195,6 +208,19 @@
   ],
   "country": "Kenya",
   "region": "Africa"
+ },
+ {
+  "feed": "bleeping",
+  "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+  "time": "2026-12-23T09:34:17+00:00",
+  "brief": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+  "ai_summary": "ServiceNow has warned customers to patch a critical-severity zero-day vulnerability in its AI Platform. The company says threat actors have been exploiting this flaw in the wild.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -2655,19 +2681,6 @@
   "region": "Asia"
  },
  {
-  "feed": "bleeping",
-  "title": "LastPass warns of new phishing attacks targeting master passwords",
-  "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-  "time": "2026-12-21T16:01:21+00:00",
-  "brief": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-  "ai_summary": "LastPass is warning users about a phishing campaign that uses messages disguised as security notifications to target their master passwords and multi-factor authentication (MFA) codes. The excerpt does not provide further details about the campaign.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
@@ -2680,19 +2693,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "bleeping",
-  "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-  "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-  "time": "2026-12-21T15:26:55+00:00",
-  "brief": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-  "ai_summary": "Coinbase disclosed that attackers who breached identity verification provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. The excerpt describes Coinbase as one of the world's largest cryptocurrency exchanges.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
