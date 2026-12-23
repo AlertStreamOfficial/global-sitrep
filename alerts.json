@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-  "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-  "time": "2026-12-23T06:18:09+00:00",
-  "brief": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
-  "ai_summary": "Syria wants former President Bashar al-Assad to face justice, but analysts say his extradition from Russia, where he is reportedly living an isolated life, remains a longshot. The headline and excerpt do not provide further details on the legal process or the timeline for any potential extradition.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
@@ -25,32 +12,6 @@
    "POLITICS"
   ],
   "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Why ancient Greece and Rome still matter to the European far right",
-  "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
-  "time": "2026-12-23T06:14:47+00:00",
-  "brief": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
-  "ai_summary": "The article examines why ancient Greece and Rome rem",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Greece",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
-  "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-  "time": "2026-12-23T06:07:12+00:00",
-  "brief": "This is a breaking news story.",
-  "ai_summary": "Supporters of Hezbollah have blocked many roads in Beirut, Lebanon, according to the headline. The accompanying excerpt provides no further details, only noting that this is a breaking news story.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Lebanon",
   "region": "Middle East"
  },
  {
@@ -412,7 +373,7 @@
   "url": "https://reliefweb.int/report/peru/lluvias-intensas-e-inundaciones-asociadas-al-fenomeno-el-nino-en-peru-reporte-de-situacion-no-1-22-de-diciembre-de-2026",
   "time": "2026-12-23T02:59:12+00:00",
   "brief": "Country: Peru Source: Plan International Please refer to the attached file. Ciudad de Piura: inundaciones urbanas y agua acumulada en zonas como El Chilcal, Ignacio Merino y Veintiséis de Octubre. Medio Piura: las lluvias interrumpieron el acceso a comunidades; algunas están…",
-  "ai_summary": "",
+  "ai_summary": "Según un reporte de situación de Plan International fechado el 22 de diciembre de 2026, las intensas lluvias asociadas al Fenómeno El Niño han provocado inundaciones en Perú, con inundaciones urbanas y agua acumulada en zonas de la ciudad de Piura como El Chilcal, Ignacio Merino y Veintiséis de Octubre. En la zona media de Piura, las lluvias interrumpieron el",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1066,6 +1027,20 @@
   "region": "South America"
  },
  {
+  "feed": "aj-all",
+  "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+  "time": "2026-12-22T21:31:52+00:00",
+  "brief": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Ukraine counts six dead and nine injured by a Russian bombing in Zaporiyia - Demócrata",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.democrata.es/en/international/ukraine-counts-six-dead-and-nine-injured-by-a-russian-bombing-in-zaporiyia/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1YXNUTKVDU_q_jZg3QUZRo",
@@ -1079,6 +1054,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Are Hezbollah protests an existential fight?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+  "time": "2026-12-22T21:26:19+00:00",
+  "brief": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
@@ -1090,6 +1078,19 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Blackouts and high prices dim Christmas in Cuba",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+  "time": "2026-12-22T21:21:46+00:00",
+  "brief": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
+  "ai_summary": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas. The headline frames these conditions as dimming the holiday for people there.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
