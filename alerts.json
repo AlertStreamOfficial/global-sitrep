@@ -1,5 +1,44 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+  "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T23:00:52+00:00",
+  "brief": "Japan has its version of Christmas - with lights, cake and, often, a date",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+  "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T23:00:48+00:00",
+  "brief": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+  "ai_summary": "Former Bangladeshi Prime Minister Sheikh Hasina has promised to return to Bangladesh, where she faces a death sentence. Her vow is divid",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "The doctor taking on India's healthcare giants to save children",
+  "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T22:54:43+00:00",
+  "brief": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Russia charges Sir Ben Wallace with terrorism - The Telegraph",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.telegraph.co.uk/politics/2026/12/23/russia-charges-sir-ben-wallace-with-terrorism/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3r1EqwWU_9HQqMeHZS8cpT",
@@ -77,20 +116,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: WFP Palestine External Situation Report #102, 23 December 2026",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-external-situation-report-102-23-december-2026",
-  "time": "2026-12-23T21:57:40+00:00",
-  "brief": "Country: occupied Palestinian territory Source: World Food Programme Please refer to the attached file. HIGHLIGHTS Gaza’s markets remain fragile despite signs of recovery in November, supported by increased commercial inflows that helped stabilize food prices. However, limited…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -838,20 +863,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "COLOMBIA: Impacto de la situación humanitaria entre enero y noviembre de 2026",
-  "url": "https://reliefweb.int/report/colombia/colombia-impacto-de-la-situacion-humanitaria-entre-enero-y-noviembre-de-2026",
-  "time": "2026-12-23T18:00:28+00:00",
-  "brief": "Country: Colombia Sources: El Equipo Humanitario País Colombia, UN Mine Action Service, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Escalada del conflicto armado: más de 2,6 millones de personas afectadas y crecientes riesgos de…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Colombia",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "Nigerian troops repel attack on military base, kill 14 in airstrike - Xinhua",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.news.cn/20261224/bb94c271e537439ebb9a926df0287b5b/c.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2W262oS8QASv7SslSNJbJS",
@@ -967,20 +978,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Public Health Situation Analysis (PHSA) - Impact of El Nino in the European Region (21 December 2026)",
-  "url": "https://reliefweb.int/report/world/public-health-situation-analysis-phsa-impact-el-nino-european-region-21-december-2026",
-  "time": "2026-12-23T17:12:39+00:00",
-  "brief": "Country: World Source: World Health Organization Please refer to the attached file. This Public Health Situation Analysis summarizes the evolving health risks associated with El Niño 2026–2027 across the WHO European Region. It aims to support country-specific risk assessment,…",
-  "ai_summary": "The World",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1351,20 +1348,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Sudan CWG HNRP 2027-MPCA- CVA Overview",
-  "url": "https://reliefweb.int/report/sudan/sudan-cwg-hnrp-2027-mpca-cva-overview",
-  "time": "2026-12-23T15:55:26+00:00",
-  "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Live, Middle East – After deadly strike in Iraq, Iran vows a «decisive and severe response",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.letemps.ch/en/world/middle-east/live-middle-east-after-deadly-strike-in-iraq-iran-vows-a-decisive-and-severe-response&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0RZGVgk4KJPH9SAHq0SCyQ",
@@ -1524,20 +1507,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 23/12/2026",
-  "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-23122026",
-  "time": "2026-12-23T15:17:22+00:00",
-  "brief": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Analysis: Nigeria To Host Regional Counter Terrorism Brigade - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DvmkLVrjJRs8&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw34G8XHKpM-hmlFxYnAiwvV",
@@ -1603,20 +1572,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Bulletin des incidents contre l'éducation au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/bulletin-des-incidents-contre-leducation-au-31-octobre-2026",
-  "time": "2026-12-23T15:05:43+00:00",
-  "brief": "Country: Democratic Republic of the Congo Sources: Education Cluster, Save the Children, UN Children's Fund Please refer to the attached file. La situation des incidents contre l’éducation au 31 octobre 2026 s’est aggravée : plus de 14 400 écoles sont affectées par les incidents…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
@@ -1643,20 +1598,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 51 - à la date du 20 décembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-51-la-date-du-20-decembre-2026",
-  "time": "2026-12-23T14:56:02+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "China expels MacDill AFB bombing suspect, advancing AFOSI, FBI investigation - Air Force",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.osi.af.mil/News/Photos/igphoto/2004047098/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2DqkQmMBlxfeHejtxgHTt8",
@@ -1670,34 +1611,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Tchad: BILAN DE LA RÉPONSE HUMANITAIRE janvier - septembre 2026",
-  "url": "https://reliefweb.int/report/chad/tchad-bilan-de-la-reponse-humanitaire-janvier-septembre-2026",
-  "time": "2026-12-23T14:32:55+00:00",
-  "brief": "Country: Chad Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Les neuf premiers mois de 2026 ont été marqués par la persistance des crises humanitaires au Tchad, notamment la poursuite des arrivées de réfugiés et de retournés du…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Chad",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Ayiti: patnè imanitè yo lanse yon plan ijans pou 60,1 milyon dola ameriken pou ede fanmi ki bloke ak fanmi ki deplase nan kafou",
-  "url": "https://reliefweb.int/report/haiti/ayiti-patne-imanite-yo-lanse-yon-plan-ijans-pou-601-milyon-dola-ameriken-pou-ede-fanmi-ki-bloke-ak-fanmi-ki-deplase-nan-kafou",
-  "time": "2026-12-23T14:22:51+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Pòtoprens, 23 desanm 2026 – Patnè imanitè yo lanse jodi a yon Plan Repons Ijans ki mande 60,1 milyon dola ameriken pou bay 184 000 moun vyolans yo afekte nan komin…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "ga-terror",
   "title": "BRI Urges U.S. Action Over Christmas-Season Bombing of Chin State Church",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bnionline.net/en/news/bri-urges-us-action-over-christmas-season-bombing-chin-state-church&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0Uyhg_UPBHa5TuuSyeGKTW",
@@ -1709,34 +1622,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour",
-  "url": "https://reliefweb.int/report/haiti/haiti-humanitarian-partners-call-us601-million-help-families-trapped-and-displaced-carrefour",
-  "time": "2026-12-23T14:18:07+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, 23 December 2026 – Humanitarian partners today launched a US$60.1 million Emergency Response Plan to deliver life-saving food, healthcare, water,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Haïti : les partenaires humanitaires lancent un plan d’urgence de 60,1 millions de dollars pour aider les familles bloquées et déplacées à carrefour",
-  "url": "https://reliefweb.int/report/haiti/haiti-les-partenaires-humanitaires-lancent-un-plan-durgence-de-601-millions-de-dollars-pour-aider-les-familles-bloquees-et-deplacees-carrefour",
-  "time": "2026-12-23T14:15:25+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, le 23 décembre 2026 – Les partenaires humanitaires ont lancé aujourd’hui un Plan de réponse d’urgence de 60,1 millions de dollars américains visant à…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -1766,20 +1651,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Haiti: Haïti - Plan de réponse d'urgence - Carrefour (décembre 2026)",
-  "url": "https://reliefweb.int/report/haiti/haiti-plan-de-reponse-durgence-carrefour-decembre-2026",
-  "time": "2026-12-23T13:56:30+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Depuis le 30 novembre 2026, Carrefour connaît une escalade marquée de la violence armée. Quelque 30 421 personnes ont fui leur foyer dans un contexte de dégradation…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "bleeping",
   "title": "Game marketplace itch.io discloses data breach affecting early users",
   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
@@ -1791,34 +1662,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Democratic Republic of the Congo Humanitarian Situation Report No. 6 – Ebola Outbreak (Bundibugyo Virus), 30 November 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-humanitarian-situation-report-no-6-ebola-outbreak-bundibugyo-virus-30-november-2026",
-  "time": "2026-12-23T13:51:26+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Children's Fund Please refer to the attached file. Highlights Amid increasing insecurity, population displacement and restricted humanitarian access in several Ebola-affected provinces, UNICEF maintained an operational…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Massive Attacks Cut Heat, Power and Water Across Ukraine Before Christmas, Putting Children at Greater Risk",
-  "url": "https://reliefweb.int/report/ukraine/massive-attacks-cut-heat-power-and-water-across-ukraine-christmas-putting-children-greater-risk",
-  "time": "2026-12-23T13:44:35+00:00",
-  "brief": "Country: Ukraine Source: World Vision KYIV, 23 December 2026 – Large-scale missile and drone attacks across Ukraine, just two days before Christmas, have disrupted electricity, heating and water supplies, further increasing the risks facing children during the winter. The…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1873,20 +1716,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Nord-Kivu – rapport de situation #12, 30 novembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-nord-kivu-rapport-de-situation-12-30-novembre-2026",
-  "time": "2026-12-23T13:14:06+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Faits saillants Dans le territoire de Beni, les attaques contre les civils ont fait au moins 44 morts, et plus de 17 000 personnes…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Ukraine war latest: Armed drones 'targeted Serbian explosives factory on Russia's orders'",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/ukraine-war-latest-ceasefire-putin-moscow-zelenskyy-live-kyiv-12541713&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0gOz_P_dZbRW_QkSJL2Jjl",
@@ -1898,76 +1727,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "North Macedonian municipalities strengthen disaster and extreme heat preparedness through MCR2030 workshop",
-  "url": "https://reliefweb.int/report/republic-north-macedonia/north-macedonian-municipalities-strengthen-disaster-and-extreme-heat-preparedness-through-mcr2030-workshop",
-  "time": "2026-12-23T13:03:52+00:00",
-  "brief": "Country: the Republic of North Macedonia Source: UN Office for Disaster Risk Reduction Skopje, 14–15 December 2026 – Municipal representatives from across North Macedonia came together for a two-day workshop to assess local disaster resilience capacities and strengthen…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "North Macedonia",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine Situation - Moldova : Protection Working Group - UNHCR: Protection Brief #9 December 2026",
-  "url": "https://reliefweb.int/report/moldova/ukraine-situation-moldova-protection-working-group-unhcr-protection-brief-9-december-2026",
-  "time": "2026-12-23T13:03:52+00:00",
-  "brief": "Countries: Moldova, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. As of 30 November 2026, more than 3 million Ukrainian citizens had crossed into the Republic of Moldova since 24 February 2022, but only 1.4 million of them arrived directly…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Bangladesh: Weekly Epidemiological Bulletin - #Week 50: 13-19 Dec 2026",
-  "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-50-13-19-dec-2026",
-  "time": "2026-12-23T13:03:49+00:00",
-  "brief": "Countries: Bangladesh, Myanmar Source: World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Bangladesh: Weekly Epidemiological Bulletin - #Week 49: 6-12 Dec 2026",
-  "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-49-6-12-dec-2026",
-  "time": "2026-12-23T13:03:39+00:00",
-  "brief": "Countries: Bangladesh, Myanmar Source: World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Bangladesh: Weekly Epidemiological Bulletin - #Week 48: 29 Nov- 5 Dec 2026",
-  "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-48-29-nov-5-dec-2026",
-  "time": "2026-12-23T13:03:30+00:00",
-  "brief": "Countries: Bangladesh, Myanmar Source: World Health Organization Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -2517,6 +2276,20 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
+  "time": "2026-12-22T16:01:24+00:00",
+  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and was reported as lasting until 22/12/2026. The notification is categorized under \"Green,\" but the excerpt does not explain what that category means or provide further details about the fire.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
   "time": "2026-12-22T16:00:15+00:00",
   "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
@@ -2553,19 +2326,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-  "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T12:25:25+00:00",
-  "brief": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-  "ai_summary": "A hydropower project is threatening one of India's richest biodiversity hotspots, the Western Ghats. According to the excerpt, a push for clean energy is raising concerns about the future of forests and communities in the region.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "bleeping",
@@ -2758,17 +2518,18 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-  "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T06:00:17+00:00",
-  "brief": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-  "ai_summary": "Iranians are reporting an escalation in torture and executions, with the headline quoting a claim that authorities aim to \"traumatise a generation.\" According to rights groups cited in the excerpt, Iran has intensified its use of torture against detainees since a crackdown in January.",
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034691",
+  "time": "2026-12-22T04:01:34+00:00",
+  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and lasted until 23/12/2026. The notification was labeled \"green,\" but the headline and excerpt provide no further details about the fire's size, cause, or impact.",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "REGIONAL"
   ],
-  "country": "Iran",
-  "region": "Middle East"
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -2808,19 +2569,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-  "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T00:34:03+00:00",
-  "brief": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Canada",
-  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -2971,6 +2719,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
+  "time": "2026-12-20T16:01:53+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 17/12/2026 and was set to run until 22/12/2026, according to a notification with the headline \"Green forest fire notification.\" The excerpt does not provide further details about the fire's size, cause, location within South Sudan, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
   "time": "2026-12-20T01:17:39+00:00",
@@ -2982,20 +2744,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-  "time": "2026-12-19T21:57:25+00:00",
-  "brief": "On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km.",
-  "ai_summary": "An earthquake of magnitude 5.8 and depth 10 km struck Turkey on December 19, 2026, at 21:36 UTC (9:36 PM), potentially affecting 50 thousand people at MMI VII or higher. The alert was classified as orange.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Turkey",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -3038,34 +2786,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
-  "time": "2026-12-19T06:19:00+00:00",
-  "brief": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "An earthquake of magnitude 5.7 with a depth of 10 km struck Indonesia on December 19, 2026, at 06:03 UTC, and was given a green alert level. The event potentially affected about 20 thousand people at Modified Mercalli Intensity (MMI) IV.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
-  "time": "2026-12-19T05:16:58+00:00",
-  "brief": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-  "ai_summary": "An earthquake of magnitude 5.5 and depth 35 km struck Guatemala on December 19, 2026, at 04:56 UTC, with a \"green\" alert level. The event potentially affected about 950 thousand people at Modified Mercalli Intensity (MMI) IV.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Guatemala",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "cisa",
