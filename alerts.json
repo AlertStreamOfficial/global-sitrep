@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "GIEWS Country Brief: Democratic Republic of the Congo 23-December-2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
+  "time": "2026-12-23T11:33:50+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. FOOD SECURITY SNAPSHOT • Cereal production affected by ongoing conflict and population displacements • Prices of maize and imported rice…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "DR Congo: Forum des Ongi RDC: La protection des civils et l'accès humanitaire doivent être garantis alors que la situation s'aggrave au Sud-Kivu (Le 16 décembre 2026)",
   "url": "https://reliefweb.int/report/democratic-republic-congo/forum-des-ongi-rdc-la-protection-des-civils-et-lacces-humanitaire-doivent-etre-garantis-alors-que-la-situation-saggrave-au-sud-kivu-le-16-decembre-2026",
   "time": "2026-12-23T11:24:51+00:00",
@@ -59,7 +73,7 @@
   "title": "UNICEF Cambodia Situation Report No.3 (El Nino 2026-2027 Preparedness), December 2026",
   "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
   "time": "2026-12-23T11:11:41+00:00",
-  "brief": "Country: Cambodia Source: UN Children's Fund Please refer to the attached file. SITUATION HIGHLIGHTS: historical data and forecast The World Meteorological Organization’s (WMO) latest seasonal outlook projects El Niño to peak in December – January, but its impact will continue…",
+  "brief": "Country: Cambodia Source: UN Children's Fund Please refer to the attached file. SITUATION HIGHLIGHTS: Historical data and forecast The World Meteorological Organization’s (WMO) latest seasonal outlook projects El Niño to peak in December – January, but its impact will continue…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -192,13 +206,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israeli attacks kill at least four people in Gaza",
+  "title": "Israeli attacks kill at least five people in Gaza",
   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
   "time": "2026-12-23T10:39:05+00:00",
-  "brief": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
+  "brief": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
   "ai_summary": "Israeli attacks have killed at least four people in Gaza, according to the report. Hamas has accused the US-led Board of Peace of ignoring the killings, while Israel has demanded that Hamas disarm within three months.",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "CONFLICT"
   ],
   "country": "Israel",
   "region": "Middle East"
@@ -655,20 +670,6 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Displacement Tracking Matrix | Afghanistan | Flow Monitoring Update | 6–19 Dec. 2026, (Data updated as of 9:00 pm on 19 Dec)",
-  "url": "https://reliefweb.int/report/afghanistan/displacement-tracking-matrix-afghanistan-flow-monitoring-update-6-19-dec-2026-data-updated-900-pm-19-dec",
-  "time": "2026-12-23T08:11:33+00:00",
-  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan Source: International Organization for Migration Please refer to the attached Infographic. The International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) in Afghanistan implements Flow…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
   "region": "Asia"
  },
  {
