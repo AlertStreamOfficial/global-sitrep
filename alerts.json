@@ -1,5 +1,70 @@
 [
  {
+  "feed": "aj-all",
+  "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+  "time": "2026-12-23T19:10:14+00:00",
+  "brief": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
+  "ai_summary": "Palestinian citizens of Israel are reportedly facing racist attacks, threats, and intimidation from pro-Netanyahu protesters, as described in an article titled \"The 'Arab Hunt': Palestinians targeted amid pro-Netanyahu protests.\" The excerpt states that these incidents involve Palestinian citizens of Israel being targeted during the protests.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Navy schedules bombing exercises in Ocala National Forest for Dec. 29 - WFTV",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wftv.com/news/local/navy-schedules-bombing-exercises-ocala-national-forest-dec-29/4ARCL6S4I5G4NP5AZGZCHSFHC4/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw04b1PgltbHVzjwYD8nwb14",
+  "time": "2026-12-23T19:10:05+00:00",
+  "brief": "The U.S. Navy will conduct inert bombing exercises at the Pinecastle Range Complex in Ocala National Forest on Dec. 29. Here's what to know.",
+  "ai_summary": "The U.S. Navy will conduct inert bombing exercises on December 29 at the Pinecastle Range Complex in Ocala National Forest. The article's excerpt indicates that additional details about the exercises are provided in the full report.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+  "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
+  "time": "2026-12-23T19:01:05+00:00",
+  "brief": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
+  "ai_summary": "England seamer Ollie Robinson has risen to the top of the ICC Test bowling rankings, replacing Mitchell Starc in the world number one spot. Robinson described the achievement as \"surreal.\"",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+  "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
+  "time": "2026-12-23T18:55:34+00:00",
+  "brief": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
+  "ai_summary": "Elon Musk, described as the world's richest man and SpaceX CEO, has increased his wealth by $203 billion in 2026. His",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US new home sales hit four-year low amid mortgage rate spike",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
+  "time": "2026-12-23T18:53:07+00:00",
+  "brief": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
+  "ai_summary": "US new home sales have fallen to a four-year low amid a spike in mortgage rates. Sales declined in the Northeast, West, and South but rose in the Midwest, reflecting regional disparities in the housing market.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
@@ -784,6 +849,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Petrol bombs hurled at food minister's ancestral home in Manikganj | The Business Standard",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-food-ministers-ancestral-home-manikganj-1639931&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3er1mKM7ur90HGsBiH0p4V",
+  "time": "2026-12-23T15:21:27+00:00",
+  "brief": "One device explodes, setting the veranda roof on fire, while police recover another unexploded petrol bomb from the scene.",
+  "ai_summary": "Petrol bombs were thrown at the ancestral home of Bangladesh's food minister in Manikganj, according to a report from The Business Standard. One device exploded and set the veranda roof on fire, while police recovered another unexploded petrol bomb at the scene.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Kuwait arrests two suspects over Islamic State, al Qaeda plots | Reuters",
   "url": "https://www.google.com/url?rct=j&sa=t&url=http://mobile.reuters.com/world/middle-east/kuwait-arrests-two-suspects-over-islamic-state-al-qaeda-plots-2026-12-23/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0MGaGyWTHUmNSpSZKyNC0V",
   "time": "2026-12-23T15:20:05+00:00",
@@ -1446,19 +1524,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Jake Paul and his titanium jaw ready for boxing return",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
-  "time": "2026-12-23T13:19:08+00:00",
-  "brief": "Jake Paul has said he will quit boxing if he loses Thursday’s fight against Cedric Doumbe of France.",
-  "ai_summary": "Jake Paul is",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Nord-Kivu – rapport de situation #12, 30 novembre 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-nord-kivu-rapport-de-situation-12-30-novembre-2026",
@@ -1486,19 +1551,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Cooper Flagg leads Mavericks past Warriors as Stephen Curry misses out",
-  "url": "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss",
-  "time": "2026-12-23T13:10:46+00:00",
-  "brief": "Veterans Stephen Curry, Draymond Green, Al Horford all rest for Warriors as Cooper Flagg nets 29 points for Mavericks.",
-  "ai_summary": "The Dallas Mavericks defeated the Golden State Warriors, with Cooper Flagg",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Ukraine war latest: Armed drones 'targeted Serbian explosives factory on Russia's orders'",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/ukraine-war-latest-ceasefire-putin-moscow-zelenskyy-live-kyiv-12541713&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0gOz_P_dZbRW_QkSJL2Jjl",
@@ -1510,19 +1562,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Japan’s Akira Santillan given record seven-year tennis doping ban",
-  "url": "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss",
-  "time": "2026-12-23T13:10:37+00:00",
-  "brief": "The ban expires in December 2033 and is the largest suspension given by the ITIA for anti-doping violations.",
-  "ai_summary": "Japanese tennis player Akira Santillan has been given a record seven-year doping ban. The suspension expires in December 2033 and is the",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Japan",
-  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -1606,21 +1645,6 @@
    "REGIONAL"
   ],
   "country": "Bangladesh",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-  "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-  "time": "2026-12-23T12:58:12+00:00",
-  "brief": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
-  "ai_summary": "Nepal has received the bod",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Nepal",
   "region": "Asia"
  },
  {
@@ -1716,6 +1740,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "Bomb -like object explodes near Paltan traffic police box - New Age",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newagebd.net/post/law-order/328182/bomb-like-object-explodes-near-paltan-traffic-police-box&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2w0ZzXUxfE-Nt0pydwt3ff",
+  "time": "2026-12-23T12:19:53+00:00",
+  "brief": "A bomb -like object exploded near a traffic police box at Paltan intersection in Dhaka, setting a parked motorcycle on fire.",
+  "ai_summary": "A bomb-like object exploded near a traffic police box at the Paltan intersection in Dhaka, according to a New Age report. The blast set a parked motorcycle on fire.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "thn",
   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
@@ -1781,20 +1818,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "cisa",
-  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-  "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-  "time": "2026-12-23T12:00:00+00:00",
-  "brief": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy…",
-  "ai_summary": "CISA added",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "thn",
@@ -2007,32 +2030,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Tehran vows 'painful revenge' after US strike kills three Iranians inside Iraq - The Guardian",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0ZmLli8om0xViT1C4vTNOP",
-  "time": "2026-12-23T08:57:35+00:00",
-  "brief": "A day earlier, two Iranians – one linked to Iran's alleged chemical weapons programme – were killed in a car bombing in Iran. No one has claimed ...",
-  "ai_summary": "Tehran",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Bomb kills marine and wounds another outside southern Philippines church | The Star",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/bomb-kills-marine-and-wounds-another-outside-southern-philippines-church&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Tzmkhm1F09XH70DGbuXBg",
-  "time": "2026-12-23T08:39:33+00:00",
-  "brief": "COTABATO, Philippines: An improvised bomb exploded outside a Catholic church in a southern Philippine city Tuesday night (Dec 22), ...",
-  "ai_summary": "An improvised bomb exploded outside a Catholic church in a southern Philippine city on Tuesday night, December 22, according to the excerpt. The headline reports that the blast killed a marine and wounded another person.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Philippines",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
@@ -2044,19 +2041,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Man arrested after bomb scare at Victoria Police headquarters - SMH",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.smh.com.au/national/man-arrested-after-bomb-scare-at-victoria-police-headquarters-20261223-p61okj.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0eM4482HdHixXAUPF9zYRL",
-  "time": "2026-12-23T08:29:56+00:00",
-  "brief": "A man has been arrested after a bomb scare sent the Victoria Police headquarters into lockdown.",
-  "ai_summary": "A man has been arrested after a bomb scare placed the Victoria Police headquarters in lockdown. No further details about the incident are available in the headline or excerpt.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -3205,20 +3189,6 @@
  },
  {
   "feed": "cisa",
-  "title": "Netis Systems MW5360",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-  "time": "2026-12-17T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360…",
-  "ai_summary": "Netis Systems MW5360 is affected by a vulnerability that, if successfully exploited, could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The excerpt indicates that specific versions of the MW5360 are affected, but the list is truncated and the excerpt does not identify them.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "cisa",
   "title": "Oxford Instruments Imaris Viewer",
   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
   "time": "2026-12-17T12:00:00+00:00",
@@ -3230,6 +3200,20 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Netis Systems MW5360",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+  "time": "2026-12-17T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360…",
+  "ai_summary": "Netis Systems MW5360 is affected by a vulnerability that, if successfully exploited, could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The excerpt indicates that specific versions of the MW5360 are affected, but the list is truncated and the excerpt does not identify them.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "China",
+  "region": "Asia"
  },
  {
   "feed": "cisa",
@@ -3285,6 +3269,20 @@
    "CYBER"
   ],
   "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens Private Mendix Platform",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
   "region": "Europe"
  },
  {
@@ -3359,20 +3357,6 @@
  },
  {
   "feed": "cisa",
-  "title": "Siemens Polarion",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.…",
-  "ai_summary": "Siemens reports that Polarion versions before V2512 are affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service, or execute arbitrary code. The company has released a new version for Polarion V2506 and recommends updating to the latest version.",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
   "title": "Siemens Tecnomatix Plant Simulation",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
   "time": "2026-12-15T12:00:00+00:00",
@@ -3434,6 +3418,20 @@
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
   "ai_summary": "Siemens reported a vulnerability in its debsbom product, where improper checksum verification in the download functionality could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source files.",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens Polarion",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.…",
+  "ai_summary": "Siemens reports that Polarion versions before V2512 are affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service, or execute arbitrary code. The company has released a new version for Polarion V2506 and recommends updating to the latest version.",
   "tags": [
    "SURGE",
    "CYBER"
