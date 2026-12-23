@@ -1,11 +1,38 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+  "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+  "time": "2026-12-23T01:08:42+00:00",
+  "brief": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T01:08:35+00:00",
   "brief": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
   "ai_summary": "Democrats have vowed to block the reported s",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "SpaceX completes historic double-catch of orbital rocket",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+  "time": "2026-12-23T00:47:26+00:00",
+  "brief": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+  "ai_summary": "",
   "tags": [
    "SURGE"
   ],
@@ -649,7 +676,7 @@
   "title": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
   "time": "2026-12-22T20:01:27+00:00",
-  "brief": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+  "brief": "Eisenkot met Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
   "ai_summary": "Israeli Prime Minister Eisenkot is set to meet President Trump,",
   "tags": [
    "SURGE"
@@ -820,20 +847,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-  "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-  "time": "2026-12-22T19:15:10+00:00",
-  "brief": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
-  "ai_summary": "A top International Criminal Court official has urged states to act \"now\" to protect the court against US sanctions. According to the excerpt, the ICC is pushing to shift financial systems away from the US dollar to safeguard its work.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Call for Inputs: Assessing the use of mercenaries, mercenary-related actors and private ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ohchr.org/en/calls-for-input/2027/call-inputs-assessing-use-mercenaries-mercenary-related-actors-and-private&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3STlIJMQtcF0AzsDHaMKDv",
@@ -896,20 +909,6 @@
    "CYBER"
   ],
   "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-  "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-  "time": "2026-12-22T18:47:59+00:00",
-  "brief": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United Kingdom",
   "region": "Europe"
  },
  {
@@ -1770,7 +1769,7 @@
   "url": "https://reliefweb.int/report/lebanon/lebanon-mobility-snapshot-round-121-22-december-2026",
   "time": "2026-12-22T14:04:42+00:00",
   "brief": "Country: Lebanon Source: International Organization for Migration Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The International Organization for Migration published Round 121",
   "tags": [
    "CONFLICT",
    "REGIONAL"
