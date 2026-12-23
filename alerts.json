@@ -1,17 +1,45 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-23T00:27:13+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+  "ai_summary": "A flood in Italy, under a green alert, began on 17/12/2026 and lasted until 22/12/2026 according to the last update. The flood caused 0 deaths and displaced 3 people.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Tonga | NEOC Situation Report 13: National Drought Response 2026",
   "url": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-13-national-drought-response-2026",
   "time": "2026-12-23T00:23:17+00:00",
   "brief": "Country: Tonga Source: Government of Tonga Please refer to the attached file. Response Highlights Tongatapu Water Distribution NDRMO continues to facilitate free water trucking services to communities and households, with recipients bearing only the cost of the water supplied.…",
-  "ai_summary": "",
+  "ai_summary": "The Government of",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": "Tonga",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+  "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+  "time": "2026-12-23T00:18:25+00:00",
+  "brief": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+  "ai_summary": "Russian strikes hit Kyiv and Zaporizhzhia in Ukraine ahead of a planned Christmas ceasefire. Officials report one person was killed in a ballistic missile attack on Kyiv and six others were hurt or killed in strikes on Zaporizhzhia.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -912,19 +940,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-  "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
-  "time": "2026-12-22T18:34:17+00:00",
-  "brief": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Bangladesh reports multiple crude bomb zttacks, Police launches Investigations",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://newsonair.gov.in/bangladesh-reports-multiple-crude-bomb-zttacks-police-launches-investigations/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0P3L99QNm8VHo0KvPUDKFt",
@@ -1266,20 +1281,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-22T16:37:10+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-  "ai_summary": "A flood in Italy, under a green alert, began on 17/12/2026 and lasted until 22/12/2026 according to the last update. The flood caused 0 deaths and displaced 3 people.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Gaza's children survive Israeli bombing , only to face death from cold, inadequate shelter",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.saba.ye/en/news3865712.htm&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2X08nZDnCuzSw785Wv0wCz",
@@ -1594,7 +1595,7 @@
   "url": "https://reliefweb.int/report/world/unhcr-mmc-collaboration-stronger-evidence-better-protection-along-routes",
   "time": "2026-12-22T15:03:10+00:00",
   "brief": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. The UN Refugee Agency (UNHCR) and the Mixed Migration Centre (MMC) are working together to build a richer, route -level understanding of mixed movements.",
-  "ai_summary": "",
+  "ai_summary": "The UN Refugee Agency (UN",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1729,7 +1730,7 @@
   "url": "https://reliefweb.int/report/sudan/dtm-sudan-displacement-and-return-snapshot-update-12-21-december-2026",
   "time": "2026-12-22T14:03:23+00:00",
   "brief": "Countries: Sudan, Central African Republic, Chad, Egypt, Ethiopia, Libya, South Sudan, Uganda Source: International Organization for Migration Please refer to the attached file. The Sudan Displacement and Return Snapshot includes information on internally displaced persons…",
-  "ai_summary": "",
+  "ai_summary": "The International Organization for Migration (IOM) published Update 12 of its DTM Sudan",
   "tags": [
    "CONFLICT",
    "REGIONAL"
