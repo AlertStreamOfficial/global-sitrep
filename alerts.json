@@ -1,5 +1,18 @@
 [
  {
+  "feed": "aj-all",
+  "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+  "time": "2026-12-23T00:33:28+00:00",
+  "brief": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+  "ai_summary": "The International Monetary Fund has approved a $2 billion loan for Senegal. Despite this approval, more than 800 Olympic workers in the country remain unpaid.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Senegal",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
@@ -26,6 +39,20 @@
   ],
   "country": "Tonga",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+  "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+  "time": "2026-12-23T00:18:25+00:00",
+  "brief": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+  "ai_summary": "Officials report that one person was killed in a ballistic missile attack on Kyiv and six others were hurt in strikes on Zaporizhzhia, as Russia pounds both Ukrainian cities ahead of a Christmas ceasefire. The excerpt does not specify the timing or details of the ceasefire itself.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -85,7 +112,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+  "title": "Trump confirms deal to sell historic property near White House to his library foundation",
   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-22T23:41:27+00:00",
   "brief": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
@@ -899,20 +926,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-  "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
-  "time": "2026-12-22T18:38:08+00:00",
-  "brief": "The former president has suggested he could be arrested too after several of his allies were detained.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Ayodhya Terrorist Attack , Balraj Bhati Encounter, and the Terror of Mukhtar-Brijesh in Banaras: C...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D-GRmlz7wXGI&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw21r1ymowUsxJnQeU9RDdQi",
@@ -924,19 +937,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-  "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
-  "time": "2026-12-22T18:34:17+00:00",
-  "brief": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1725,6 +1725,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "From regular work to irregular onward movement: Labour migration, readmission and secondary movement routes in Bosnia and Herzegovina and the Western Balkans region",
+  "url": "https://reliefweb.int/report/bosnia-and-herzegovina/regular-work-irregular-onward-movement-labour-migration-readmission-and-secondary-movement-routes-bosnia-and-herzegovina-and-western-balkans-region",
+  "time": "2026-12-22T14:03:43+00:00",
+  "brief": "Countries: Bosnia and Herzegovina, Bangladesh, China, India, Nepal, Pakistan, World Source: International Organization for Migration Please refer to the attached file. This report seeks to better understand the ways in which regular labour migration and mixed movements…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Bosnia and Herzegovina",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
   "title": "DTM Sudan Displacement and Return Snapshot - Update 12 (21 December 2026)",
   "url": "https://reliefweb.int/report/sudan/dtm-sudan-displacement-and-return-snapshot-update-12-21-december-2026",
   "time": "2026-12-22T14:03:23+00:00",
@@ -1743,26 +1757,12 @@
   "url": "https://reliefweb.int/report/somalia/somalia-emergency-trend-tracking-ett-16-districts-assessed-week-25-12-16-december-2026",
   "time": "2026-12-22T14:03:07+00:00",
   "brief": "Country: Somalia Source: International Organization for Migration Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The International Organization for Migration (IOM) published an Emergency Trend Tracking (ETT) report on Somalia covering 16 districts ass",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": "Somalia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan Winterization Guidance November 2026",
-  "url": "https://reliefweb.int/report/sudan/sudan-winterization-guidance-november-2026",
-  "time": "2026-12-22T14:02:47+00:00",
-  "brief": "Country: Sudan Source: Shelter Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
   "region": "Africa"
  },
  {
