@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-  "url": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
-  "time": "2026-12-23T09:11:30+00:00",
-  "brief": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "Gender Alert: Registration, Access, Funding and Related Operational Constraints Affecting Women-led and Women-Rights Organisations in Sudan",
   "url": "https://reliefweb.int/report/sudan/gender-alert-registration-access-funding-and-related-operational-constraints-affecting-women-led-and-women-rights-organisations-sudan",
@@ -488,10 +475,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+  "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
   "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
   "time": "2026-12-23T06:07:12+00:00",
-  "brief": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways.",
+  "brief": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting down bridges and highways.",
   "ai_summary": "Supporters of",
   "tags": [
    "SURGE"
@@ -613,7 +600,7 @@
   "url": "https://reliefweb.int/report/world/food-nutrition-security-update-december-2026",
   "time": "2026-12-23T04:53:14+00:00",
   "brief": "Countries: World, Algeria, Bangladesh, Bhutan, Bolivia (Plurinational State of), Burkina Faso, Central African Republic, Chad, Democratic Republic of the Congo, Ecuador, Ethiopia, Guatemala, Haiti, India, Indonesia, Jordan, Kazakhstan, Kenya, Lebanon, Libya, Malawi, Mali,…",
-  "ai_summary": "",
+  "ai_summary": "A December 2026 update on food and nutrition security",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1065,6 +1052,19 @@
   ],
   "country": "Brazil",
   "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+  "time": "2026-12-23T00:33:28+00:00",
+  "brief": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+  "ai_summary": "The International Monetary Fund has approved a $2bn loan for Senegal. Yet more than 800 Olympic workers in the country are still waiting to be paid.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Senegal",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
