@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+  "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T01:08:35+00:00",
+  "brief": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+  "ai_summary": "Democrats have vowed to block the reported s",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
   "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
@@ -111,17 +124,17 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-  "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T23:41:27+00:00",
-  "brief": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-  "ai_summary": "Democrats have vowed to block the reported s",
+  "feed": "ga-terror",
+  "title": "'The Sopranos' actor Richard Portnow dies by suicide at 79 - Modern Ghana",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.modernghana.com/videonews/abc/1/776730&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2bcQoPP_-m1WFpZTaFjYgH",
+  "time": "2026-12-22T23:58:38+00:00",
+  "brief": "Ballistic missile attack in Kyiv leaves at least five injured, mayor says.",
+  "ai_summary": "",
   "tags": [
-   "SURGE"
+   "TERRORISM"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Ghana",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1711,6 +1724,34 @@
  },
  {
   "feed": "reliefweb",
+  "title": "Ukraine — General Population Survey — Methodological Note (December 2026)",
+  "url": "https://reliefweb.int/report/ukraine/ukraine-general-population-survey-methodological-note-december-2026",
+  "time": "2026-12-22T14:05:00+00:00",
+  "brief": "Country: Ukraine Source: International Organization for Migration Please refer to the attached file. On 24 February 2022, the Russian Federation launched its full-scale invasion of Ukraine, triggering an unprecedented humanitarian crisis. In response, on 9 March 2022, the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Kazakhstan — Migration Situation Report 14 (January – June 2026)",
+  "url": "https://reliefweb.int/report/kazakhstan/kazakhstan-migration-situation-report-14-january-june-2026",
+  "time": "2026-12-22T14:04:51+00:00",
+  "brief": "Countries: Kazakhstan, Kyrgyzstan, Russian Federation, Tajikistan, Turkmenistan, Uzbekistan Source: International Organization for Migration Please refer to the attached file. The biannual report is developed by combining secondary data obtained from different sources, including…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Kazakhstan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
   "title": "SUDAN Shelter and NFI Cluster Cash and Voucher Assistance Guidelines",
   "url": "https://reliefweb.int/report/sudan/sudan-shelter-and-nfi-cluster-cash-and-voucher-assistance-guidelines-0",
   "time": "2026-12-22T14:04:49+00:00",
@@ -1736,34 +1777,6 @@
   ],
   "country": "Lebanon",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Niger: Suivi des urgences (ETT) - Période de collecte : du 25 au 28 novembre 2026",
-  "url": "https://reliefweb.int/report/niger/niger-suivi-des-urgences-ett-periode-de-collecte-du-25-au-28-novembre-2026",
-  "time": "2026-12-22T14:04:32+00:00",
-  "brief": "Country: Niger Source: International Organization for Migration Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Niger",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Bangladesh: Migration Journeys and Return Experiences — Bangladeshi Returnees from Libya, Insights from Bangladeshi Returnees from Libya through IOM-Assisted Voluntary Return between 2024-2025",
-  "url": "https://reliefweb.int/report/libya/bangladesh-migration-journeys-and-return-experiences-bangladeshi-returnees-libya-insights-bangladeshi-returnees-libya-through-iom-assisted-voluntary-return-between-2024-2025",
-  "time": "2026-12-22T14:04:20+00:00",
-  "brief": "Countries: Libya, Bangladesh Source: International Organization for Migration Please refer to the attached file. Libya remains an important destination and transit country for Bangladeshi migrants. While some migrants travel to Libya seeking employment opportunities, others use…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2663,19 +2676,6 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Afghanistan: Suicide car bombing injures foreign troops | Middle East News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.yenisafak.com/world/afghanistan-suicide-car-bombing-injures-foreign-troops-2793702&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1yF5Bpff8H-0dK0eRNh4Ri",
-  "time": "2026-12-21T13:07:57+00:00",
-  "brief": "At least four Romanian soldiers have been wounded in a Taliban-claimed suicide car bombing in southern Afghanistan on Friday, officials said. ... attack ...",
-  "ai_summary": "At least four Romanian soldiers were wounded in a suicide car bombing in southern Afghanistan on Friday, according to officials. The Taliban claimed responsibility for the attack.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
