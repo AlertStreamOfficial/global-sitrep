@@ -1,6 +1,20 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Afghanistan: Winterization Response Dashboard (As of 15 December 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-winterization-response-dashboard-15-december-2026",
+  "time": "2026-12-23T10:04:04+00:00",
+  "brief": "Country: Afghanistan Sources: CCCM Cluster, Housing, Land, and Property Area of Responsibility, International Organization for Migration, Shelter Cluster, UN High Commissioner for Refugees Please refer to the attached Infographic. Afghanistan Winterization Response Dashboard…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Myanmar Humanitarian Access Snapshot - November 2026",
   "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-access-snapshot-november-2026",
   "time": "2026-12-23T09:54:25+00:00",
@@ -33,7 +47,7 @@
   "url": "https://reliefweb.int/report/namibia/strengthening-health-security-through-law-namibia-advances-implementation-international-health-regulations",
   "time": "2026-12-23T09:48:49+00:00",
   "brief": "Country: Namibia Source: World Health Organization When a public health threat emerges, who is responsible to report? Who is the mandated authority to intervene, and how can different sectors work together to protect communities? These are among the critical questions Namibia is…",
-  "ai_summary": "",
+  "ai_summary": "Namibia is advancing its implementation of the International Health Regulations to strengthen health security through legal frameworks, according to a World Health Organization report. The excerpt raises key questions about who must report public health threats, who holds the authority to intervene, and how different sectors can collaborate to protect communities.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -61,7 +75,7 @@
   "url": "https://reliefweb.int/report/yemen/who-strengthens-preparedness-public-health-emergencies-nine-points-entry-yemen",
   "time": "2026-12-23T09:44:46+00:00",
   "brief": "Country: Yemen Source: World Health Organization 22 December 2026, Aden, Yemen – The World Health Organization (WHO), with funding from the Pandemic Fund and in coordination with Yemen’s Ministry of Public Health and Population, is supporting efforts to strengthen public health…",
-  "ai_summary": "",
+  "ai_summary": "On 22 December 2026 in Aden, Yemen, the World",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -96,6 +110,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+  "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T09:34:19+00:00",
+  "brief": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Kenya",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -812,20 +839,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Cabo Verde: Cape Verde | Floods: Operation Update #4 (MDRCV005)",
-  "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-operation-update-4-mdrcv005",
-  "time": "2026-12-23T04:14:43+00:00",
-  "brief": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. A. SITUATION ANALYSIS Through this Operations Update, the Cruz Vermelha de Cabo Verde (CVCV), with the support of the IFRC, requests a four-month…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cabo Verde",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2878,20 +2891,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-  "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-20T00:16:54+00:00",
-  "brief": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-  "ai_summary": "Th",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
