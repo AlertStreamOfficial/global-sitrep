@@ -56,6 +56,19 @@
  },
  {
   "feed": "aj-all",
+  "title": "Israeli attacks kill at least four people in Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+  "time": "2026-12-23T10:39:05+00:00",
+  "brief": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
+  "ai_summary": "Israeli attacks have killed at least four people in Gaza, according to the report. Hamas has accused the US-led Board of Peace of ignoring the killings, while Israel has demanded that Hamas disarm within three months.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
   "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
   "time": "2026-12-23T10:27:45+00:00",
@@ -1035,19 +1048,6 @@
   "time": "2026-12-23T02:55:49+00:00",
   "brief": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
   "ai_summary": "The UN World Meteorological",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-  "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-  "time": "2026-12-23T02:55:23+00:00",
-  "brief": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
-  "ai_summary": "",
   "tags": [
    "SURGE"
   ],
