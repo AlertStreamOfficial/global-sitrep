@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+  "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T23:35:36+00:00",
+  "brief": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+  "ai_summary": "Blizzard warnings are in place across large parts of the central United States, while the southern US faces the threat of flash flooding and tornadoes. The severe weather is occurring on the busiest travel day before Christmas.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
@@ -11,6 +25,21 @@
    "REGIONAL"
   ],
   "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+  "time": "2026-12-23T23:23:27+00:00",
+  "brief": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+  "ai_summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes carried out ahead of an agreed-upon ceasefire. The headline ties these strikes to a Christmas ceasefire, though the excerpt does not provide further details about its terms or timing.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Russia",
   "region": "Europe"
  },
  {
@@ -142,20 +171,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-  "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T22:16:20+00:00",
-  "brief": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-  "ai_summary": "Blizzard warnings are in place across large parts of the central United States, while the southern US faces the threat of flash flooding and tornadoes. The severe weather is occurring on the busiest travel day before Christmas.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -876,19 +891,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-  "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-  "time": "2026-12-23T18:27:32+00:00",
-  "brief": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Chile",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
