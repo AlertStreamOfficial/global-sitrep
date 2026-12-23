@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+  "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+  "time": "2026-12-23T17:40:49+00:00",
+  "brief": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+  "ai_summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. The headline states that DigiCert and Barnes & Noble sites were compromised in order to steal credit cards.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Israeli Soldier Dies by Suicide as 2026 Toll Rises to 16-Year High - Israel News - Haaretz",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.haaretz.com/israel-news/2026-12-23/ty-article/.premium/israeli-soldier-dies-by-suicide-as-2026-toll-rises-to-16-year-high/000001a2-a2f0-df37-aff6-bbf27e9c0000&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3I9bm6ZZZH3tPDYxkzoD7J",
@@ -2736,19 +2749,6 @@
   ],
   "country": "Canada",
   "region": "North America"
- },
- {
-  "feed": "bleeping",
-  "title": "Yazio data breach exposes personal data of 26.5 million users",
-  "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-  "time": "2026-12-21T23:00:16+00:00",
-  "brief": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-  "ai_summary": "Calorie-tracking app Yazio suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. The excerpt does not provide further details about the breach, its cause, or its timing.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
