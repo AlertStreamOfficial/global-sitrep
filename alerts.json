@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Sudan CWG HNRP 2027-MPCA- CVA Overview",
+  "url": "https://reliefweb.int/report/sudan/sudan-cwg-hnrp-2027-mpca-cva-overview",
+  "time": "2026-12-23T15:55:26+00:00",
+  "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
@@ -11,34 +25,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran’s strategy for a wider war and building economic resilience",
-  "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-  "time": "2026-12-23T15:43:05+00:00",
-  "brief": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
-  "ai_summary": "Tehran is expanding its military deterrence capabilities while restructuring its economy to withstand US sanctions. The article's headline frames this as Iran's strategy for a wider war and for building economic resilience.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-  "url": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-  "time": "2026-12-23T15:35:54+00:00",
-  "brief": "England forward's house on London's outskirts burgled while playing game against Aston Villa in Premier League.",
-  "ai_summary": "Chelsea forward Cole Palmer's house on the outskirts of London was burgled while he was playing in a Premier League match against Aston Villa. The England forward was away at the game when the break-in occurred.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -269,6 +255,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: Ayiti: Patnè imanitè yo lanse yon apèl pou 60.1 milyon dola ameriken pou ede fanmi ki bloke ak famni ki deplase nan Kafou",
+  "url": "https://reliefweb.int/report/haiti/ayiti-patne-imanite-yo-lanse-yon-apel-pou-601-milyon-dola-ameriken-pou-ede-fanmi-ki-bloke-ak-famni-ki-deplase-nan-kafou",
+  "time": "2026-12-23T14:22:51+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Pòtoprens, 23 desanm 2026 – Patnè imanitè yo lanse jodi a yon Plan Repons Ijans ki mande 60,1 milyon dola ameriken pou bay 184 000 moun vyolans yo afekte nan komin…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "reliefweb",
@@ -634,7 +634,7 @@
   "url": "https://reliefweb.int/report/republic-north-macedonia/north-macedonian-municipalities-strengthen-disaster-and-extreme-heat-preparedness-through-mcr2030-workshop",
   "time": "2026-12-23T13:03:52+00:00",
   "brief": "Country: the Republic of North Macedonia Source: UN Office for Disaster Risk Reduction Skopje, 14–15 December 2026 – Municipal representatives from across North Macedonia came together for a two-day workshop to assess local disaster resilience capacities and strengthen…",
-  "ai_summary": "",
+  "ai_summary": "Municipal representatives from across North Macedon",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1062,20 +1062,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: Forum des ONGI RDC: Humanitarian access and civilian protection must be guaranteed in South Kivu (December 18th 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/forum-des-ongi-rdc-humanitarian-access-and-civilian-protection-must-be-guaranteed-south-kivu-december-18th-2026",
-  "time": "2026-12-23T11:20:44+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Forum des ONGI en RDC Please refer to the attached file. The International NGO Forum in the DRC (FONGI) is deeply concerned by the escalation of hostilities in South Kivu Province, in the eastern Democratic Republic of the Congo.…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Marine killed, another wounded in bombing in southern Philippines - US Muslims",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.usmuslims.com/marine-killed-another-wounded-in-bombing-in-southern-philippines-388925h.htm&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw06UNQILC_FgI5zrzULAnlf",
@@ -1086,20 +1072,6 @@
    "TERRORISM"
   ],
   "country": "Philippines",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Cambodia Situation Report No.3 (El Nino 2026-2027 Preparedness), December 2026",
-  "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
-  "time": "2026-12-23T11:11:41+00:00",
-  "brief": "Country: Cambodia Source: UN Children's Fund Please refer to the attached file. SITUATION HIGHLIGHTS: Historical data and forecast The World Meteorological Organization’s (WMO) latest seasonal outlook projects El Niño to peak in December – January, but its impact will continue…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cambodia",
   "region": "Asia"
  },
  {
@@ -1385,6 +1357,20 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+  "time": "2026-12-23T09:22:23+00:00",
+  "brief": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+  "ai_summary": "Russia launched deadly strikes on Kyiv and Zaporizhzhia, killing civilians and devastating residential areas, according to the report. The attacks took place ahead of a Christmas ceasefire.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Lone-actor terrorism in Canada driven by isolation likely to persist, historian says",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://ground.news/article/lone-actor-terrorism-in-canada-driven-by-isolation-likely-to-persist-historian-says&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0gEidpVy0ihSYjofsd2VCZ",
@@ -1409,6 +1395,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+  "url": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+  "time": "2026-12-23T09:11:30+00:00",
+  "brief": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
