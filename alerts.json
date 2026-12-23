@@ -13,6 +13,20 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+  "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T16:54:36+00:00",
+  "brief": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+  "ai_summary": "Finnish officials said an unmanned object that crossed the eastern border with Russia was shot down. They said it was likely an unmanned aircraft or missile but would not say whether it had been fired from Russia.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Finland",
+  "region": "Europe"
+ },
+ {
   "feed": "thn",
   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -148,7 +162,7 @@
   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
   "time": "2026-12-23T16:09:00+00:00",
   "brief": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it…",
-  "ai_summary": "",
+  "ai_summary": "A critical fla",
   "tags": [
    "CYBER"
   ],
@@ -2246,19 +2260,6 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-  "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T18:05:19+00:00",
-  "brief": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-  "ai_summary": "Johannesburg's mayor has cut services to the Nigerian diplomatic mission over an unpaid bill. The city is cash-strapped, with less than 14 days of operating cash, and faces pressure to raise revenue.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
@@ -2283,21 +2284,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Houthis and Yemen government trade blame after strike kills 17",
-  "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T17:11:51+00:00",
-  "brief": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-  "ai_summary": "A strike that killed 17 people has prompted the Houthis and the Yemen government to blame each other. The Houthis say",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2417,20 +2403,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Iran blames US for deadly drone strike in Iraq",
-  "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T12:47:13+00:00",
-  "brief": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-  "ai_summary": "Iran has accused the US of carrying out a drone strike on a car in southern Iraq on Monday that killed three Iranians and an Iraqi. The US has not yet publicly responded to the accusation.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
