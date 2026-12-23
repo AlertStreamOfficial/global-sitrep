@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+  "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+  "time": "2026-12-23T20:56:29+00:00",
+  "brief": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
@@ -19,7 +32,7 @@
   "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
   "time": "2026-12-23T20:29:35+00:00",
   "brief": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
-  "ai_summary": "",
+  "ai_summary": "A drone strike near Baghdad killed the commander of an Iran-aligned Iraqi armed group. The article's headline asks whether Iran's influence in the Middle East is waning, but the excerpt does not address that question.",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -94,6 +107,19 @@
   ],
   "country": "Ghana",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Potential bomb cyclone could slam millions along the East Coast as 2026 comes to a close",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0-JCIUt8Q7VdRHsVE_Cs9F",
+  "time": "2026-12-23T20:01:11+00:00",
+  "brief": "A potent coastal low could form off the East Coast Sunday to Tuesday, potentially becoming a bomb cyclone with coastal wind, rain and interior ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1051,7 +1077,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.letemps.ch/en/world/middle-east/live-middle-east-after-deadly-strike-in-iraq-iran-vows-a-decisive-and-severe-response&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0RZGVgk4KJPH9SAHq0SCyQ",
   "time": "2026-12-23T15:53:28+00:00",
   "brief": "... act Tehran described as \"terrorism\". The Iranian foreign ministry \"strongly condemns the terrorist attack perpetrated by American criminals ...",
-  "ai_summary": "",
+  "ai_summary": "Following a deadly str",
   "tags": [
    "TERRORISM"
   ],
@@ -1785,19 +1811,6 @@
   "region": "Africa"
  },
  {
-  "feed": "ga-terror",
-  "title": "Security Service of Ukraine charges 66-year-old in deadly Kyiv car bombing",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://subscription.ukrweekly.com/security-service-of-ukraine-charges-66-year-old-in-deadly-kyiv-car-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3c1gzt2icIesG00j5Yczq_",
-  "time": "2026-12-23T11:03:41+00:00",
-  "brief": "KYIV – The Security Service of Ukraine (SBU), the country's main security agency, has announced charges against a 66-year-old fugitive who it says ...",
-  "ai_summary": "The Security Service of Ukraine",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -2364,19 +2377,6 @@
   "time": "2026-12-22T12:00:00+00:00",
   "brief": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security,…",
   "ai_summary": "Tophant Technology, a Shanghai-based cybersecurity and AI security firm, has detailed the architecture and dual-use safeguards of MopMonk-DS-1.0-Preview, a domain-specific large language model built by its MopMonk AI research unit for offensive security. The headline states that the model lifts DeepSeek's score by 58% on ExploitGym.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-  "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-  "time": "2026-12-22T11:11:31+00:00",
-  "brief": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-  "ai_summary": "Ivanti suspended all of its IT Service Management (ITSM) cloud environments on Monday in response to an AI-powered cyberattack. The attack first affected Ivanti's Washington (WAZ) data center region.",
   "tags": [
    "CYBER"
   ],
