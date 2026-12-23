@@ -13,12 +13,26 @@
   "region": "Middle East"
  },
  {
+  "feed": "bbc-world",
+  "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+  "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T14:08:12+00:00",
+  "brief": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
   "url": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
   "time": "2026-12-23T14:03:45+00:00",
   "brief": "Italy's Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City's title tilt.",
-  "ai_summary": "",
+  "ai_summary": "Manchester City manager Enzo Maresca has defended goalkeeper Gianluigi Donnarumma, who has been under fire ahead of City's upcoming trip to Newcastle. The excerpt states that Donnarumma has made five errors leading directly to goals this season, which could threaten City's title hopes.",
   "tags": [
    "SURGE"
   ],
@@ -37,6 +51,19 @@
   ],
   "country": "Argentina",
   "region": "South America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timeslive.co.za/news/world/2026-12-23-pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1o4eu8BmUaq-ZDDrq_nT0L",
+  "time": "2026-12-23T13:58:35+00:00",
+  "brief": "The strike comes a day after Pakistan's military said it had evidence of Afghanistan's involvement in a December 4 attack ... Suicide bombing at police ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "bleeping",
@@ -133,6 +160,19 @@
   "region": "Europe"
  },
  {
+  "feed": "ga-terror",
+  "title": "Ukrainian journalists identify Russian Su-34 pilots who launched glide bombs at Kharkiv oblast",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://gwaramedia.com/en/ukrainian-journalists-identify-russian-su-34-pilots-who-launched-glide-bombs-at-kharkiv-oblast/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0bP7t69Kz7z6sEctcfEtx-",
+  "time": "2026-12-23T13:32:06+00:00",
+  "brief": "Around that same time, Ukrainian monitoring channels talked about a Russian airstrike in the Kharkiv oblast. “One of the aerial bombs hit an apartment ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
@@ -224,6 +264,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Ukraine war latest: Armed drones 'targeted Serbian explosives factory on Russia's orders'",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/ukraine-war-latest-ceasefire-putin-moscow-zelenskyy-live-kyiv-12541713&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0gOz_P_dZbRW_QkSJL2Jjl",
+  "time": "2026-12-23T13:10:40+00:00",
+  "brief": "The first of three ceasefires between Russia and Ukraine for the Christmas period is set to begin tonight - hours after missile and drone strikes ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -390,6 +443,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "12 DEAD in Pakistan Airstrikes; Taliban Accuses Islamabad of BOMBING Afghan Homes",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DbCnvBpZgw7c&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3gk6IBPsn5CtVd2RacCi_l",
+  "time": "2026-12-23T12:10:58+00:00",
+  "brief": "Tensions between Afghanistan and Pakistan have escalated after Afghan Taliban officials accused Pakistan of carrying out overnight airstrikes in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
   "feed": "thn",
   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
@@ -514,6 +580,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Marine killed, another wounded in bombing in southern Philippines - Anadolu Ajansı",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://aa.com.tr/en/asia-pacific/marine-killed-another-wounded-in-bombing-in-southern-philippines/4168501&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw02MvVsXsCGeDsuxaI7_6Wy",
+  "time": "2026-12-23T11:40:31+00:00",
+  "brief": "A Philippine marine was killed and another wounded in a bombing outside a Catholic church in the southern Philippine city of Cotabato, local ...",
+  "ai_summary": "A Philippine marine was killed and another wounded in a bombing outside a Catholic church in the southern city of Cotabato, according to local officials. The excerpt is truncated, so further details about the attack, such as who was responsible, are not available.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
   "title": "In the Media: Thomas Renard on Risks Posed by AI to European Security",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://icct.nl/multimedia/media-thomas-renard-risks-posed-ai-european-security&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2WZ5Bgb7CTEpkgjCpPJDG6",
   "time": "2026-12-23T11:40:02+00:00",
@@ -605,6 +684,19 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Marine killed, another wounded in bombing in southern Philippines - US Muslims",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.usmuslims.com/marine-killed-another-wounded-in-bombing-in-southern-philippines-388925h.htm&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw06UNQILC_FgI5zrzULAnlf",
+  "time": "2026-12-23T11:12:34+00:00",
+  "brief": "ISLAMABAD (AA) - A Philippine marine was killed and another wounded in a bombing outside a Catholic church in the southern Philippine city of ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -1437,19 +1529,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Southern California kelp forests look like 'a bomb went off' because of El Niño | LAist",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://laist.com/news/climate-environment/southern-california-kelp-forests-el-nino&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw09mcoelok9xc_bGB_QCGR3",
-  "time": "2026-12-23T04:18:33+00:00",
-  "brief": "Record ocean temperatures off the coast are killing kelp at an unprecedented rate. The destruction may be irreversible.",
-  "ai_summary": "Record ocean temperatures off Southern California are killing kelp forests at an unprecedented rate, according to LAist. The article reports that the destruction may be irreversible, and it describes the damage as looking like \"a bomb went off\" and attributes it to El Niño.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Turkey identifies 2nd Ankara suicide bomber",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kuna.net.kw/en/News%3FnewsId%3D2481743&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1JudTNZ8T4PP6GRHqaO14T",
   "time": "2026-12-23T04:01:26+00:00",
@@ -1468,19 +1547,6 @@
   "time": "2026-12-23T03:19:24+00:00",
   "brief": "Iran's Foreign Ministry described the attack in Iraq as a terrorist act and directly blamed the United States. It called on the Iraqi government ...",
   "ai_summary": "Iran's",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Netanyahu is bombing … While Eisenkot discusses the Iran move with Trump, Mossad ... - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DTSGU2mbcNY4&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0CHPr6jQniNW7bYF7Qlf4J",
-  "time": "2026-12-23T03:03:11+00:00",
-  "brief": "Netanyahu bombalıyor: Savaş emrini verdim, tarihler belliydi ama Eisenkot iptal etti… İsrail'de 10 Aralık'taki savaş trafiği ve cinnet hali ...",
-  "ai_summary": "",
   "tags": [
    "TERRORISM"
   ],
@@ -1513,19 +1579,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Hiroshima Archive Update Recreates Atomic Bomb Mushroom Cloud and 'Black Rain' as ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://japannews.yomiuri.co.jp/society/general-news/20261222-365243/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1dC7Uj1L-d2RRCk9c7HCbz",
-  "time": "2026-12-23T01:01:56+00:00",
-  "brief": "Available since 2011, the Hiroshima Archive is an online resource that overlays photographs of atomic bomb survivors onto digital maps and provides ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -1621,19 +1674,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "District attorney weighs felony charges following UMaine bomb scare - News Center Maine",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newscentermaine.com/video/news/local/district-attorney-weighs-felony-charges-following-umaine-bomb-scare/97-3d705afd-e4ab-411e-ba53-c485fe041e60&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3sL6zr-4saE1MN5IGoWCQq",
-  "time": "2026-12-22T23:31:40+00:00",
-  "brief": "The campus was evacuated Thursday after police said a custodian reported a concerning device resembling dynamite. Author: newscentermaine.com.",
-  "ai_summary": "A",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "JCP attack accused attempts suicide in Sabarmati Central Jail | Ahmedabad News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://timesofindia.indiatimes.com/city/ahmedabad/jcp-attack-accused-attempts-suicide-in-sabarmati-central-jail/articleshow/136960987.cms&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3tDMUwBFyidKRo5aOMcGDy",
   "time": "2026-12-22T23:17:42+00:00",
@@ -1665,19 +1705,6 @@
   "time": "2026-12-22T23:12:31+00:00",
   "brief": "JCP attack accused attempts suicide in Sabarmati Central Jail ... Ahmedabad: Kaleem alias Bhaiya, a history-sheeter accused of attacking city crime ...",
   "ai_summary": "Kaleem alias Bhaiya, a history-sheeter accused of attacking a city crime branch official (JCP), reportedly attempted suicide in Sabarmati Central Jail in Ahmedabad. The excerpt is truncated, so further details about the incident are not available.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Hoax bomb forces 250 to evacuate Philadelphia apartment building",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nbcphiladelphia.com/video/news/local/hoax-bomb-forces-250-to-evacuate-philadelphia-apartment-building/4516424/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Oy0orFr_HPydxGDc-kiTD",
-  "time": "2026-12-22T23:06:02+00:00",
-  "brief": "Hoax bomb forces 250 to evacuate Philadelphia apartment building. About 250 people were forced to evacuate a Center City Philadelphia apartment ...",
-  "ai_summary": "About 250 people were forced to evacuate a Center City Philadelphia apartment building after a hoax bomb threat. The excerpt is cut off, so no further details, such as the timing, the cause, or whether any injuries occurred, can be confirmed.",
   "tags": [
    "TERRORISM"
   ],
