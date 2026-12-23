@@ -14,7 +14,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+  "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T07:21:26+00:00",
   "brief": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
@@ -32,7 +32,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.washingtonpost.com/world/2026/12/23/philippines-cotabato-bombing-marine-catholic-church/198c5e5c-fe94-11f1-80de-af242cb53285_story.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3pZslAw3VTYWBE6UCyW7N4",
   "time": "2026-12-23T07:19:59+00:00",
   "brief": "An improvised bomb has exploded outside a Catholic church in a southern Philippine city.",
-  "ai_summary": "",
+  "ai_summary": "An improvised bomb exploded outside a Catholic church in a southern Philippine city, killing one marine and wounding a second. The headline reports the death and injury, but the excerpt does not provide further details about the attack.",
   "tags": [
    "TERRORISM"
   ],
@@ -79,6 +79,34 @@
   ],
   "country": "Mexico",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNRWA Situation Report #241 on the Humanitarian Crisis in the Occupied Palestinian Territory (the Gaza Strip and the West Bank, including East Jerusalem) [EN/AR]",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/unrwa-situation-report-241-humanitarian-crisis-occupied-palestinian-territory-gaza-strip-and-west-bank-including-east-jerusalem-enar",
+  "time": "2026-12-23T06:40:37+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Relief and Works Agency for Palestine Refugees in the Near East Please refer to the attached files. Highlights The Gaza Strip As of 13 December, renewed heavy rainfall and strong winds triggered weather alerts at 597…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "The Philippines Set to Turn Growth into Better Jobs, With World Bank Group Support",
+  "url": "https://reliefweb.int/report/philippines/philippines-set-turn-growth-better-jobs-world-bank-group-support",
+  "time": "2026-12-23T06:32:39+00:00",
+  "brief": "Country: Philippines Source: World Bank MANILA, December 22, 2026 —The World Bank Group today approved two operations to help the Philippines turn its new upper middle-income status into better jobs and lasting prosperity. Together with the recently approved project to build…",
+  "ai_summary": "The World Bank Group approved two operations on December 22, 2026, to help the Philippines convert its new up",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -148,6 +176,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "World: Before the Next Humanitarian Reform, Test the Last Ones",
+  "url": "https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones",
+  "time": "2026-12-23T05:58:26+00:00",
+  "brief": "Countries: World, Iraq, South Sudan, Syrian Arab Republic, Türkiye Source: International Peace Institute December 22, 2026 by Dher Hayo On December 4, 2026, Iraq’s Ministry of Migration and Displacement began sending field teams into displacement sites to establish whether…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
   "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
@@ -188,6 +230,34 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "World: Regional Call to Action: Early Action and Response, Protecting Health and Dignity - Pacific Super El Niño Early Action and Response 2026-2027",
+  "url": "https://reliefweb.int/report/world/regional-call-action-early-action-and-response-protecting-health-and-dignity-pacific-super-el-nino-early-action-and-response-2026-2027",
+  "time": "2026-12-23T05:07:42+00:00",
+  "brief": "Countries: World, Cook Islands, Fiji, Kiribati, Marshall Islands, Micronesia (Federated States of), Niue (New Zealand), Palau, Republic of Naoero, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, Vanuatu Sources: International Federation of Red Cross and Red Crescent Societies,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Fiji",
+  "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: UNHCR Regional Bureau for Asia and the Pacific Fact Sheet - December 2026",
+  "url": "https://reliefweb.int/report/afghanistan/unhcr-regional-bureau-asia-and-pacific-fact-sheet-december-2026",
+  "time": "2026-12-23T05:03:13+00:00",
+  "brief": "Countries: Afghanistan, Bangladesh, Myanmar Source: UN High Commissioner for Refugees Please refer to the attached file. ASIA AND THE PACIFIC: AT A GLANCE The humanitarian landscape across Asia and the Pacific remains fragile. Protracted conflicts, large-scale returns and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "US says all Somali refugees must leave by February 15 or face deportation",
   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
@@ -199,6 +269,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Food & Nutrition Security Update (December 2026)",
+  "url": "https://reliefweb.int/report/world/food-nutrition-security-update-december-2026",
+  "time": "2026-12-23T04:53:14+00:00",
+  "brief": "Countries: World, Algeria, Bangladesh, Bhutan, Bolivia (Plurinational State of), Burkina Faso, Central African Republic, Chad, Democratic Republic of the Congo, Ecuador, Ethiopia, Guatemala, Haiti, India, Indonesia, Jordan, Kazakhstan, Kenya, Lebanon, Libya, Malawi, Mali,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -240,6 +324,118 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: Democratic Republic of Congo Flood 2025: DREF Final Report (MDRCD048)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-flood-2025-dref-final-report-mdrcd048",
+  "time": "2026-12-23T04:26:43+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 12-11-2025 What happened, where and when? On the night of 11 to 12 November 2025,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Cabo Verde: Cape Verde | Floods: Operation Update #4 (MDRCV005)",
+  "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-operation-update-4-mdrcv005",
+  "time": "2026-12-23T04:14:43+00:00",
+  "brief": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. A. SITUATION ANALYSIS Through this Operations Update, the Cruz Vermelha de Cabo Verde (CVCV), with the support of the IFRC, requests a four-month…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cabo Verde",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Tonga | NEOC Situation Report 15: National Drought Response 2026",
+  "url": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-15-national-drought-response-2026",
+  "time": "2026-12-23T04:01:11+00:00",
+  "brief": "Country: Tonga Source: Government of Tonga Please refer to the attached file. Situation Overview 1.1 Key Highlights To date, 1,700,568 litres of water have been delivered across six reporting areas, comprising 1,638,660 litres of desalinated water (96.4%) and 61,908 litres of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Tonga",
+  "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Management response to the Mid-term External Review of the UN-Water 2030 Strategy",
+  "url": "https://reliefweb.int/report/world/management-response-mid-term-external-review-un-water-2030-strategy",
+  "time": "2026-12-23T03:57:54+00:00",
+  "brief": "Country: World Source: UN Water Please refer to the attached file. 26 October 2026 The Mid-term External Review of the UN-Water 2030 Strategy , conducted between June and December 2025, assessed the relevance, effectiveness and progress of the UN-Water 2030 Strategy. The Review…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Documento de incidencia - Buenas prácticas: adaptar la respuesta local en Venezuela a contextos de crisis urgentes (Diciembre 2026)",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/documento-de-incidencia-buenas-practicas-adaptar-la-respuesta-local-en-venezuela-contextos-de-crisis-urgentes-diciembre-2026",
+  "time": "2026-12-23T03:37:01+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Sources: CARE, Inter-Agency Standing Committee, UN Women Please refer to the attached file. Antecedentes El 24 de junio de 2026, dos potentes sismos de magnitud 7,2 y 7,5 sacudieron el centro-norte de Venezuela, afectaron a siete…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Venezuela - Actualización de mensajes clave: La inflación persistente limita el poder adquisitivo pese a las nuevas iniciativas de apoyo público, Noviembre 2026 - Mayo 2027",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-actualizacion-de-mensajes-clave-la-inflacion-persistente-limita-el-poder-adquisitivo-pese-las-nuevas-iniciativas-de-apoyo-publico-noviembre-2026-mayo-2027",
+  "time": "2026-12-23T03:36:00+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Source: Famine Early Warning System Network Please refer to the attached file. Mensajes Clave Las perturbaciones económicas y los efectos de los terremotos sobre los medios de vida y el poder adquisitivo continúan impulsando resultados…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Measles Rubella bi-Weekly Bulletin (47-48) - 5 December 2026",
+  "url": "https://reliefweb.int/report/world/measles-rubella-bi-weekly-bulletin-47-48-5-december-2026",
+  "time": "2026-12-23T03:33:07+00:00",
+  "brief": "Countries: World, Guatemala Source: Pan American Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Guatemala",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Venezuela - Key Message Update: Persistent inflation limits purchasing power despite new public support initiatives, November 2026 - May 2027",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-key-message-update-persistent-inflation-limits-purchasing-power-despite-new-public-support-initiatives-november-2026-may-2027",
+  "time": "2026-12-23T03:32:44+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Economic and earthquake-related shocks to livelihoods and purchasing power continue to drive area-level Stressed (IPC Phase 2) outcomes with…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Iran vows retaliation for Iraq strike as hardliners demand swift action",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.iranintl.com/en/202612221255&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2lct6hNVbbLc050Hi6WJkM",
@@ -279,6 +475,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "Yemen: Yémen : le CICR appelle à protéger les structures médicales alors que les hostilités mettent les hôpitaux à rude épreuve",
+  "url": "https://reliefweb.int/report/yemen/yemen-le-cicr-appelle-proteger-les-structures-medicales-alors-que-les-hostilites-mettent-les-hopitaux-rude-epreuve",
+  "time": "2026-12-23T03:07:08+00:00",
+  "brief": "Country: Yemen Source: International Committee of the Red Cross Sanaa (CICR) – Au cours des dernières semaines, une série d’incidents a affecté des structures médicales, des ambulances et des personnels de santé dans différentes régions du Yémen, avec des conséquences…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Netanyahu is bombing … While Eisenkot discusses the Iran move with Trump, Mossad ... - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DTSGU2mbcNY4&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0CHPr6jQniNW7bYF7Qlf4J",
@@ -305,6 +515,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Peru: Lluvias intensas e inundaciones asociadas al Fenómeno El Niño en Perú - Reporte de situación N.º 1 (22 de diciembre de 2026)",
+  "url": "https://reliefweb.int/report/peru/lluvias-intensas-e-inundaciones-asociadas-al-fenomeno-el-nino-en-peru-reporte-de-situacion-no-1-22-de-diciembre-de-2026",
+  "time": "2026-12-23T02:59:12+00:00",
+  "brief": "Country: Peru Source: Plan International Please refer to the attached file. Ciudad de Piura: inundaciones urbanas y agua acumulada en zonas como El Chilcal, Ignacio Merino y Veintiséis de Octubre. Medio Piura: las lluvias interrumpieron el acceso a comunidades; algunas están…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Peru",
+  "region": "South America"
+ },
+ {
   "feed": "aj-all",
   "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
   "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
@@ -329,6 +553,62 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Heavy Rains and Floods Associated with the El Niño Phenomenon in Peru - Situational Report No. 1 (December 22nd, 2026)",
+  "url": "https://reliefweb.int/report/peru/heavy-rains-and-floods-associated-el-nino-phenomenon-peru-situational-report-no-1-december-22nd-2026",
+  "time": "2026-12-23T02:55:01+00:00",
+  "brief": "Country: Peru Source: Plan International Please refer to the attached file. Piura city: heavy rain caused urban flooding and left standing water, including in El Chilcal, Ignacio Merino and Veintiséis de Octubre. Medio Piura: heavy rain has cut access to communities, leaving…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Peru",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Paraguay: Fuertes lluvias e inundaciones asociadas a El Niño en Paraguay - Informe de situación N.º4 (22 de diciembre de 2026)",
+  "url": "https://reliefweb.int/report/paraguay/paraguay-fuertes-lluvias-e-inundaciones-asociadas-el-nino-en-paraguay-informe-de-situacion-no4-22-de-diciembre-de-2026",
+  "time": "2026-12-23T02:40:08+00:00",
+  "brief": "Country: Paraguay Source: Plan International Please refer to the attached file. La emergencia se agravó el fin de semana del 19 y 20 de diciembre. El conteo del Gobierno subió a 34.593 familias (unas 172.965 personas) el 19 dic: 1.763 familias más en dos días. Asunción: el río…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Paraguay",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Paraguay: Heavy Rainfall and Flooding Linked to El Niño in Paraguay - Situational Report No. 4 (December 22nd, 2026)",
+  "url": "https://reliefweb.int/report/paraguay/paraguay-heavy-rainfall-and-flooding-linked-el-nino-paraguay-situational-report-no-4-december-22nd-2026",
+  "time": "2026-12-23T02:27:47+00:00",
+  "brief": "Country: Paraguay Source: Plan International Please refer to the attached file. The emergency worsened over the weekend of 19–20 December. The Government count rose to 34,593 families (about 172,965 people) on 19 Dec, 1,763 more families in two days. Asunción: the Paraguay River…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Paraguay",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Blue Nile, Sudan: Displacement Outpacing Humanitarian Response - An urgent call to scale up life-saving assistance (December 2026)",
+  "url": "https://reliefweb.int/report/sudan/blue-nile-sudan-displacement-outpacing-humanitarian-response-urgent-call-scale-life-saving-assistance-december-2026",
+  "time": "2026-12-23T02:15:39+00:00",
+  "brief": "Country: Sudan Source: Action contre la Faim France Please refer to the attached file. Key Findings Displacement keeps rising. 257,020 people (52,141 households) were newly displaced in Blue Nile between 11 January and 25 November 2026, more than double the 119,782 of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
