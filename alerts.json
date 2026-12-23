@@ -1,6 +1,48 @@
 [
  {
   "feed": "reliefweb",
+  "title": "DR Congo: Forum des Ongi RDC: La protection des civils et l'accès humanitaire doivent être garantis alors que la situation s'aggrave au Sud-Kivu (Le 16 décembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/forum-des-ongi-rdc-la-protection-des-civils-et-lacces-humanitaire-doivent-etre-garantis-alors-que-la-situation-saggrave-au-sud-kivu-le-16-decembre-2026",
+  "time": "2026-12-23T11:24:51+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: Forum des ONGI en RDC Please refer to the attached file. Le Forum des ONG internationales en RDC est profondément préoccupé par l'escalade des hostilités dans la province du Sud-Kivu, dans l'est de la République démocratique du…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-23T11:21:21+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. It caused 0 deaths and displaced 3 people, and the alert was classified as green.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: Forum des Ongi RDC: Humanitarian access and civilian protection must be guaranteed in South Kivu (December 18th 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/forum-des-ongi-rdc-humanitarian-access-and-civilian-protection-must-be-guaranteed-south-kivu-december-18th-2026",
+  "time": "2026-12-23T11:20:44+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: Forum des ONGI en RDC Please refer to the attached file. The International NGO Forum in the DRC (FONGI) is deeply concerned by the escalation of hostilities in South Kivu Province, in the eastern Democratic Republic of the Congo.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "UNICEF Cambodia Situation Report No.3 (El Nino 2026-2027 Preparedness), December 2026",
   "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
   "time": "2026-12-23T11:11:41+00:00",
@@ -32,7 +74,7 @@
   "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
   "time": "2026-12-23T11:06:58+00:00",
   "brief": "Country: Bangladesh Source: World Bank WASHINGTON, December 22, 2026 — The World Bank Group’s Board of Executive Directors today approved two projects totaling $378 million to help Bangladesh strengthen its capacity to detect and respond to health emergencies and improve…",
-  "ai_summary": "",
+  "ai_summary": "The World",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -149,6 +191,21 @@
   ],
   "country": "Lebanon",
   "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Dozens killed in second deadly mudslide in Peru in a week",
+  "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T10:18:51+00:00",
+  "brief": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+  "ai_summary": "Dozens have been killed in Peru in a second deadly mudslide within a week. The mudslides coincide with increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Peru",
+  "region": "South America"
  },
  {
   "feed": "bbc-world",
@@ -375,20 +432,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-23T09:24:49+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. It caused 0 deaths and displaced 3 people, and the alert was classified as green.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
@@ -549,20 +592,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Lebanon: Inter-Agency Response Update #4 (As of 15 December 2026)",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-inter-agency-response-update-4-15-december-2026",
-  "time": "2026-12-23T08:06:20+00:00",
-  "brief": "Country: Lebanon Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Critical gaps in heating support for collective shelters. A recent Site Management Coordination winterization assessment found that 16 of 22 Collective…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -778,20 +807,6 @@
   ],
   "country": "Mexico",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNRWA Situation Report #241 on the Humanitarian Crisis in the Occupied Palestinian Territory (the Gaza Strip and the West Bank, including East Jerusalem) [EN/AR]",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/unrwa-situation-report-241-humanitarian-crisis-occupied-palestinian-territory-gaza-strip-and-west-bank-including-east-jerusalem-enar",
-  "time": "2026-12-23T06:40:37+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Relief and Works Agency for Palestine Refugees in the Near East Please refer to the attached files. Highlights The Gaza Strip As of 13 December, renewed heavy rainfall and strong winds triggered weather alerts at 597…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1132,6 +1147,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+  "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T00:24:28+00:00",
+  "brief": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+  "ai_summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a cr",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Georgia",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -1711,19 +1739,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-  "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T17:38:10+00:00",
-  "brief": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-  "ai_summary": "Nigeria has closed its border crossings following an influx of Arabs expelled from Niger. According to auth",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
@@ -2070,19 +2085,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-  "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T12:57:35+00:00",
-  "brief": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-  "ai_summary": "The death toll from a blast in Serbia has risen to 20. Serbian authorities have not ruled out sabotage,",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
-  "feed": "bbc-world",
   "title": "Iran blames US for deadly drone strike in Iraq",
   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-22T12:47:13+00:00",
@@ -2218,19 +2220,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-  "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T11:56:42+00:00",
-  "brief": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-  "ai_summary": "The US Federal Trade Commission has sued Roblox and its CEO, accusing the gaming platform of making \"empty promises\" about child safety. According to the excerpt, the agency alleges that Roblox prioritised revenue over child safety.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Mali army strike militant hideout, kill JNIM members - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/pidgin/articles/cw777x8zn52jo&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0PUOlg-xGy7QkTOYi8YxL-",
@@ -2336,19 +2325,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Singapore jails man who punched passenger for reclining seat on flight",
-  "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T09:11:43+00:00",
-  "brief": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-  "ai_summary": "Singapore has jailed a man named Inbaraj for punching a passenger in the right eye and on the head after the passenger refused to put his seat upright on a flight. The headline indicates the sentence was a prison term, but the excerpt provides no further details about the case.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Singapore",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
@@ -2429,6 +2405,19 @@
   "region": "North America"
  },
  {
+  "feed": "bbc-world",
+  "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+  "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T06:00:17+00:00",
+  "brief": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Reko Diq Attack : Handlers Were Based in Afghanistan's Nimroz Province, DG ISPR Reveals",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://balochistanpulse.com/reko-diq-attack-afghanistan-handlers-dg-ispr/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1uPf-nYLHhETbZPJme_GTE",
@@ -2454,20 +2443,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "US passes bill to ban prediction market bets on death and war",
-  "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T02:55:57+00:00",
-  "brief": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-  "ai_summary": "The headline reports that the US has passed a bill banning prediction market bets on death and war. The accompanying excerpt notes that",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "thn",
@@ -2507,6 +2482,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+  "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-22T00:34:03+00:00",
+  "brief": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Canada",
+  "region": "North America"
  },
  {
   "feed": "bleeping",
@@ -2664,20 +2652,6 @@
   ],
   "country": "Belarus",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-  "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-21T17:38:19+00:00",
-  "brief": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-  "ai_summary": "A judge investigating the Beirut port blast has issued new arrest warrants for former senior officials. Thirty people, including a former prime minister, have already been summoned",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2907,6 +2881,20 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+  "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-20T00:16:54+00:00",
+  "brief": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
@@ -3028,6 +3016,19 @@
   ],
   "country": "Guatemala",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+  "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-19T00:16:22+00:00",
+  "brief": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+  "ai_summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing health",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "thn",
