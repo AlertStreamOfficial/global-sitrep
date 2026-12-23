@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T07:21:26+00:00",
+  "brief": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Afghan Taliban says 12 killed in Pakistani air strike",
   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
@@ -60,7 +74,7 @@
   "url": "https://reliefweb.int/report/philippines/philippines-set-turn-growth-better-jobs-world-bank-group-support",
   "time": "2026-12-23T06:32:39+00:00",
   "brief": "Country: Philippines Source: World Bank MANILA, December 22, 2026 —The World Bank Group today approved two operations to help the Philippines turn its new upper middle-income status into better jobs and lasting prosperity. Together with the recently approved project to build…",
-  "ai_summary": "",
+  "ai_summary": "The World Bank Group approved two operations on December 22, 2026, to help",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -318,27 +332,13 @@
   "url": "https://reliefweb.int/report/world/management-response-mid-term-external-review-un-water-2030-strategy",
   "time": "2026-12-23T03:57:54+00:00",
   "brief": "Country: World Source: UN Water Please refer to the attached file. 26 October 2026 The Mid-term External Review of the UN-Water 2030 Strategy , conducted between June and December 2025, assessed the relevance, effectiveness and progress of the UN-Water 2030 Strategy. The Review…",
-  "ai_summary": "",
+  "ai_summary": "The management response by UN-Water to the Mid-term External Review of its 2030 Strategy was published on 26 October 2026 by UN",
   "tags": [
    "CONFLICT",
    "REGIONAL"
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T03:54:52+00:00",
-  "brief": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -521,7 +521,7 @@
   "url": "https://reliefweb.int/report/peru/heavy-rains-and-floods-associated-el-nino-phenomenon-peru-situational-report-no-1-december-22nd-2026",
   "time": "2026-12-23T02:55:01+00:00",
   "brief": "Country: Peru Source: Plan International Please refer to the attached file. Piura city: heavy rain caused urban flooding and left standing water, including in El Chilcal, Ignacio Merino and Veintiséis de Octubre. Medio Piura: heavy rain has cut access to communities, leaving…",
-  "ai_summary": "",
+  "ai_summary": "Plan International's Situational Report No. 1, dated December 22, 2026, reports heavy rains and floods in Peru associated with the El Niño phenomenon. In Piura city, heavy rain caused urban flooding and standing water in several neighborhoods, including El Chilcal, Ignacio Merino, and Veintiséis de Octubre, while in Medio Piura it cut access to communities.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
