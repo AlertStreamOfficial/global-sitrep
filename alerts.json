@@ -1,17 +1,31 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Argentine president mocks opposition members of parliament",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
-  "time": "2026-12-23T14:39:57+00:00",
-  "brief": "Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament",
-  "ai_summary": "Argentine President Javier Milei mocked opposition lawmakers in parliament by making fake crying gestures at them. The excerpt does not provide further details about the context or the reaction to the incident.",
+  "feed": "reliefweb",
+  "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 51 - à la date du 20 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-51-la-date-du-20-decembre-2026",
+  "time": "2026-12-23T14:56:02+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
+  "ai_summary": "",
   "tags": [
-   "SURGE",
-   "POLITICS"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "Argentina",
-  "region": "South America"
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Tchad: BILAN DE LA RÉPONSE HUMANITAIRE janvier - septembre 2026",
+  "url": "https://reliefweb.int/report/chad/tchad-bilan-de-la-reponse-humanitaire-janvier-septembre-2026",
+  "time": "2026-12-23T14:32:55+00:00",
+  "brief": "Country: Chad Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Les neuf premiers mois de 2026 ont été marqués par la persistance des crises humanitaires au Tchad, notamment la poursuite des arrivées de réfugiés et de retournés du…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -38,6 +52,19 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Nigeria Sanctions 7 Persons, 4 Companies For Terrorism Financing - AIT LIVE",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://ait.live/nigeria-sanctions-7-persons-4-companies-for-terrorism-financing/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0IFhLrg1JQWEjheVR2fCEG",
+  "time": "2026-12-23T14:15:42+00:00",
+  "brief": "The NSC says the Ansaru-related designations expose a network of commanders, recruiters and facilitators allegedly involved in establishing terrorist ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -138,7 +165,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
   "time": "2026-12-23T13:47:47+00:00",
   "brief": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
-  "ai_summary": "",
+  "ai_summary": "Reports indicate that French",
   "tags": [
    "SURGE"
   ],
@@ -324,7 +351,7 @@
   "url": "https://reliefweb.int/report/republic-north-macedonia/north-macedonian-municipalities-strengthen-disaster-and-extreme-heat-preparedness-through-mcr2030-workshop",
   "time": "2026-12-23T13:03:52+00:00",
   "brief": "Country: the Republic of North Macedonia Source: UN Office for Disaster Risk Reduction Skopje, 14–15 December 2026 – Municipal representatives from across North Macedonia came together for a two-day workshop to assess local disaster resilience capacities and strengthen…",
-  "ai_summary": "",
+  "ai_summary": "Municipal representat",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -864,20 +891,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Yemen: 2026 Humanitarian Needs and Response Plan – Funding Status (21 December 2026) [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/yemen-2026-humanitarian-needs-and-response-plan-funding-status-21-december-2026-enar",
-  "time": "2026-12-23T10:55:39+00:00",
-  "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -1024,20 +1037,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "“I hadn’t lived this peacefully in a long time”: In Ukraine, Olena’s story of finding support after abuse",
-  "url": "https://reliefweb.int/report/ukraine/i-hadnt-lived-peacefully-long-time-ukraine-olenas-story-finding-support-after-abuse",
-  "time": "2026-12-23T10:09:23+00:00",
-  "brief": "Country: Ukraine Source: United Nations Population Fund UKRAINE – For Olena*, peace now comes from ordinary things. “I watch television for as long as I want, whatever programme I want. I look at what I like on my phone,” she said. For a long time, violence within her family had…",
-  "ai_summary": "Olena, whose name has been changed, describes finding",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1372,6 +1371,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+  "time": "2026-12-23T07:55:34+00:00",
+  "brief": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
+  "ai_summary": "The Christmas tree in Beirut's Martyrs' Square was set on fire amid ongoing protests. The blaze prompted an emergency response.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Bomb scare at police headquarters | 7NEWS - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DzjIP6300rEI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0oz5qNya7y_-MHVd-4if2a",
@@ -1513,19 +1525,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Jordan • Abdullah II expands intel powers in fight against terrorism and drug trafficking",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.intelligenceonline.com/middle-east-and-africa/2026/12/23/abdullah-ii-expands-intel-powers-in-fight-against-terrorism-and-drug-trafficking,111002514-art&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0fqsXaYQKaT8kmEzwQ1VLc",
-  "time": "2026-12-23T05:04:39+00:00",
-  "brief": "Jordan Abdullah II expands intel powers in fight against terrorism and drug trafficking · With the kingdom facing growing threats, the Jordanian ruler ...",
-  "ai_summary": "Jordan's King Abdullah II has expanded intelligence powers in the fight against terrorism and",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Jordan",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
