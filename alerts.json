@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T12:13:13+00:00",
+  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034722",
@@ -89,7 +103,7 @@
   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
   "time": "2026-12-23T11:43:04+00:00",
   "brief": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?…",
-  "ai_summary": "",
+  "ai_summary": "This article argues that helpdesk verification must work in both directions, using a scenario where a Teams message from a sender labeled \"IT Service Desk\" (flagged as external) asks an employee to open Quick Assist and enter a code for a remote session to fix a mailbox problem. The excerpt presents this as a request that sounds routine but is framed as a potential verification concern.",
   "tags": [
    "CYBER"
   ],
@@ -450,20 +464,6 @@
   "region": "Africa"
  },
  {
-  "feed": "bbc-world",
-  "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T10:15:38+00:00",
-  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "“I hadn’t lived this peacefully in a long time”: In Ukraine, Olena’s story of finding support after abuse",
   "url": "https://reliefweb.int/report/ukraine/i-hadnt-lived-peacefully-long-time-ukraine-olenas-story-finding-support-after-abuse",
@@ -623,7 +623,7 @@
   "url": "https://reliefweb.int/report/yemen/who-strengthens-preparedness-public-health-emergencies-nine-points-entry-yemen",
   "time": "2026-12-23T09:44:46+00:00",
   "brief": "Country: Yemen Source: World Health Organization 22 December 2026, Aden, Yemen – The World Health Organization (WHO), with funding from the Pandemic Fund and in coordination with Yemen’s Ministry of Public Health and Population, is supporting efforts to strengthen public health…",
-  "ai_summary": "",
+  "ai_summary": "On 22 December 2026, in",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -785,7 +785,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/bomb-kills-marine-and-wounds-another-outside-southern-philippines-church&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Tzmkhm1F09XH70DGbuXBg",
   "time": "2026-12-23T08:39:33+00:00",
   "brief": "COTABATO, Philippines: An improvised bomb exploded outside a Catholic church in a southern Philippine city Tuesday night (Dec 22), ...",
-  "ai_summary": "",
+  "ai_summary": "An improvised bomb exploded outside a Catholic church in a southern Philippine city on Tuesday night, December 22, according to the excerpt. The headline reports that the blast killed a marine and wounded another person.",
   "tags": [
    "TERRORISM"
   ],
@@ -1062,7 +1062,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://pointblanknews.com/pbn/news/terrorism-financing-fg-sanctions-seven-individuals-four-companies/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1CkxvuRVl9MjpRQav-NiEp",
   "time": "2026-12-23T06:50:36+00:00",
   "brief": "The committee said the sanctions targeted three separate networks allegedly involved in financing, facilitating and sustaining terrorist activities, ...",
-  "ai_summary": "",
+  "ai_summary": "The Nigerian Federal Government (FG) has sanctioned seven individuals and four companies, according to the headline. An excerpt states that the committee targeted three separate networks allegedly involved in financing, facilitating, and sustaining terrorist activities.",
   "tags": [
    "TERRORISM"
   ],
