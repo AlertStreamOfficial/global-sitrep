@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "US says all Somali refugees must leave by February 15 or face deportation",
-  "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-  "time": "2026-12-23T04:54:18+00:00",
-  "brief": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
-  "ai_summary": "Over 4,000 legally admitted Somali refugees have been told by the Department of Homeland Security to self-deport by February 15 or face immediate removal. The headline frames the directive as applying to all Somali refugees, while the excerpt specifies the group as more than 4,000 legally admitted refugees.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "reliefweb",
   "title": "Fiji | NEOC Situation Report 14: National Drought Response 2026",
   "url": "https://reliefweb.int/report/fiji/fiji-neoc-situation-report-14-national-drought-response-2026",
@@ -996,6 +983,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+  "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+  "time": "2026-12-22T20:57:23+00:00",
+  "brief": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2964,7 +2965,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
   "time": "2026-12-19T05:16:58+00:00",
   "brief": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.5 and depth 35 km struck Guatemala on December 19, 2026, at 04:56 UTC, with a green alert level. It potentially affected about 950 thousand people at MMI IV intensity.",
   "tags": [
    "SURGE",
    "REGIONAL"
