@@ -18,7 +18,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://kuwaittimes.com/article/56088/kuwait/crime/kuwait-foils-terror-attacks/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1-YO7UGkA-f85ggANwJ9l1",
   "time": "2026-12-23T20:06:02+00:00",
   "brief": "KUWAIT: Kuwaiti security forces thwarted two terrorist attacks planned ... terrorist attack . The ministry said in a second statement another ...",
-  "ai_summary": "",
+  "ai_summary": "Kuwaiti security forces thwarted two planned terrorist attacks, according",
   "tags": [
    "TERRORISM"
   ],
@@ -174,6 +174,19 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+  "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+  "time": "2026-12-23T19:36:16+00:00",
+  "brief": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1897,7 +1910,7 @@
   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
   "time": "2026-12-23T12:16:48+00:00",
   "brief": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to…",
-  "ai_summary": "",
+  "ai_summary": "The Linux kernel project announced 548 CVEs in a single day, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read k",
   "tags": [
    "CYBER"
   ],
@@ -2941,19 +2954,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "thn",
-  "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-  "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-  "time": "2026-12-21T11:30:25+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones,…",
-  "ai_summary": "Cybersecurity research",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
