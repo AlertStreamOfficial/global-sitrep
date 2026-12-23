@@ -41,6 +41,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "reliefweb",
+  "title": "Afghanistan: UNHCR Regional Bureau for Asia and the Pacific Fact Sheet - December 2026",
+  "url": "https://reliefweb.int/report/afghanistan/unhcr-regional-bureau-asia-and-pacific-fact-sheet-december-2026",
+  "time": "2026-12-23T05:03:13+00:00",
+  "brief": "Countries: Afghanistan, Bangladesh, Myanmar Source: UN High Commissioner for Refugees Please refer to the attached file. ASIA AND THE PACIFIC: AT A GLANCE The humanitarian landscape across Asia and the Pacific remains fragile. Protracted conflicts, large-scale returns and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "US says all Somali refugees must leave by February 15 or face deportation",
   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
@@ -52,6 +66,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Food & Nutrition Security Update (December 2026)",
+  "url": "https://reliefweb.int/report/world/food-nutrition-security-update-december-2026",
+  "time": "2026-12-23T04:53:14+00:00",
+  "brief": "Countries: World, Algeria, Bangladesh, Bhutan, Bolivia (Plurinational State of), Burkina Faso, Central African Republic, Chad, Democratic Republic of the Congo, Ecuador, Ethiopia, Guatemala, Haiti, India, Indonesia, Jordan, Kazakhstan, Kenya, Lebanon, Libya, Malawi, Mali,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -357,7 +385,7 @@
   "url": "https://reliefweb.int/report/peru/heavy-rains-and-floods-associated-el-nino-phenomenon-peru-situational-report-no-1-december-22nd-2026",
   "time": "2026-12-23T02:55:01+00:00",
   "brief": "Country: Peru Source: Plan International Please refer to the attached file. Piura city: heavy rain caused urban flooding and left standing water, including in El Chilcal, Ignacio Merino and Veintiséis de Octubre. Medio Piura: heavy rain has cut access to communities, leaving…",
-  "ai_summary": "",
+  "ai_summary": "Plan International's Situational Report No. 1, dated December 22, 2026, covers heavy rains and floods in Peru associated with the El Niño phenomenon. It reports that heavy rain caused urban flooding and standing water in Piura city, including in El Chilcal, Ignacio Merino, and Veintiséis de Octubre, and cut access to communities in Medio Piura.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -448,34 +476,6 @@
    "REGIONAL"
   ],
   "country": "Chad",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DTM Sudan Focused Flash Alert: Blue Nile State (Update 007) | Publication Date: 22 December 2026",
-  "url": "https://reliefweb.int/report/sudan/dtm-sudan-focused-flash-alert-blue-nile-state-update-007-publication-date-22-december-2026",
-  "time": "2026-12-23T02:03:17+00:00",
-  "brief": "Country: Sudan Source: International Organization for Migration Please refer to the attached file. Between 11 January and 12 December 2026, an estimated 378,439 individuals (76,155 households) were displaced due to heightened insecurity across Blue Nile state. The number of IDPs…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Kenya —Transhumance Tracking Tool: Mandera & Turkana Counties — Round 2 (17 October 2025 – 27 February 2026)",
-  "url": "https://reliefweb.int/report/kenya/kenya-transhumance-tracking-tool-mandera-turkana-counties-round-2-17-october-2025-27-february-2026",
-  "time": "2026-12-23T02:03:10+00:00",
-  "brief": "Country: Kenya Source: International Organization for Migration Please refer to the attached file. The International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) in Kenya conducted a Transhumance Tracking Tool (TTT) assessment between 17 October 2025 and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
   "region": "Africa"
  },
  {
