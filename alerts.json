@@ -13,19 +13,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-  "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-  "time": "2026-12-23T13:53:39+00:00",
-  "brief": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
-  "ai_summary": "Hamas has accused the \"Board of Peace\" of adopting Isra",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "reliefweb",
   "title": "UNICEF Democratic Republic of the Congo Humanitarian Situation Report No. 6 – Ebola Outbreak (Bundibugyo Virus), 30 November 2026",
   "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-humanitarian-situation-report-no-6-ebola-outbreak-bundibugyo-virus-30-november-2026",
@@ -138,7 +125,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
   "time": "2026-12-23T13:19:08+00:00",
   "brief": "Jake Paul has said he will quit boxing if he loses Thursday’s fight against Cedric Doumbe of France.",
-  "ai_summary": "",
+  "ai_summary": "Jake Paul is",
   "tags": [
    "SURGE"
   ],
@@ -559,7 +546,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/forum-des-ongi-rdc-humanitarian-access-and-civilian-protection-must-be-guaranteed-south-kivu-december-18th-2026",
   "time": "2026-12-23T11:20:44+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: Forum des ONGI en RDC Please refer to the attached file. The International NGO Forum in the DRC (FONGI) is deeply concerned by the escalation of hostilities in South Kivu Province, in the eastern Democratic Republic of the Congo.…",
-  "ai_summary": "",
+  "ai_summary": "The International NGO Forum in the DRC (FONGI) has expressed deep concern about the escalation of h",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -654,7 +641,7 @@
   "url": "https://reliefweb.int/report/yemen/yemen-joint-market-monitoring-initiative-jmmi-november-2026",
   "time": "2026-12-23T11:03:06+00:00",
   "brief": "Country: Yemen Source: REACH Initiative Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The Joint Market",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1371,6 +1358,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Mexican fisherman says SpaceX is hurting his catch",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+  "time": "2026-12-23T06:43:04+00:00",
+  "brief": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
+  "ai_summary": "A Mexican fisherman claims that repeated SpaceX rocket launches in Texas, across the border from Mexico, are scaring fish away and hurting his catch. The excerpt presents this as the fisherman's own assertion, and no further details about the claim are provided.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Mexico",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
