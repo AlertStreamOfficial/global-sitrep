@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+  "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+  "time": "2026-12-23T08:21:46+00:00",
+  "brief": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.…",
+  "ai_summary": "WhatsApp has started rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web, according to Meta, which said the update combines existing end-to-end encryption with newer methods designed to resist future quantum computers. The upgrade pairs current encryption with these new methods, but the excerpt provides no further details on timing or scope.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Displacement Tracking Matrix | Afghanistan | Flow Monitoring Update | 6–19 Dec. 2026, (Data updated as of 9:00 pm on 19 Dec)",
   "url": "https://reliefweb.int/report/afghanistan/displacement-tracking-matrix-afghanistan-flow-monitoring-update-6-19-dec-2026-data-updated-900-pm-19-dec",
@@ -12,6 +25,19 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+  "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+  "time": "2026-12-23T08:06:55+00:00",
+  "brief": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -94,34 +120,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
-  "time": "2026-12-23T07:55:34+00:00",
-  "brief": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
-  "ai_summary": "The Christmas tree in Beirut's Martyrs' Square was set on fire during ongoing protests, which prompted an emergency response. The excerpt does not say who set the tree alight, what caused the protests, or what the extent of any damage was.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-  "time": "2026-12-23T07:55:25+00:00",
-  "brief": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -1120,6 +1118,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+  "time": "2026-12-22T22:55:17+00:00",
+  "brief": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Hoax bomb forces 250 to evacuate Philadelphia apartment building - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dm9MCVyWesYw&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1OnVBsEbqvAm6jn4A-fEb_",
@@ -1131,6 +1143,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+  "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+  "time": "2026-12-22T22:36:31+00:00",
+  "brief": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+  "ai_summary": "The US has approved a $12 billion ballist",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1841,6 +1866,20 @@
    "REGIONAL"
   ],
   "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034704",
+  "time": "2026-12-22T16:01:14+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
+  "ai_summary": "A forest fire began in South Sudan on 17 December 2026, according to a notification with the headline \"Green forest fire notification.\" The excerpt indicates the fire was active until 23 December 2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
   "region": "Africa"
  },
  {
@@ -2868,20 +2907,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034644",
-  "time": "2026-12-19T16:01:15+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 17/12/2026 and lasted until 22/12/2026, according to a notification with the headline \"Green forest fire notification in South Sudan.\" The excerpt does not provide details on the fire's location within South Sudan, its size, its cause, or its impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034641",
   "time": "2026-12-19T16:01:05+00:00",
@@ -3067,32 +3092,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-  "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-  "time": "2026-12-18T11:13:35+00:00",
-  "brief": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip…",
-  "ai_summary": "The Apache Software Foundation has fixed 39 security vulnerabilities in Apache Traffic Server, an open-source caching proxy used in front of websites and content delivery networks. Two of the most serious flaws, both rated CVSS 3.1 10.0, allow attackers to smuggle hidden requests past the proxy, and a third causes the proxy to skip certain checks.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-  "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-  "time": "2026-12-18T08:56:08+00:00",
-  "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…",
-  "ai_summary": "CISA has added three security flaws aff",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "cisa",
