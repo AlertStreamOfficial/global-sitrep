@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+  "time": "2026-12-23T08:33:21+00:00",
+  "brief": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
+  "ai_summary": "Displaced Christians in Gaza are preparing for Christmas amid war-related devastation, with the Holy Family Church offering them refuge and traditions. The church provides a place of shelter and familiar customs for Gaza's Christian community during this holiday season.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "bleeping",
   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
@@ -85,7 +99,7 @@
   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
   "time": "2026-12-23T08:06:55+00:00",
   "brief": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave…",
-  "ai_summary": "",
+  "ai_summary": "Attackers who breached Ivanti's cloud service desk and stole credentials used them to access customers' Microsoft environments, where they created their own secrets for other applications and signed in with those secrets, according to Microsoft. Microsoft stated that replacing the stolen credentials alone may not be enough to remove the attackers' access.",
   "tags": [
    "CYBER"
   ],
@@ -121,7 +135,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+  "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T08:03:46+00:00",
   "brief": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
@@ -1091,20 +1105,6 @@
   ],
   "country": "Argentina",
   "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-  "time": "2026-12-23T00:00:00+00:00",
-  "brief": "The IRGC Navy said passage through the strait failed despite the tankers being escorted by US combat aircraft.",
-  "ai_summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says four Iranians were killed in an attack in Iraq. The IRGC has warned that the United States will receive a \"harsh response.\"",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
