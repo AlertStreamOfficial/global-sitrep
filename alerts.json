@@ -13,6 +13,47 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Israeli attacks kill at least four people in Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+  "time": "2026-12-23T10:39:05+00:00",
+  "brief": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
+  "ai_summary": "Israeli attacks have killed at least four people in Gaza, according to the reported headline. Hamas accuses the US-led Board of Peace of ignoring the killings, while Israel has demanded that Hamas disarm within three months.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+  "time": "2026-12-23T10:27:45+00:00",
+  "brief": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+  "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+  "time": "2026-12-23T10:26:58+00:00",
+  "brief": "The airport becomes a second hub for international flights from Lebanon.",
+  "ai_summary": "The first commercial flight has departed from Rene Mouawad airport in Lebanon. The airport is becoming a second hub for international flights from the country.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
@@ -90,7 +131,7 @@
   "url": "https://reliefweb.int/report/afghanistan/afghanistan-winterization-response-dashboard-15-december-2026",
   "time": "2026-12-23T10:04:04+00:00",
   "brief": "Country: Afghanistan Sources: CCCM Cluster, Housing, Land, and Property Area of Responsibility, International Organization for Migration, Shelter Cluster, UN High Commissioner for Refugees Please refer to the attached Infographic. Afghanistan Winterization Response Dashboard…",
-  "ai_summary": "",
+  "ai_summary": "The Afghanistan Win",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -986,48 +1027,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-  "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-  "time": "2026-12-23T02:55:23+00:00",
-  "brief": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
-  "ai_summary": "Researchers say Anthropic's safety controls are insuffic",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-  "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-  "time": "2026-12-23T01:49:45+00:00",
-  "brief": "US president says there is no immediate plan for military action against Iran after meeting Israel's new prime minister.",
-  "ai_summary": "Former US President Donald Trump met Israeli opposition figure Gadi Eisenkot in Florida and said he has \"no immediate plan\" regarding Iran. According to the excerpt, Trump also said he would back Israel if it acts against Hamas for failing to disarm.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Anti-Eisenkot government protests in Israel",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-  "time": "2026-12-23T01:48:47+00:00",
-  "brief": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
