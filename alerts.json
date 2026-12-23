@@ -14,24 +14,11 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israeli attacks kill at least four people in Gaza",
-  "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-  "time": "2026-12-23T10:39:05+00:00",
-  "brief": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
-  "ai_summary": "Israeli attacks have killed at least four people in Gaza, according to the reported headline. Hamas accuses the US-led Board of Peace of ignoring the killings, while Israel has demanded that Hamas disarm within three months.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
   "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
   "time": "2026-12-23T10:27:45+00:00",
   "brief": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
-  "ai_summary": "",
+  "ai_summary": "According to the Taliban government, a Pakistani attack in Afghanistan killed 12 people, mostly women and children. The headline attributes the deaths of children in the attack to the Taliban's account, and the excerpt gives no independent confirmation.",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -45,7 +32,7 @@
   "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
   "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
   "time": "2026-12-23T10:26:58+00:00",
-  "brief": "The airport becomes a second hub for international flights from Lebanon.",
+  "brief": "The airport has become a second hub for international flights from Lebanon.",
   "ai_summary": "The first commercial flight has departed from Rene Mouawad airport in Lebanon. The airport is becoming a second hub for international flights from the country.",
   "tags": [
    "SURGE"
@@ -138,6 +125,19 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+  "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "time": "2026-12-23T10:00:46+00:00",
+  "brief": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had…",
+  "ai_summary": "The attacker who bre",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -1022,6 +1022,19 @@
   "time": "2026-12-23T02:55:49+00:00",
   "brief": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
   "ai_summary": "The UN World Meteorological",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+  "time": "2026-12-23T02:55:23+00:00",
+  "brief": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
+  "ai_summary": "",
   "tags": [
    "SURGE"
   ],
@@ -3081,19 +3094,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "thn",
-  "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-  "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-  "time": "2026-12-18T11:25:19+00:00",
-  "brief": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into…",
-  "ai_summary": "The article, titled \"How to Prove Your AI",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "cisa",
