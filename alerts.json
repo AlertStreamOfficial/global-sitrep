@@ -1,5 +1,115 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Lebanon: Inter-Agency Response Update #4 (As of 15 December 2026)",
+  "url": "https://reliefweb.int/report/lebanon/lebanon-inter-agency-response-update-4-15-december-2026",
+  "time": "2026-12-23T08:06:20+00:00",
+  "brief": "Country: Lebanon Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Critical gaps in heating support for collective shelters. A recent Site Management Coordination winterization assessment found that 16 of 22 Collective…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+  "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T08:04:26+00:00",
+  "brief": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+  "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T08:03:46+00:00",
+  "brief": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034722",
+  "time": "2026-12-23T08:02:11+00:00",
+  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+  "time": "2026-12-23T08:01:48+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 19/12/2026, according to the excerpt. The excerpt indicates the fire was active until 21/12/2026, and the headline describes it as a green forest fire notification.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
+  "time": "2026-12-23T08:01:32+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 22/12/2026.",
+  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 19/12/2026 and continuing until 22/12/2026. The notification is labeled \"green,\" but the provided text does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+  "time": "2026-12-23T07:55:34+00:00",
+  "brief": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
+  "ai_summary": "The Christmas tree in Beirut's Martyrs' Square was set on fire during ongoing protests, which prompted an emergency response. The excerpt does not say who set the tree alight, what caused the protests, or what the extent of any damage was.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+  "time": "2026-12-23T07:55:25+00:00",
+  "brief": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
@@ -121,6 +231,34 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "UNRWA Situation Report #241 on the Humanitarian Crisis in the Occupied Palestinian Territory (the Gaza Strip and the West Bank, including East Jerusalem) [EN/AR]",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/unrwa-situation-report-241-humanitarian-crisis-occupied-palestinian-territory-gaza-strip-and-west-bank-including-east-jerusalem-enar",
+  "time": "2026-12-23T06:40:37+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Relief and Works Agency for Palestine Refugees in the Near East Please refer to the attached files. Highlights The Gaza Strip As of 13 December, renewed heavy rainfall and strong winds triggered weather alerts at 597…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "The Philippines Set to Turn Growth into Better Jobs, With World Bank Group Support",
+  "url": "https://reliefweb.int/report/philippines/philippines-set-turn-growth-better-jobs-world-bank-group-support",
+  "time": "2026-12-23T06:32:39+00:00",
+  "brief": "Country: Philippines Source: World Bank MANILA, December 22, 2026 —The World Bank Group today approved two operations to help the Philippines turn its new upper middle-income status into better jobs and lasting prosperity. Together with the recently approved project to build…",
+  "ai_summary": "The World Bank Group approved two operations on December 22, 2026, to help the Philippines turn",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "Bomb kills a marine and wounds a second outside a southern Philippines church - AP News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://apnews.com/article/philippines-cotabato-bombing-marine-catholic-church-6b8c151e558806473cc3717b4a22bf68&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw20NUl4P0IsCPVCRCzdiFu7",
@@ -188,6 +326,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "World: Before the Next Humanitarian Reform, Test the Last Ones",
+  "url": "https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones",
+  "time": "2026-12-23T05:58:26+00:00",
+  "brief": "Countries: World, Iraq, South Sudan, Syrian Arab Republic, Türkiye Source: International Peace Institute December 22, 2026 by Dher Hayo On December 4, 2026, Iraq’s Ministry of Migration and Displacement began sending field teams into displacement sites to establish whether…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
   "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
@@ -228,6 +380,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "World: Regional Call to Action: Early Action and Response, Protecting Health and Dignity - Pacific Super El Niño Early Action and Response 2026-2027",
+  "url": "https://reliefweb.int/report/world/regional-call-action-early-action-and-response-protecting-health-and-dignity-pacific-super-el-nino-early-action-and-response-2026-2027",
+  "time": "2026-12-23T05:07:42+00:00",
+  "brief": "Countries: World, Cook Islands, Fiji, Kiribati, Marshall Islands, Micronesia (Federated States of), Niue (New Zealand), Palau, Republic of Naoero, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, Vanuatu Sources: International Federation of Red Cross and Red Crescent Societies,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Fiji",
+  "region": "Oceania"
+ },
+ {
   "feed": "ga-terror",
   "title": "Jordan • Abdullah II expands intel powers in fight against terrorism and drug trafficking",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.intelligenceonline.com/middle-east-and-africa/2026/12/23/abdullah-ii-expands-intel-powers-in-fight-against-terrorism-and-drug-trafficking,111002514-art&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0fqsXaYQKaT8kmEzwQ1VLc",
@@ -241,6 +407,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "Afghanistan: UNHCR Regional Bureau for Asia and the Pacific Fact Sheet - December 2026",
+  "url": "https://reliefweb.int/report/afghanistan/unhcr-regional-bureau-asia-and-pacific-fact-sheet-december-2026",
+  "time": "2026-12-23T05:03:13+00:00",
+  "brief": "Countries: Afghanistan, Bangladesh, Myanmar Source: UN High Commissioner for Refugees Please refer to the attached file. ASIA AND THE PACIFIC: AT A GLANCE The humanitarian landscape across Asia and the Pacific remains fragile. Protracted conflicts, large-scale returns and…",
+  "ai_summary": "The",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "US says all Somali refugees must leave by February 15 or face deportation",
   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
@@ -252,6 +432,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Food & Nutrition Security Update (December 2026)",
+  "url": "https://reliefweb.int/report/world/food-nutrition-security-update-december-2026",
+  "time": "2026-12-23T04:53:14+00:00",
+  "brief": "Countries: World, Algeria, Bangladesh, Bhutan, Bolivia (Plurinational State of), Burkina Faso, Central African Republic, Chad, Democratic Republic of the Congo, Ecuador, Ethiopia, Guatemala, Haiti, India, Indonesia, Jordan, Kazakhstan, Kenya, Lebanon, Libya, Malawi, Mali,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -293,6 +487,34 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: Democratic Republic of Congo Flood 2025: DREF Final Report (MDRCD048)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-flood-2025-dref-final-report-mdrcd048",
+  "time": "2026-12-23T04:26:43+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 12-11-2025 What happened, where and when? On the night of 11 to 12 November 2025,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Cabo Verde: Cape Verde | Floods: Operation Update #4 (MDRCV005)",
+  "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-operation-update-4-mdrcv005",
+  "time": "2026-12-23T04:14:43+00:00",
+  "brief": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. A. SITUATION ANALYSIS Through this Operations Update, the Cruz Vermelha de Cabo Verde (CVCV), with the support of the IFRC, requests a four-month…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cabo Verde",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "The view of Israel's new government from the West Bank | WXXI News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wxxinews.org/2026-12-22/the-view-of-israels-new-government-from-the-west-bank&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1yoUqrNR7WfOmRHJZ6TYYC",
@@ -304,6 +526,90 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Tonga | NEOC Situation Report 15: National Drought Response 2026",
+  "url": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-15-national-drought-response-2026",
+  "time": "2026-12-23T04:01:11+00:00",
+  "brief": "Country: Tonga Source: Government of Tonga Please refer to the attached file. Situation Overview 1.1 Key Highlights To date, 1,700,568 litres of water have been delivered across six reporting areas, comprising 1,638,660 litres of desalinated water (96.4%) and 61,908 litres of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Tonga",
+  "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Management response to the Mid-term External Review of the UN-Water 2030 Strategy",
+  "url": "https://reliefweb.int/report/world/management-response-mid-term-external-review-un-water-2030-strategy",
+  "time": "2026-12-23T03:57:54+00:00",
+  "brief": "Country: World Source: UN Water Please refer to the attached file. 26 October 2026 The Mid-term External Review of the UN-Water 2030 Strategy , conducted between June and December 2025, assessed the relevance, effectiveness and progress of the UN-Water 2030 Strategy. The Review…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Documento de incidencia - Buenas prácticas: adaptar la respuesta local en Venezuela a contextos de crisis urgentes (Diciembre 2026)",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/documento-de-incidencia-buenas-practicas-adaptar-la-respuesta-local-en-venezuela-contextos-de-crisis-urgentes-diciembre-2026",
+  "time": "2026-12-23T03:37:01+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Sources: CARE, Inter-Agency Standing Committee, UN Women Please refer to the attached file. Antecedentes El 24 de junio de 2026, dos potentes sismos de magnitud 7,2 y 7,5 sacudieron el centro-norte de Venezuela, afectaron a siete…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Venezuela - Actualización de mensajes clave: La inflación persistente limita el poder adquisitivo pese a las nuevas iniciativas de apoyo público, Noviembre 2026 - Mayo 2027",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-actualizacion-de-mensajes-clave-la-inflacion-persistente-limita-el-poder-adquisitivo-pese-las-nuevas-iniciativas-de-apoyo-publico-noviembre-2026-mayo-2027",
+  "time": "2026-12-23T03:36:00+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Source: Famine Early Warning System Network Please refer to the attached file. Mensajes Clave Las perturbaciones económicas y los efectos de los terremotos sobre los medios de vida y el poder adquisitivo continúan impulsando resultados…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Measles Rubella bi-Weekly Bulletin (47-48) - 5 December 2026",
+  "url": "https://reliefweb.int/report/world/measles-rubella-bi-weekly-bulletin-47-48-5-december-2026",
+  "time": "2026-12-23T03:33:07+00:00",
+  "brief": "Countries: World, Guatemala Source: Pan American Health Organization Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Guatemala",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Venezuela - Key Message Update: Persistent inflation limits purchasing power despite new public support initiatives, November 2026 - May 2027",
+  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-key-message-update-persistent-inflation-limits-purchasing-power-despite-new-public-support-initiatives-november-2026-may-2027",
+  "time": "2026-12-23T03:32:44+00:00",
+  "brief": "Country: Venezuela (Bolivarian Republic of) Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Economic and earthquake-related shocks to livelihoods and purchasing power continue to drive area-level Stressed (IPC Phase 2) outcomes with…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Venezuela",
+  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -345,6 +651,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "Yemen: Yémen : le CICR appelle à protéger les structures médicales alors que les hostilités mettent les hôpitaux à rude épreuve",
+  "url": "https://reliefweb.int/report/yemen/yemen-le-cicr-appelle-proteger-les-structures-medicales-alors-que-les-hostilites-mettent-les-hopitaux-rude-epreuve",
+  "time": "2026-12-23T03:07:08+00:00",
+  "brief": "Country: Yemen Source: International Committee of the Red Cross Sanaa (CICR) – Au cours des dernières semaines, une série d’incidents a affecté des structures médicales, des ambulances et des personnels de santé dans différentes régions du Yémen, avec des conséquences…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Netanyahu is bombing … While Eisenkot discusses the Iran move with Trump, Mossad ... - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DTSGU2mbcNY4&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0CHPr6jQniNW7bYF7Qlf4J",
@@ -371,6 +691,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Peru: Lluvias intensas e inundaciones asociadas al Fenómeno El Niño en Perú - Reporte de situación N.º 1 (22 de diciembre de 2026)",
+  "url": "https://reliefweb.int/report/peru/lluvias-intensas-e-inundaciones-asociadas-al-fenomeno-el-nino-en-peru-reporte-de-situacion-no-1-22-de-diciembre-de-2026",
+  "time": "2026-12-23T02:59:12+00:00",
+  "brief": "Country: Peru Source: Plan International Please refer to the attached file. Ciudad de Piura: inundaciones urbanas y agua acumulada en zonas como El Chilcal, Ignacio Merino y Veintiséis de Octubre. Medio Piura: las lluvias interrumpieron el acceso a comunidades; algunas están…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Peru",
+  "region": "South America"
+ },
+ {
   "feed": "aj-all",
   "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
   "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
@@ -395,6 +729,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Heavy Rains and Floods Associated with the El Niño Phenomenon in Peru - Situational Report No. 1 (December 22nd, 2026)",
+  "url": "https://reliefweb.int/report/peru/heavy-rains-and-floods-associated-el-nino-phenomenon-peru-situational-report-no-1-december-22nd-2026",
+  "time": "2026-12-23T02:55:01+00:00",
+  "brief": "Country: Peru Source: Plan International Please refer to the attached file. Piura city: heavy rain caused urban flooding and left standing water, including in El Chilcal, Ignacio Merino and Veintiséis de Octubre. Medio Piura: heavy rain has cut access to communities, leaving…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Peru",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Paraguay: Fuertes lluvias e inundaciones asociadas a El Niño en Paraguay - Informe de situación N.º4 (22 de diciembre de 2026)",
+  "url": "https://reliefweb.int/report/paraguay/paraguay-fuertes-lluvias-e-inundaciones-asociadas-el-nino-en-paraguay-informe-de-situacion-no4-22-de-diciembre-de-2026",
+  "time": "2026-12-23T02:40:08+00:00",
+  "brief": "Country: Paraguay Source: Plan International Please refer to the attached file. La emergencia se agravó el fin de semana del 19 y 20 de diciembre. El conteo del Gobierno subió a 34.593 familias (unas 172.965 personas) el 19 dic: 1.763 familias más en dos días. Asunción: el río…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Paraguay",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Paraguay: Heavy Rainfall and Flooding Linked to El Niño in Paraguay - Situational Report No. 4 (December 22nd, 2026)",
+  "url": "https://reliefweb.int/report/paraguay/paraguay-heavy-rainfall-and-flooding-linked-el-nino-paraguay-situational-report-no-4-december-22nd-2026",
+  "time": "2026-12-23T02:27:47+00:00",
+  "brief": "Country: Paraguay Source: Plan International Please refer to the attached file. The emergency worsened over the weekend of 19–20 December. The Government count rose to 34,593 families (about 172,965 people) on 19 Dec, 1,763 more families in two days. Asunción: the Paraguay River…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Paraguay",
+  "region": "South America"
  },
  {
   "feed": "aj-all",
@@ -538,7 +914,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T00:36:26+00:00",
   "brief": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-  "ai_summary": "",
+  "ai_summary": "An uncontacted tribe has emerged from the Amazon in Brazil. Its emergence has raised questions about national",
   "tags": [
    "SURGE"
   ],
@@ -570,19 +946,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-  "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T00:24:28+00:00",
-  "brief": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-  "ai_summary": "Georgia has banned surrogacy, and as of early December, organizing surrogacy or recruiting surrogates is a crime punishable by up to six years in prison. The ban has left couples racing to save their embryos.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Georgia",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -623,34 +986,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-  "time": "2026-12-23T00:01:36+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 19/12/2026, according to the excerpt. The excerpt indicates the fire was active until 21/12/2026, and the headline describes it as a green forest fire notification.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
-  "time": "2026-12-23T00:01:17+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 22/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 19/12/2026 and continuing until 22/12/2026. The notification is labeled \"green,\" but the provided text does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -785,20 +1120,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-  "time": "2026-12-22T22:55:17+00:00",
-  "brief": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Hoax bomb forces 250 to evacuate Philadelphia apartment building - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dm9MCVyWesYw&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1OnVBsEbqvAm6jn4A-fEb_",
@@ -810,19 +1131,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-  "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-  "time": "2026-12-22T22:36:31+00:00",
-  "brief": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-  "ai_summary": "The US has appro",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1495,20 +1803,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034707",
-  "time": "2026-12-22T16:02:06+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and lasted until 22/12/2026. The notification was issued under the headline \"Green forest fire notification,\" but no further details about its size, cause, or impact are provided.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034706",
   "time": "2026-12-22T16:01:48+00:00",
@@ -1533,20 +1827,6 @@
    "REGIONAL"
   ],
   "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
-  "time": "2026-12-22T16:01:24+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 21/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 17/12/2026 and continued until 21/12/2026. The notification was categorized as green, according to the headline.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
   "region": "Africa"
  },
  {
@@ -2081,20 +2361,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034691",
-  "time": "2026-12-22T04:01:34+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 17/12/2026 and lasted until 22/12/2026. The notification was labeled \"green,\" but the headline and excerpt provide no further details about the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "US passes bill to ban prediction market bets on death and war",
   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
@@ -2532,6 +2798,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
+  "time": "2026-12-20T16:01:53+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 17/12/2026 and was reported as active until 21/12/2026. The notification is labeled \"Green,\" but the provided text does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
   "time": "2026-12-20T01:17:39+00:00",
@@ -2571,6 +2851,20 @@
   ],
   "country": "Turkey",
   "region": "Middle East"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034645",
+  "time": "2026-12-19T16:02:05+00:00",
+  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and lasted until 22/12/2026. The notification is labeled \"green,\" but the headline and excerpt provide no further details about the fire's size, cause, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2694,19 +2988,6 @@
   ],
   "country": "Guatemala",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "bbc-world",
-  "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-  "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-19T00:16:22+00:00",
-  "brief": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-  "ai_summary": "Luigi Mangione was sentenced to more than 35 years in prison after admit",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
