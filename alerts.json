@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T12:40:43+00:00",
+  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Solomon Islands: Choiseul Water Security: Water, sanitation and hygiene (WASH) | Drought risk and El Niño context | 29 October-4 November 2026",
   "url": "https://reliefweb.int/report/solomon-islands/choiseul-water-security-water-sanitation-and-hygiene-wash-drought-risk-and-el-nino-context-29-october-4-november-2026",
@@ -12,20 +26,6 @@
   ],
   "country": "Solomon Islands",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T12:13:13+00:00",
-  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -156,7 +156,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
   "time": "2026-12-23T11:33:50+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. FOOD SECURITY SNAPSHOT • Cereal production affected by ongoing conflict and population displacements • Prices of maize and imported rice…",
-  "ai_summary": "",
+  "ai_summary": "The FAO",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -331,8 +331,8 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Yemen: Humanitarian Needs and Response Plan (YHNRP) 2026 - Funding Status (21 December 2026) [EN/AR]",
-  "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-needs-and-response-plan-yhnrp-2026-funding-status-21-december-2026-enar",
+  "title": "Yemen: 2026 Humanitarian Needs and Response Plan – Funding Status (21 December 2026) [EN/AR]",
+  "url": "https://reliefweb.int/report/yemen/yemen-2026-humanitarian-needs-and-response-plan-funding-status-21-december-2026-enar",
   "time": "2026-12-23T10:55:39+00:00",
   "brief": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
   "ai_summary": "",
@@ -665,7 +665,7 @@
   "url": "https://reliefweb.int/report/yemen/who-strengthens-preparedness-public-health-emergencies-nine-points-entry-yemen",
   "time": "2026-12-23T09:44:46+00:00",
   "brief": "Country: Yemen Source: World Health Organization 22 December 2026, Aden, Yemen – The World Health Organization (WHO), with funding from the Pandemic Fund and in coordination with Yemen’s Ministry of Public Health and Population, is supporting efforts to strengthen public health…",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
