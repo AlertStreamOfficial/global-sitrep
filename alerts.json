@@ -83,6 +83,19 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+  "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+  "time": "2026-12-23T15:52:23+00:00",
+  "brief": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
+  "ai_summary": "Kenya's Health Ministry has declared the country free of Ebola after 42 days without a new case. The country had recorded its first case in October, which was linked to a traveller who came to Kenya from the Democratic Republic of the Congo.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Kenya",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
@@ -1360,21 +1373,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-  "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-  "time": "2026-12-23T10:06:54+00:00",
-  "brief": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "thn",
   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
@@ -2230,6 +2228,20 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
+  "time": "2026-12-22T16:01:24+00:00",
+  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
+  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and was reported under a green notification. The excerpt indicates the fire lasted until 22/12/2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
   "time": "2026-12-22T16:00:15+00:00",
   "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
@@ -2641,20 +2653,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034691",
-  "time": "2026-12-22T04:01:34+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 17/12/2026 and was active until 22/12/2026. The notification is labeled \"Green,\" but the headline and excerpt do not explain what that label means or provide further details about the fire.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
@@ -2920,6 +2918,34 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034669",
+  "time": "2026-12-20T16:02:06+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 17/12/2026 and was reported to last until 20/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what this classification means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
+  "time": "2026-12-20T16:01:53+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 17 December 2026 and continued until 22 December 2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
   "time": "2026-12-20T01:17:39+00:00",
@@ -2945,34 +2971,6 @@
   ],
   "country": "Turkey",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034644",
-  "time": "2026-12-19T16:01:15+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 17/12/2026 and was reported as lasting until 22/12/2026. The source describes it as a green forest fire notification, but it provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
-  "time": "2026-12-19T16:01:11+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
-  "ai_summary": "A forest fire notification concerning South Sudan and",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
