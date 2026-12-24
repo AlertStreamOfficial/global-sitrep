@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+  "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T14:53:43+00:00",
+  "brief": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+  "ai_summary": "Blizzard warnings are in place across large parts of the central United States, while the southern US faces the threat of flash flooding and tornadoes. The severe weather is occurring on the busiest travel day before Christmas.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
   "title": "US and China agree to extend trade truce by six months",
   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-24T14:25:11+00:00",
@@ -882,20 +896,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-  "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T11:15:33+00:00",
-  "brief": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-  "ai_summary": "Blizzard warnings are in place across large parts of the central United States, while the southern US faces the threat of flash flooding and tornadoes. The severe weather is occurring on the busiest travel day before Christmas.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
