@@ -1,5 +1,18 @@
 [
  {
+  "feed": "aj-all",
+  "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+  "time": "2026-12-24T11:32:38+00:00",
+  "brief": "Follow updates with live build-up, including team news and toss coverage, from our text commentary stream.",
+  "ai_summary": "Live text commentary is available for the second T20 international between India and Sri Lanka, covering pre-match build-up, team news, and the toss. The coverage follows the match through a live updates stream.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "Australian mainland set for first white Christmas in 20 years",
   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
@@ -11,6 +24,19 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
+  "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+  "time": "2026-12-24T11:27:19+00:00",
+  "brief": "LeBron James move comes after Kevin Durant was dropped by Nike because of his Futures Basketball League investment.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -232,7 +258,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/international/article-919210&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1rpHfAvMs95GV5yHO5icw9",
   "time": "2026-12-24T10:42:35+00:00",
   "brief": "Islamabad blames Kabul for harboring and supporting the Islamist terrorists, who launch attacks inside Pakistan. The bombing comes a day after ...",
-  "ai_summary": "",
+  "ai_summary": "At least 13 people were killed in a bombing in northwest Pakistan, according to police. The excer",
   "tags": [
    "TERRORISM"
   ],
@@ -364,7 +390,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/article/rkbjuu9wql&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3SFLlr4P_BAg2In9Dvz0Fj",
   "time": "2026-12-24T10:05:43+00:00",
   "brief": "\"Throughout the war, and particularly in recent times, the terrorist advanced terror attack plans against IDF troops and Israeli civilians and worked ...",
-  "ai_summary": "",
+  "ai_summary": "The Israel Defense Forces (I",
   "tags": [
    "TERRORISM"
   ],
@@ -457,7 +483,7 @@
   "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-99-22-december-2026",
   "time": "2026-12-24T09:36:05+00:00",
   "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Registration of around 100 South Sudanese asylum-seekers in Obo. Two Ebola isolation facilities made operational in Bema and Ouango, and…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -771,7 +797,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.khaleejtimes.com/world/asia/at-least-12-killed-in-suspected-suicide-bombing-in-northwest-pakistan-police&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1-IV2OWhSTRN3gEbsNxIS0",
   "time": "2026-12-24T09:03:36+00:00",
   "brief": "Khamenei's adviser says ' terrorist ' attack on Iranians in Iraq will not go 'unanswered' ...",
-  "ai_summary": "",
+  "ai_summary": "At least 13",
   "tags": [
    "TERRORISM"
   ],
@@ -1287,13 +1313,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+  "title": "Malaysia’s UMNO defies king’s order to keep ministers in office",
   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
   "time": "2026-12-24T07:13:41+00:00",
-  "brief": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
+  "brief": "UMNO official says cabinet members who resigned 'no longer in a position to remain in the federal government'.",
   "ai_summary": "Malaysia's king has ordered ministers who resigned to remain",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "POLITICS"
   ],
   "country": "Malaysia",
   "region": "Asia"
@@ -1770,19 +1797,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-  "time": "2026-12-24T03:25:47+00:00",
-  "brief": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
-  "ai_summary": "Floods in Bolivia have destroyed homes as heavy rains linked to El Nino have hit the country. In the La Joya community, residents are searching through mud and debris after a river overflowed.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Bolivia",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "Queensland worker recounts deadly Pakistan mine ambush after Australian veteran killed - News24",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.news24.com.au/latest/queensland-worker-recounts-deadly-pakistan-mine-ambush-after-australian-veteran-killed/news-story/9f154a134555064911866ac33f4a9ff8&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1JhHBCxzi9m6wFCeOsZOXK",
@@ -1847,19 +1861,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Can West Africa stay economically united after the Sahel split?",
-  "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-  "time": "2026-12-24T02:33:44+00:00",
-  "brief": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-  "ai_summary": "The article asks whether West Africa can remain economically united following a split involving the",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
