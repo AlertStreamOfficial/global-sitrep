@@ -71,6 +71,20 @@
  },
  {
   "feed": "aj-all",
+  "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+  "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+  "time": "2026-12-24T07:41:07+00:00",
+  "brief": "At least 30 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
+  "ai_summary": "A bomb at a funeral ceremony in Qambar Khel village in Pakistan's Khyber Pakhtunkhwa province, in the northwest of the country, killed at least 12 people. Sources told Al Jazeera that at least 30 others were wounded in the blast.",
+  "tags": [
+   "SURGE",
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
   "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
   "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
   "time": "2026-12-24T07:33:27+00:00",
@@ -119,6 +133,20 @@
    "SURGE"
   ],
   "country": "Malaysia",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Kazakhstan: UNHCR Representation to Central Asia - Population figures at a glance Mid-Year Statistical Report figures (as of 30 June 2026)",
+  "url": "https://reliefweb.int/report/kazakhstan/unhcr-representation-central-asia-population-figures-glance-mid-year-statistical-report-figures-30-june-2026",
+  "time": "2026-12-24T07:04:10+00:00",
+  "brief": "Countries: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Kazakhstan",
   "region": "Asia"
  },
  {
@@ -328,7 +356,7 @@
   "url": "https://reliefweb.int/report/chile/chile-wildfire-dref-final-report-mdrcl019",
   "time": "2026-12-24T03:48:37+00:00",
   "brief": "Country: Chile Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 18-01-2026 What happened, where and when? Since 13/1/2026, Chile has faced an emergency due to forest fires in the…",
-  "ai_summary": "",
+  "ai_summary": "The International Federation of Red Cross and Red Crescent Societies has published a final report on a",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -616,7 +644,7 @@
   "url": "https://reliefweb.int/report/ukraine/ukraine-les-bureaux-du-cicr-kiev-endommages-par-un-drone-un-membre-du-personnel-blesse",
   "time": "2026-12-24T02:25:37+00:00",
   "brief": "Country: Ukraine Source: International Committee of the Red Cross Genève (CICR): Une frappe de drone a touché le siège du Comité international de la Croix-Rouge (CICR) à Kiev mercredi. Une personne a été légèrement blessée. Tous les autres membres du personnel sont sains et…",
-  "ai_summary": "",
+  "ai_summary": "A drone strike hit the International Committee of",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -678,20 +706,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Somalia Weekly Weather Forecast - Valid From 23 - 29 Dec 2026",
-  "url": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-23-29-dec-2026",
-  "time": "2026-12-24T02:08:36+00:00",
-  "brief": "Country: Somalia Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Review Summary: • A dry week across most of the country. During 15–21 December only one station reported rain: Qansax Dheere in Bay, with 37.5 mm in 2 days. No…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1309,20 +1323,6 @@
   "ai_summary": "A Lutcher man was arrested Tuesday in Convent, Louisiana, on bomb-making charges after authorities found two explosive devices and bomb-making materials. The excerpt is truncated, so no further details about the investigation or charges are available.",
   "tags": [
    "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "South Korean students protest ousting of Supreme Court chief justice",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-  "time": "2026-12-23T21:43:40+00:00",
-  "brief": "Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.",
-  "ai_summary": "Thousands of South Korean students have protested the government's effort to remove the Supreme Court chief justice. The excerpt does not provide further details on the reasons for the push or its current status.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
   ],
   "country": null,
   "region": "Global"
