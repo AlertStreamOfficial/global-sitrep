@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US and China agree to extend trade truce by six months",
+  "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T04:50:47+00:00",
+  "brief": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+  "ai_summary": "The US and China have agreed to extend their trade truce by six months. The extension comes as President Trump considers tighter restrictions on US chip exports, a move Beijing has criticised.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Finland shoots down flying object, probes suspected airspace violation",
   "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
@@ -362,7 +375,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.un.org/counterterrorism/en/events/unoct-and-esaamlg-partners-strengthen-regional-capacities-cft-virtual-assets&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1-8sXX7MUxIn50qXGXh6Mp",
   "time": "2026-12-24T01:52:10+00:00",
   "brief": "The United Nations Office of Counter- Terrorism (UNOCT), through its United Nations Counter- Terrorism Centre (UNCCT) conducted a regional training ...",
-  "ai_summary": "",
+  "ai_summary": "The United Nations Office of Counter-Terrorism (UNOCT), through its United Nations Counter",
   "tags": [
    "TERRORISM"
   ],
@@ -448,19 +461,6 @@
   ],
   "country": "Guyana",
   "region": "South America"
- },
- {
-  "feed": "bbc-world",
-  "title": "US and China agree to extend trade truce by six months",
-  "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T00:39:29+00:00",
-  "brief": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-  "ai_summary": "The US and China have agreed to extend their trade truce by six months. The extension comes as President Trump considers tighter restrictions on US chip exports, a move Beijing has criticised.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
