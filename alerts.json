@@ -42,6 +42,35 @@
   "region": "Oceania"
  },
  {
+  "feed": "aj-all",
+  "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+  "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+  "time": "2026-12-24T00:01:20+00:00",
+  "brief": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+  "ai_summary": "Anwar Ibrahim remains in power in Malaysia after Barisan Nasional quit his governing coalition. The excerpt says he faces turbulent months ahead and a tough election by 2028",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Malaysia",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+  "time": "2026-12-24T00:00:00+00:00",
+  "brief": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -825,32 +854,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-  "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-  "time": "2026-12-23T19:01:05+00:00",
-  "brief": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
-  "ai_summary": "England seamer Ollie Robinson has been named the world number one Test bowler, replacing Mitchell Starc at the top of the ranking. Robinson described his rise to the top spot as \"surreal.\"",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-  "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-  "time": "2026-12-23T18:55:34+00:00",
-  "brief": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
-  "ai_summary": "Elon Musk, described as the world's richest man and SpaceX CEO, has",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1768,7 +1771,7 @@
   "url": "https://reliefweb.int/report/chad/tchad-bilan-de-la-reponse-humanitaire-janvier-septembre-2026",
   "time": "2026-12-23T14:32:55+00:00",
   "brief": "Country: Chad Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Les neuf premiers mois de 2026 ont été marqués par la persistance des crises humanitaires au Tchad, notamment la poursuite des arrivées de réfugiés et de retournés du…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Humanitarian",
   "tags": [
    "CONFLICT",
    "REGIONAL"
