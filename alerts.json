@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+  "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T08:44:03+00:00",
+  "brief": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+  "ai_summary": "A two-day Christmas ceasefire between Ukraine and Russia has taken effect following heavy bombardment. Ukrainians hope the first nationwide truce since spring will bring relief at the end of another year of war.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
@@ -26,6 +40,19 @@
   ],
   "country": "Italy",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Church vandalised ahead of Christmas in Syria",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+  "time": "2026-12-24T08:22:59+00:00",
+  "brief": "Church vandalised ahead of Christmas in Syria",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -95,20 +122,6 @@
   ],
   "country": "Mozambique",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-  "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T07:48:00+00:00",
-  "brief": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-  "ai_summary": "A two-day Christmas ceasefire between Ukraine and Russia has taken effect following heavy bombardment. Ukrainians hope the first nationwide truce since spring will bring relief at the end of another year of war.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -195,7 +208,7 @@
   "url": "https://reliefweb.int/report/kazakhstan/unhcr-representation-central-asia-population-figures-glance-mid-year-statistical-report-figures-30-june-2026",
   "time": "2026-12-24T07:04:10+00:00",
   "brief": "Countries: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The UNHCR Representation to Central Asia has published population figures from its Mid-Year Statistical Report, current as of 30 June 2026, covering",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -494,7 +507,7 @@
   "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelters-flood-impact-exposure-analysis-north-gaza-governorate-gaza-imagery-analysis-11122026-published-18122026-v1",
   "time": "2026-12-24T03:29:39+00:00",
   "brief": "Country: occupied Palestinian territory Sources: The International Charter: Space and Major Disasters, UN Satellite Centre Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "This imag",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1120,21 +1133,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-  "time": "2026-12-23T23:23:27+00:00",
-  "brief": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
-  "ai_summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes carried out ahead of an agreed-upon ceasefire. The headline ties these strikes to a Christmas ceasefire, though the excerpt does not provide further details about its terms or timing.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Judge denies early release for man who killed Vt. teen with package bomb - WCAX",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wcax.com/2026/12/23/judge-denies-early-release-man-who-killed-vt-teen-with-package-bomb/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3NKK7Z_AsoNw14m6j5-rSd",
@@ -1185,6 +1183,19 @@
   ],
   "country": "Bangladesh",
   "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "The complicated politics of Clint Eastwood",
+  "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T22:56:45+00:00",
+  "brief": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+  "ai_summary": "The BBC's",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -2807,19 +2818,6 @@
   ],
   "country": "France",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Inside the fight to stop Ebola spreading in DR Congo",
-  "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T07:35:32+00:00",
-  "brief": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
-  "ai_summary": "The article describes efforts to stop Ebola from spreading in the Democratic Republic of Congo.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "thn",
