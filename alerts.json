@@ -1,6 +1,20 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green flood alert in South Africa",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
+  "time": "2026-12-24T08:28:31+00:00",
+  "brief": "On 19/12/2026, a flood started in South Africa, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "A green flood alert was issued for South Africa, with a flood starting on 19/12/2026 and lasting until 21/12/2026 according to the last update. The flood caused no deaths and no displacements.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green flood alert in Italy",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
   "time": "2026-12-24T08:24:50+00:00",
@@ -12,33 +26,6 @@
   ],
   "country": "Italy",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "South Korean students protest against chief justice’s impeachment",
-  "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-  "time": "2026-12-24T08:07:24+00:00",
-  "brief": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "The Arab world must tame the panther of identity",
-  "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
-  "time": "2026-12-24T08:04:35+00:00",
-  "brief": "From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Morocco",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -98,19 +85,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "Can India challenge China’s manufacturing dominance?",
-  "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-  "time": "2026-12-24T07:46:27+00:00",
-  "brief": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-  "ai_summary": "India's trade deals with the US, EU and Canada open new markets for the country, according to the excerpt. However, industrial bottlenecks and continued reliance on China remain obstacles to India challenging China's manufacturing dominance, the headline's central question.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
   "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
   "time": "2026-12-24T07:41:07+00:00",
@@ -142,7 +116,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2053451/houthi-affiliated-media-report-series-of-air-attacks-across-yemen&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3oWxATCzT3jauBj1OoAAZS",
   "time": "2026-12-24T07:27:54+00:00",
   "brief": "Houthi-affiliated media have reported a series of air attacks across several areas of Yemen, including an attack ... At least 13 dead in ...",
-  "ai_summary": "",
+  "ai_summary": "Houthi-affiliated media reported a series of air attacks across several areas of Yemen, including one",
   "tags": [
    "TERRORISM"
   ],
@@ -208,7 +182,7 @@
   "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
   "time": "2026-12-24T06:46:27+00:00",
   "brief": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
-  "ai_summary": "",
+  "ai_summary": "The author",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -726,7 +700,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/drc-violence-south-kivu-forces-patients-and-healthcare-workers-flee-and-jeopardises-access-care-thousands",
   "time": "2026-12-24T02:10:59+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: Médecins Sans Frontières Bukavu, December 23, 2026 – In South Kivu, eastern Democratic Republic of the Congo (DRC), intensified fighting between the Armed Forces of the Democratic Republic of the Congo (FARDC), the Wazalendo, and…",
-  "ai_summary": "",
+  "ai_summary": "According to a Méd",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -975,7 +949,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034731",
   "time": "2026-12-24T00:01:51+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
+  "brief": "On 18/12/2026, a forest fire started in Central African Republic, until 24/12/2026.",
   "ai_summary": "A forest fire started in the Central African Republic on 18/12/2026 and was reported as active until 23/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
   "tags": [
    "SURGE",
@@ -1147,6 +1121,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+  "time": "2026-12-23T23:08:24+00:00",
+  "brief": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+  "ai_summary": "American artist Maggie Eileen painted a mural of baby Jesus wearing a Palestinian keffiyeh on Bethlehem's separation wall. The work is described in the headline and excerpt, which report the mural but provide no further details about its reception or purpose.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
   "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
@@ -1225,6 +1212,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+  "time": "2026-12-23T22:32:54+00:00",
+  "brief": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Chile",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Lutcher man arrested on suspicion of bomb , drug offenses - FOX 8",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fox8live.com/2026/12/23/lutcher-man-arrested-suspicion-bomb-drug-offenses/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0hzDjPlc-QLwki4HlX_Gl-",
@@ -1285,6 +1285,19 @@
   "ai_summary": "A Lutcher man, Eric Poche Jr., has been",
   "tags": [
    "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+  "time": "2026-12-23T21:54:24+00:00",
+  "brief": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
   ],
   "country": null,
   "region": "Global"
@@ -2607,20 +2620,6 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
-  "time": "2026-12-22T16:01:24+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 17/12/2026 and was reported as lasting until 22/12/2026. The notification is labeled \"Green,\" but the excerpt does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
   "time": "2026-12-22T16:00:15+00:00",
   "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
@@ -2835,20 +2834,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034691",
-  "time": "2026-12-22T04:01:34+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and was reported as lasting until 23/12/2026. The notification is labeled \"Green,\" but the provided information does not explain what that classification means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
@@ -3010,20 +2995,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
-  "time": "2026-12-20T16:01:53+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 17/12/2026 and was reported as lasting until 22/12/2026. The headline identifies it as a green forest fire notification, but the excerpt does not describe its location within the country, its size, or its cause.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
   "time": "2026-12-20T01:17:39+00:00",
@@ -3035,6 +3006,34 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034644",
+  "time": "2026-12-19T16:01:15+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
+  "ai_summary": "A forest fire in South Sudan was reported as starting on 17 December 2026, according to the notification. The excerpt indicates the fire was ongoing until 23 December 2026.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
+  "time": "2026-12-19T16:01:11+00:00",
+  "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
