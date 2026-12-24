@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-24T11:05:23+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. The flood caused 0 deaths and displaced 3 people, and it was issued as a green alert.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
@@ -305,20 +319,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-24T09:36:11+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. The flood caused 0 deaths and displaced 3 people, and it was issued as a green alert.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -840,7 +840,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://apnews.com/article/pakistan-funeral-bombing-northwest-85b9b651ac246fdf24edbb4fc076f188&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw04cqeuSE7h8FSyzVxhpqgB",
   "time": "2026-12-24T08:32:44+00:00",
   "brief": "Officials say a powerful bomb has exploded as mourners gathered ... bombing took place on Thursday in the village of Qambar Khel in Khyber ...",
-  "ai_summary": "",
+  "ai_summary": "A powerful bomb exploded as mourners gathered at a funeral in the village of Qambar Khel in Khyber, northwestern Pakistan, on Thursday, according to officials. The headline reports that the blast killed 10 people.",
   "tags": [
    "TERRORISM"
   ],
@@ -880,7 +880,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.idahostatejournal.com/news/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan/article_f55a0515-8368-53ee-9a67-0d2f4bfefe4b.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3IMYaurA2IJM_iFhJ2M5Rs",
   "time": "2026-12-24T08:27:29+00:00",
   "brief": "... bombing took place on Thursday in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan. Officials say a powerful bomb ...",
-  "ai_summary": "",
+  "ai_summary": "A bomb killed 10 people at a funeral",
   "tags": [
    "TERRORISM"
   ],
@@ -1002,7 +1002,7 @@
   "url": "https://reliefweb.int/report/mozambique/mozambique-health-cluster-bulletin-november-2026",
   "time": "2026-12-24T07:48:42+00:00",
   "brief": "Country: Mozambique Sources: Health Cluster, World Health Organization Please refer to the attached file. Humanitarian and Public Health Situation November 2026 was marked by a deterioration in the humanitarian situation in northern Mozambique, driven by renewed insecurity and…",
-  "ai_summary": "",
+  "ai_summary": "The Mozambique Health C",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1025,10 +1025,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+  "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
   "time": "2026-12-24T07:41:07+00:00",
-  "brief": "Dozens wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
+  "brief": "At least 52 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
   "ai_summary": "A bomb at a funeral ceremony in Qambar Khel village in Pakistan's Khyber Pakhtunkhwa province, in the northwest of the country, killed at least 12 people. Sources told Al Jazeera that at least 30 others were wounded in the blast.",
   "tags": [
    "SURGE",
@@ -1632,7 +1632,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
   "time": "2026-12-24T02:33:44+00:00",
   "brief": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-  "ai_summary": "",
+  "ai_summary": "The article asks whether West Africa can remain economically united following a split involving the",
   "tags": [
    "SURGE"
   ],
