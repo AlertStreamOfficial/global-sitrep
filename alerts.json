@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "WFP Pakistan Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/pakistan/wfp-pakistan-country-brief-december-2026",
+  "time": "2026-12-24T09:03:04+00:00",
+  "brief": "Country: Pakistan Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
   "feed": "ga-terror",
   "title": "At least 12 people have been killed in a suicide attack during a funeral ceremony near ... - Instagram",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DhUzn0hh9RD/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2SzFX5ZpGtbAJ3Tbe-UwY5",
@@ -18,7 +32,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
   "time": "2026-12-24T08:46:50+00:00",
   "brief": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
-  "ai_summary": "",
+  "ai_summary": "At least 12 people were killed in a suicide attack at a funeral ceremony near Peshawar, Pakistan. The attack was reported in a headline describing it as having killed several people.",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -130,7 +144,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/sir-ben-wallace-told-he-is-set-to-appear-in-a-russian-court-today-sky-news-understands-13627177&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2WM47Bz90cRzNs3--NfQZh",
   "time": "2026-12-24T08:16:39+00:00",
   "brief": "It is understood Sir Ben has been charged with terrorism by Russian authorities. The court hearing was due to take place in the Second Western ...",
-  "ai_summary": "",
+  "ai_summary": "Sir Ben Wallace is reportedly set to appear in a Russian court today, according to Sky News. It is understood that Russian auth",
   "tags": [
    "TERRORISM"
   ],
@@ -939,20 +953,6 @@
   "time": "2026-12-24T02:24:29+00:00",
   "brief": "Country: Ukraine Source: International Committee of the Red Cross Ginebra (CICR) – El miércoles, un dron atacó las oficinas centrales del Comité Internacional de la Cruz Roja (CICR) en Kiev. Una persona sufrió heridas leves, y se conoce el paradero de todo el personal. El CICR…",
   "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine: ICRC offices in Kyiv damaged by drone, one staff member injured [EN/RU]",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured-enru",
-  "time": "2026-12-24T02:21:26+00:00",
-  "brief": "Country: Ukraine Source: International Committee of the Red Cross Please refer to the attached file. Geneva (ICRC) – A drone struck the main offices of the International Committee of the Red Cross (ICRC) in Kyiv on Wednesday. One person was lightly injured and all staff are…",
-  "ai_summary": "A drone struck the main Kyiv offices of the International Committee of the Red Cross (ICRC) on Wednesday, lightly injuring one person. According to the excerpt, all staff are accounted for, though the excerpt is cut off and provides no further details.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2717,7 +2717,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034690",
   "time": "2026-12-22T12:01:00+00:00",
   "brief": "On 18/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification concer",
   "tags": [
    "SURGE",
    "REGIONAL"
