@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Somalia Weekly Weather Forecast - Valid From 23 - 29 Dec 2026",
+  "url": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-23-29-dec-2026",
+  "time": "2026-12-24T02:08:36+00:00",
+  "brief": "Country: Somalia Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Review Summary: • A dry week across most of the country. During 15–21 December only one station reported rain: Qansax Dheere in Bay, with 37.5 mm in 2 days. No…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Somalia",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
@@ -1224,10 +1238,10 @@
  },
  {
   "feed": "reliefweb",
-  "title": "COLOMBIA: Impacto de la situación humanitaria entre enero y noviembre de 2026",
-  "url": "https://reliefweb.int/report/colombia/colombia-impacto-de-la-situacion-humanitaria-entre-enero-y-noviembre-de-2026",
+  "title": "Colombia: Impacto de la situación humanitaria entre enero y noviembre de 2026 (23 de diciembre de 2026)",
+  "url": "https://reliefweb.int/report/colombia/colombia-impacto-de-la-situacion-humanitaria-entre-enero-y-noviembre-de-2026-23-de-diciembre-de-2026",
   "time": "2026-12-23T18:00:28+00:00",
-  "brief": "Country: Colombia Sources: El Equipo Humanitario País Colombia, UN Mine Action Service, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Escalada del conflicto armado: más de 2,6 millones de personas afectadas y crecientes riesgos de…",
+  "brief": "Country: Colombia Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Escalada del conflicto armado: más de 2,6 millones de personas afectadas y crecientes riesgos de protección. La intensificación del conflicto armado en…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -1614,6 +1628,20 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CAR: MSNA 2026 - République centrafricaine (RCA) : Indice Multisectoriel des Besoins (Publication : novembre 2026 - Collecte de données : 15 juin - 17 octobre 2026)",
+  "url": "https://reliefweb.int/report/central-african-republic/msna-2026-republique-centrafricaine-rca-indice-multisectoriel-des-besoins-publication-novembre-2026-collecte-de-donnees-15-juin-17-octobre-2026",
+  "time": "2026-12-23T16:03:06+00:00",
+  "brief": "Country: Central African Republic Source: REACH Initiative Please refer to the attached file. MESSAGES CLÉS • La quasi-totalité des ménages sont dans le besoin (97%), et la moitié des ménages (50%) se trouve dans le besoin sévère. Une population apparaît particulièrement…",
+  "ai_summary": "This REAC",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2061,34 +2089,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Nord-Kivu – rapport de situation #12, 30 novembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-nord-kivu-rapport-de-situation-12-30-novembre-2026",
-  "time": "2026-12-23T13:14:06+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Faits saillants Dans le territoire de Beni, les attaques contre les civils ont fait au moins 44 morts, et plus de 17 000 personnes…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "North Macedonian municipalities strengthen disaster and extreme heat preparedness through MCR2030 workshop",
-  "url": "https://reliefweb.int/report/republic-north-macedonia/north-macedonian-municipalities-strengthen-disaster-and-extreme-heat-preparedness-through-mcr2030-workshop",
-  "time": "2026-12-23T13:03:52+00:00",
-  "brief": "Country: the Republic of North Macedonia Source: UN Office for Disaster Risk Reduction Skopje, 14–15 December 2026 – Municipal representatives from across North Macedonia came together for a two-day workshop to assess local disaster resilience capacities and strengthen…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "North Macedonia",
-  "region": "Europe"
  },
  {
   "feed": "thn",
