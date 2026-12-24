@@ -1,8 +1,36 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+  "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T13:27:00+00:00",
+  "brief": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+  "ai_summary": "Ukraine and several European allies, including the UK and France, are calling for a 48-hour truce to be extended. They propose extending the current ceasefire by two weeks, or longer.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
-  "title": "India: Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions",
-  "url": "https://reliefweb.int/report/india/indo-afro-lessons-extreme-heat-health-and-livelihood-actions",
+  "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
+  "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005",
+  "time": "2026-12-24T13:26:56+00:00",
+  "brief": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. During the night of 10–11 August 2025, exceptionally intense rainfall associated with a tropical disturbance triggered severe flash floods and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cabo Verde",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "India: Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions, Southasiadisasters.net, Issue No. 235 | October 2026",
+  "url": "https://reliefweb.int/report/india/indo-afro-lessons-extreme-heat-health-and-livelihood-actions-southasiadisastersnet-issue-no-235-october-2026",
   "time": "2026-12-24T13:19:31+00:00",
   "brief": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions Southasiadisasters.net, Issue No. 235 | October 2026 “India and Africa must join hands not only to protect their…",
   "ai_summary": "",
@@ -36,6 +64,32 @@
   "ai_summary": "",
   "tags": [
    "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+  "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+  "time": "2026-12-24T13:00:19+00:00",
+  "brief": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "How advertising and commerce shaped Christmas traditions",
+  "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
+  "time": "2026-12-24T12:58:09+00:00",
+  "brief": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
   ],
   "country": null,
   "region": "Global"
@@ -168,7 +222,7 @@
   "title": "Central African Republic: Overview of incidents affecting humanitarian workers (January - Novembre 2026)",
   "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-overview-incidents-affecting-humanitarian-workers-january-novembre-2026",
   "time": "2026-12-24T12:18:54+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Since January 2026, 111 incidents affecting humanitarian workers have been recorded in the Central African Republic. In November, 15 incidents were…",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Since January 2026, 111 incidents affecting humanitarian workers have been recorded in the Central African Republic. In November, 15…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -204,20 +258,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-  "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T12:14:10+00:00",
-  "brief": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-  "ai_summary": "Ukraine and several European allies, including the UK and France, are calling for a 48-hour truce to be extended. They propose extending the current ceasefire by two weeks, or longer.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -1679,20 +1719,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Kazakhstan: UNHCR Representation to Central Asia - Population figures at a glance Mid-Year Statistical Report figures (as of 30 June 2026)",
-  "url": "https://reliefweb.int/report/kazakhstan/unhcr-representation-central-asia-population-figures-glance-mid-year-statistical-report-figures-30-june-2026",
-  "time": "2026-12-24T07:04:10+00:00",
-  "brief": "Countries: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kazakhstan",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Chilean police clash with protestors over copper mine spill",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
@@ -1837,19 +1863,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Ukraine’s Zelenskyy calls for truce extension as Russia reports violations",
-  "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-  "time": "2026-12-24T05:45:04+00:00",
-  "brief": "Ukraine leader says Kyiv had proposed extending the three separate truces to cover a full two-week period.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "FG blacklists 4 firms, 7 individuals over alleged terrorism financing - Daily Trust",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://dailytrust.com/fg-blacklists-4-firms-7-individuals-over-alleged-terrorism-financing/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1inI1kpBQCNI3ud5bUZiQV",
@@ -1874,20 +1887,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-  "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-  "time": "2026-12-24T05:21:14+00:00",
-  "brief": "Student movement that won October's election names Soskic its prime minister designate.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
