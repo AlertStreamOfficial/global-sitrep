@@ -1,5 +1,46 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
+  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-cash-and-voucher-assistance-cva-1-january-30-september-2026",
+  "time": "2026-12-24T10:51:57+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. CONTEXT Between January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "bleeping",
+  "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+  "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+  "time": "2026-12-24T10:50:25+00:00",
+  "brief": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+  "ai_summary": "Microsoft has published mitigations for an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol in Windows. According to the report, the flaw could allow attackers to read, modify, or delete shared files without valid credentials.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CAR: République Centrafricaine: Assistance en espèces et bons d’achat (CVA): 1er janvier - 30 septembre 2026",
+  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-assistance-en-especes-et-bons-dachat-cva-1er-janvier-30-septembre-2026",
+  "time": "2026-12-24T10:48:15+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. CONTEXTE De janvier à septembre 2026, 21 partenaires ont fourni une assistance en espèces et en bons d’achat à 542 000 personnes dans 47…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Death toll from suicide bombing at funeral in northwestern Pakistan rises to 27, official says",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.2news.com/news/world/death-toll-from-suicide-bombing-at-funeral-in-northwestern-pakistan-rises-to-27-official-says/article_39fb9210-19d3-5608-bdd5-d8a766e7c7d5.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw18hujTbD7VHQbqZRiQzG4c",
@@ -31,7 +72,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/asia-pacific/several-people-killed-bombing-northwest-pakistan-police-say-2026-12-24/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3K5DS30uwrrsc2f3DeMSb7",
   "time": "2026-12-24T10:37:05+00:00",
   "brief": "Islamabad blames Kabul for harbouring ​and supporting the Islamist militants, who launch attacks inside Pakistan. The ‌bombing ⁠comes a day after ...",
-  "ai_summary": "",
+  "ai_summary": "At least 13 people were killed in a bombing in northwest Pakistan, according to police. The excerpt",
   "tags": [
    "TERRORISM"
   ],
@@ -989,7 +1030,7 @@
   "url": "https://reliefweb.int/report/somalia/somalia-early-warning-early-action-dashboard-time-series-chart-trends-number-risk-factors-alarm-phase-jan-2015-nov-2026-fsnau",
   "time": "2026-12-24T07:03:26+00:00",
   "brief": "Country: Somalia Source: Food Security and Nutrition Analysis Unit - Somalia Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The Somalia Early Warning-Early Action Dashboard presents a time series chart of trends in the number of risk factors in the alar",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1427,34 +1468,6 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Shelter Flood Impact Analysis in the Gaza Strip (Imagery Analysis: 11/12/2026 Published 22/12/2026 V1.)",
-  "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelter-flood-impact-analysis-gaza-strip-imagery-analysis-11122026-published-22122026-v1",
-  "time": "2026-12-24T03:05:08+00:00",
-  "brief": "Country: occupied Palestinian territory Sources: The International Charter: Space and Major Disasters, UN Satellite Centre Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Mozambique Humanitarian Situation Report No 10, October 2026",
-  "url": "https://reliefweb.int/report/mozambique/unicef-mozambique-humanitarian-situation-report-no-10-october-2026",
-  "time": "2026-12-24T03:00:45+00:00",
-  "brief": "Country: Mozambique Source: UN Children's Fund Please refer to the attached file. Highlights The security situation in northern Mozambique remained volatile in October, resulting in more than 5,000 people on the move. UNICEF-supported primary healthcare services for 4,050…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2682,19 +2695,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "bleeping",
-  "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-  "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-  "time": "2026-12-22T15:36:47+00:00",
-  "brief": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-  "ai_summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group calling itself The Cabal claimed to have stolen customer, employee, and financial data from the agency. The excerpt does not provide further details about the scope or impact of the incident.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "thn",
