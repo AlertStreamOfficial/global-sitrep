@@ -1,6 +1,47 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-24T08:24:50+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. The flood caused 0 deaths and displaced 3 people, and it was issued as a green alert.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "South Korean students protest against chief justice’s impeachment",
+  "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+  "time": "2026-12-24T08:07:24+00:00",
+  "brief": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "The Arab world must tame the panther of identity",
+  "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+  "time": "2026-12-24T08:04:35+00:00",
+  "brief": "From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Morocco",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic, Chad",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034730",
   "time": "2026-12-24T08:01:35+00:00",
@@ -26,20 +67,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-24T07:53:39+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. The flood caused 0 deaths and displaced 3 people, and it was issued as a green alert.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -71,10 +98,23 @@
  },
  {
   "feed": "aj-all",
-  "title": "Bomb kills at least 10 people at funeral ceremony in northwestern Pakistan",
+  "title": "Can India challenge China’s manufacturing dominance?",
+  "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+  "time": "2026-12-24T07:46:27+00:00",
+  "brief": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+  "ai_summary": "India's trade deals with the US, EU and Canada open new markets for the country, according to the excerpt. However, industrial bottlenecks and continued reliance on China remain obstacles to India challenging China's manufacturing dominance, the headline's central question.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
   "time": "2026-12-24T07:41:07+00:00",
-  "brief": "This is a breaking news story.",
+  "brief": "At least 30 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
   "ai_summary": "A bomb at a funeral ceremony in Qambar Khel village in Pakistan's Khyber Pakhtunkhwa province, in the northwest of the country, killed at least 12 people. Sources told Al Jazeera that at least 30 others were wounded in the blast.",
   "tags": [
    "SURGE",
@@ -1107,19 +1147,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-  "time": "2026-12-23T23:08:24+00:00",
-  "brief": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
-  "ai_summary": "American artist Maggie Eileen painted a mural of baby Jesus wearing a Palestinian keffiyeh on the separation wall in Bethlehem. The headline and excerpt describe the work as a painting on the wall, but they provide no further details about its purpose or reception.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
   "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
@@ -1198,19 +1225,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-  "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-  "time": "2026-12-23T22:32:54+00:00",
-  "brief": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
-  "ai_summary": "Chile has shut down a major copper mine amid an environmental contamination crisis. Anglo American executives face",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Chile",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "Lutcher man arrested on suspicion of bomb , drug offenses - FOX 8",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fox8live.com/2026/12/23/lutcher-man-arrested-suspicion-bomb-drug-offenses/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0hzDjPlc-QLwki4HlX_Gl-",
@@ -1271,19 +1285,6 @@
   "ai_summary": "A Lutcher man, Eric Poche Jr., has been",
   "tags": [
    "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-  "time": "2026-12-23T21:54:24+00:00",
-  "brief": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
