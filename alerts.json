@@ -1,5 +1,61 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034736",
+  "time": "2026-12-24T16:01:59+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
+  "time": "2026-12-24T16:01:23+00:00",
+  "brief": "On 19/12/2026, a forest fire started in South Sudan, Central African Republic, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+  "time": "2026-12-24T16:01:12+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
+  "time": "2026-12-24T16:00:45+00:00",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Why talk of US military action against Cuba is growing",
   "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
@@ -12,6 +68,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Former UK defence secretary summoned to appear in Russian court on terrorism charges",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.the-independent.com/news/uk/politics/ben-wallace-putin-moscow-ukraine-war-b3108056.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw16-jY8dBNn4TZGehpD3-Gj",
+  "time": "2026-12-24T15:43:19+00:00",
+  "brief": "Sir Ben Wallace said he was summoned to appear at a military court hearing in Moscow to face terrorism charges. The former defence secretary told ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -82,10 +151,36 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Sir Ben Wallace says he was summoned to appear in a Russian court today on terrorism charges",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw394e9FQOUarz9IymyJSpWB",
+  "time": "2026-12-24T15:26:47+00:00",
+  "brief": "So, I've already been on trial, I think, on Russian time, charged with assisting terrorism . \"I think it's all part of a rather desperate Russia. Putin ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "At least 27 killed, dozens hurt in Pakistan in suicide bombing of funeral - UPI.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.upi.com/Top_News/World-News/2026/12/24/Pakistan-funeral-suicide-bombing/6561798117107/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0zyN_0UolDDZaStZmt1pu6",
   "time": "2026-12-24T15:25:58+00:00",
   "brief": "... bombing at a funeral in the Khyber Pakhtunkhwa province in northwestern Pakistan, close to the border with Afghanistan. The bomb detonated in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Pakistan Stands United Against Terrorism | The Reporters | 24th Dec 2026 | ARY NEWS",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DPLWIWl1Y58s&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw22aKRy-nrGnwC3dFBgHECZ",
+  "time": "2026-12-24T15:23:10+00:00",
+  "brief": "Pakistan Stands United Against Terrorism | The Reporters | 24th Dec 2026 | ARY NEWS. @ArynewsTvofficial and @thereportersary 1 like 28 watching ...",
   "ai_summary": "",
   "tags": [
    "TERRORISM"
@@ -105,20 +200,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: HTI VAM. Suivi des marches Juillet-Aout 2026",
-  "url": "https://reliefweb.int/report/haiti/hti-vam-suivi-des-marches-juillet-aout-2026",
-  "time": "2026-12-24T15:13:34+00:00",
-  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached files. Le Programme alimentaire mondial des Nations Unies en Haïti (PAM Haïti) présente ce rapport de suivi des marchés couvrant la période de juillet à août 2026. Fondée sur des données recueillies auprès…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -280,6 +361,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Russia summons former UK defense secretary Ben Wallace on terrorism charges",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://hromadske.ua/en/europa/276500-russia-summons-former-uk-defense-secretary-ben-wallace-to-court-on-terrorism-charges-despite-entry-ban&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1WZV9JBcm1n1NgYxgOkxbQ",
+  "time": "2026-12-24T14:35:21+00:00",
+  "brief": "... terrorism charges despite entry ban. Former British Defense Secretary Sir Ben Wallace says Russian authorities have charged him with “assisting ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
   "title": "27 killed at Pakistan funeral after suicide bombing , President slams 'extreme cowardice'",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://indianexpress.com/article/world/pakistan-suicide-bombing-funeral-khyber-pakhtunkhwa-taliban-several-killed-11019539/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw38CEpwA7viBdmzzD_M0sC9",
   "time": "2026-12-24T14:26:10+00:00",
@@ -383,20 +477,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "India: Financing, Learning and Inclusive Heat Action in Asia: From Local Innovation to Scaled Resilience, Southasiadisasters.net, Issue No. 236 | November 2026",
-  "url": "https://reliefweb.int/report/india/financing-learning-and-inclusive-heat-action-asia-local-innovation-scaled-resilience-southasiadisastersnet-issue-no-236-november-2026",
-  "time": "2026-12-24T14:00:43+00:00",
-  "brief": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. The All India Disaster Mitigation Institute (AIDMI) launched Issue No. 236 of southasiadisasters.net , titled “Financing, Learning and Inclusive Heat Action in Asia: From Local…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
@@ -433,20 +513,6 @@
    "SURGE"
   ],
   "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Occupied Palestinian Territory: 2026 Flash Appeal Response Monitoring (Reporting period: October 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-2026-flash-appeal-response-monitoring-reporting-period-october-2026",
-  "time": "2026-12-24T13:54:41+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
   "region": "Middle East"
  },
  {
@@ -594,20 +660,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
-  "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005",
-  "time": "2026-12-24T13:26:56+00:00",
-  "brief": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. During the night of 10–11 August 2025, exceptionally intense rainfall associated with a tropical disturbance triggered severe flash floods and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cabo Verde",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
@@ -649,20 +701,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "India: Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions, Southasiadisasters.net, Issue No. 235 | October 2026",
-  "url": "https://reliefweb.int/report/india/indo-afro-lessons-extreme-heat-health-and-livelihood-actions-southasiadisastersnet-issue-no-235-october-2026",
-  "time": "2026-12-24T13:19:31+00:00",
-  "brief": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions Southasiadisasters.net, Issue No. 235 | October 2026 “India and Africa must join hands not only to protect their…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Huge fire rips through hundreds of homes in Cape Town",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
@@ -674,6 +712,32 @@
   ],
   "country": "South Africa",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Former British defense secretary facing ' terrorism ' charge in Russia - UPI.com",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.upi.com/Top_News/World-News/2026/12/24/Russian-court-summons-ben-wallace/8821798109904/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3DSl6oV4cxxm954eH9DKbG",
+  "time": "2026-12-24T13:09:34+00:00",
+  "brief": "Former British Defense Secretary Ben Wallace said Russian authorities had summoned him to answer assisting terrorism charges in a Moscow military ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Sir Ben Wallace faces Moscow court hearing over terrorism allegations",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenews.com.pk/latest/1428884-sir-ben-wallace-faces-moscow-court-hearing-over-terrorism-allegations&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3FnineQNsiqPRRb6_9sdJq",
+  "time": "2026-12-24T13:09:34+00:00",
+  "brief": "Wallace's hearing in court stems from terrorism -related charges imposed by Russian authorities. Russia is targeting Wallace because of the “Ukraine ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -701,6 +765,19 @@
   ],
   "country": "Peru",
   "region": "South America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Russia summons former UK defence secretary Ben Wallace to military court - The Guardian",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0cMMZjzhu18G4LnjkMyjZr",
+  "time": "2026-12-24T13:07:43+00:00",
+  "brief": "Wallace says charge of 'assisting terrorism ' is part of 'rather desperate' attempt to intimidate political opponents.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -860,34 +937,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Nigeria Situation Report, December 2026",
-  "url": "https://reliefweb.int/report/nigeria/wfp-nigeria-situation-report-december-2026",
-  "time": "2026-12-24T12:38:21+00:00",
-  "brief": "Country: Nigeria Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • Food security outcomes improved marginally following harvests due to increased food availability, although persistent insecurity and high food prices continue to constrain household…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-24T12:36:49+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
@@ -915,20 +964,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Nord-Kivu : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:26:08+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier 2026, plus de 619 000 personnes ont été forcées de se déplacer dans la province du Nord-Kivu, portant le total à près…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Terrorist attack at funeral in northwestern Pakistan kills at least 27 - TRT World",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.trtworld.com/article/5c99b0100cdc&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw09yiZQMaijMn5NxXF4_OAU",
@@ -940,20 +975,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Ituri : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-ituri-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:24:24+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis le début de l'année 2026, près de 166 000 personnes se sont nouvellement déplacées en lturi, portant le total à près de 1,01…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -983,48 +1004,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Central African Republic: Overview of incidents affecting humanitarian workers (January - Novembre 2026)",
-  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-overview-incidents-affecting-humanitarian-workers-january-novembre-2026",
-  "time": "2026-12-24T12:18:54+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Since January 2026, 111 incidents affecting humanitarian workers have been recorded in the Central African Republic. In November, 15…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Sud-Kivu et Maniema : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-sud-kivu-et-maniema-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:18:08+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier, plus de 781 000 personnes se sont nouvellement déplacées dans le Sud-Kivu et le Maniema, portant le total à environ…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "CAR: République centrafricaine : Aperçu des incidents ayant affecté les travailleurs humanitaires (janvier - novembre 2026)",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-apercu-des-incidents-ayant-affecte-les-travailleurs-humanitaires-janvier-novembre-2026",
-  "time": "2026-12-24T12:16:08+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier 2026, 111 incidents ont affecté les travailleurs humanitaires en République centrafricaine. En novembre, 15 incidents ont été…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Pakistan funeral bombing : Suicide attacker kills 27 and wounds dozens in Khyber - IOL",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://iol.co.za/news/world/2026-12-24-pakistan-funeral-bombing-suicide-attacker-kills-27-and-wounds-dozens-in-khyber/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1rqQChDsL3UsWeuHIT6hsc",
@@ -1036,20 +1015,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Tanganyika : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-tanganyika-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:13:28+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Entre janvier et octobre 2026, la province du Tanganyika a enregistré plus de 31 000 nouveaux déplacés, pour un total d’environ 236…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1078,20 +1043,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:07:47+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. La RDC fait face à une crise humanitaire persistante, avec une dynamique de déplacements largement liée aux violences armées. Depuis…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Afghanistan Strikes Pakistan! Retaliatory Attack Kills 60 During Their Operations To Bomb ISIS Camp",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DpqQoJdJ-99g&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2UW-vK_8-mWfNarI_ugxiL",
@@ -1103,20 +1054,6 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Serbia Statistical Snapshot November 2026",
-  "url": "https://reliefweb.int/report/serbia/serbia-statistical-snapshot-november-2026",
-  "time": "2026-12-24T12:03:12+00:00",
-  "brief": "Countries: Serbia, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -1131,20 +1068,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-  "time": "2026-12-24T12:00:59+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -1319,20 +1242,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
-  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-cash-and-voucher-assistance-cva-1-january-30-september-2026",
-  "time": "2026-12-24T10:51:57+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. CONTEXT Between January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -1370,20 +1279,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "CAR: République Centrafricaine: Assistance en espèces et bons d’achat (CVA): 1er janvier - 30 septembre 2026",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-assistance-en-especes-et-bons-dachat-cva-1er-janvier-30-septembre-2026",
-  "time": "2026-12-24T10:48:15+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. CONTEXTE De janvier à septembre 2026, 21 partenaires ont fourni une assistance en espèces et en bons d’achat à 542 000 personnes dans 47…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1479,20 +1374,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "CAR: République Centrafricaine : Tableau de bord humanitaire - Réponse Intersectorielle (janvier - septembre 2026)",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-tableau-de-bord-humanitaire-reponse-intersectorielle-janvier-septembre-2026",
-  "time": "2026-12-24T10:26:38+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. SITUATION HUMANITAIRE Entre janvier et septembre 2026, la réponse humanitaire en République centrafricaine a permis d' assister 528 000…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "CHADEMA Pins Hopes on January 4 Court Date in Students' Terrorism Case - The Chanzo",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://thechanzo.com/2026/12/24/chadema-pins-hopes-on-january-4-court-date-in-students-terrorism-case/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1GcOlten9Kd0jJ9SR0CCk7",
@@ -1543,48 +1424,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "CAR: République Centrafricaine - Tableau de bord humanitaire : Mécanisme collectif de retour (AAP)",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-tableau-de-bord-humanitaire-mecanisme-collectif-de-retour-aap",
-  "time": "2026-12-24T09:43:27+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. De janvier à septembre 2026, les partenaires humanitaires ont poursuivi le renforcement de la redevabilité envers les populations affectées…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "CAR: République centrafricaine : Rapport de situation N° 99 au 22 décembre 2026",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-rapport-de-situation-ndeg-99-au-22-decembre-2026",
-  "time": "2026-12-24T09:38:03+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS Enregistrement d’une centaine de demandeurs d'asile sud-soudanais à Obo Deux sites d'isolement Ebola rendus opérationnels à Bema et…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Central African Republic: Situation Report No. 99, as of 22 December 2026",
-  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-99-22-december-2026",
-  "time": "2026-12-24T09:36:05+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Registration of around 100 South Sudanese asylum-seekers in Obo. Two Ebola isolation facilities made operational in Bema and Ouango, and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1759,6 +1598,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "DOJ's Kodiak Resolution: Takeaways for Companies in Mexico and High-Risk Jurisdictions",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hklaw.com/en/insights/publications/2026/12/dojs-kodiak-resolution-takeaways-for-companies-in-mexico&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1IrKQzEJLu8MKprnTZhJ-1",
+  "time": "2026-12-24T08:31:46+00:00",
+  "brief": "payments that benefited a Mexican cartel designated as a Foreign Terrorist Organization and Specially Designated Global Terrorist ... Terrorism Act (ATA) ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Mexico",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
@@ -1815,6 +1667,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "FG freezes assets of seven individuals, four companies over terrorism financing - Businessday NG",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://businessday.ng/news-2/article/fg-freezes-assets-of-seven-individuals-four-companies-over-terrorism-financing/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0_Hg0AO0iM11VFWuQYLwqh",
+  "time": "2026-12-24T08:10:52+00:00",
+  "brief": "... terrorist organisations and financing networks, pursuant to the Terrorism (Prevention and Prohibition) Act, 2022,” the statement said. According ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Former defence secretary Sir Ben Wallace 'is charged with terrorism by Russia' - Daily Mail",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailymail.com/news/article-16392143/Former-defence-secretary-Ben-Wallace-charged-terrorism-Russia.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3TYYykRZobrQ0maqNDzE8Y",
   "time": "2026-12-24T07:54:55+00:00",
@@ -1853,45 +1718,6 @@
   "region": "Asia"
  },
  {
-  "feed": "ga-terror",
-  "title": "Islamic State terrorists hunting and beheading Christians across Africa - GB News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.gbnews.com/news/world/christians-persecution-africa-hunted-beheaded-isis&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1pqZAGjhzQQqm91rL6_jCX",
-  "time": "2026-12-24T07:24:42+00:00",
-  "brief": "... terrorists across Africa as a wave of religious persecution continues to intensify. ... Terrorism World News. GB News Membership. Supporter — £5/month ...",
-  "ai_summary": "According to a GB News headline, Islamic State terrorists are hunting and beheading Christians",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pakistan Launches Fresh Strikes In Afghanistan, Claims 19 Terrorists Killed - NDTV",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ndtv.com/world-news/pakistan-launches-fresh-strikes-in-afghanistan-claims-19-terrorists-killed-12503827&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0gJ62d23EedLuwKu9eBXka",
-  "time": "2026-12-24T07:12:11+00:00",
-  "brief": "Pakistan on Wednesday said it targeted terrorist camps and hideouts in Afghanistan's Paktika province, killing at least 19 terrorists , in the second ...",
-  "ai_summary": "Pakistan said on Wednesday that it struck terrorist camps and hideouts in Afghanistan's Paktika province, killing at least 19 terrorists. The excerpt describes this as the second round of such strikes, though it is cut off and provides no further details.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Kuwaiti citizen arrested after authorities foil terrorist plot targeting 'vital facility'",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.khaleejtimes.com/world/gulf/kuwait-citizen-arrested-terrorist-plot-vital-facility-al-qaeda&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3MHdSBUMBaQL-AUw_DT0Bg",
-  "time": "2026-12-24T06:50:56+00:00",
-  "brief": "Kuwait announced that a terrorist plot targeting a \"vital facility\" has been thwarted, and a citizen who was arrested before he could carry out ...",
-  "ai_summary": "Kuwait announced that it foiled a terrorist plot targeting a \"vital facility\" and arrested a Kuwaiti citizen before he could carry out the attack. No further details about the suspect, the facility, or the plot are available in the excerpt.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Kuwait",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
@@ -1905,71 +1731,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Pakistan, Sri Lanka agree to enhance counter- terrorism cooperation - t.co / X",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://t.co/XyMpGDh0y6&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0xmk6nLFVpUUwAXw3u8dCP",
-  "time": "2026-12-24T06:27:25+00:00",
-  "brief": "ISLAMABAD - Pakistan and Sri Lanka have agreed to enhance cooperation in internal security, counter- terrorism and counter-narcotics to address ...",
-  "ai_summary": "Pakistan and Sri Lanka have agreed to strengthen cooperation in internal security, counter-terrorism, and counter-narcotics. The excerpt indicates the agreement was reached in Islamabad, but it is cut off before describing the specific goals or measures.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "OIC Human Rights Commission, 28th Session Participants Condemn Houthi Attacks on Saudi Arabia",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.spa.gov.sa/N2763882&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1t4PxQGJBAJL9JFbUpwTvP",
-  "time": "2026-12-24T06:18:22+00:00",
-  "brief": "... terrorism in all its forms and manifestations, and condemned the targeting of civilians, civilian objects and vital infrastructure. Deliberately ...",
-  "ai_summary": "At the 28",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Saudi Arabia",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "'Why Not Speak Against Pakistan-Sponsored Terrorism ?' Aditya Raj Kaul Questions ... - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DIgtptGUNUv4&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3YjS1StnujPjtG97UhFQTS",
-  "time": "2026-12-24T06:15:20+00:00",
-  "brief": "... Terrorism #FilmIndustry #Ideology #FreedomOfExpression About NDTV (English news channel): NDTV is India's Most-Trusted News Broadcaster with the ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Former FBI/NYPD Joint Terrorism Task Force member says situational awareness is 'key' at ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxnews.com/video/6410098851112&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2OH4oMOXVq4TmAyyAYsUVM",
-  "time": "2026-12-24T06:03:10+00:00",
-  "brief": "Former FBI/NYPD Joint Terrorism Task Force member says situational awareness is 'key' at large holiday events. Tom Smith speaks to Fox News Digital ...",
-  "ai_summary": "A former FBI and NYPD Joint Terrorism Task Force member, Tom Smith, says situational awareness is \"key\" at large hol",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Russia charges ex-Defence Secretary Ben Wallace with terrorism as he faces life in jail",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.express.co.uk/news/world/2276720/russia-charges-ex-defence-secretary-ben&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw17QzyiZ1HF3eVwEPw2JDre",
-  "time": "2026-12-24T06:00:53+00:00",
-  "brief": "The charges reportedly relate to recruiting or involving someone in terrorist offences, providing weapons or training, or financing terrorism . The ...",
-  "ai_summary": "Russia has reportedly charged former UK Defence Sec",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
@@ -1981,19 +1742,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "FG blacklists 4 firms, 7 individuals over alleged terrorism financing - Daily Trust",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://dailytrust.com/fg-blacklists-4-firms-7-individuals-over-alleged-terrorism-financing/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1inI1kpBQCNI3ud5bUZiQV",
-  "time": "2026-12-24T05:33:24+00:00",
-  "brief": "The terrorists ' organisations, according to the government, include Ansaru, the Islamic State West Africa Province (ISWAP), the proscribed Indigenous ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2291,7 +2039,7 @@
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
   "time": "2026-12-23T16:00:38+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 24/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -3023,34 +2771,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034644",
-  "time": "2026-12-19T16:01:15+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
-  "time": "2026-12-19T16:01:11+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
