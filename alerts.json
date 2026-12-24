@@ -14,6 +14,20 @@
   "region": "Europe"
  },
  {
+  "feed": "bbc-world",
+  "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
+  "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T05:21:40+00:00",
+  "brief": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
   "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
@@ -734,7 +748,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: Saudi Arabic downs Houthi missile, drones as fighting rages",
+  "title": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
   "time": "2026-12-24T00:00:00+00:00",
   "brief": "Saudi Arabia says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
@@ -1467,20 +1481,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T18:43:15+00:00",
-  "brief": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-  "ai_summary": "Russian air strikes killed at least seven people in Ukraine on the eve of a Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -3012,7 +3012,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
   "time": "2026-12-20T01:17:39+00:00",
   "brief": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
-  "ai_summary": "",
+  "ai_summary": "An earthquake of magnitude 5.8 with a depth of 10 km occurred in the South Sandwich Islands region on December 20, 2026, at 01:00 UTC. The alert is rated green, and the potentially affected area is listed as unknown.",
   "tags": [
    "SURGE",
    "REGIONAL"
