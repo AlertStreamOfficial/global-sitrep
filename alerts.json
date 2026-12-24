@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Central African Republic: Situation Report No. 99, as of 22 December 2026",
+  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-99-22-december-2026",
+  "time": "2026-12-24T09:36:05+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Registration of around 100 South Sudanese asylum-seekers in Obo. Two Ebola isolation facilities made operational in Bema and Ouango, and…",
+  "ai_summary": "The UN Office for the Coordination of Human",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Suicide Attack at Funeral in KPK; At Least 14 Killed, 32 Injured - Afghanistan",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://thekabultribune.com/en/0012361&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0_TY7bkwDoV8DiESeBtTGa",
@@ -18,7 +32,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenationalnews.com/news/2026/12/24/suicide-blast-at-funeral-in-pakistan-kills-13-and-injures-24/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3mRZkGXoL_5VZ0CRwd4qsy",
   "time": "2026-12-24T09:33:03+00:00",
   "brief": "EPA Show caption: The attack took place during funeral prayers in the Qambar K… Suicide blast at funeral in Pakistan kills 13 and injures 24 ...",
-  "ai_summary": "",
+  "ai_summary": "A suicide bombing during funeral prayers in Pakistan killed 13 people and injured",
   "tags": [
    "TERRORISM"
   ],
@@ -70,7 +84,7 @@
   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
   "time": "2026-12-24T09:24:16+00:00",
   "brief": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host…",
-  "ai_summary": "",
+  "ai_summary": "Multiple vulnerabilities in Trellix HX appliances, including a flaw with a CVSS score of 10.0 that allows command execution, are reportedly being actively exploited, according to European cybersecurity agencies. The excerpt lists three critical-severity flaws, including CVE-2026-107101 (CVSS 9.2), which is described as an authentication bypass, though the excerpt is cut off before detailing the others.",
   "tags": [
    "CYBER"
   ],
@@ -109,7 +123,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2053455/at-least-14-killed-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1LzU20kUX7E1Mgm7erV8hh",
   "time": "2026-12-24T09:20:03+00:00",
   "brief": "He said that following the incident, which he also called a suicide attack , an emergency had been declared at all medical facilities in Bara, ...",
-  "ai_summary": "",
+  "ai_summary": "At least 14 people were killed and 32 injured in a suicide attack during funeral prayers in Kh",
   "tags": [
    "TERRORISM"
   ],
@@ -187,7 +201,7 @@
   "url": "https://reliefweb.int/report/kenya/kenya-ends-ebola-outbreak-africa-cdc-commends-response",
   "time": "2026-12-24T09:09:12+00:00",
   "brief": "Country: Kenya Source: Africa Centres for Disease Control and Prevention Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending…",
-  "ai_summary": "",
+  "ai_summary": "Kenya has declared the end of its Bundibugyo Ebola virus disease (BVD) out",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1153,20 +1167,6 @@
    "REGIONAL"
   ],
   "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan advances nationwide polio outbreak response in 12 states",
-  "url": "https://reliefweb.int/report/sudan/sudan-advances-nationwide-polio-outbreak-response-12-states",
-  "time": "2026-12-24T02:42:24+00:00",
-  "brief": "Country: Sudan Source: World Health Organization 23 December 2026, Khartoum, Sudan – Sudan’s Ministry of Health launched a second round of a polio vaccination campaign across 12 states this year, from 21 to 24 December 2026, to provide novel oral polio vaccine type 2 (nOPV2) to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
   "region": "Africa"
  },
  {
