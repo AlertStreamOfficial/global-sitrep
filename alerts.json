@@ -86,7 +86,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
   "time": "2026-12-24T00:40:39+00:00",
   "brief": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
-  "ai_summary": "",
+  "ai_summary": "The United",
   "tags": [
    "SURGE"
   ],
@@ -1631,6 +1631,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "DR Congo: Indice multisectoriel des besoins 2026 - République démocratique du Congo (RDC) (Publication : Novembre 2026 - Collecte de données : 04 juin -27 août 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/indice-multisectoriel-des-besoins-2026-republique-democratique-du-congo-rdc-publication-novembre-2026-collecte-de-donnees-04-juin-27-aout-2026",
+  "time": "2026-12-23T16:03:17+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. MESSAGES CLÉS Des besoins multisectoriels accrus, principalement alimentés par les risques sévères de protection liés à l’insécurité, qui compromettent l’accès aux ressources et…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "CAR: MSNA 2026 - République centrafricaine (RCA) : Indice Multisectoriel des Besoins (Publication : novembre 2026 - Collecte de données : 15 juin - 17 octobre 2026)",
   "url": "https://reliefweb.int/report/central-african-republic/msna-2026-republique-centrafricaine-rca-indice-multisectoriel-des-besoins-publication-novembre-2026-collecte-de-donnees-15-juin-17-octobre-2026",
   "time": "2026-12-23T16:03:06+00:00",
@@ -1887,8 +1901,8 @@
  },
  {
   "feed": "reliefweb",
-  "title": "DR Congo: RD Congo : Suivi de la situation humanitaire (HSM) AAP Zone de Santé de Mweso, Mweso centre - Perceptions communautaires des besoins, de l’aide et de la redevabilité (novembre 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-suivi-de-la-situation-humanitaire-hsm-aap-zone-de-sante-de-mweso-mweso-centre-perceptions-communautaires-des-besoins-de-laide-et-de-la-redevabilite-novembre-2026",
+  "title": "DR Congo: RDC : Suivi de la situation humanitaire (HSM) AAP Zone de Santé de Mweso, Mweso centre - Perceptions communautaires des besoins, de l’aide et de la redevabilité (novembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/rdc-suivi-de-la-situation-humanitaire-hsm-aap-zone-de-sante-de-mweso-mweso-centre-perceptions-communautaires-des-besoins-de-laide-et-de-la-redevabilite-novembre-2026",
   "time": "2026-12-23T15:03:08+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. Objectifs de l’évaluation Objectif général Mieux comprendre, dans la zone de santé de Mweso, comment les communautés définissent et hiérarchisentleurs besoins, comment le genre…",
   "ai_summary": "",
@@ -2062,20 +2076,6 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Massive Attacks Cut Heat, Power and Water Across Ukraine Before Christmas, Putting Children at Greater Risk",
-  "url": "https://reliefweb.int/report/ukraine/massive-attacks-cut-heat-power-and-water-across-ukraine-christmas-putting-children-greater-risk",
-  "time": "2026-12-23T13:44:35+00:00",
-  "brief": "Country: Ukraine Source: World Vision KYIV, 23 December 2026 – Large-scale missile and drone attacks across Ukraine, just two days before Christmas, have disrupted electricity, heating and water supplies, further increasing the risks facing children during the winter. The…",
-  "ai_summary": "Large-scale missile and dr",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
