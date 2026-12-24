@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+  "time": "2026-12-24T13:02:50+00:00",
+  "brief": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -379,6 +392,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say - X",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/Reuters/status/2136054300920979785&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw16PuSG9RLKdQa16fxpOx6c",
+  "time": "2026-12-24T11:14:17+00:00",
+  "brief": "Bombing at funeral in northwest Pakistan kills at least 19, police say reut.rs/4DjJEcj.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1408,19 +1434,6 @@
   ],
   "country": "South Africa",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan - Idaho State Journal",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.idahostatejournal.com/news/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan/article_f55a0515-8368-53ee-9a67-0d2f4bfefe4b.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3IMYaurA2IJM_iFhJ2M5Rs",
-  "time": "2026-12-24T08:27:29+00:00",
-  "brief": "... bombing took place on Thursday in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan. Officials say a powerful bomb ...",
-  "ai_summary": "A bomb killed 10 people at a funeral",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -2653,19 +2666,6 @@
   "time": "2026-12-22T17:31:20+00:00",
   "brief": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by…",
   "ai_summary": "Researchers have disclosed a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies, which is used to steal access to Microsoft 365 accounts even when multi-factor authentication is enabled. The excerpt indicates the discovery was reported by researchers, but its remaining details are not included.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-  "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-  "time": "2026-12-22T16:32:08+00:00",
-  "brief": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-  "ai_summary": "Vercel removed 9,100 malicious AI agent skills from its skills.sh platform after threat actors flooded the top of its rankings with them. The skills were designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.",
   "tags": [
    "CYBER"
   ],
