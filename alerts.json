@@ -1,5 +1,20 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+  "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T15:31:12+00:00",
+  "brief": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Two killed, several injured in car explosion in Syria’s Damascus",
   "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
@@ -2629,19 +2644,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-  "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T00:36:26+00:00",
-  "brief": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Brazil",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
