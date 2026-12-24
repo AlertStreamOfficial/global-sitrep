@@ -1,5 +1,33 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+  "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+  "time": "2026-12-24T05:45:04+00:00",
+  "brief": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
+  "ai_summary": "Russia and Ukraine have begun a 48-hour Christmas ceasefire following a day of deadly strikes. President Trump described the truce as a step toward peace and urged both sides to \"fully honor their commitments.\"",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+  "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+  "time": "2026-12-24T05:21:14+00:00",
+  "brief": "Student movement that won October's election names Soskic its prime minister designate.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Kuwaiti citizen arrested after authorities foil terrorist plot targeting 'vital facility'",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.khaleejtimes.com/world/gulf/kuwait-citizen-arrested-terrorist-plot-vital-facility-al-qaeda&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3MHdSBUMBaQL-AUw_DT0Bg",
@@ -356,48 +384,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034730",
-  "time": "2026-12-24T00:02:00+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026.",
-  "ai_summary": "A forest fire in the Central African Republic and Chad was reported as starting on 18/12/2026, according to the notification. The excerpt indicates the fire was active until 23/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034731",
-  "time": "2026-12-24T00:01:51+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 18/12/2026, according to a notification labeled \"green\" in the headline. The excerpt states that the fire lasted until 23/12/2026.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-  "time": "2026-12-24T00:01:29+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
-  "ai_summary": "A forest fire in Australia was reported starting on 19 December 2026, according to the excerpt. The excerpt indicates the fire lasted until 21 December 2026, and the headline describes it as a \"green\" forest fire notification, though the excerpt does not explain what \"green\" refers to.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "aj-all",
   "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
   "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
@@ -426,15 +412,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+  "title": "Iran war live: Saudi Arabic downs Houthi missile, drones as fighting rages",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
   "time": "2026-12-24T00:00:00+00:00",
-  "brief": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+  "brief": "Saudi Arabia says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
   "ai_summary": "A Saudi-led coalition reportedly downed four Houthi drones launched at Riyad",
   "tags": [
    "SURGE",
-   "CONFLICT",
-   "POLITICS"
+   "CONFLICT"
   ],
   "country": "Iran",
   "region": "Middle East"
@@ -491,20 +476,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-23T23:28:39+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. The flood caused 0 deaths and 3 displaced people, and it was classified as a green flood alert.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -914,34 +885,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-  "time": "2026-12-23T20:45:07+00:00",
-  "brief": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
-  "ai_summary": "Russia reportedly refused to compromise ahead of a Christmas ceasefire in Ukraine, according to the headline. The excerpt states that Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour ceasefire.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-  "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-  "time": "2026-12-23T20:42:49+00:00",
-  "brief": "Canada summons Moscow's ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-  "ai_summary": "Russian strikes across Ukraine killed at least 20 people ahead of a Christmas ceasefire, according to the headline. Canada summoned Moscow's ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "India Involved in Balochistan Terrorism , Clear Evidence Found: Quetta DIG | Dawn News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DkhLFtI7bHvk&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3r7ULQOJqczypHrhbGQcZE",
@@ -1005,20 +948,6 @@
   ],
   "country": "Kuwait",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ghana",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034729",
-  "time": "2026-12-23T20:01:28+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Ghana, until 23/12/2026.",
-  "ai_summary": "A forest fire in Ghana started on 18/12/2026 and continued until 23/12/2026. The headline describes it as a \"green\" forest fire notification, but the provided text gives no further details on its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ghana",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1647,48 +1576,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
-  "time": "2026-12-23T16:00:57+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 20/12/2026 and lasted until 23/12/2026, according to the notification. The headline identifies the event as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
-  "time": "2026-12-23T16:00:47+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 20/12/2026 and lasted until 23/12/2026, according to a notification labeled \"green.\" The headline does not specify the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
-  "time": "2026-12-23T16:00:38+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
-  "ai_summary": "A forest fire notification in South",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
@@ -1886,34 +1773,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034722",
-  "time": "2026-12-23T12:01:41+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 18 December 2026 and was expected to last until 23 December 2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details on its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
-  "time": "2026-12-23T12:01:26+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026.",
-  "ai_summary": "A forest fire was reported in the Central African Republic and Chad, beginning on 19/12/2026 and lasting until 23/12/2026. The notification is labeled \"Green,\" but the source material does not explain what that label means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "cisa",
@@ -2152,20 +2011,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Argentina",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
-  "time": "2026-12-23T00:00:28+00:00",
-  "brief": "On 22/12/2026, a forest fire started in Argentina, until 23/12/2026.",
-  "ai_summary": "A forest fire started in Argentina on 22/12/2026 and was reported as continuing until 23/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Argentina",
-  "region": "South America"
- },
- {
   "feed": "bbc-world",
   "title": "Inside Trump's $25m deal to buy American Red Cross building",
   "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
@@ -2216,20 +2061,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Cameroon",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034718",
-  "time": "2026-12-22T20:01:04+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Cameroon, until 23/12/2026.",
-  "ai_summary": "A forest fire started in Cameroon on 19/12/2026 and continued until 23/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Cameroon",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -2284,34 +2115,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034692",
-  "time": "2026-12-22T16:01:24+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 17/12/2026 and lasted until 22/12/2026. The notification is labeled \"green,\" but the headline and excerpt provide no further details about the fire's size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
-  "time": "2026-12-22T16:00:15+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 20/12/2026 and lasted until 23/12/2026, according to a notification labeled \"green.\" The headline does not specify the fire's size, cause, or damage.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
@@ -2351,20 +2154,6 @@
   "region": "Europe"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034689",
-  "time": "2026-12-22T12:01:05+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 18/12/2026 and was reported as lasting until 23/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
@@ -2376,48 +2165,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034690",
-  "time": "2026-12-22T12:01:00+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034688",
-  "time": "2026-12-22T12:00:29+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Central African Republic, until 22/12/2026.",
-  "ai_summary": "A forest fire began in the Central African Republic on 19/12/2026 and lasted until 22/12/2026. The notification was labeled \"Green,\" though the provided information does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
-  "time": "2026-12-22T12:00:15+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 20/12/2026 and continued until 23/12/2026, according to a notification headlined \"Green forest fire notification in South Sudan.\" The excerpt provides no further details about the fire's cause, size, location within the country, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "cisa",
@@ -2447,20 +2194,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Democratic Republic of Congo",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
-  "time": "2026-12-22T10:04:30+00:00",
-  "brief": "On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced .",
-  "ai_summary": "A flood in the Democratic Republic of Congo began on 20 December 2026 and was last updated on 22 December 2026, when it was listed under a green alert. The flood caused 21 deaths and no displacements.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "thn",
   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
@@ -2472,20 +2205,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
-  "time": "2026-12-22T08:20:34+00:00",
-  "brief": "From 22/12/2026 to 23/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -2512,20 +2231,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034691",
-  "time": "2026-12-22T04:01:34+00:00",
-  "brief": "On 17/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
-  "ai_summary": "A forest fire started in the Central African Republic on 17/12/2026 and was reported as lasting until 23/12/2026. The headline identifies the notification as a \"green\" forest fire alert, but the excerpt provides no further details about its size, location, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -2565,20 +2270,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
-  "time": "2026-12-21T20:53:31+00:00",
-  "brief": "On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km.",
-  "ai_summary": "An earthquake of magnitude 5.5 and depth 118.503 km struck the United States on December 21, 2026, at 20:47 UTC, according to the headline. The excerpt states that few people were affected, with an MMI intensity of III.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "thn",
@@ -2633,20 +2324,6 @@
   "region": "Europe"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
-  "time": "2026-12-21T16:00:48+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 21/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 20 December 2026 and was expected to last until 21 December 2026. The headline describes it as a green forest fire notification, but the source provides no further details on its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
@@ -2684,104 +2361,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
-  "time": "2026-12-21T12:01:21+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 18/12/2026 and continued until 20/12/2026, according to a notification. The notification is labeled \"Green,\" but the provided information does not explain what that label means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
-  "time": "2026-12-21T12:00:53+00:00",
-  "brief": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 19 December 2026 and was reported as lasting until 20 December 2026. The headline describes the item as a green forest fire notification, but the excerpt provides no further details about the fire's location, size, cause, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034668",
-  "time": "2026-12-20T16:01:53+00:00",
-  "brief": "On 17/12/2026, a forest fire started in South Sudan, until 22/12/2026.",
-  "ai_summary": "A forest fire began in South Sudan on 17/12/2026 and continued until 22/12/2026, according to a notification. The headline identifies the notification as a green forest fire alert, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
-  "time": "2026-12-20T01:17:39+00:00",
-  "brief": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
-  "ai_summary": "An earthquake of magnitude 5.8 with a depth of 10 km struck the South Sandwich Islands region on December 20, 2026, at 01:00 UTC. The alert was classified as green, and the potentially affected area is listed as unknown.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034641",
-  "time": "2026-12-19T16:01:05+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Australia, until 20/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 18 December 2026, according to the excerpt. The excerpt indicates the fire was active until 20 December 2026, and the headline describes it as a \"green\" forest fire notification, though the source does not explain what \"green\" means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
-  "time": "2026-12-19T16:00:43+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 20/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 19/12/2026, according to the excerpt. The excerpt states that the fire was active until 20/12/2026, and the headline describes it as a green forest fire notification.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034642",
-  "time": "2026-12-19T16:00:26+00:00",
-  "brief": "On 19/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 19/12/2026 and continued until 23/12/2026. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "cisa",
