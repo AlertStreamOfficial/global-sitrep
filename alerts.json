@@ -1,6 +1,32 @@
 [
  {
   "feed": "thn",
+  "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+  "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "time": "2026-12-24T06:32:03+00:00",
+  "brief": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+  "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+  "time": "2026-12-24T06:29:52+00:00",
+  "brief": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "thn",
   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
   "time": "2026-12-24T05:48:28+00:00",
@@ -928,19 +954,6 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "aj-all",
-  "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-  "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-  "time": "2026-12-23T21:32:01+00:00",
-  "brief": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Paraguay",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -2679,19 +2692,6 @@
   "time": "2026-12-21T15:10:41+00:00",
   "brief": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An…",
   "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-  "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-  "time": "2026-12-21T12:29:54+00:00",
-  "brief": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up…",
-  "ai_summary": "Software supply chain security company JFrog reported that thousands of fake AI coding agent skills flooded the skills.sh directory, which is credited to Vercel, in a campaign designed to install an information stealer on Windows machines. The excerpt states that the campaign pushed the site's rankings up, but it is cut off there, so the details of that ranking manipulation are not available.",
   "tags": [
    "CYBER"
   ],
