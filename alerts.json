@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Why talk of US military action against Cuba is growing",
+  "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T15:55:15+00:00",
+  "brief": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "At least 19 people killed in suicide bombing at Pakistan funeral - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/c3j44v14x8wzo&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1X9_OUmLVAyoFV6r0EEXvH",
@@ -144,20 +158,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-  "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T14:53:43+00:00",
-  "brief": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-  "ai_summary": "Blizzard warnings are in place across large parts of the central United States, while the southern US faces the threat of flash flooding and tornadoes. The severe weather is occurring on the busiest travel day before Christmas.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2089,19 +2089,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "The complicated politics of Clint Eastwood",
-  "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T22:56:45+00:00",
-  "brief": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-  "ai_summary": "The BBC's",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "The doctor taking on India's healthcare giants to save children",
   "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T22:54:43+00:00",
@@ -2644,6 +2631,19 @@
   ],
   "country": "India",
   "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+  "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T00:36:26+00:00",
+  "brief": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Brazil",
+  "region": "South America"
  },
  {
   "feed": "gdacs",
