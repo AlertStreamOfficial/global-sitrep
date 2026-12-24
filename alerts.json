@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "time": "2026-12-24T05:48:28+00:00",
+  "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
@@ -15,11 +28,11 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
+  "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-24T05:21:40+00:00",
   "brief": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-  "ai_summary": "",
+  "ai_summary": "A two-day Christmas ceasefire between Ukraine and Russia has taken effect following heavy bombardment. Ukrainians hope the first nationwide truce since spring will bring relief at the end of another year of war.",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -266,7 +279,7 @@
   "url": "https://reliefweb.int/report/mozambique/unicef-mozambique-humanitarian-situation-report-no-9-september-2026",
   "time": "2026-12-24T02:59:03+00:00",
   "brief": "Country: Mozambique Source: UN Children's Fund Please refer to the attached file. Highlights The security situation in northern Mozambique deteriorated in September, with 19 attacks against civilians recorded (up from 11 in August), triggering further displacement and…",
-  "ai_summary": "",
+  "ai_summary": "UNIC",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2945,19 +2958,6 @@
   "time": "2026-12-21T12:29:54+00:00",
   "brief": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up…",
   "ai_summary": "Software supply chain security company JFrog reported that thousands of fake AI coding agent skills flooded the skills.sh directory, which is credited to Vercel, in a campaign designed to install an information stealer on Windows machines. The excerpt states that the campaign pushed the site's rankings up, but it is cut off there, so the details of that ranking manipulation are not available.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-  "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-  "time": "2026-12-21T12:21:36+00:00",
-  "brief": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs…",
-  "ai_summary": "Researchers found that attackers ran malicious code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects through pull requests that were never merged, with a near-identical wave following the next day. The clearest exposure cited is the API key used by the Gemini CLI's test jobs.",
   "tags": [
    "CYBER"
   ],
