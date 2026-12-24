@@ -1,6 +1,32 @@
 [
  {
   "feed": "bbc-world",
+  "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+  "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T17:33:06+00:00",
+  "brief": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+  "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+  "time": "2026-12-24T17:21:51+00:00",
+  "brief": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-24T17:14:35+00:00",
@@ -24,20 +50,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire CWG – Prestataires de services financiers (PSF) – 15 Décembre 2026",
-  "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-cwg-prestataires-de-services-financiers-psf-15-decembre-2026",
-  "time": "2026-12-24T17:00:41+00:00",
-  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file. Le Groupe de Travail sur les Transferts Monétaires en Haïti (GTTM/CWG) est un groupe de coordination humanitaire chargé d’organiser, harmoniser et améliorer l’assistance monétaire fournie par les…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -104,34 +116,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: RD Congo : Situation humanitaire dans la province d'Ituri – rapport de situation #12, 24 décembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-dituri-rapport-de-situation-12-24-decembre-2026",
-  "time": "2026-12-24T16:44:17+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Le regain de violences dans le territoire de Djugu contraint environ 80 000 personnes au déplacement, exacerbe les…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Sud-Kivu – rapport de situation #12, 24 décembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-sud-kivu-rapport-de-situation-12-24-decembre-2026",
-  "time": "2026-12-24T16:41:33+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Les affrontements armés ont provoqué le déplacement de plus de 600 000 personnes dans les territoires de Kalehe, Walungu,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -210,20 +194,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
-  "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
-  "time": "2026-12-24T16:06:14+00:00",
-  "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Nearly four years into the conflict, the people of Sudan face the world's largest humanitarian crisis, and in 2027 their resilience is being tested as never before.…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -347,20 +317,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire du CWG – 10 Décembre 2026",
-  "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-du-cwg-10-decembre-2026",
-  "time": "2026-12-24T15:52:44+00:00",
-  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file. Le Groupe de Travail sur les Transferts Monétaires en Haïti (GTTM/CWG) est un groupe de coordination humanitaire chargé d’organiser, harmoniser et améliorer l’assistance monétaire fournie par les…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -571,20 +527,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: HTI VAM. Suivi des marches Juillet-Aout 2026",
-  "url": "https://reliefweb.int/report/haiti/hti-vam-suivi-des-marches-juillet-aout-2026",
-  "time": "2026-12-24T15:13:34+00:00",
-  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached files. Le Programme alimentaire mondial des Nations Unies en Haïti (PAM Haïti) présente ce rapport de suivi des marchés couvrant la période de juillet à août 2026. Fondée sur des données recueillies auprès…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -914,20 +856,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "India: Financing, Learning and Inclusive Heat Action in Asia: From Local Innovation to Scaled Resilience, Southasiadisasters.net, Issue No. 236 | November 2026",
-  "url": "https://reliefweb.int/report/india/financing-learning-and-inclusive-heat-action-asia-local-innovation-scaled-resilience-southasiadisastersnet-issue-no-236-november-2026",
-  "time": "2026-12-24T14:00:43+00:00",
-  "brief": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. The All India Disaster Mitigation Institute (AIDMI) launched Issue No. 236 of southasiadisasters.net , titled “Financing, Learning and Inclusive Heat Action in Asia: From Local…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
@@ -964,20 +892,6 @@
    "SURGE"
   ],
   "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Occupied Palestinian Territory: 2026 Flash Appeal Response Monitoring (Reporting period: October 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-2026-flash-appeal-response-monitoring-reporting-period-october-2026",
-  "time": "2026-12-24T13:54:41+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
   "region": "Middle East"
  },
  {
@@ -1111,20 +1025,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
-  "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005",
-  "time": "2026-12-24T13:26:56+00:00",
-  "brief": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. During the night of 10–11 August 2025, exceptionally intense rainfall associated with a tropical disturbance triggered severe flash floods and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cabo Verde",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
@@ -1148,35 +1048,6 @@
    "TERRORISM"
   ],
   "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-  "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T13:22:27+00:00",
-  "brief": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "India: Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions, Southasiadisasters.net, Issue No. 235 | October 2026",
-  "url": "https://reliefweb.int/report/india/indo-afro-lessons-extreme-heat-health-and-livelihood-actions-southasiadisastersnet-issue-no-235-october-2026",
-  "time": "2026-12-24T13:19:31+00:00",
-  "brief": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions Southasiadisasters.net, Issue No. 235 | October 2026 “India and Africa must join hands not only to protect their…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
   "region": "Asia"
  },
  {
@@ -1377,20 +1248,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Nigeria Situation Report, December 2026",
-  "url": "https://reliefweb.int/report/nigeria/wfp-nigeria-situation-report-december-2026",
-  "time": "2026-12-24T12:38:21+00:00",
-  "brief": "Country: Nigeria Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • Food security outcomes improved marginally following harvests due to increased food availability, although persistent insecurity and high food prices continue to constrain household…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
@@ -1402,20 +1259,6 @@
    "POLITICS"
   ],
   "country": "South Africa",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Nord-Kivu : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:26:08+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier 2026, plus de 619 000 personnes ont été forcées de se déplacer dans la province du Nord-Kivu, portant le total à près…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
   "region": "Africa"
  },
  {
@@ -1445,20 +1288,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Ituri : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-ituri-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:24:24+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis le début de l'année 2026, près de 166 000 personnes se sont nouvellement déplacées en lturi, portant le total à près de 1,01…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
@@ -1473,48 +1302,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Central African Republic: Overview of incidents affecting humanitarian workers (January - Novembre 2026)",
-  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-overview-incidents-affecting-humanitarian-workers-january-novembre-2026",
-  "time": "2026-12-24T12:18:54+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Since January 2026, 111 incidents affecting humanitarian workers have been recorded in the Central African Republic. In November, 15…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Sud-Kivu et Maniema : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-sud-kivu-et-maniema-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:18:08+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier, plus de 781 000 personnes se sont nouvellement déplacées dans le Sud-Kivu et le Maniema, portant le total à environ…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "CAR: République centrafricaine : Aperçu des incidents ayant affecté les travailleurs humanitaires (janvier - novembre 2026)",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-apercu-des-incidents-ayant-affecte-les-travailleurs-humanitaires-janvier-novembre-2026",
-  "time": "2026-12-24T12:16:08+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier 2026, 111 incidents ont affecté les travailleurs humanitaires en République centrafricaine. En novembre, 15 incidents ont été…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Pakistan: At least 27 killed in suicide bombing at funeral in Khyber Pakhtunkhwa - Firstpost",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.firstpost.com/world/pakistan-khyber-pakhtunkhwa-khyber-district-funeral-suicide-bombing-14068846.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2w3qdHuuI-sGx1432dRfzb",
@@ -1526,48 +1313,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Tanganyika : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-tanganyika-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:13:28+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Entre janvier et octobre 2026, la province du Tanganyika a enregistré plus de 31 000 nouveaux déplacés, pour un total d’environ 236…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:07:47+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. La RDC fait face à une crise humanitaire persistante, avec une dynamique de déplacements largement liée aux violences armées. Depuis…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Serbia Statistical Snapshot November 2026",
-  "url": "https://reliefweb.int/report/serbia/serbia-statistical-snapshot-november-2026",
-  "time": "2026-12-24T12:03:12+00:00",
-  "brief": "Countries: Serbia, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -1769,20 +1514,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
-  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-cash-and-voucher-assistance-cva-1-january-30-september-2026",
-  "time": "2026-12-24T10:51:57+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. CONTEXT Between January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -1847,19 +1578,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "International Stabilisation Force to deploy in Gaza by February",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
-  "time": "2026-12-24T10:44:22+00:00",
-  "brief": "International Stabilisation Force to deploy in Gaza by February",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
