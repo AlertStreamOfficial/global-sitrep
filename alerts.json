@@ -151,6 +151,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "DR Congo: Ituri : à Mambasa, la MONUSCO forme une trentaine de journalistes à la lutte contre la désinformation",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/ituri-mambasa-la-monusco-forme-une-trentaine-de-journalistes-la-lutte-contre-la-desinformation",
+  "time": "2026-12-24T02:43:19+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo Dans un contexte marqué par l’insécurité liée à l’activisme des rebelles des Forces démocratiques alliées (ADF) et par l’épidémie d’Ebola, la MONUSCO…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Sudan advances nationwide polio outbreak response in 12 states",
   "url": "https://reliefweb.int/report/sudan/sudan-advances-nationwide-polio-outbreak-response-12-states",
   "time": "2026-12-24T02:42:24+00:00",
@@ -851,20 +865,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Global Weather Hazards Summary, December 24, 2026 – December 30, 2026",
-  "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-24-2026-december-30-2026",
-  "time": "2026-12-23T22:33:05+00:00",
-  "brief": "Country: World Source: Famine Early Warning System Network Please refer to the attached file. Global Overview: El Niño is present. Dryness has been observed in Eastern Africa, Southern Africa, Central America, and Northern South America, while cold conditions are expected in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -2228,7 +2228,7 @@
   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
   "time": "2026-12-23T11:41:17+00:00",
   "brief": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language…",
-  "ai_summary": "",
+  "ai_summary": "Security",
   "tags": [
    "CYBER"
   ],
