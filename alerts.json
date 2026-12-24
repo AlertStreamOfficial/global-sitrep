@@ -14,6 +14,33 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Two Indian crew missing after tankers struck off Oman coast",
+  "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+  "time": "2026-12-24T16:04:11+00:00",
+  "brief": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+  "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "time": "2026-12-24T16:02:30+00:00",
+  "brief": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\"…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic, Chad",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034736",
@@ -82,6 +109,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+  "time": "2026-12-24T15:55:10+00:00",
+  "brief": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1905,34 +1945,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-  "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-  "time": "2026-12-24T08:25:13+00:00",
-  "brief": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Church vandalised ahead of Christmas in Syria",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-  "time": "2026-12-24T08:22:59+00:00",
-  "brief": "Church vandalised ahead of Christmas in Syria",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Sir Ben Wallace told he is set to appear in a Russian court today, Sky News understands",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/sir-ben-wallace-told-he-is-set-to-appear-in-a-russian-court-today-sky-news-understands-13627177&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2WM47Bz90cRzNs3--NfQZh",
@@ -2982,19 +2994,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "thn",
-  "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-  "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-  "time": "2026-12-21T18:53:31+00:00",
-  "brief": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited…",
-  "ai_summary": "Ivanti has suspended its cloud-hosted IT Service Management service after attackers accessed a database of credentials that customers had shared with the platform, according to a customer advisory. The excerpt states that credentials harvested in the attack have been used against a limited number of targets, though it is cut off before naming them.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
