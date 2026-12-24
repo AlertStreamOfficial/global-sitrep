@@ -1,6 +1,48 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+  "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T12:14:10+00:00",
+  "brief": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+  "ai_summary": "Ukraine and several European allies, including the UK and France, are calling for a 48-hour truce to be extended. They propose extending the current ceasefire by two weeks, or longer.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Tanganyika : Aperçu des mouvements de populations au 31 octobre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-tanganyika-apercu-des-mouvements-de-populations-au-31-octobre-2026",
+  "time": "2026-12-24T12:13:28+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Entre janvier et octobre 2026, la province du Tanganyika a enregistré plus de 31 000 nouveaux déplacés, pour un total d’environ 236…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Aperçu des mouvements de populations au 31 octobre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-apercu-des-mouvements-de-populations-au-31-octobre-2026",
+  "time": "2026-12-24T12:07:47+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. La RDC fait face à une crise humanitaire persistante, avec une dynamique de déplacements largement liée aux violences armées. Depuis…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-24T12:04:53+00:00",
@@ -40,6 +82,33 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+  "time": "2026-12-24T12:00:14+00:00",
+  "brief": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Burkina Faso",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
+  "url": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
+  "time": "2026-12-24T11:49:04+00:00",
+  "brief": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -176,18 +245,18 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-  "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T10:53:36+00:00",
-  "brief": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-  "ai_summary": "Ukraine and several European allies, including the UK and France, are calling for a 48-hour truce to be extended. They propose extending the current ceasefire by two weeks, or longer.",
+  "feed": "reliefweb",
+  "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
+  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-cash-and-voucher-assistance-cva-1-january-30-september-2026",
+  "time": "2026-12-24T10:51:57+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. CONTEXT Between January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47…",
+  "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "Ukraine",
-  "region": "Europe"
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -227,6 +296,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CAR: République Centrafricaine: Assistance en espèces et bons d’achat (CVA): 1er janvier - 30 septembre 2026",
+  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-assistance-en-especes-et-bons-dachat-cva-1er-janvier-30-septembre-2026",
+  "time": "2026-12-24T10:48:15+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. CONTEXTE De janvier à septembre 2026, 21 partenaires ont fourni une assistance en espèces et en bons d’achat à 542 000 personnes dans 47…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -374,6 +457,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "CAR: République Centrafricaine : Tableau de bord humanitaire - Réponse Intersectorielle (janvier - septembre 2026)",
+  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-tableau-de-bord-humanitaire-reponse-intersectorielle-janvier-septembre-2026",
+  "time": "2026-12-24T10:26:38+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. SITUATION HUMANITAIRE Entre janvier et septembre 2026, la réponse humanitaire en République centrafricaine a permis d' assister 528 000…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Pakistan: 14 Killed in Suicide Bombing | Ukraine, Europe Want Truce Extension - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DRNwLgWMzCH0&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw24YtufcI3uzMZMAUjXQQeF",
@@ -476,6 +573,48 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CAR: République Centrafricaine - Tableau de bord humanitaire : Mécanisme collectif de retour (AAP)",
+  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-tableau-de-bord-humanitaire-mecanisme-collectif-de-retour-aap",
+  "time": "2026-12-24T09:43:27+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. De janvier à septembre 2026, les partenaires humanitaires ont poursuivi le renforcement de la redevabilité envers les populations affectées…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CAR: République centrafricaine : Rapport de situation N° 99 au 22 décembre 2026",
+  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-rapport-de-situation-ndeg-99-au-22-decembre-2026",
+  "time": "2026-12-24T09:38:03+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS Enregistrement d’une centaine de demandeurs d'asile sud-soudanais à Obo Deux sites d'isolement Ebola rendus opérationnels à Bema et…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Central African Republic: Situation Report No. 99, as of 22 December 2026",
+  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-99-22-december-2026",
+  "time": "2026-12-24T09:36:05+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS Registration of around 100 South Sudanese asylum-seekers in Obo. Two Ebola isolation facilities made operational in Bema and Ouango, and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -725,6 +864,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+  "url": "https://reliefweb.int/report/kenya/kenya-ends-ebola-outbreak-africa-cdc-commends-response",
+  "time": "2026-12-24T09:09:12+00:00",
+  "brief": "Country: Kenya Source: Africa Centres for Disease Control and Prevention Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Kenya",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Suicide bomber kills 14 mourners at Pakistan funeral | Southern Cross | Junee, NSW",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.juneesoutherncross.com.au/story/9414027/suicide-bomber-kills-14-mourners-at-pakistan-funeral/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0CYXszG6Z3DKzOt16Tfz44",
@@ -772,6 +925,20 @@
   "ai_summary": "At least 13",
   "tags": [
    "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Pakistan Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/pakistan/wfp-pakistan-country-brief-december-2026",
+  "time": "2026-12-24T09:03:04+00:00",
+  "brief": "Country: Pakistan Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • According to the latest IPC analysis, an estimated 14.7 million people across 71 districts face acute food insecurity (IPC Phase 3 or higher). This represents 18 percent of the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
   ],
   "country": "Pakistan",
   "region": "Asia"
@@ -962,6 +1129,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "CAR: République Centrafricaine : Besoins humanitaires et plan de réponse - Cycle de programme humanitaire 2027 (Publié en décembre 2026)",
+  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-besoins-humanitaires-et-plan-de-reponse-cycle-de-programme-humanitaire-2027-publie-en-decembre-2026",
+  "time": "2026-12-24T08:43:03+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. La République centrafricaine aborde l’année 2027 dans un contexte humanitaire en évolution, marqué par une amélioration relative de la situation…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan | The Hill",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://thehill.com/homenews/ap/ap-international/ap-bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3rao4gQBbxOkizkvJc0_AK",
@@ -1148,6 +1329,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "Mozambique Health Cluster Bulletin, November 2026",
+  "url": "https://reliefweb.int/report/mozambique/mozambique-health-cluster-bulletin-november-2026",
+  "time": "2026-12-24T07:48:42+00:00",
+  "brief": "Country: Mozambique Sources: Health Cluster, World Health Organization Please refer to the attached file. Humanitarian and Public Health Situation November 2026 was marked by a deterioration in the humanitarian situation in northern Mozambique, driven by renewed insecurity and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mozambique",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Can India challenge China’s manufacturing dominance?",
   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
@@ -1252,6 +1447,48 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Kazakhstan: UNHCR Representation to Central Asia - Population figures at a glance Mid-Year Statistical Report figures (as of 30 June 2026)",
+  "url": "https://reliefweb.int/report/kazakhstan/unhcr-representation-central-asia-population-figures-glance-mid-year-statistical-report-figures-30-june-2026",
+  "time": "2026-12-24T07:04:10+00:00",
+  "brief": "Countries: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Kazakhstan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Somalia Early Warning-Early Action Dashboard Time Series Chart: Trends in the Number of Risk Factors in Alarm Phase (Jan 2015 - Nov 2026) FSNAU",
+  "url": "https://reliefweb.int/report/somalia/somalia-early-warning-early-action-dashboard-time-series-chart-trends-number-risk-factors-alarm-phase-jan-2015-nov-2026-fsnau",
+  "time": "2026-12-24T07:03:26+00:00",
+  "brief": "Country: Somalia Source: Food Security and Nutrition Analysis Unit - Somalia Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Somalia",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Somalia Early Warning-Early Action: Trends in Risk Factors, Jan 2021 - Nov 2026 (Indicators in Alarm Phase) FSNAU",
+  "url": "https://reliefweb.int/report/somalia/somalia-early-warning-early-action-trends-risk-factors-jan-2021-nov-2026-indicators-alarm-phase-fsnau",
+  "time": "2026-12-24T07:03:14+00:00",
+  "brief": "Country: Somalia Source: Food Security and Nutrition Analysis Unit - Somalia Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Somalia",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1359,6 +1596,34 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "Mali: Assistance to gold miners arriving from the Republic of Guinea - 5 December 2026",
+  "url": "https://reliefweb.int/report/mali/mali-assistance-gold-miners-arriving-republic-guinea-5-december-2026",
+  "time": "2026-12-24T06:11:31+00:00",
+  "brief": "Countries: Mali, Guinea Source: Croix-Rouge Malienne Please refer to the attached file. OVERVIEW AS OF 5 DECEMBER 2026 Since 5 November, the Mali Red Cross, with the support of partners of the International Red Cross and Red Crescent Movement, has been stepping up its assistance…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mali",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Mali : Bilan de L'assistance aux orpailleurs en provenance de la République de Guinée - 5 décembre 2026",
+  "url": "https://reliefweb.int/report/mali/mali-bilan-de-lassistance-aux-orpailleurs-en-provenance-de-la-republique-de-guinee-5-decembre-2026",
+  "time": "2026-12-24T06:06:37+00:00",
+  "brief": "Countries: Mali, Guinea Source: Croix-Rouge Malienne Please refer to the attached file. APERÇU ACTUALISÉ AU 5 DÉCEMBRE 2026 Depuis le 5 novembre, la Croix-Rouge malienne, avec le soutien des partenaires du Mouvement international de la Croix-Rouge et du Croissant-Rouge,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mali",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Former FBI/NYPD Joint Terrorism Task Force member says situational awareness is 'key' at ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.foxnews.com/video/6410098851112&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2OH4oMOXVq4TmAyyAYsUVM",
@@ -1399,16 +1664,15 @@
  },
  {
   "feed": "aj-all",
-  "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+  "title": "Ukraine’s Zelenskyy calls for truce extension as Russia reports violations",
   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
   "time": "2026-12-24T05:45:04+00:00",
-  "brief": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+  "brief": "Ukraine leader says Kyiv had proposed extending the three separate truces to cover a full two-week period.",
   "ai_summary": "Russia and Ukraine have begun a 48-hour Christmas ceasefire following a day of deadly strikes. President Trump described the truce as a step toward peace and urged both sides to \"fully honor their commitments.\"",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "SURGE"
   ],
-  "country": "Russia",
+  "country": "Ukraine",
   "region": "Europe"
  },
  {
@@ -1491,20 +1755,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-  "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-  "time": "2026-12-24T04:36:40+00:00",
-  "brief": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
-  "ai_summary": "Saudi forces intercepted a missile and drones, according to the headline, as Houthis claimed attacks on three energy sites in Saudi Arabia. The excerpt adds that the Houthi claims came after strikes hit Sanaa, and that fighting continued in Taiz.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Saudi Arabia",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
@@ -1531,18 +1781,32 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Finland shoots down flying object, probes suspected airspace violation",
-  "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-  "time": "2026-12-24T03:46:57+00:00",
-  "brief": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
-  "ai_summary": "Finland shot down a flying object that authorities suspect violated its airspace. Authorities have launched an investigation into the suspected territorial violation, and the object was a possible drone or missile.",
+  "feed": "reliefweb",
+  "title": "Chile: Wildfire - DREF Final Report (MDRCL019)",
+  "url": "https://reliefweb.int/report/chile/chile-wildfire-dref-final-report-mdrcl019",
+  "time": "2026-12-24T03:48:37+00:00",
+  "brief": "Country: Chile Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 18-01-2026 What happened, where and when? Since 13/1/2026, Chile has faced an emergency due to forest fires in the…",
+  "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "Finland",
-  "region": "Europe"
+  "country": "Chile",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: Shelters Flood Impact & Exposure Analysis in Khan Yunis Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
+  "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelters-flood-impact-exposure-analysis-khan-yunis-governorate-imagery-analysis-11122026-published-18122026-v1",
+  "time": "2026-12-24T03:38:37+00:00",
+  "brief": "Country: occupied Palestinian territory Sources: The International Charter: Space and Major Disasters, UN Satellite Centre Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -1557,6 +1821,20 @@
   ],
   "country": "Peru",
   "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: Shelter Flood and Storm Impact & Exposure Analysis in Gaza Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
+  "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelter-flood-and-storm-impact-exposure-analysis-gaza-governorate-imagery-analysis-11122026-published-18122026-v1",
+  "time": "2026-12-24T03:32:47+00:00",
+  "brief": "Country: occupied Palestinian territory Sources: The International Charter: Space and Major Disasters, UN Satellite Centre Please refer to the attached Map.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2223,19 +2501,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-  "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T03:03:02+00:00",
-  "brief": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-  "ai_summary": "H",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T01:18:57+00:00",
@@ -2260,19 +2525,6 @@
   ],
   "country": "Brazil",
   "region": "South America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-  "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T00:23:56+00:00",
-  "brief": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-  "ai_summary": "Somalia's national airline has resumed operations, but its long-term viability is in question. According to analysts quoted in the report, many obstacles remain, including insecurity and inadequate aviation infrastructure.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2326,19 +2578,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "SpaceX makes historic double catch of Starship rocket",
-  "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T20:13:34+00:00",
-  "brief": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-  "ai_summary": "SpaceX caught both stages of its Starship rocket in what the headline describes as a historic double catch. According",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
