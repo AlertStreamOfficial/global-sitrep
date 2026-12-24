@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+  "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T17:14:35+00:00",
+  "brief": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+  "ai_summary": "Ukraine and several European allies, including the UK and France, are calling for a 48-hour truce to be extended. They propose extending the current ceasefire by two weeks, or longer.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire CWG – Prestataires de services financiers (PSF) – 15 Décembre 2026",
   "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-cwg-prestataires-de-services-financiers-psf-15-decembre-2026",
@@ -12,6 +26,59 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+  "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+  "time": "2026-12-24T17:00:29+00:00",
+  "brief": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Can India challenge China’s manufacturing dominance?",
+  "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+  "time": "2026-12-24T17:00:00+00:00",
+  "brief": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Belgium's king uses Christmas message to call for end to political crisis",
+  "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T16:58:08+00:00",
+  "brief": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Belgium",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+  "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+  "time": "2026-12-24T16:57:21+00:00",
+  "brief": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1032,20 +1099,6 @@
   "region": "Asia"
  },
  {
-  "feed": "bbc-world",
-  "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-  "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T13:27:00+00:00",
-  "brief": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-  "ai_summary": "Ukraine and several European allies, including the UK and France, are calling for a 48-hour truce to be extended. They propose extending the current ceasefire by two weeks, or longer.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
   "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005",
@@ -1797,20 +1850,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-  "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-  "time": "2026-12-24T10:34:32+00:00",
-  "brief": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
-  "ai_summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has begun, taking effect hours after Russian attacks across Ukraine killed at least 20 people. The headline notes that history suggests such agreements rarely hold, though the excerpt does not say whether this pause will be observed.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Middle powers will regulate platforms if they don't stop hate: antisemitism expert - Politico",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.politico.com/news/2026/12/23/middle-powers-will-regulate-social-media-if-they-dont-crack-down-on-hate-antisemitism-expert-01225774&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3tIswDtKPBw91bEPoo9opU",
@@ -1848,19 +1887,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Holiday travellers face delays as storms sweep across US",
-  "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-  "time": "2026-12-24T09:59:33+00:00",
-  "brief": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
-  "ai_summary": "Severe winter storms are disrupting travel across parts of the United States ahead of the Christmas holiday, causing delays for holiday travellers. The excerpt does not provide further details on the extent of the disruption or specific locations affected.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "bleeping",
@@ -1913,20 +1939,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Death toll from Nepal flood disaster rises to 4,568",
-  "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-  "time": "2026-12-24T08:57:40+00:00",
-  "brief": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Nepal",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2232,19 +2244,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-  "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T16:56:28+00:00",
-  "brief": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-  "ai_summary": "Protesters in Beirut have blocked roads and disrupted access to the city's airport as demonstrations against the disarmament of Hezbollah intensify. The headline identifies those involved as Hezbollah supporters.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T16:54:36+00:00",
@@ -2363,21 +2362,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-  "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T15:26:37+00:00",
-  "brief": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "bleeping",
@@ -2527,32 +2511,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-  "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T11:09:01+00:00",
-  "brief": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-  "ai_summary": "Kenya has declared itself free of Ebola after 42",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-  "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T10:54:54+00:00",
-  "brief": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-  "ai_summary": "Democrats have vowed to block the reported s",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bleeping",
   "title": "Financial services giant Voya discloses data breach affecting advisors",
   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
@@ -2632,19 +2590,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-  "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T08:04:26+00:00",
-  "brief": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-  "ai_summary": "Jimmy Lai has been hospitalised, prompting the UK to renew its calls for his release. His family has repeatedly warned about his deteriorating health during his years in detention.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "bbc-world",
   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-23T08:03:46+00:00",
@@ -2655,20 +2600,6 @@
   ],
   "country": "Serbia",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-  "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T01:18:57+00:00",
-  "brief": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-  "ai_summary": "Former Bangladeshi Prime Minister Sheikh Hasina, who fled into exile after a brutal crackdown on anti-government protests, has reportedly promised to return within days. The development comes amid simmering tensions between India and Bangladesh.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
