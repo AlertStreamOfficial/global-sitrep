@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Ukraine and European allies call for 48-hour truce to be extended",
+  "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T10:53:36+00:00",
+  "brief": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+  "ai_summary": "Ukraine and several European allies, including the UK and France, are calling for a 48-hour truce to be extended. They propose extending the current ceasefire by two weeks, or longer.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
   "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-cash-and-voucher-assistance-cva-1-january-30-september-2026",
@@ -27,6 +41,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "Ben Wallace Faces Russian Terrorism Charge Over Crimea Remarks: What We Know",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://aroundprague.cz/en/news/world/ben-wallace-faces-russian-terrorism-charge-over-crimea-remarks-what-we-know&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1H_rEho7wUgD0uFDXEdOtO",
+  "time": "2026-12-24T10:50:09+00:00",
+  "brief": "The charges reportedly relate to recruiting or involving someone in terrorist offenses, supplying weapons or training, or financing terrorism . The ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "CAR: République Centrafricaine: Assistance en espèces et bons d’achat (CVA): 1er janvier - 30 septembre 2026",
   "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-assistance-en-especes-et-bons-dachat-cva-1er-janvier-30-septembre-2026",
@@ -39,6 +66,46 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+  "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+  "time": "2026-12-24T10:46:42+00:00",
+  "brief": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+  "ai_summary": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, according to medical sources. The headline also reports that a children's hospital generator failed, though the excerpt provides no details about that event or its connection to the strike.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "International Stabilisation Force to deploy in Gaza by February",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+  "time": "2026-12-24T10:44:22+00:00",
+  "brief": "International Stabilisation Force to deploy in Gaza by February",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Ben Wallace charged with terrorism by Russian military court - Financial Times",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0%3Fsyn-25a6b1a6%3D1&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2oG_LkxnbyfnlgcXfGle20",
+  "time": "2026-12-24T10:44:11+00:00",
+  "brief": "The charge could include “recruiting or otherwise involving someone in terrorist offences, arming or training them, or financing terrorism ”, according ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -132,6 +199,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "CHADEMA Pins Hopes on January 4 Court Date in Students' Terrorism Case - The Chanzo",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://thechanzo.com/2026/12/24/chadema-pins-hopes-on-january-4-court-date-in-students-terrorism-case/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1GcOlten9Kd0jJ9SR0CCk7",
+  "time": "2026-12-24T10:20:05+00:00",
+  "brief": "Mbeya – CHADEMA's regional youth-wing leader says prosecutors have promised an end to investigation-related adjournments in the terrorism case against ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -331,6 +411,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "US congressman to introduce bill designating Russia as state sponsor of terrorism",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/24/8069236/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0Ae4V8qhNR3irIDmKxuoVJ",
+  "time": "2026-12-24T09:24:47+00:00",
+  "brief": "... terrorism and the United Russia party as a terrorist organisation. Source: Joe Wilson on X (Twitter), as reported by European Pravda. Details ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -702,20 +795,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-  "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T08:44:03+00:00",
-  "brief": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-  "ai_summary": "A two-day Christmas ceasefire between Ukraine and Russia has taken effect following heavy bombardment. Ukrainians hope the first nationwide truce since spring will bring relief at the end of another year of war.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "CAR: République Centrafricaine : Besoins humanitaires et plan de réponse - Cycle de programme humanitaire 2027 (Publié en décembre 2026)",
   "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-besoins-humanitaires-et-plan-de-reponse-cycle-de-programme-humanitaire-2027-publie-en-decembre-2026",
@@ -959,6 +1038,19 @@
   "region": "Asia"
  },
  {
+  "feed": "ga-terror",
+  "title": "Nigeria Freezes Assets Of Seven Individuals, Four Firms Over Terrorism Links - Arise News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arise.tv/nigeria-freezes-assets-of-seven-individuals-four-firms-over-terrorism-links/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0Z-8vj-PEYv6IOlF1ITT1r",
+  "time": "2026-12-24T07:39:11+00:00",
+  "brief": "... terrorist organisations and financing networks, pursuant to the Terrorism (Prevention and Prohibition) Act, 2022. A statement issued by NSC on ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
   "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
@@ -1117,6 +1209,45 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Pakistan, Sri Lanka agree to enhance counter- terrorism cooperation - t.co / X",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://t.co/XyMpGDh0y6&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0xmk6nLFVpUUwAXw3u8dCP",
+  "time": "2026-12-24T06:27:25+00:00",
+  "brief": "ISLAMABAD - Pakistan and Sri Lanka have agreed to enhance cooperation in internal security, counter- terrorism and counter-narcotics to address ...",
+  "ai_summary": "Pakistan and Sri Lanka have agreed to strengthen cooperation in internal security, counter-terrorism, and counter-narcotics. The excerpt indicates the agreement was reached in Islamabad, but it is cut off before describing the specific goals or measures.",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "OIC Human Rights Commission, 28th Session Participants Condemn Houthi Attacks on Saudi Arabia",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.spa.gov.sa/N2763882&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1t4PxQGJBAJL9JFbUpwTvP",
+  "time": "2026-12-24T06:18:22+00:00",
+  "brief": "... terrorism in all its forms and manifestations, and condemned the targeting of civilians, civilian objects and vital infrastructure. Deliberately ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "'Why Not Speak Against Pakistan-Sponsored Terrorism ?' Aditya Raj Kaul Questions ... - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DIgtptGUNUv4&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3YjS1StnujPjtG97UhFQTS",
+  "time": "2026-12-24T06:15:20+00:00",
+  "brief": "... Terrorism #FilmIndustry #Ideology #FreedomOfExpression About NDTV (English news channel): NDTV is India's Most-Trusted News Broadcaster with the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -1435,7 +1566,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.news24.com.au/latest/queensland-worker-recounts-deadly-pakistan-mine-ambush-after-australian-veteran-killed/news-story/9f154a134555064911866ac33f4a9ff8&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1JhHBCxzi9m6wFCeOsZOXK",
   "time": "2026-12-24T03:22:47+00:00",
   "brief": "... terror attack . Kate Stephenson. 3 min read ... Penny Wong condemns 'appalling terrorist attack ' on Pakistan mine after Australian hostage killed.",
-  "ai_summary": "",
+  "ai_summary": "A Queensland worker has described a deadly",
   "tags": [
    "TERRORISM"
   ],
@@ -1522,19 +1653,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "Kuwait thwarts two terrorist plots against religious gatherings and vital site | The National",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenationalnews.com/news/gulf/2026/12/23/kuwait-thwarts-isis-and-al-qaeda-plots/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3ra2xuMmmcKxxzjw0UPZpz",
-  "time": "2026-12-24T02:26:53+00:00",
-  "brief": "In August, the security services foiled a terrorist plot against vital infrastructure in the Gulf country and arrested a suspect linked to ISIS. In ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Kuwait",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
   "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
@@ -1546,19 +1664,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika - Asia News Network",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://asianews.network/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3maApupJjEMNUNqqse2lkK",
-  "time": "2026-12-24T01:57:42+00:00",
-  "brief": "ISLAMABAD – Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan's Paktika ...",
-  "ai_summary": "Pakistan's Information Minister Attaullah Tarar said on Wednesday that Pakistan had targeted terrorist camps and hideouts in Afghanistan's Paktika province. The excerpt is truncated, so no further details about the strikes are available.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1585,32 +1690,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "UNCCT and IMCTC Strengthen Nigeria's Capacities to Counter Terrorism Financing",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.un.org/counterterrorism/en/events/uncct-and-imctc-strengthen-nigerias-capacities-counter-terrorism-financing&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3MNJ-yNUhyIPt8ZZh1Y6o_",
-  "time": "2026-12-24T01:52:10+00:00",
-  "brief": "The United Nations Counter- Terrorism Centre (UNCCT), within the United Nations Office of Counter- Terrorism (UNOCT), and the Islamic Military ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "UNOCT and Partners Strengthen Regional Capacities to Counter Terrorism Financing ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.un.org/counterterrorism/en/events/unoct-and-esaamlg-partners-strengthen-regional-capacities-cft-virtual-assets&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1-8sXX7MUxIn50qXGXh6Mp",
-  "time": "2026-12-24T01:52:10+00:00",
-  "brief": "The United Nations Office of Counter- Terrorism (UNOCT), through its United Nations Counter- Terrorism Centre (UNCCT) conducted a regional training ...",
-  "ai_summary": "The United Nations Office of Counter-Terrorism (UNOCT), through its United Nations Counter",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -1640,32 +1719,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-  "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-  "time": "2026-12-24T01:12:41+00:00",
-  "brief": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
-  "ai_summary": "A US judge has halted the Trump administration's effort to expel Somali refugees",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "PHOTO: Airstrikes Kill 14 ISWAP Fighters After Failed Attack on Borno Base - PRNigeria",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://prnigeria.com/2026/12/23/photo-airstrikes-kill-iswap/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1iuEYswYPq8kQ5-TeYLqkO",
-  "time": "2026-12-24T01:03:56+00:00",
-  "brief": "... terrorists to retreat following the failed assault. Read Also: Troops Eliminate 3 Bandits, Recover AK-47 Rifles in Kogi · Terrorism Financing ...",
-  "ai_summary": "Airstrikes reportedly killed 14 ISWAP fighters after they launched a failed attack on a base in Borno, Nigeria, according to a PRNigeria photo report. The excerpt is truncated and mentions terrorists retreating following the failed assault, but it provides no further details about the strikes or the attack.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Jordan Condemns Iranian Attack on Qatari LNG Tanker",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://petra.gov.jo/en/news/jordan-condemns-iranian-attack-on-qatari-lng-tanker-1&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0EN8z1_3ENJmhoNSHBc8rV",
@@ -1679,19 +1732,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-  "time": "2026-12-24T00:40:39+00:00",
-  "brief": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
-  "ai_summary": "The United",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Guyana",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "Terrorist Attack on Karak church failed to undermine Jordan's security: Palestinian Ambassador",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://petra.gov.jo/monitoring/index.php/en/news/terrorist-attack-on-karak-church-failed-to-undermine-jordans-security-palestinian-ambassador&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2Sf3JHlaLaeiHbS8Y2Gp8Q",
@@ -1703,32 +1743,6 @@
   ],
   "country": "Jordan",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Irish citizen sentenced to six years in Russian penal colony for 'justifying terrorism '",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.breakingnews.ie/ireland/irish-citizen-sentenced-to-six-years-in-russian-penal-colony-for-justifying-terrorism-1029095278.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3uawP3zGY8a93LI4T8hT_x",
-  "time": "2026-12-24T00:34:49+00:00",
-  "brief": "An Irish citizen has been sentenced to six years in a Russian penal colony on charges of inciting terrorism and promoting extremism.",
-  "ai_summary": "An Irish citizen has been sentenced to six years in a Russian penal colony on charges of inciting terrorism and promoting extremism. The headline describes the conviction as being for \"justifying terrorism.\"",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Cape Town pastor's Halaal boycott call sparks backlash over terrorism claims - IOL",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://iol.co.za/capetimes/news/2026-12-23-cape-town-pastors-halaal-boycott-call-sparks-backlash-over-terrorism-claims/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2UR__YIdpKpUcprH_ndV6f",
-  "time": "2026-12-24T00:32:44+00:00",
-  "brief": "Cape Town pastor Jerome Swartz has called for a 30-day Christian boycott of Halaal products, claiming certification revenue funds terrorism .",
-  "ai_summary": "Cape Town pastor Jer",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1768,19 +1782,6 @@
    "SURGE"
   ],
   "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "Irish citizen sentenced to six years in Russian penal colony for 'justifying terrorism '",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.irishtimes.com/ireland/2026/12/23/irish-citizen-sentenced-to-six-years-in-russian-penal-colony-for-justifying-terrorism/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw01nAMcfc7JpbvftjFokLLO",
-  "time": "2026-12-23T23:50:08+00:00",
-  "brief": "He was sentenced under the Russian Federation criminal code for “public justification for terrorism ”, “public calls for extremist activity” and “ ...",
-  "ai_summary": "An Irish citizen has been sentenced to six years in a Russian penal colony for \"justifying terrorism,\" according to the headline. The excerpt indicates he was convicted under the Russian Federation criminal code for \"public justification for terrorism,\" \"public calls for extremist activity,\" and related charges.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
   "region": "Europe"
  },
  {
