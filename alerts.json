@@ -521,8 +521,8 @@
  },
  {
   "feed": "reliefweb",
-  "title": "oPt: WFP Palestine External Situation Report #102, 23 December 2026",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-external-situation-report-102-23-december-2026",
+  "title": "oPt: WFP Palestine Emergency Response External Situation Report #102, 23 December 2026 (Reporting period: 1-15 December 2026)",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-102-23-december-2026-reporting-period-1-15-december-2026",
   "time": "2026-12-23T21:57:40+00:00",
   "brief": "Country: occupied Palestinian territory Source: World Food Programme Please refer to the attached file. HIGHLIGHTS Gaza’s markets remain fragile despite signs of recovery in November, supported by increased commercial inflows that helped stabilize food prices. However, limited…",
   "ai_summary": "",
@@ -1409,6 +1409,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "Burkina Faso: MSNA 2026 - Afrique de l'Ouest et du Centre | Cartes régionales : besoins, besoins sévères et assistance humanitaire",
+  "url": "https://reliefweb.int/report/burkina-faso/msna-2026-afrique-de-louest-et-du-centre-cartes-regionales-besoins-besoins-severes-et-assistance-humanitaire",
+  "time": "2026-12-23T17:03:31+00:00",
+  "brief": "Countries: Burkina Faso, Cameroon, Central African Republic, Democratic Republic of the Congo, Mali, Niger, Nigeria Source: IMPACT Initiatives Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burkina Faso",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Burkina Faso: MSNA 2026 - West and Central Africa | Regional maps: needs, severe needs and humanitarian assistance",
   "url": "https://reliefweb.int/report/burkina-faso/msna-2026-west-and-central-africa-regional-maps-needs-severe-needs-and-humanitarian-assistance",
   "time": "2026-12-23T17:03:19+00:00",
@@ -1919,7 +1933,7 @@
   "url": "https://reliefweb.int/report/democratic-republic-congo/rdc-suivi-de-la-situation-humanitaire-hsm-aap-zone-de-sante-de-mweso-mweso-centre-perceptions-communautaires-des-besoins-de-laide-et-de-la-redevabilite-novembre-2026",
   "time": "2026-12-23T15:03:08+00:00",
   "brief": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. Objectifs de l’évaluation Objectif général Mieux comprendre, dans la zone de santé de Mweso, comment les communautés définissent et hiérarchisentleurs besoins, comment le genre…",
-  "ai_summary": "",
+  "ai_summary": "This REACH Initiative document, dated November 2026, presents a humanitarian",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2049,20 +2063,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Haïti - Plan de réponse d'urgence - Carrefour (décembre 2026)",
-  "url": "https://reliefweb.int/report/haiti/haiti-plan-de-reponse-durgence-carrefour-decembre-2026",
-  "time": "2026-12-23T13:56:30+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Depuis le 30 novembre 2026, Carrefour connaît une escalade marquée de la violence armée. Quelque 30 421 personnes ont fui leur foyer dans un contexte de dégradation…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bleeping",
