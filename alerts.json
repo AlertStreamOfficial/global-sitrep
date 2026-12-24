@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+  "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T12:46:02+00:00",
+  "brief": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+  "ai_summary": "Former Bangladeshi Prime Minister Sheikh Hasina has promised to return to Bangladesh, where she faces a death sentence. Her vow is divid",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "WFP Nigeria Situation Report December 2026",
   "url": "https://reliefweb.int/report/nigeria/wfp-nigeria-situation-report-december-2026",
@@ -12,6 +25,20 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Italy",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+  "time": "2026-12-24T12:36:49+00:00",
+  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. The flood caused 0 deaths and displaced 3 people, and it was issued as a green alert.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Italy",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -55,7 +82,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
+  "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-24T12:22:55+00:00",
   "brief": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
@@ -378,20 +405,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Italy",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-  "time": "2026-12-24T11:05:23+00:00",
-  "brief": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-  "ai_summary": "A flood in Italy began on 17/12/2026 and lasted until 22/12/2026, according to the last update. The flood caused 0 deaths and displaced 3 people, and it was issued as a green alert.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -1953,19 +1966,6 @@
    "SURGE"
   ],
   "country": "Japan",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-  "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T23:00:48+00:00",
-  "brief": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-  "ai_summary": "Former Bangladeshi Prime Minister Sheikh Hasina has promised to return to Bangladesh, where she faces a death sentence. Her vow is divid",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Bangladesh",
   "region": "Asia"
  },
  {
