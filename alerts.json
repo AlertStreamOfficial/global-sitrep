@@ -1,5 +1,131 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034743",
+  "time": "2026-12-24T20:02:29+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
+  "time": "2026-12-24T20:02:04+00:00",
+  "brief": "On 19/12/2026, a forest fire started in South Sudan, Central African Republic, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034742",
+  "time": "2026-12-24T20:01:44+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Côte d'Ivoire, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
+  "time": "2026-12-24T20:01:38+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034741",
+  "time": "2026-12-24T20:01:24+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Chad, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Senegal",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034740",
+  "time": "2026-12-24T20:01:18+00:00",
+  "brief": "On 20/12/2026, a forest fire started in Senegal, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Senegal",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
+  "time": "2026-12-24T20:00:53+00:00",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
+  "time": "2026-12-24T20:00:39+00:00",
+  "brief": "On 21/12/2026, a forest fire started in Central African Republic, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
+  "time": "2026-12-24T20:00:21+00:00",
+  "brief": "On 22/12/2026, a forest fire started in South Sudan, until 24/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
@@ -54,20 +180,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "South Sudan Humanitarian Update (1-22 December 2026)",
-  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-update-1-22-december-2026",
-  "time": "2026-12-24T19:17:08+00:00",
-  "brief": "Countries: South Sudan, Democratic Republic of the Congo, Kenya Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights A US$5 million allocation from the South Sudan Humanitarian Fund will provide emergency food assistance…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan - The New York Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nytimes.com/video/world/asia/100000011364868/pakistan-funeral-attack-taliban.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw03LoSTZv4MkzxqGz1tAzaJ",
@@ -86,6 +198,19 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbs19.tv/video/news/nation-world/suicide-bombing-at-pakistan-funeral/501-3ca49927-8ade-462f-ae8a-560b58d5e20d&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3fUFBf7qB_XJ8W34MS4M9Y",
   "time": "2026-12-24T19:05:37+00:00",
   "brief": "The attack in northwestern Pakistan left several people critically injured. No group has claimed responsibility, and officials fear the death toll ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Khyber Terror Attack Shocks Pakistan | Bara Tragedy Sparks Nationwide Grief - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DGJZOu9CYy1A&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw203U7_FEykz-VkVIXQFypp",
+  "time": "2026-12-24T19:01:22+00:00",
+  "brief": "Khyber Terror Attack Shocks Pakistan | Bara Tragedy Sparks Nationwide Grief - 24 News HD 24 News HD Is One Of The Leading News Channels Of ...",
   "ai_summary": "",
   "tags": [
    "TERRORISM"
@@ -158,6 +283,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Dutch Police Detain Syrian Refugee Suspected of Plotting Terrorist Attack - NAMPA",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nampa.org/text/23098248&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1PUWnpil7qKgUWA695ij9I",
+  "time": "2026-12-24T18:34:51+00:00",
+  "brief": "... terrorist attack , the country's Public Prosecution Service said on Thursday. On December 21, the police detained a 21-year-old Syrian national in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -435,20 +573,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire CWG – Prestataires de services financiers (PSF) – 15 Décembre 2026",
-  "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-cwg-prestataires-de-services-financiers-psf-15-decembre-2026",
-  "time": "2026-12-24T17:00:41+00:00",
-  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file. Le Groupe de Travail sur les Transferts Monétaires en Haïti (GTTM/CWG) est un groupe de coordination humanitaire chargé d’organiser, harmoniser et améliorer l’assistance monétaire fournie par les…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "aj-all",
   "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
@@ -565,34 +689,6 @@
   ],
   "country": "Syria",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: RD Congo : Situation humanitaire dans la province d'Ituri – rapport de situation #12, 24 décembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-dituri-rapport-de-situation-12-24-decembre-2026",
-  "time": "2026-12-24T16:44:17+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Le regain de violences dans le territoire de Djugu contraint environ 80 000 personnes au déplacement, exacerbe les…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Sud-Kivu – rapport de situation #12, 24 décembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-sud-kivu-rapport-de-situation-12-24-decembre-2026",
-  "time": "2026-12-24T16:41:33+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Les affrontements armés ont provoqué le déplacement de plus de 600 000 personnes dans les territoires de Kalehe, Walungu,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -712,20 +808,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
-  "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
-  "time": "2026-12-24T16:06:14+00:00",
-  "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Nearly four years into the conflict, the people of Sudan face the world's largest humanitarian crisis, and in 2027 their resilience is being tested as never before.…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Two Indian crew missing after tankers struck off Oman coast",
   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
@@ -767,48 +849,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
-  "time": "2026-12-24T16:01:23+00:00",
-  "brief": "On 19/12/2026, a forest fire started in South Sudan, Central African Republic, until 24/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
-  "time": "2026-12-24T16:01:12+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Australia, until 21/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
-  "time": "2026-12-24T16:00:45+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 24/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
@@ -833,20 +873,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire du CWG – 10 Décembre 2026",
-  "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-du-cwg-10-decembre-2026",
-  "time": "2026-12-24T15:52:44+00:00",
-  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file. Le Groupe de Travail sur les Transferts Monétaires en Haïti (GTTM/CWG) est un groupe de coordination humanitaire chargé d’organiser, harmoniser et améliorer l’assistance monétaire fournie par les…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -1135,20 +1161,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: HTI VAM. Suivi des marches Juillet-Aout 2026",
-  "url": "https://reliefweb.int/report/haiti/hti-vam-suivi-des-marches-juillet-aout-2026",
-  "time": "2026-12-24T15:13:34+00:00",
-  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached files. Le Programme alimentaire mondial des Nations Unies en Haïti (PAM Haïti) présente ce rapport de suivi des marchés couvrant la période de juillet à août 2026. Fondée sur des données recueillies auprès…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -1452,19 +1464,6 @@
   "region": "Africa"
  },
  {
-  "feed": "ga-terror",
-  "title": "Death Toll From Khyber Pakhtunkhwa Suicide Bombing Rises to 27",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afintl.com/en/202612241892&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3ens8y0A_Bj7oS9IS2irr2",
-  "time": "2026-12-24T14:14:47+00:00",
-  "brief": "... terrorism. Iran's embassy in Islamabad also strongly condemned the incident, describing it as a terrorist attack . More Stories. US Confirms Death ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
@@ -1489,20 +1488,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "reliefweb",
-  "title": "India: Financing, Learning and Inclusive Heat Action in Asia: From Local Innovation to Scaled Resilience, Southasiadisasters.net, Issue No. 236 | November 2026",
-  "url": "https://reliefweb.int/report/india/financing-learning-and-inclusive-heat-action-asia-local-innovation-scaled-resilience-southasiadisastersnet-issue-no-236-november-2026",
-  "time": "2026-12-24T14:00:43+00:00",
-  "brief": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. The All India Disaster Mitigation Institute (AIDMI) launched Issue No. 236 of southasiadisasters.net , titled “Financing, Learning and Inclusive Heat Action in Asia: From Local…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "bleeping",
@@ -1531,33 +1516,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Occupied Palestinian Territory: 2026 Flash Appeal Response Monitoring (Reporting period: October 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-2026-flash-appeal-response-monitoring-reporting-period-october-2026",
-  "time": "2026-12-24T13:54:41+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "The Embassy of Russia in Pakistan strongly condemns the terrorist attack perpetrated ... - Facebook",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/russianembassypakistan/posts/%25EF%25B8%258Fthe-embassy-of-russia-in-pakistan-strongly-condemns-the-terrorist-attack-perpet/1734206548745011/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0YYbTnq6cgUvjUoLcKkNxd",
-  "time": "2026-12-24T13:42:40+00:00",
-  "brief": "❗️We strongly condemn this terrorist act and terrorism in all its manifestations. The mlitants' barbaric actions can not be justified. The ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
   "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
@@ -1571,20 +1529,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
-  "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005",
-  "time": "2026-12-24T13:26:56+00:00",
-  "brief": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. During the night of 10–11 August 2025, exceptionally intense rainfall associated with a tropical disturbance triggered severe flash floods and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cabo Verde",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
@@ -1596,20 +1540,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "India: Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions, Southasiadisasters.net, Issue No. 235 | October 2026",
-  "url": "https://reliefweb.int/report/india/indo-afro-lessons-extreme-heat-health-and-livelihood-actions-southasiadisastersnet-issue-no-235-october-2026",
-  "time": "2026-12-24T13:19:31+00:00",
-  "brief": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions Southasiadisasters.net, Issue No. 235 | October 2026 “India and Africa must join hands not only to protect their…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1731,20 +1661,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Nigeria Situation Report, December 2026",
-  "url": "https://reliefweb.int/report/nigeria/wfp-nigeria-situation-report-december-2026",
-  "time": "2026-12-24T12:38:21+00:00",
-  "brief": "Country: Nigeria Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • Food security outcomes improved marginally following harvests due to increased food availability, although persistent insecurity and high food prices continue to constrain household…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
@@ -1756,20 +1672,6 @@
    "POLITICS"
   ],
   "country": "South Africa",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Nord-Kivu : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:26:08+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier 2026, plus de 619 000 personnes ont été forcées de se déplacer dans la province du Nord-Kivu, portant le total à près…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
   "region": "Africa"
  },
  {
@@ -1786,20 +1688,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Ituri : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-ituri-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:24:24+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis le début de l'année 2026, près de 166 000 personnes se sont nouvellement déplacées en lturi, portant le total à près de 1,01…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
@@ -1812,104 +1700,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Central African Republic: Overview of incidents affecting humanitarian workers (January - Novembre 2026)",
-  "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-overview-incidents-affecting-humanitarian-workers-january-novembre-2026",
-  "time": "2026-12-24T12:18:54+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Since January 2026, 111 incidents affecting humanitarian workers have been recorded in the Central African Republic. In November, 15…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Sud-Kivu et Maniema : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-sud-kivu-et-maniema-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:18:08+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier, plus de 781 000 personnes se sont nouvellement déplacées dans le Sud-Kivu et le Maniema, portant le total à environ…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "CAR: République centrafricaine : Aperçu des incidents ayant affecté les travailleurs humanitaires (janvier - novembre 2026)",
-  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-apercu-des-incidents-ayant-affecte-les-travailleurs-humanitaires-janvier-novembre-2026",
-  "time": "2026-12-24T12:16:08+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier 2026, 111 incidents ont affecté les travailleurs humanitaires en République centrafricaine. En novembre, 15 incidents ont été…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Tanganyika : Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-tanganyika-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:13:28+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Entre janvier et octobre 2026, la province du Tanganyika a enregistré plus de 31 000 nouveaux déplacés, pour un total d’environ 236…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Aperçu des mouvements de populations au 31 octobre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-apercu-des-mouvements-de-populations-au-31-octobre-2026",
-  "time": "2026-12-24T12:07:47+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. La RDC fait face à une crise humanitaire persistante, avec une dynamique de déplacements largement liée aux violences armées. Depuis…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Serbia Statistical Snapshot November 2026",
-  "url": "https://reliefweb.int/report/serbia/serbia-statistical-snapshot-november-2026",
-  "time": "2026-12-24T12:03:12+00:00",
-  "brief": "Countries: Serbia, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034730",
-  "time": "2026-12-24T12:01:42+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2106,20 +1896,6 @@
   ],
   "country": "South Korea",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034731",
-  "time": "2026-12-24T00:01:51+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Central African Republic, until 24/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -2719,20 +2495,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034689",
-  "time": "2026-12-22T12:01:05+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
@@ -2744,20 +2506,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034690",
-  "time": "2026-12-22T12:01:00+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2938,20 +2686,6 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034676",
-  "time": "2026-12-21T12:01:21+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034667",
   "time": "2026-12-21T12:00:53+00:00",
   "brief": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
@@ -2976,20 +2710,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034641",
-  "time": "2026-12-19T16:01:05+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Australia, until 20/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
