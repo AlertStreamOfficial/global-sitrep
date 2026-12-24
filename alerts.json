@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+  "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T12:52:12+00:00",
+  "brief": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+  "ai_summary": "SpaceX says it restricted Starlink service in Ukraine because of what it describes as \"extensive\" unauthorised drone activity there. The company made this justification in a statement.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
   "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-24T12:46:02+00:00",
@@ -177,20 +191,6 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-  "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T12:04:53+00:00",
-  "brief": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-  "ai_summary": "SpaceX says it restricted Starlink service in Ukraine because of what it describes as \"extensive\" unauthorised drone activity there. The company made this justification in a statement.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "gdacs",
