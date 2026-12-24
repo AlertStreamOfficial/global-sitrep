@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Peru landslide death toll jumps as rescue efforts continue",
+  "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T03:38:18+00:00",
+  "brief": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+  "ai_summary": "A landslide in Peru, linked to heavy El Niño-related rains, destroyed homes, wiped out kilometres of a highway, and buried vehicles under mud and rock. The death toll has risen as rescue efforts continue.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Peru",
+  "region": "South America"
+ },
+ {
   "feed": "aj-all",
   "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
@@ -11,6 +25,19 @@
   ],
   "country": "Bolivia",
   "region": "South America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+  "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T03:20:17+00:00",
+  "brief": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "South Korea",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -107,6 +134,20 @@
   ],
   "country": "Somalia",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Syrian Arab Republic: Communities of Return Index, August 2026 | Round 6",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-communities-return-index-august-2026-round-6",
+  "time": "2026-12-24T02:04:04+00:00",
+  "brief": "Countries: Syrian Arab Republic, Jordan, Lebanon, Türkiye Source: International Organization for Migration Please refer to the attached file. Approximately 2.22 million internally displaced persons (IDPs) have returned to their areas of origin in the Syrian Arab Republic…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -624,7 +665,7 @@
   "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-24-2026-december-30-2026",
   "time": "2026-12-23T22:33:05+00:00",
   "brief": "Country: World Source: Famine Early Warning System Network Please refer to the attached file. Global Overview: El Niño is present. Dryness has been observed in Eastern Africa, Southern Africa, Central America, and Northern South America, while cold conditions are expected in…",
-  "ai_summary": "",
+  "ai_summary": "The Fam",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1598,20 +1639,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Mali: Évaluations multisectorielles des besoins : Principaux résultats et produits de recherche en Afrique de l'Ouest et du Centre (23 décembre 2026)",
-  "url": "https://reliefweb.int/report/mali/evaluations-multisectorielles-des-besoins-principaux-resultats-et-produits-de-recherche-en-afrique-de-louest-et-du-centre-23-decembre-2026",
-  "time": "2026-12-23T17:03:51+00:00",
-  "brief": "Countries: Mali, Burkina Faso, Cameroon, Central African Republic, Chad, Democratic Republic of the Congo, Niger, Nigeria Source: IMPACT Initiatives Please refer to the attached file. Les principaux résultats des évaluations multisectorielles des besoins (MSNA) dans chaque pays,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mali",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Kuwait arrests two, foils al-Qaeda, ISIS-linked terror plots | The Jerusalem Post",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/middle-east/article-919166&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0jghy5ZKKxOh8yc_shyGyL",
@@ -2247,21 +2274,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Dozens killed in second deadly mudslide in Peru in a week",
-  "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T10:18:51+00:00",
-  "brief": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-  "ai_summary": "Dozens have been killed in Peru in a second deadly mudslide within a week. The mudslides coincide with increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Peru",
-  "region": "South America"
- },
- {
   "feed": "thn",
   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
@@ -2457,20 +2469,6 @@
   ],
   "country": "Japan",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-  "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-22T22:17:03+00:00",
-  "brief": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-  "ai_summary": "Israel's new prime minister, Eisenkot, is set to meet",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "bleeping",
