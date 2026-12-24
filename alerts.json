@@ -14,21 +14,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "Turkiye begins transfer of Russian S-400 missile systems",
-  "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-  "time": "2026-12-24T11:43:44+00:00",
-  "brief": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
   "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
   "time": "2026-12-24T11:32:38+00:00",
@@ -152,7 +137,7 @@
   "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
   "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-cash-and-voucher-assistance-cva-1-january-30-september-2026",
   "time": "2026-12-24T10:51:57+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. CONTEXT Between January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47…",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. CONTEXT Between January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -205,7 +190,7 @@
   "title": "CAR: République Centrafricaine: Assistance en espèces et bons d’achat (CVA): 1er janvier - 30 septembre 2026",
   "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-assistance-en-especes-et-bons-dachat-cva-1er-janvier-30-septembre-2026",
   "time": "2026-12-24T10:48:15+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. CONTEXTE De janvier à septembre 2026, 21 partenaires ont fourni une assistance en espèces et en bons d’achat à 542 000 personnes dans 47…",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. CONTEXTE De janvier à septembre 2026, 21 partenaires ont fourni une assistance en espèces et en bons d’achat à 542 000 personnes dans 47…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -1357,7 +1342,7 @@
   "title": "Malaysia’s UMNO defies king’s order to keep ministers in office",
   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
   "time": "2026-12-24T07:13:41+00:00",
-  "brief": "Party official says cabinet members who resigned 'no longer in a position to remain in the federal government'.",
+  "brief": "UMNO official says cabinet members who resigned 'no longer in a position to remain in the federal government'.",
   "ai_summary": "Malaysia's king has ordered ministers who resigned to remain",
   "tags": [
    "SURGE",
@@ -1753,6 +1738,20 @@
   ],
   "country": "Finland",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Trump signs $1.4 trillion farm bill into law",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+  "time": "2026-12-24T03:43:41+00:00",
+  "brief": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
