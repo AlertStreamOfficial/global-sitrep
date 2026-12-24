@@ -26,6 +26,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+  "time": "2026-12-24T14:19:26+00:00",
+  "brief": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Death Toll from Suicide Bombing in Northwestern Pakistan Rises to 27, Over 50 Injured",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://kabulnow.com/2026/12/death-toll-from-suicide-bombing-in-northwestern-pakistan-rises-to-27-over-50-injured/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0-5P4vhoPICqYlalvUgLhr",
@@ -1163,20 +1176,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Lebanon: LRP 2027 - Protection Sector Logframe",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-lrp-2027-protection-sector-logframe",
-  "time": "2026-12-24T10:03:11+00:00",
-  "brief": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "Holiday travellers face delays as storms sweep across US",
   "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
@@ -1451,6 +1450,20 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+  "url": "https://reliefweb.int/report/kenya/kenya-ends-ebola-outbreak-africa-cdc-commends-response",
+  "time": "2026-12-24T09:09:12+00:00",
+  "brief": "Country: Kenya Source: Africa Centres for Disease Control and Prevention Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Kenya",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1822,19 +1835,6 @@
    "TERRORISM"
   ],
   "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
-  "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
-  "time": "2026-12-24T07:33:27+00:00",
-  "brief": "Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
-  "ai_summary": "Rohingya refugees collected testimonies of atrocities committed in Myanmar and travelled from Bangladeshi camps to The Hague for the International Court of Justice trial. The headline describes their effort as difficult and notes that the case resulted in a rare genocide ruling.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Myanmar",
   "region": "Asia"
  },
  {
@@ -2353,20 +2353,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-  "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T14:08:12+00:00",
-  "brief": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-  "ai_summary": "A Russian missile strike on Kyiv has damaged residential buildings and a nearby kindergarten, according to a report from the BBC's Paul Adams in the city. The strike is described as deadly and occurred ahead of a ceasefire, though the excerpt provides no further details on casualties or the ceasefire's timing.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "bleeping",
   "title": "Game marketplace itch.io discloses data breach affecting early users",
   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
@@ -2643,6 +2629,19 @@
   ],
   "country": "India",
   "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+  "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-23T00:36:26+00:00",
+  "brief": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Brazil",
+  "region": "South America"
  },
  {
   "feed": "gdacs",
