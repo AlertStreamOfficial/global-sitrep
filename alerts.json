@@ -14,6 +14,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "CAR: République Centrafricaine : Besoins humanitaires et plan de réponse - Cycle de programme humanitaire 2027 (Publié en décembre 2026)",
+  "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-besoins-humanitaires-et-plan-de-reponse-cycle-de-programme-humanitaire-2027-publie-en-decembre-2026",
+  "time": "2026-12-24T08:43:03+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. La République centrafricaine aborde l’année 2027 dans un contexte humanitaire en évolution, marqué par une amélioration relative de la situation…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in South Africa",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
@@ -26,6 +40,21 @@
   ],
   "country": "South Africa",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+  "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+  "time": "2026-12-24T08:25:13+00:00",
+  "brief": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "gdacs",
@@ -138,10 +167,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+  "title": "Bomb kills at least 13 people at funeral ceremony in northwestern Pakistan",
   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
   "time": "2026-12-24T07:41:07+00:00",
-  "brief": "At least 30 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
+  "brief": "Dozens wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
   "ai_summary": "A bomb at a funeral ceremony in Qambar Khel village in Pakistan's Khyber Pakhtunkhwa province, in the northwest of the country, killed at least 12 people. Sources told Al Jazeera that at least 30 others were wounded in the blast.",
   "tags": [
    "SURGE",
@@ -195,7 +224,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
   "time": "2026-12-24T07:13:41+00:00",
   "brief": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
-  "ai_summary": "",
+  "ai_summary": "Malaysia's king has ordered ministers who resigned to remain",
   "tags": [
    "SURGE"
   ],
@@ -261,7 +290,7 @@
   "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
   "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
   "time": "2026-12-24T06:29:52+00:00",
-  "brief": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
+  "brief": "Gaza reading campaign gives children space to express themselves, reconnect with learning and find moments of joy.",
   "ai_summary": "",
   "tags": [
    "SURGE"
@@ -748,20 +777,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: DRC: Violence in South Kivu forces patients and healthcare workers to flee and jeopardises access to care for thousands",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/drc-violence-south-kivu-forces-patients-and-healthcare-workers-flee-and-jeopardises-access-care-thousands",
-  "time": "2026-12-24T02:10:59+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Médecins Sans Frontières Bukavu, December 23, 2026 – In South Kivu, eastern Democratic Republic of the Congo (DRC), intensified fighting between the Armed Forces of the Democratic Republic of the Congo (FARDC), the Wazalendo, and…",
-  "ai_summary": "According to a Méd",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
   "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
@@ -1105,19 +1120,6 @@
   ],
   "country": "Myanmar",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-  "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-  "time": "2026-12-23T23:36:16+00:00",
-  "brief": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
-  "ai_summary": "Catherine Pollard was sworn in as interim UN chief after the General Assembly unanimously approved her as caretaker. The Security Council remains divided over who",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
