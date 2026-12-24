@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-  "time": "2026-12-24T21:29:16+00:00",
-  "brief": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
@@ -1786,6 +1773,19 @@
   ],
   "country": "Japan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+  "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+  "time": "2026-12-24T13:54:46+00:00",
+  "brief": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
