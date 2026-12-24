@@ -1,5 +1,33 @@
 [
  {
+  "feed": "ga-terror",
+  "title": "Sir Ben Wallace says he was summoned to appear in a Russian court today on terrorism charges",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DVHoPBpxxwik&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1p62_DXwl9wVA3wB2hEWp4",
+  "time": "2026-12-24T11:47:56+00:00",
+  "brief": "Sir Ben Wallace says he was summoned to appear in a Russian court today on terrorism charges. @SkyNews 106 likes 2.5K views 1h ago. #russia. more.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Turkiye begins transfer of Russian S-400 missile systems",
+  "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+  "time": "2026-12-24T11:43:44+00:00",
+  "brief": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
@@ -31,7 +59,7 @@
   "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
   "time": "2026-12-24T11:27:19+00:00",
   "brief": "LeBron James move comes after Kevin Durant was dropped by Nike because of his Futures Basketball League investment.",
-  "ai_summary": "",
+  "ai_summary": "LeBron James has sold his stake in a youth league, and he retains his \"lifetime\" status with Nike. According to the excerpt, the move follows Nike's decision to drop Kevin Durant over his investment in the Futures Basketball League.",
   "tags": [
    "SURGE"
   ],
@@ -336,7 +364,7 @@
   "title": "CAR: République Centrafricaine : Tableau de bord humanitaire - Réponse Intersectorielle (janvier - septembre 2026)",
   "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-tableau-de-bord-humanitaire-reponse-intersectorielle-janvier-septembre-2026",
   "time": "2026-12-24T10:26:38+00:00",
-  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. SITUATION HUMANITAIRE Entre janvier et septembre 2026, la réponse humanitaire en République centrafricaine a permis d' assister 528 000 personnes…",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. SITUATION HUMANITAIRE Entre janvier et septembre 2026, la réponse humanitaire en République centrafricaine a permis d' assister 528 000…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -1058,6 +1086,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Teen charged with possession of extremist material - SA Police",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.police.sa.gov.au/sa-police-news-assets/front-page-news/teen-charged-with-possession-of-extremist-material&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3dYvPJ1nSPmo5WSOUrlfqH",
+  "time": "2026-12-24T08:33:09+00:00",
+  "brief": "Following an investigation, on Wednesday 23 December, Detectives from the Counter Terrorism ... terrorist acts is considered to be extremist material.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan - AP News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://apnews.com/article/pakistan-funeral-bombing-northwest-85b9b651ac246fdf24edbb4fc076f188&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw04cqeuSE7h8FSyzVxhpqgB",
   "time": "2026-12-24T08:32:44+00:00",
@@ -1316,7 +1357,7 @@
   "title": "Malaysia’s UMNO defies king’s order to keep ministers in office",
   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
   "time": "2026-12-24T07:13:41+00:00",
-  "brief": "UMNO official says cabinet members who resigned 'no longer in a position to remain in the federal government'.",
+  "brief": "Party official says cabinet members who resigned 'no longer in a position to remain in the federal government'.",
   "ai_summary": "Malaysia's king has ordered ministers who resigned to remain",
   "tags": [
    "SURGE",
@@ -1344,7 +1385,7 @@
   "url": "https://reliefweb.int/report/kazakhstan/unhcr-representation-central-asia-population-figures-glance-mid-year-statistical-report-figures-30-june-2026",
   "time": "2026-12-24T07:04:10+00:00",
   "brief": "Countries: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
+  "ai_summary": "The U",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -1714,20 +1755,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Trump signs $1.4 trillion farm bill into law",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-  "time": "2026-12-24T03:43:41+00:00",
-  "brief": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
-  "ai_summary": "President Donald Trump has signed a nearly $1.4 trillion farm bill into law. No further details about the bill's contents or provisions are provided.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "reliefweb",
   "title": "oPt: Shelters Flood Impact & Exposure Analysis in Khan Yunis Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
   "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelters-flood-impact-exposure-analysis-khan-yunis-governorate-imagery-analysis-11122026-published-18122026-v1",
@@ -1768,19 +1795,6 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "US terrorism threatens every aspect of Cubans' lives | Morning Star",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://morningstaronline.co.uk/article/us-terrorism-threatens-every-aspects-cubans-life&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0yM3knb-sj7hdMpY9jlB5B",
-  "time": "2026-12-24T03:32:15+00:00",
-  "brief": "US terrorism threatens every aspect of Cubans' lives. Cuba needs trade union solidarity more than ever in 2027, writes KEVIN COURTNEY. A patient ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -1834,19 +1848,6 @@
    "REGIONAL"
   ],
   "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Arab Parliament Condemns Foiled Terrorist Plot Targeting Religious Gatherings in Kuwait",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://petra.gov.jo/en/news/arab-parliament-condemns-foiled-terrorist-plot-targeting-religious-gatherings-in-kuwait&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3SfBVQCR_BK4cYFhzLsn66",
-  "time": "2026-12-24T02:56:48+00:00",
-  "brief": "Cairo, Dec. 23 (Petra) - The Arab Parliament on Wednesday condemned the terrorist plot foiled by Kuwait's Ministry of Interior, which targeted ...",
-  "ai_summary": "The Arab Parliament, in Cairo on Wednesday, condemned a terrorist plot foiled by Kuwait's Ministry of Interior that targeted religious gatherings in Kuwait. The excerpt is cut off, so further details about the plot, such as its specifics or the suspects involved, cannot be determined from the provided text.",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Kuwait",
   "region": "Middle East"
  },
  {
