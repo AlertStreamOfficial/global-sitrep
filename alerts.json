@@ -1,5 +1,45 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Singapore healthcare data breach impacts 1.1 million people",
+  "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "time": "2026-12-24T20:35:45+00:00",
+  "brief": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Singapore",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+  "time": "2026-12-24T20:30:39+00:00",
+  "brief": "Palestinians mark a muted Christmas Eve under occupation.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+  "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+  "time": "2026-12-24T20:24:59+00:00",
+  "brief": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
   "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
@@ -1695,19 +1735,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-  "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-  "time": "2026-12-24T13:35:54+00:00",
-  "brief": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who will lead Midnight Mass.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "reliefweb",
   "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
   "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005",
@@ -1720,19 +1747,6 @@
   ],
   "country": "Cabo Verde",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
-  "time": "2026-12-24T13:24:29+00:00",
-  "brief": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore speak to Al Jazeera",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -2694,19 +2708,6 @@
   ],
   "country": "Japan",
   "region": "Asia"
- },
- {
-  "feed": "bleeping",
-  "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-  "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-  "time": "2026-12-22T21:25:12+00:00",
-  "brief": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-  "ai_summary": "Dicker Data, a major Australian technology distributor, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. The incident was reported as a breach affecting Microsoft cloud partner environments at the company.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
