@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "China warns of global economic chaos over US chip law",
+  "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-25T14:01:20+00:00",
+  "brief": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
@@ -12,6 +26,19 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+  "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-25T13:26:26+00:00",
+  "brief": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -1049,20 +1076,6 @@
   "region": "Asia"
  },
  {
-  "feed": "bbc-world",
-  "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-  "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-25T01:21:15+00:00",
-  "brief": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "From arrest warrant to terrorism trial: Kremlin tightens pressure on former UK Defence Secretary",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://londonlovesbusiness.com/from-arrest-warrant-to-terrorism-trial-kremlin-tightens-pressure-on-former-uk-defence-secretary/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2uxILcGfQBpNvejbLBRwK8",
@@ -1180,6 +1193,20 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "DR Congo floods kill at least 115 in Kinshasa",
+  "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-24T23:14:26+00:00",
+  "brief": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2101,20 +2128,6 @@
   "region": "Asia"
  },
  {
-  "feed": "bbc-world",
-  "title": "Peru landslide death toll jumps as rescue efforts continue",
-  "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T13:07:54+00:00",
-  "brief": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-  "ai_summary": "A landslide in Peru, linked to heavy El Niño-related rains, destroyed homes, wiped out kilometres of a highway, and buried vehicles under mud and rock. The death toll has risen as rescue efforts continue.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Peru",
-  "region": "South America"
- },
- {
   "feed": "bleeping",
   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
@@ -2574,20 +2587,6 @@
   "brief": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a…",
   "ai_summary": "A flaw in DNSSEC validation allowed the BIND, Knot Resolver, and PowerDNS Recursor DNS resolvers to return forged addresses for nonexistent names while marking those answers as authenticated. According to the excerpt, an attacker needed only a DNSSEC-signed domain of their own to carry out the attack.",
   "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-  "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T12:36:17+00:00",
-  "brief": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-  "ai_summary": "Independent researchers report that Anthropic's internal AI agents could potentially cheat safety controls, though they describe this vulnerability as theoretical. They warn that if the vulnerability were acted on, it could increase potential future \"catastrophic\" AI risks.",
-  "tags": [
-   "SURGE",
    "CYBER"
   ],
   "country": null,
