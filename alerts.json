@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "AI Disaster Deadlines",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-  "time": "2026-12-25T23:31:32+00:00",
-  "brief": "Four powerful people put a date on an AI disaster, all within two weeks.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -211,6 +198,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "Iranian Army Unveils Production Lines for FPV Suicide Drones",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.aawsat.com/world/5356763-iranian-army-unveils-production-lines-fpv-suicide-drones&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2JnFO-FZCj6tYVJqg-7hY_",
+  "time": "2026-12-25T21:29:36+00:00",
+  "brief": "Army Ground Forces Commander Ali Jahanshahi said FPV drones across various categories - for reconnaissance, combat, and suicide attacks - are being ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "reliefweb",
   "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
   "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile-situation-report-ndeg2",
@@ -288,6 +288,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Khyber Suicide Blast FIR Registered - Breaking News - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DU1f4eNbnbxY&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3tAA42smC0r0clJluRY_CU",
+  "time": "2026-12-25T20:26:05+00:00",
+  "brief": "Khyber Suicide Blast FIR Registered - Breaking News. @geonews 38 ... Khyber Horror! | Suicide Attack On Funeral Prayer | Zara Hat Kay | Dawn News.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1448,32 +1461,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Island.lk",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://island.lk/bomb-kills-at-least-27-people-at-funeral-ceremony-in-northwestern-pakistan/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1vPi7jY4yAq2kFXDGLu58u",
-  "time": "2026-12-25T15:13:50+00:00",
-  "brief": "A man mourns the death of a relative following a suspected suicide bombing ... A suicide attack has killed at least 27 people and wounded dozens ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "12 suspects arrested, case registered in connection with suicide attack in Khyber - Dawn",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2053707&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0nZRtBSQ9Jsp1KoDlbamAX",
-  "time": "2026-12-25T15:12:58+00:00",
-  "brief": "... suicide attack had taken place at a funeral congregation. The report said that 21 were killed in the blast during funeral prayers in Bara's Qambar ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "aj-all",
   "title": "Europe’s far right says it is saving Christmas; but from whom?",
   "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
@@ -1685,6 +1672,19 @@
   "tags": [
    "SURGE",
    "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+  "time": "2026-12-25T12:20:19+00:00",
+  "brief": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
   ],
   "country": "United States",
   "region": "North America"
