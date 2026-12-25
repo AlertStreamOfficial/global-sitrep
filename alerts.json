@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+  "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-25T12:09:52+00:00",
+  "brief": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic, Chad",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034743",
@@ -147,20 +160,6 @@
   ],
   "country": "North Korea",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-  "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-25T09:57:25+00:00",
-  "brief": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
