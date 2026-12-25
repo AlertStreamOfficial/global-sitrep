@@ -1128,6 +1128,19 @@
   "region": "Asia"
  },
  {
+  "feed": "bbc-world",
+  "title": "The Nairobi roundabout home to 50 churches",
+  "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-25T00:09:13+00:00",
+  "brief": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Chad",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034741",
@@ -2139,19 +2152,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-  "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T12:46:02+00:00",
-  "brief": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-  "ai_summary": "Former Bangladeshi Prime Minister Sheikh Hasina has promised to return to Bangladesh, where she faces a death sentence. Her vow is divid",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
  },
  {
   "feed": "reliefweb",
