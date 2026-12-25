@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+  "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "time": "2026-12-25T06:53:34+00:00",
+  "brief": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours - ABC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1tc4eakV8vn5eWLDKwTvw_",
@@ -2986,19 +2999,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "thn",
-  "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-  "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-  "time": "2026-12-22T02:39:40+00:00",
-  "brief": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
-  "ai_summary": "Apple released new versions of iOS and iPadOS on Monday to fix a vulnerability, tracked as CVE-2026-145459 with a CVSS score of 7.0, that it said may have been exploited in sophisticated attacks. The flaw affects MobileBackup and could allow arbitrary code execution.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
