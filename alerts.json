@@ -1,6 +1,19 @@
 [
  {
   "feed": "bbc-world",
+  "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+  "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-25T16:19:14+00:00",
+  "brief": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-25T16:09:00+00:00",
@@ -11,19 +24,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-  "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-25T16:07:43+00:00",
-  "brief": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others cancelled so far.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "gdacs",
