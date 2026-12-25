@@ -310,7 +310,7 @@
   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
   "time": "2026-12-25T18:23:08+00:00",
-  "brief": "Authorities had previously tightened controls for international media outlets",
+  "brief": "Authorities had previously tightened controls for international media outlets.",
   "ai_summary": "",
   "tags": [
    "SURGE"
@@ -1835,6 +1835,19 @@
   "region": "Global"
  },
  {
+  "feed": "bbc-world",
+  "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+  "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-25T00:02:53+00:00",
+  "brief": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Chad",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034741",
@@ -2195,19 +2208,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "US and China agree to extend trade truce by six months",
-  "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T14:25:11+00:00",
-  "brief": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-  "ai_summary": "The US and China have agreed to extend their trade truce by six months. The extension comes as President Trump considers tighter restrictions on US chip exports, a move Beijing has criticised.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-24T14:22:48+00:00",
@@ -2342,20 +2342,6 @@
   "region": "Africa"
  },
  {
-  "feed": "bbc-world",
-  "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-  "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T12:35:23+00:00",
-  "brief": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "South Africa",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -2446,32 +2432,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-  "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T04:06:39+00:00",
-  "brief": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-  "ai_summary": "A bus driver in Singapore was shot dead by police",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Singapore",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-  "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T03:20:17+00:00",
-  "brief": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-  "ai_summary": "A South Korean court has confirmed a $700 million settlement in the country's \"divorce of",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "South Korea",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -2854,19 +2814,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-  "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-23T00:36:26+00:00",
-  "brief": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Brazil",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
