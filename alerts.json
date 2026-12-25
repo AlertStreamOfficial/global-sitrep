@@ -3,7 +3,7 @@
   "feed": "bbc-world",
   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-25T09:02:53+00:00",
+  "time": "2026-12-25T09:57:25+00:00",
   "brief": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
   "ai_summary": "",
   "tags": [
@@ -12,6 +12,34 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli army probe finds it killed its own soldier in Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+  "time": "2026-12-25T09:54:06+00:00",
+  "brief": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "The language of Jesus, on the lips of Syria’s children",
+  "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+  "time": "2026-12-25T09:28:42+00:00",
+  "brief": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -686,20 +714,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-  "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-  "time": "2026-12-25T03:31:33+00:00",
-  "brief": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Deadly funeral bombing in Pakistan heightens regional tensions - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D054zeg4Jd-g&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Mssgs28mCQCP6mLccnFT2",
@@ -711,19 +725,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-  "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-  "time": "2026-12-25T03:07:41+00:00",
-  "brief": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
