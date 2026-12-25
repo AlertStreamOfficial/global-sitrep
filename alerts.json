@@ -99,6 +99,21 @@
  },
  {
   "feed": "aj-all",
+  "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+  "time": "2026-12-25T03:58:01+00:00",
+  "brief": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
   "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
   "time": "2026-12-25T03:45:37+00:00",
@@ -1266,19 +1281,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-  "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-  "time": "2026-12-24T18:01:52+00:00",
-  "brief": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Suicide Bombing at Funeral in Pakistan's Khyber District Kills 27 Amid Afghanistan Border Tensions",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DPFe6JzlOh2U&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0Ex0dhHygKBJqzcC7N0hlH",
@@ -2134,20 +2136,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034730",
-  "time": "2026-12-24T12:01:42+00:00",
-  "brief": "On 18/12/2026, a forest fire started in Central African Republic, Chad, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -2330,6 +2318,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ghana",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034729",
+  "time": "2026-12-23T20:01:28+00:00",
+  "brief": "On 18/12/2026, a forest fire started in Ghana, until 23/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ghana",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
