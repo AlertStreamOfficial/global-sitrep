@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+  "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+  "time": "2026-12-25T06:09:38+00:00",
+  "brief": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
@@ -39,6 +52,19 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "thn",
+  "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+  "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  "time": "2026-12-25T05:46:28+00:00",
+  "brief": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -2968,32 +2994,6 @@
   "time": "2026-12-22T02:39:40+00:00",
   "brief": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
   "ai_summary": "Apple released new versions of iOS and iPadOS on Monday to fix a vulnerability, tracked as CVE-2026-145459 with a CVSS score of 7.0, that it said may have been exploited in sophisticated attacks. The flaw affects MobileBackup and could allow arbitrary code execution.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-  "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-  "time": "2026-12-22T02:28:11+00:00",
-  "brief": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the…",
-  "ai_summary": "Microsoft reported an suspected AI-assisted campaign, tracked as Storm-3429, that has targeted Ivanti's service principals and application integrations in Entra ID tenants since December 19, 2026. The excerpt is cut off, so further details about the campaign's scope, methods, or attribution are not available.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-  "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-  "time": "2026-12-22T02:26:28+00:00",
-  "brief": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate…",
-  "ai_summary": "Click (formerly ClickDimensions), a marketing automation platform, has taken its service offline as a precaution after reports of \"unauthorized abuse\" of customer application secrets affecting 18 tenants. The company says its technical teams are investigating the incident.",
   "tags": [
    "CYBER"
   ],
