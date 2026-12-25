@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+  "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-25T16:07:43+00:00",
+  "brief": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034682",
@@ -385,19 +398,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-  "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-25T13:26:26+00:00",
-  "brief": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
