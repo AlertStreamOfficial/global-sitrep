@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Russia says ceasefire holding as both sides report thousands of violations",
-  "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-  "time": "2026-12-25T13:23:27+00:00",
-  "brief": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
@@ -706,6 +692,19 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Moment building collapses in Egypt’s Assiut governorate",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
+  "time": "2026-12-25T06:17:18+00:00",
+  "brief": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Egypt",
+  "region": "Africa"
  },
  {
   "feed": "thn",
