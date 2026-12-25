@@ -14,20 +14,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-  "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-  "time": "2026-12-25T22:13:39+00:00",
-  "brief": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383",
@@ -55,6 +41,19 @@
   "region": "Asia"
  },
  {
+  "feed": "ga-terror",
+  "title": "Iran-backed group claims attack on US military base in Kuwait | УНН",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://unn.ua/en/news/iran-backed-group-claims-attack-on-us-military-base-in-kuwait&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0s002_TBgf8Hx3VST563fL",
+  "time": "2026-12-25T21:58:37+00:00",
+  "brief": "Baghdad is trying to disarm pro-Iranian groups · Terrorist attack · Israel · United States Department of Defense · Reuters · Iraq · Kuwait · United States.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
@@ -66,6 +65,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "The FSB reported that a planned terrorist attack by the Ukrainian Security Service (SBU ... - CGTN",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.cgtn.com/news/2026-12-25/news-1T9YwAupJNm/p.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2TVRTvL3Y6sRigdFgVRue2",
+  "time": "2026-12-25T21:34:41+00:00",
+  "brief": "The FSB reported that a planned terrorist attack by the Ukrainian Security Service (SBU) against a high-ranking Russian military official has been ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1413,19 +1425,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Arab League condemns deadly bombing in Damascus - Xinhua",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.news.cn/20261225/0722e120ce974c72a8fc1f7b137c9721/c.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1tWCdlEJ38qfqTyMi8udFe",
-  "time": "2026-12-25T15:09:03+00:00",
-  "brief": "The league reaffirmed its support for Syria's efforts to combat terrorism and \"counter any terrorist acts aimed at undermining security and ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "22 Killed in Suicide Bombing Targeting Funeral Procession in Pakistan's Peshawar",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DPFMPPyXxAME&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0yDbWeXSKueZBw9kuLhMla",
   "time": "2026-12-25T15:07:17+00:00",
@@ -1503,19 +1502,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Despite the ceasefire on Christmas night, the Russians attacked a high-rise apartment ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://unn.ua/en/news/despite-the-ceasefire-on-christmas-night-the-russians-attacked-a-high-rise-apartment-building-in-kherson&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2IjSKCtKXRf-BV4HPZjKya",
-  "time": "2026-12-25T14:41:41+00:00",
-  "brief": "Russian terrorist forces used FPV drones, Mavic-type reconnaissance UAVs ... Terrorist attack · Explosions · Fires · War in Ukraine · State Emergency ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1689,6 +1675,19 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+  "time": "2026-12-25T12:05:27+00:00",
+  "brief": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
