@@ -1,17 +1,16 @@
 [
  {
-  "feed": "aj-all",
-  "title": "War and inflation define uncertain future prospects for Iranians",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-  "time": "2026-12-26T06:26:45+00:00",
-  "brief": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+  "feed": "thn",
+  "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+  "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "time": "2026-12-26T06:46:11+00:00",
+  "brief": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout…",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "CYBER"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -315,7 +314,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "US warship spotted off Cuban coast as fears of a strike grow",
+  "title": "US warship spotted off Cuban coast as fears of strike grow",
   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
   "time": "2026-12-26T02:38:16+00:00",
   "brief": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
@@ -565,6 +564,20 @@
    "TERRORISM"
   ],
   "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+  "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+  "time": "2026-12-25T22:13:39+00:00",
+  "brief": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
   "region": "Middle East"
  },
  {
@@ -2866,19 +2879,6 @@
   ],
   "country": "Cameroon",
   "region": "Africa"
- },
- {
-  "feed": "thn",
-  "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-  "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-  "time": "2026-12-22T17:42:41+00:00",
-  "brief": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in…",
-  "ai_summary": "The World Wide Web Consortium (W3C) reset every account password after an attacker breached its network through its public HTML validator and copied its store of hashed account passwords, according to the organization. The excerpt is cut off, so details such as how the attacker got in and when the breach occurred are not available.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
