@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+  "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+  "time": "2026-12-26T15:32:34+00:00",
+  "brief": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
@@ -2896,19 +2909,6 @@
   "time": "2026-12-23T10:00:46+00:00",
   "brief": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had…",
   "ai_summary": "The attacker who bre",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-  "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-  "time": "2026-12-23T09:34:17+00:00",
-  "brief": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-  "ai_summary": "ServiceNow has warned customers to patch a critical-severity zero-day vulnerability in its AI Platform. The company says threat actors have been exploiting this flaw in the wild.",
   "tags": [
    "CYBER"
   ],
