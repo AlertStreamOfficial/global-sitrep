@@ -1,6 +1,33 @@
 [
  {
   "feed": "aj-all",
+  "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+  "time": "2026-12-26T03:30:33+00:00",
+  "brief": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Philippines",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+  "time": "2026-12-26T03:26:31+00:00",
+  "brief": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
   "title": "Families in DR Congo grieve over Christmas after deadly floods",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
   "time": "2026-12-26T02:48:15+00:00",
@@ -491,6 +518,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
+  "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile-situation-report-ndeg2",
+  "time": "2026-12-25T21:27:05+00:00",
+  "brief": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Situation Report N.º 2 Date: 24 December 2026 Reporting cut-off: Afternoon, 24 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related contamination of the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chile",
+  "region": "South America"
+ },
+ {
   "feed": "bbc-world",
   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
@@ -661,6 +702,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (novembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
+  "time": "2026-12-25T20:15:01+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Suicide bomber kills at least 18 in northwest Pakistan - Times of Suriname",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.surinametimes.com/artikel/suicide-bomber-kills-at-least-18-in-northwest-pakistan&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3s3xj2u2c35kCgFSLMS6hp",
@@ -672,6 +727,20 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (octobre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
+  "time": "2026-12-25T20:13:11+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -686,6 +755,20 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (septembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
+  "time": "2026-12-25T20:11:57+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1119,33 +1202,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Stampede at Nigeria Christmas charity event kills 19",
-  "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-  "time": "2026-12-25T17:57:12+00:00",
-  "brief": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-  "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-  "time": "2026-12-25T17:51:58+00:00",
-  "brief": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1635,6 +1691,20 @@
   "region": "Asia"
  },
  {
+  "feed": "reliefweb",
+  "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
+  "time": "2026-12-25T13:35:03+00:00",
+  "brief": "Country: South Sudan Sources: Health Cluster, World Health Organization Please refer to the attached file. Summary of Crisis and Key Findings South Sudan remains one of the world's most severe humanitarian crises and hunger hotspots. Humanitarian needs are rapidly increasing due…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
@@ -1687,6 +1757,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Novembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
+  "time": "2026-12-25T07:43:21+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Octobre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
+  "time": "2026-12-25T07:40:49+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Septembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
+  "time": "2026-12-25T07:38:16+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -1864,6 +1976,34 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Haiti : violence and displacement in Carrefour and Port-au-Prince communes - Situation report no. 1 (as of 19 december 2026)",
+  "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-1-19-december-2026",
+  "time": "2026-12-24T22:19:23+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. About 30,421 people have been displaced in Carrefour and Port-au-Prince since 30 November, according to the International Organization for Migration (IOM). More than…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: HAÏTI : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 1 (au 19 décembre 2026)",
+  "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-1-au-19-decembre-2026",
+  "time": "2026-12-24T22:12:38+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Environ 30 421 personnes ont été déplacées à Carrefour et à Port-au-Prince depuis le 30 novembre, selo n l'Organisation internationale pour les migrations (OIM ). À…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bbc-world",
   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
@@ -1918,6 +2058,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "South Sudan Humanitarian Update (1-22 December 2026)",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-update-1-22-december-2026",
+  "time": "2026-12-24T19:17:08+00:00",
+  "brief": "Countries: South Sudan, Democratic Republic of the Congo, Kenya Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights A US$5 million allocation from the South Sudan Humanitarian Fund will provide emergency food assistance…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Demand for cash jumps in Canada after cyber-attack warning",
   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
@@ -1945,6 +2099,20 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire CWG – Prestataires de services financiers (PSF) – 15 Décembre 2026",
+  "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-cwg-prestataires-de-services-financiers-psf-15-decembre-2026",
+  "time": "2026-12-24T17:00:41+00:00",
+  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file. Le Groupe de Travail sur les Transferts Monétaires en Haïti (GTTM/CWG) est un groupe de coordination humanitaire chargé d’organiser, harmoniser et améliorer l’assistance monétaire fournie par les…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bbc-world",
   "title": "Belgium's king uses Christmas message to call for end to political crisis",
   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
@@ -1959,6 +2127,34 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: RD Congo : Situation humanitaire dans la province d'Ituri – rapport de situation #12, 24 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-dituri-rapport-de-situation-12-24-decembre-2026",
+  "time": "2026-12-24T16:44:17+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Le regain de violences dans le territoire de Djugu contraint environ 80 000 personnes au déplacement, exacerbe les…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Sud-Kivu – rapport de situation #12, 24 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-sud-kivu-rapport-de-situation-12-24-decembre-2026",
+  "time": "2026-12-24T16:41:33+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Les affrontements armés ont provoqué le déplacement de plus de 600 000 personnes dans les territoires de Kalehe, Walungu,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Sale of Meta smart glasses banned in Netherlands",
   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
@@ -1970,6 +2166,20 @@
   ],
   "country": "Netherlands",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
+  "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
+  "time": "2026-12-24T16:06:14+00:00",
+  "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Nearly four years into the conflict, the people of Sudan face the world's largest humanitarian crisis, and in 2027 their resilience is being tested as never before.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -1999,6 +2209,20 @@
   "region": "Africa"
  },
  {
+  "feed": "reliefweb",
+  "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire du CWG – 10 Décembre 2026",
+  "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-du-cwg-10-decembre-2026",
+  "time": "2026-12-24T15:52:44+00:00",
+  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file. Le Groupe de Travail sur les Transferts Monétaires en Haïti (GTTM/CWG) est un groupe de coordination humanitaire chargé d’organiser, harmoniser et améliorer l’assistance monétaire fournie par les…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bbc-world",
   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
@@ -2012,6 +2236,20 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: HTI VAM. Suivi des marches Juillet-Aout 2026",
+  "url": "https://reliefweb.int/report/haiti/hti-vam-suivi-des-marches-juillet-aout-2026",
+  "time": "2026-12-24T15:13:34+00:00",
+  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached files. Le Programme alimentaire mondial des Nations Unies en Haïti (PAM Haïti) présente ce rapport de suivi des marchés couvrant la période de juillet à août 2026. Fondée sur des données recueillies auprès…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -2053,6 +2291,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "reliefweb",
+  "title": "India: Financing, Learning and Inclusive Heat Action in Asia: From Local Innovation to Scaled Resilience, Southasiadisasters.net, Issue No. 236 | November 2026",
+  "url": "https://reliefweb.int/report/india/financing-learning-and-inclusive-heat-action-asia-local-innovation-scaled-resilience-southasiadisastersnet-issue-no-236-november-2026",
+  "time": "2026-12-24T14:00:43+00:00",
+  "brief": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. The All India Disaster Mitigation Institute (AIDMI) launched Issue No. 236 of southasiadisasters.net , titled “Financing, Learning and Inclusive Heat Action in Asia: From Local…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "bleeping",
   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
@@ -2064,6 +2316,34 @@
   ],
   "country": "Japan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Occupied Palestinian Territory: 2026 Flash Appeal Response Monitoring (Reporting period: October 2026)",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-2026-flash-appeal-response-monitoring-reporting-period-october-2026",
+  "time": "2026-12-24T13:54:41+00:00",
+  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
+  "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005",
+  "time": "2026-12-24T13:26:56+00:00",
+  "brief": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. During the night of 10–11 August 2025, exceptionally intense rainfall associated with a tropical disturbance triggered severe flash floods and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cabo Verde",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
