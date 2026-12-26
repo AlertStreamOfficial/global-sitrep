@@ -1,6 +1,19 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+  "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-26T15:19:58+00:00",
+  "brief": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
   "title": "US storm continues to disrupt holiday travel",
   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-26T15:12:08+00:00",
@@ -807,19 +820,6 @@
   ],
   "country": "Netherlands",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-  "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-26T08:34:20+00:00",
-  "brief": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Chad",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
