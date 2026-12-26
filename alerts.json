@@ -28,21 +28,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-  "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-  "time": "2026-12-26T16:39:26+00:00",
-  "brief": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
   "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
@@ -1467,6 +1452,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "At least 14 people killed in retirement home fire in southern Brazil",
+  "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+  "time": "2026-12-26T07:30:35+00:00",
+  "brief": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Brazil",
+  "region": "South America"
  },
  {
   "feed": "ga-terror",
