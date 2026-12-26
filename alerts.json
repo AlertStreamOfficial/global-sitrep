@@ -1,5 +1,47 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+  "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-26T05:23:39+00:00",
+  "brief": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US warship spotted near Cuba as military tensions escalate",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+  "time": "2026-12-26T05:16:38+00:00",
+  "brief": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Japan's defence minister admits communication failures in soldier's death",
+  "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-26T05:10:00+00:00",
+  "brief": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
@@ -39,6 +81,19 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "AFP – A suicide bomber killed at least 27 people and wounded dozens more at a funeral in ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DhZbiFyhEYU/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0Oq-NplRVcfWp5uTeP6gvx",
+  "time": "2026-12-26T04:39:36+00:00",
+  "brief": "Suicide Bomber Kills At Least 18 In Northwest Pakistan An attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -868,20 +923,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-  "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-  "time": "2026-12-25T20:12:52+00:00",
-  "brief": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "reliefweb",
   "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (septembre 2026)",
   "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
@@ -1263,6 +1304,19 @@
   "region": "Asia"
  },
  {
+  "feed": "bbc-world",
+  "title": "Harry Potter fans and critics give their verdicts on new TV show",
+  "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-25T17:42:42+00:00",
+  "brief": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Iran designates Australian navy ' terrorist organization' in retaliation - Anadolu Ajansı",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://aa.com.tr/en/middle-east/iran-designates-australian-navy-terrorist-organization-in-retaliation/4171273&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3die69VszMTERC8wWLuwaX",
@@ -1391,19 +1445,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pakistan Suicide Bombing : Deadly Blast At Funeral In Khyber Pakhtunkhwa Kills 27, Wounds 20",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D_L5Isq1lmMI&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2Sr4YfvRaCKjhmhQD-irxK",
-  "time": "2026-12-25T16:41:53+00:00",
-  "brief": "attack triggered emergency measures at hospitals ... Pakistan Suicide Bombing : Deadly Blast At Funeral In Khyber Pakhtunkhwa Kills 27, Wounds 20.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1956,19 +1997,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Australian mainland set for first white Christmas in 20 years",
-  "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T23:45:25+00:00",
-  "brief": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-  "ai_summary": "Parts of New South Wales are seeing summer flurries that raise the possibility of a rare snowy Christmas on the Australian mainland. The headline reports that the mainland is set for its first white Christmas in 20 years.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "bbc-world",
   "title": "DR Congo floods kill at least 115 in Kinshasa",
   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-24T23:14:26+00:00",
@@ -2079,20 +2107,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Demand for cash jumps in Canada after cyber-attack warning",
-  "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T19:16:27+00:00",
-  "brief": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
   "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
   "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-24T17:33:06+00:00",
@@ -2117,20 +2131,6 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "bbc-world",
-  "title": "Belgium's king uses Christmas message to call for end to political crisis",
-  "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-24T16:58:08+00:00",
-  "brief": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Belgium",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
