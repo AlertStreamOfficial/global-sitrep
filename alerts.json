@@ -1,16 +1,31 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-  "time": "2026-12-26T15:46:05+00:00",
-  "brief": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034755",
+  "time": "2026-12-26T16:00:58+00:00",
+  "brief": "On 23/12/2026, a forest fire started in South Sudan, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "REGIONAL"
   ],
-  "country": "Pakistan",
-  "region": "Asia"
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
+  "time": "2026-12-26T16:00:43+00:00",
+  "brief": "On 24/12/2026, a forest fire started in Australia, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -38,6 +53,45 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Opinion | Pakistan on the Brink of Turmoil: A Volatile Geography and Terrorism Threatening ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://dailynewsegypt.com/2026/12/26/opinion-pakistan-on-the-brink-of-turmoil-a-volatile-geography-and-terrorism-threatening-the-state-from-all-directions/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2JimOSxgLHa4tdVxOV5ssI",
+  "time": "2026-12-26T15:40:40+00:00",
+  "brief": "... terrorism , recording approximately 1,139 terrorism -related deaths and 1,045 terrorist incidents in 2025. These figures reflect the severity of the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Iran declares Australia's navy a terrorist organisation amid escalating diplomatic fallout",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.news.com.au/world/middle-east/iran-declares-australias-navy-a-terrorist-organisation-amid-escalating-diplomatic-fallout/news-story/245c8e43d322fe2222d024b67f9a395d&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0uY6eb5_K7FVEwImjlh6A9",
+  "time": "2026-12-26T15:38:16+00:00",
+  "brief": "The Iranian government has declared Australia's navy as a terrorist organisation, a month after the Australian government criminalised any acts ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Pakistani Cleric Urges Taliban Leader to Act Against Terrorism - Afghanistan",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://thekabultribune.com/en/0012389&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2Q24WG_cW2F6vU1uFotYnF",
+  "time": "2026-12-26T15:35:59+00:00",
+  "brief": "Ashrafi said the Pakistan Ulema Council's position on \" terrorism in Pakistan originating from Afghanistan\" was clear, adding that what he ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -93,6 +147,19 @@
   "region": "Europe"
  },
  {
+  "feed": "ga-terror",
+  "title": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2053937/pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-on-govt-to-bring-terror-groups-to-justice&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0bFCaFLZX412mCgzdynGSX",
+  "time": "2026-12-26T15:20:04+00:00",
+  "brief": "Responding to accusations that his party had remained silent over terrorist attacks and lacked a strategy to combat terrorism , he lamented that the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
@@ -132,6 +199,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Benapole Land Port Workers Hold Protest Against Terrorism and Anarchy by Banned Organisation",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/benapole-land-port-workers-hold-protest-against-terrorism-and-anarchy-by-banned-organisation/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSDJQWVM0&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0RTkoaqt4AhDDsVJjhoLXL",
+  "time": "2026-12-26T15:06:32+00:00",
+  "brief": "... terrorism and anarchy by a banned organization in Jashore, Bangladesh, on December 26, 2026. Demonstrators chanted slogans during the rally amid ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -627,7 +707,7 @@
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
   "time": "2026-12-26T12:01:59+00:00",
-  "brief": "On 19/12/2026, a forest fire started in South Sudan, Central African Republic, until 24/12/2026.",
+  "brief": "On 19/12/2026, a forest fire started in South Sudan, Central African Republic, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -635,20 +715,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
-  "time": "2026-12-26T12:00:39+00:00",
-  "brief": "On 24/12/2026, a forest fire started in Australia, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -1363,6 +1429,20 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+  "time": "2026-12-26T07:22:36+00:00",
+  "brief": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Al Jazeera network banned from operating in Pakistan - BBC",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/cqz00rxr929lo&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0gRLoDt2NO2zfVaEbmkXmQ",
@@ -1532,19 +1612,6 @@
   "region": "Asia"
  },
  {
-  "feed": "ga-terror",
-  "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw23mTsJ9XSqsU4suMcTmuQ5",
-  "time": "2026-12-26T05:34:47+00:00",
-  "brief": "Move is in response to Australia's classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism .",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Japan's defence minister admits failures over soldier's death",
   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
@@ -1557,32 +1624,6 @@
   ],
   "country": "Japan",
   "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Terrorism was a mainstay of US efforts to destabilise Cuba since 1959 - Ullekh NP",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://ullekhnp.com/2026/12/25/terrorism-was-a-mainstay-of-us-efforts-to-destabilise-cuba-since-1959/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3HqJB4dxZ__AABBT2yDAn-",
-  "time": "2026-12-26T05:07:21+00:00",
-  "brief": "The American campaign against Cuba involved the use of terrorism , often through Cuban exiles such as Orlando Bosch, Luis Posada Carriles and ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "PA Speaker urges unity to defeat terrorism - The Nation",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nation.com.pk/26-Dec-2026/pa-speaker-urges-unity-defeat-terrorism&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0bnpSF9E1EKJd90qocgFy8",
-  "time": "2026-12-26T04:48:36+00:00",
-  "brief": "LAHORE - Punjab Assembly (PA) Speaker Malik Muhammad Ahmad Khan has called for national unity against terrorism , saying that there could be no ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -1598,32 +1639,6 @@
   ],
   "country": "Ecuador",
   "region": "South America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Iran designates Australian navy a terrorist organisation | Lianhe Zaobao",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.zaobao.com.sg/en/news/world/iran-designates-australian-navy-terrorist-organisation&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw37LwR3Dl602IdlhoOKguJS",
-  "time": "2026-12-26T03:34:04+00:00",
-  "brief": "Iran has designated the Australian navy a “ terrorist organisation” in response to the Australian government's earlier decision to list Iran's ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Iran declares Australian navy terror organisation in retaliation for IRGC terrorist label",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.middleeasteye.net/live-blog/live-blog-update/iran-declares-australian-navy-terror-organisation-retaliation-irgc&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0L4WamgCJaktXDib57zE-U",
-  "time": "2026-12-26T03:30:51+00:00",
-  "brief": "... terrorist organisation. In a statement on Friday, the ministry said the Australian government has designated the IRGC \"as a so-called terrorist ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -1859,7 +1874,7 @@
   "title": "Green forest fire notification in Central African Republic, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034746",
   "time": "2026-12-25T16:00:33+00:00",
-  "brief": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan, until 25/12/2026.",
+  "brief": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -1942,7 +1957,7 @@
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
   "time": "2026-12-25T12:00:57+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 25/12/2026.",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -1956,7 +1971,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
   "time": "2026-12-25T12:00:31+00:00",
-  "brief": "On 21/12/2026, a forest fire started in Central African Republic, until 25/12/2026.",
+  "brief": "On 21/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2158,7 +2173,7 @@
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
   "time": "2026-12-25T00:00:49+00:00",
-  "brief": "On 22/12/2026, a forest fire started in South Sudan, until 25/12/2026.",
+  "brief": "On 22/12/2026, a forest fire started in South Sudan, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2709,7 +2724,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
   "time": "2026-12-23T16:00:57+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 25/12/2026.",
+  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2723,7 +2738,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
   "time": "2026-12-23T16:00:47+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 25/12/2026.",
+  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2737,7 +2752,7 @@
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
   "time": "2026-12-23T16:00:38+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 25/12/2026.",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2842,7 +2857,7 @@
   "title": "Green forest fire notification in Central African Republic, Chad",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
   "time": "2026-12-23T12:01:26+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 25/12/2026.",
+  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 26/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2970,20 +2985,6 @@
    "REGIONAL"
   ],
   "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034689",
-  "time": "2026-12-22T12:01:05+00:00",
-  "brief": "On 18/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
   "region": "Africa"
  },
  {
