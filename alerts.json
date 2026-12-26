@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+  "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-26T12:10:29+00:00",
+  "brief": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
@@ -925,20 +939,6 @@
   ],
   "country": "North Korea",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-  "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-26T05:23:39+00:00",
-  "brief": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Brazil",
-  "region": "South America"
  },
  {
   "feed": "aj-all",
