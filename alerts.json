@@ -1,16 +1,29 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-  "time": "2026-12-26T20:22:46+00:00",
-  "brief": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+  "feed": "bbc-world",
+  "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+  "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-26T20:45:16+00:00",
+  "brief": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
   "ai_summary": "",
   "tags": [
    "SURGE"
   ],
-  "country": "Iraq",
-  "region": "Middle East"
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Search continues for suspect who bombed Jeep at Enterprise rental - Centre Daily Times",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.centredaily.com/news/nation-world/national/article318739919.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0mmlrutUgcI3zUtsizHUbn",
+  "time": "2026-12-26T20:25:23+00:00",
+  "brief": "PLAIN TWP. ‒ Authorities continue searching for the person who damaged a vehicle on Dec. 24 at the Enterprise Rent-A-Car on Whipple Avenue NW.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "gdacs",
@@ -251,19 +264,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-  "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-26T18:18:43+00:00",
-  "brief": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1551,19 +1551,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "'Like a bomb exploded': Albuquerque resident describes condo damage - KOB 4",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kob.com/new-mexico/like-a-bomb-explodedalbuquerque-resident-describes-condo-damage/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3uEqt-5PYRXe0EgVa30lda",
-  "time": "2026-12-26T11:25:27+00:00",
-  "brief": "A condo resident says her home was deemed unlivable after a car crashed into the building, hit a gas meter & caused an explosion.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "56 Chad Soldiers Killed, 145 Injured in Boko Haram Attack - SBS NEWS",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.sbs.co.kr/english/article.do%3Fnews_id%3DN1008910617&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3nskL8itXy3_z5XrmXslsn",
   "time": "2026-12-26T11:24:16+00:00",
@@ -1584,6 +1571,19 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+  "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+  "time": "2026-12-26T10:31:39+00:00",
+  "brief": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
   ],
   "country": null,
   "region": "Global"
