@@ -99,7 +99,22 @@ footer .updated { font: 400 11px var(--display); padding: 10px 0 0; border-botto
 .discord { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--fg); font: 600 12px var(--display); letter-spacing: 0.04em; border: 1px solid var(--line); border-radius: 3px; padding: 7px 12px; }
 .discord img { display: block; width: 28px; height: auto; }
 .discord:hover, .discord:focus-visible { border-color: var(--fg); }
+.report-note { font: 600 12px/1.5 var(--display); color: var(--surge); border-left: 3px solid var(--surge); padding: 4px 10px; margin: 0 0 12px; }
+.report-body { font: 400 14px/1.6 var(--body); color: var(--fg); margin: 6px 0; text-wrap: pretty; }
 .top-note { margin: 10px 0 0; font: 600 12px var(--display); letter-spacing: 0.04em; color: var(--surge); }
+/* Privacy policy: shown in place of the feed when the address ends in #privacy. */
+.privacy { display: none; max-width: 72ch; margin: 18px 0 0; font: 400 14px/1.6 var(--body); color: var(--fg); }
+.privacy h2 { font: 600 14px var(--display); letter-spacing: 0.08em; text-transform: uppercase; margin: 22px 0 6px; }
+.privacy h2:first-of-type { margin-top: 0; }
+.privacy p { margin: 0 0 10px; text-wrap: pretty; overflow-wrap: anywhere; }
+.privacy .meta-line { font: 400 12px var(--display); color: var(--muted); }
+.privacy a { color: var(--fg); text-decoration-color: var(--muted); }
+.privacy a:hover, .privacy a:focus-visible { text-decoration-color: var(--fg); }
+.on-privacy .privacy { display: block; }
+.on-privacy .listing { display: none !important; }
+footer .policy-link { padding-top: 4px; }
+footer .policy-link a { color: var(--fg); text-decoration-color: var(--muted); }
+footer .policy-link a:hover, footer .policy-link a:focus-visible { text-decoration-color: var(--fg); }
 /* Phone layout: bigger tap targets, a scrollable category bar, and stacked filters. */
 @media (max-width: 640px) {
   h1 { font-size: 24px; }
@@ -139,7 +154,7 @@ footer .updated { font: 400 11px var(--display); padding: 10px 0 0; border-botto
 
 <nav class="tabs" id="tabs" aria-label="Categories"></nav>
 
-<div class="filters" id="filters" hidden>
+<div class="filters listing" id="filters" hidden>
   <label for="region">Region</label>
   <select id="region"></select>
   <label for="country">Country</label>
@@ -147,10 +162,48 @@ footer .updated { font: 400 11px var(--display); padding: 10px 0 0; border-botto
   <datalist id="country-list"></datalist>
 </div>
 
-<div class="count-line"><span id="count"></span><span id="range"></span></div>
-<p class="feed-notice" id="notice"></p>
-<main class="list" id="list" aria-live="polite"></main>
-<nav class="pager" id="pager" aria-label="Pages" hidden></nav>
+<div class="count-line listing"><span id="count"></span><span id="range"></span></div>
+<p class="feed-notice listing" id="notice"></p>
+<main class="list listing" id="list" aria-live="polite"></main>
+<nav class="pager listing" id="pager" aria-label="Pages" hidden></nav>
+
+<section class="privacy" id="privacy" aria-labelledby="privacy-title">
+  <h2 id="privacy-title">Privacy Policy</h2>
+  <p class="meta-line">Effective December 26, 2026. Applies to globalsitrep.stream.</p>
+
+  <h2>Who we are</h2>
+  <p>GLOBAL SITREP is an open-source situation-awareness website run by a single operator. Questions or requests about this policy can be sent to [CONTACT EMAIL].</p>
+
+  <h2>Information we collect</h2>
+  <p>The site does not require an account and has no sign-up, contact, or comment forms. The site's own code does not collect personal information, does not set cookies, does not store anything in your browser, and does not use analytics or advertising trackers.</p>
+
+  <h2>Services that may receive information</h2>
+  <p>Although the site does not collect visitor information itself, the services that deliver it may. GitHub Pages hosts the site and its data files and keeps standard server logs, such as IP address and browser type, under GitHub's privacy statement. Google Fonts serves the site's typefaces from Google's servers, which receive your IP address and request details.</p>
+  <p>Links to news outlets, government agencies, and other publishers open those sites, which have their own privacy practices. The Join Discord button opens Discord, and joining or using Discord is governed by Discord's privacy policy.</p>
+
+  <h2>Content and AI summaries</h2>
+  <p>GLOBAL SITREP republishes headlines, short excerpts, and links from public sources. AI summaries are generated automatically from that public text. They do not use information about visitors.</p>
+
+  <h2>How information is used and shared</h2>
+  <p>Because the site does not collect visitor information, the operator does not sell, rent, or share it. Information held by GitHub, Google, Discord, or other services is handled under their own policies.</p>
+
+  <h2>Removal and correction requests</h2>
+  <p>If you are named in an item, or you publish content listed here and want it corrected or removed, email [CONTACT EMAIL] with the item's address. Requests are reviewed, and an item may be corrected, removed, or left in place depending on the review.</p>
+
+  <h2>Children</h2>
+  <p>The site is not directed to children under 13, and the operator does not knowingly collect information from anyone.</p>
+
+  <h2>Security</h2>
+  <p>The site is served over HTTPS. Credentials used by the automated feed job are stored as encrypted GitHub Actions secrets and are not published on the site.</p>
+
+  <h2>Your choices</h2>
+  <p>You can use the site without giving any information. You can also control cookies and site data in your browser settings. To stop receiving Discord messages, leave the server in Discord.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>This policy may be updated. The effective date at the top shows the most recent revision, and the updated version applies once it is posted here.</p>
+
+  <p><a href="#surge">Back to alerts</a></p>
+</section>
 
 <footer class="disclaimer">
   <h2>Disclaimer</h2>
@@ -161,6 +214,7 @@ footer .updated { font: 400 11px var(--display); padding: 10px 0 0; border-botto
   <p>Use of this site is at your own risk. To the fullest extent permitted by law, GLOBAL SITREP and its operator disclaim liability for any loss or harm arising from use of or reliance on this site.</p>
   <p>Headlines, excerpts, and links belong to their original publishers. Click through to read the full story at the source.</p>
   <p class="updated">© 2026 GLOBAL SITREP. All rights reserved. Last updated: December 2026</p>
+  <p class="updated policy-link"><a href="#privacy">Privacy Policy</a></p>
 </footer>
 
 <script>
@@ -186,7 +240,8 @@ const TABS = [
   { key: "TERRORISM", color: "var(--terror)",   filters: true },
   { key: "REGIONAL",  color: "var(--regional)", filters: true },
   { key: "CYBER",     color: "var(--cyber)",    filters: true },
-  { key: "POLITICS",  color: "var(--politics)", filters: true }
+  { key: "POLITICS",  color: "var(--politics)", filters: true },
+  { key: "REPORTS",   color: "#d4d0c8",         filters: false }
 ];
 const PAGE_SIZE = 10;
 
@@ -228,6 +283,7 @@ const SAMPLE = [
 const state = { tab: "SURGE", region: "All", country: "All", page: 1 };
 let items = SAMPLE.map(i => ({ ...i, time: Date.now() - i.minsAgo * 60000 }));
 let isSample = true;
+let reports = [];   // AI-generated reports from reports.json
 const feedById = Object.fromEntries(FEEDS.map(f => [f.id, f]));
 const $ = id => document.getElementById(id);
 
@@ -272,6 +328,7 @@ function renderFilters() {
   }
 }
 function renderList() {
+  if (state.tab === "REPORTS") { renderReports(); return; }
   const list = filtered();
   const color = tabOf(state.tab).color;
   const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
@@ -320,6 +377,33 @@ function renderPager(pages) {
      <span>Page ${state.page} of ${pages}</span>
      <button type="button" data-go="1" ${state.page === pages ? "disabled" : ""}>Next</button>`;
 }
+function renderReports() {
+  const pages = Math.max(1, Math.ceil(reports.length / PAGE_SIZE));
+  state.page = Math.min(state.page, pages);
+  const start = (state.page - 1) * PAGE_SIZE;
+  const shown = reports.slice(start, start + PAGE_SIZE);
+  $("count").textContent = reports.length + " report" + (reports.length === 1 ? "" : "s");
+  $("range").textContent = reports.length ? `Showing ${start + 1}–${start + shown.length}` : "";
+  const note = `<p class="report-note">AI-generated analysis. Not written, reviewed, or verified by a person. Based only on the listed alerts. Check the sources before relying on it.</p>`;
+  if (!shown.length) {
+    $("list").innerHTML = note + `<div class="empty">No AI reports yet. The next one is due within a few hours.</div>`;
+  } else {
+    $("list").innerHTML = note + shown.map(r => `<article class="card" style="--c:${tabOf("REPORTS").color}">
+      <div class="stripe"></div>
+      <div>
+        <div class="meta">
+          <span class="cat">${escapeHtml(r.topic)}</span>
+          <span class="ai-label">AI REPORT</span>
+          <span>${ago(new Date(r.generated).getTime())}</span>
+        </div>
+        <h2>${escapeHtml(r.title)}</h2>
+        <p class="report-body">${escapeHtml(r.body)}</p>
+        <div class="src">Sources: ${r.sources.map(s => `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.title)}</a>`).join(" · ") || "none listed"}</div>
+      </div>
+    </article>`).join("");
+  }
+  renderPager(pages);
+}
 function renderStatus() {
   $("status").innerHTML = isSample
     ? `<b>SAMPLE DATA</b> · live feeds not connected`
@@ -333,6 +417,10 @@ function render() { renderTabs(); renderFilters(); renderList(); renderStatus();
 // ---- EVENTS ----------------------------------------------------------------
 // Each category has its own address (#conflict, #cyber, ...). Changing category resets filters and paging.
 function applyHash() {
+  // #privacy shows the policy in place of the feed; any category hash brings the feed back.
+  const onPrivacy = (location.hash || "").slice(1).toLowerCase() === "privacy";
+  document.body.classList.toggle("on-privacy", onPrivacy);
+  if (onPrivacy) { renderTabs(); window.scrollTo({ top: 0, behavior: "auto" }); return; }
   const key = (location.hash || "#surge").slice(1).toUpperCase();
   const tab = TABS.some(t => t.key === key) ? key : "SURGE";
   if (tab !== state.tab) {
@@ -386,6 +474,13 @@ $("country").addEventListener("blur", () => { $("country").value = state.country
       }
     }
   } catch (_) { /* no live file yet: keep sample data */ }
+  try {
+    const r = await fetch("reports.json", { cache: "no-store" });
+    if (r.ok) {
+      const d = await r.json();
+      if (Array.isArray(d)) reports = d;
+    }
+  } catch (_) { /* no reports yet */ }
   applyHash();
 })();
 applyHash();
