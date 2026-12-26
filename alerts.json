@@ -1,6 +1,20 @@
 [
  {
   "feed": "aj-all",
+  "title": "Chad says 56 soldiers killed in Boko Haram attack",
+  "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+  "time": "2026-12-26T09:08:28+00:00",
+  "brief": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
   "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
   "time": "2026-12-26T08:46:41+00:00",
@@ -99,12 +113,11 @@
   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
   "time": "2026-12-26T07:55:15+00:00",
-  "brief": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
+  "brief": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
   "ai_summary": "",
   "tags": [
    "SURGE",
-   "CONFLICT",
-   "POLITICS"
+   "CONFLICT"
   ],
   "country": "Sudan",
   "region": "Africa"
@@ -842,20 +855,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-  "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-  "time": "2026-12-26T01:27:27+00:00",
-  "brief": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
