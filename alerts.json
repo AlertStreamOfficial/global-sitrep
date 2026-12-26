@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-26T13:05:14+00:00",
+  "brief": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Egypt condemns terrorist attack in Lake Chad region - Foreign Affairs - Ahram Online",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.ahram.org.eg/NewsContentP/1/586726/Egypt/Egypt-condemns-terrorist-attack-in-Lake-Chad-regio.aspx&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3XFdvzk9HiCOEq4X1RPRwX",
@@ -422,20 +436,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-26T09:35:19+00:00",
-  "brief": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
