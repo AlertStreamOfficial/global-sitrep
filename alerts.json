@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-26T09:35:19+00:00",
+  "brief": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Chad says 56 soldiers killed in Boko Haram attack",
   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
@@ -12,6 +26,19 @@
   ],
   "country": "Chad",
   "region": "Africa"
+ },
+ {
+  "feed": "thn",
+  "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+  "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+  "time": "2026-12-26T08:47:44+00:00",
+  "brief": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Italy",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -173,20 +200,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-26T07:32:20+00:00",
-  "brief": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -2858,19 +2871,6 @@
   "time": "2026-12-23T08:21:46+00:00",
   "brief": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.…",
   "ai_summary": "WhatsApp has started rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web, according to Meta, which said the update combines existing end-to-end encryption with newer methods designed to resist future quantum computers. The upgrade pairs current encryption with these new methods, but the excerpt provides no further details on timing or scope.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-  "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-  "time": "2026-12-23T08:06:55+00:00",
-  "brief": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave…",
-  "ai_summary": "Attackers who breached Ivanti's cloud service desk and stole credentials used them to access customers' Microsoft environments, where they created their own secrets for other applications and signed in with those secrets, according to Microsoft. Microsoft stated that replacing the stolen credentials alone may not be enough to remove the attackers' access.",
   "tags": [
    "CYBER"
   ],
