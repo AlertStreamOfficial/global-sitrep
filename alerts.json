@@ -1762,20 +1762,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034735",
-  "time": "2026-12-26T12:01:59+00:00",
-  "brief": "On 19/12/2026, a forest fire started in South Sudan, Central African Republic, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
   "time": "2026-12-26T09:18:16+00:00",
@@ -2932,6 +2918,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Chad",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
+  "time": "2026-12-23T12:01:26+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "cisa",
