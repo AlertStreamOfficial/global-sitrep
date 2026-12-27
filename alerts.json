@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+  "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-27T07:26:19+00:00",
+  "brief": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Cameroon",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "'LEAVE NOW, WE WILL STRIKE...': US Embassy 'SEIZED' As Iran Ally Threatens ' BOMBING ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DP-ijURxZeP0&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2mhPbS0ocoYqCZV9w1lqlD",
@@ -106,20 +120,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-  "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-27T05:20:03+00:00",
-  "brief": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Cameroon",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
