@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 UTC, [unknown].",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676",
+  "time": "2026-12-27T21:48:05+00:00",
+  "brief": "On 12/27/2026 9:29:20 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Israel's Jewish Mafia Wars Threaten State Security - Middle East Forum",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.meforum.org/mef-online/israels-jewish-mafia-wars-threaten-state-security&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw09fzqJcUPHUG0tVD8kMzmg",
@@ -2963,20 +2977,6 @@
   ],
   "country": "Argentina",
   "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
-  "time": "2026-12-22T16:00:15+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
