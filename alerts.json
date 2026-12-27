@@ -1,44 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Ebola cases soar to 14,000 in DR Congo",
-  "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-  "time": "2026-12-27T18:01:45+00:00",
-  "brief": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Helicopter crash in Nepal kills all four on board",
-  "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-  "time": "2026-12-27T17:59:10+00:00",
-  "brief": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nepal",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-  "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-  "time": "2026-12-27T17:54:48+00:00",
-  "brief": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -1416,6 +1377,33 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+  "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+  "time": "2026-12-27T11:24:35+00:00",
+  "brief": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+  "time": "2026-12-27T11:16:44+00:00",
+  "brief": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Saudi Arabia Condemns Terrorist Attack on Military Patrol in Lake Chad Border Region",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.spa.gov.sa/en/N2765800&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1fA67QtDr7us0L0X8Weh7Y",
@@ -1454,6 +1442,20 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+  "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+  "time": "2026-12-27T11:11:06+00:00",
+  "brief": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
