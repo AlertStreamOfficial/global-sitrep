@@ -1,5 +1,75 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+  "time": "2026-12-27T15:06:02+00:00",
+  "brief": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+  "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-27T15:04:29+00:00",
+  "brief": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+  "time": "2026-12-27T15:00:43+00:00",
+  "brief": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+  "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+  "time": "2026-12-27T14:54:31+00:00",
+  "brief": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+  "time": "2026-12-27T14:50:32+00:00",
+  "brief": "A crowd crush has killed at least nine concertgoers in Cameroon.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Cameroon",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Pakistan's Khyber Pakhtunkhwa records 60 percent increase in police killings in 2026",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.pk/pakistan/pakistans-khyber-pakhtunkhwa-records-60-percent-increase-in-police-killings-in-2026-3011205&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1IV_Sx6RtA2mAW-aU_otZQ",
@@ -760,20 +830,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-  "time": "2026-12-27T08:36:45+00:00",
-  "brief": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "reliefweb",
   "title": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
   "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
@@ -813,19 +869,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-  "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-  "time": "2026-12-27T08:23:42+00:00",
-  "brief": "UN migration agency says 5,000 people flee the town in a single day.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -882,20 +925,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-  "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-  "time": "2026-12-27T07:17:03+00:00",
-  "brief": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Iranian Foreign Ministry statement on developments in Iraq",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.mfa.ir/portal/newsview/800069&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw29XkJCRDkIzpPxc58RSJkn",
@@ -917,20 +946,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump has not lost his power to shape US politics",
-  "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-  "time": "2026-12-27T07:04:44+00:00",
-  "brief": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
   ],
   "country": "United States",
   "region": "North America"
