@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI>=III.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
+  "time": "2026-12-27T22:04:19+00:00",
+  "brief": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI>=III. The earthquake had Magnitude 5.8M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Papua New Guinea",
+  "region": "Oceania"
+ },
+ {
   "feed": "bbc-world",
   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
@@ -2977,20 +2991,6 @@
   ],
   "country": "Argentina",
   "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
-  "time": "2026-12-22T12:00:15+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "cisa",
