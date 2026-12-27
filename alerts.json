@@ -1,13 +1,15 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Arab bus driver attacked by group of yeshiva Jews",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-  "time": "2026-12-27T00:12:17+00:00",
-  "brief": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+  "feed": "bbc-world",
+  "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-27T00:38:41+00:00",
+  "brief": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
   ],
   "country": "Israel",
   "region": "Middle East"
@@ -370,21 +372,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-26T21:38:10+00:00",
-  "brief": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -1456,6 +1443,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Ukrainian war widow joins border guards after husband’s death",
+  "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+  "time": "2026-12-26T15:27:40+00:00",
+  "brief": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
