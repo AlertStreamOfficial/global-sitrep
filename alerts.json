@@ -1,5 +1,60 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Vodafone data breach exposes banking details of some UK customers",
+  "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+  "time": "2026-12-27T16:40:59+00:00",
+  "brief": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+  "time": "2026-12-27T16:36:01+00:00",
+  "brief": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Gaza’s displaced children share their wishes for 2027",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+  "time": "2026-12-27T16:31:03+00:00",
+  "brief": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Russian attacks kill at least 12 across Ukraine",
+  "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+  "time": "2026-12-27T16:30:35+00:00",
+  "brief": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -36,6 +91,20 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+  "time": "2026-12-27T16:17:30+00:00",
+  "brief": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
   ],
   "country": "Israel",
   "region": "Middle East"
@@ -1270,19 +1339,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-  "time": "2026-12-27T10:33:45+00:00",
-  "brief": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Brazil",
-  "region": "South America"
- },
- {
   "feed": "reliefweb",
   "title": "Afghanistan: IPC Acute Food Insecurity Analysis - September 2026 - September 2027",
   "url": "https://reliefweb.int/report/afghanistan/afghanistan-ipc-acute-food-insecurity-analysis-september-2026-september-2027",
@@ -1297,19 +1353,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Cuba approves homegrown Alzheimer’s drug",
-  "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-  "time": "2026-12-27T10:14:17+00:00",
-  "brief": "NeuralCIM is approved as health system struggles under US fuel blockade.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "ga-terror",
   "title": "Southern Syria: Gunfire Directed at an IDF Outpost in the Buffer Zone (December 27, 2026)",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://israel-alma.org/southern-syria-gunfire-directed-at-an-idf-outpost-in-the-buffer-zone-december-27-2026/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0Y84Su_YL6dHHsio7WIaFv",
@@ -1320,20 +1363,6 @@
    "TERRORISM"
   ],
   "country": "Syria",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-  "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-  "time": "2026-12-27T09:41:08+00:00",
-  "brief": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Yemen",
   "region": "Middle East"
  },
  {
@@ -1362,20 +1391,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-  "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-  "time": "2026-12-27T09:15:20+00:00",
-  "brief": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2843,19 +2858,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "bleeping",
-  "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-  "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-  "time": "2026-12-23T15:00:10+00:00",
-  "brief": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-  "ai_summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks. It states that threat actors are increasingly using AI agents to exploit vulnerabilities.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
