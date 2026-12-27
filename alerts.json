@@ -1,5 +1,59 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Rogers warns of data breach impacting internet and TV customers",
+  "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+  "time": "2026-12-27T15:37:46+00:00",
+  "brief": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Canada",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+  "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-27T15:37:15+00:00",
+  "brief": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Cameroon",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+  "time": "2026-12-27T15:23:21+00:00",
+  "brief": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Paraguay",
+  "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+  "time": "2026-12-27T15:23:16+00:00",
+  "brief": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Russia launches 87 missiles, more than 1,750 drones and nearly 1,000 guided bombs ... - Ukrinform",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ukrinform.net/rubric-ato/4199316-russia-launches-87-missiles-more-than-1750-drones-and-nearly-1000-guided-bombs-at-ukraine-in-a-week-zelensky.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3KUuP9-EvcvGaTT66rqAxg",
@@ -11,6 +65,19 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+  "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+  "time": "2026-12-27T15:21:37+00:00",
+  "brief": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Cameroon",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1089,45 +1156,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-  "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-  "time": "2026-12-27T09:00:30+00:00",
-  "brief": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-  "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
-  "time": "2026-12-27T08:56:23+00:00",
-  "brief": "Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
-  "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
-  "time": "2026-12-27T08:54:58+00:00",
-  "brief": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "CSI Daily Security Briefing — Saturday, December 26, 2026 - Buttondown",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://buttondown.com/corporatesecurityinstitute/archive/csi-daily-security-briefing-saturday-december-26/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0hWMOlpghLt_kuAKrqXttv",
@@ -1234,20 +1262,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-  "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-27T07:26:19+00:00",
-  "brief": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Cameroon",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2823,19 +2837,6 @@
   "time": "2026-12-23T15:00:10+00:00",
   "brief": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
   "ai_summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks. It states that threat actors are increasingly using AI agents to exploit vulnerabilities.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Game marketplace itch.io discloses data breach affecting early users",
-  "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-  "time": "2026-12-23T13:54:39+00:00",
-  "brief": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-  "ai_summary": "Indie game marketplace itch.io disclosed a data breach in which hackers stole information on accounts registered before April 2015 and website source code from an older server. The excerpt is truncated, so no further details about the breach are available.",
   "tags": [
    "CYBER"
   ],
