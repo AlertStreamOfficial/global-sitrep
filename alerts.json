@@ -1,17 +1,18 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-  "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-  "time": "2026-12-27T12:13:07+00:00",
-  "brief": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+  "feed": "bbc-world",
+  "title": "Hezbollah's top military commander killed in Israeli air strike",
+  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-27T12:29:32+00:00",
+  "brief": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
   "ai_summary": "",
   "tags": [
    "SURGE",
+   "CONFLICT",
    "POLITICS"
   ],
-  "country": "United States",
-  "region": "North America"
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "gdacs",
@@ -489,21 +490,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "bbc-world",
-  "title": "Hezbollah's top military commander killed in Israeli air strike",
-  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-27T06:48:17+00:00",
-  "brief": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Bossier City bomb squad clears Walmart after threat; no explosives found | News - KTBS",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ktbs.com/news/bossier-city-bomb-squad-clears-walmart-after-threat-no-explosives-found/article_5045a6f5-8be6-4f1c-ba57-a9e893a19ae8.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0AIiCi4yuHwMVvDnm3p5za",
@@ -620,6 +606,19 @@
   ],
   "country": "Serbia",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+  "time": "2026-12-27T03:44:05+00:00",
+  "brief": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
