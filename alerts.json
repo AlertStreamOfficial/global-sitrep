@@ -27,33 +27,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-  "time": "2026-12-27T15:23:21+00:00",
-  "brief": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Paraguay",
-  "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-  "time": "2026-12-27T15:23:16+00:00",
-  "brief": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Russia launches 87 missiles, more than 1,750 drones and nearly 1,000 guided bombs ... - Ukrinform",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ukrinform.net/rubric-ato/4199316-russia-launches-87-missiles-more-than-1750-drones-and-nearly-1000-guided-bombs-at-ukraine-in-a-week-zelensky.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3KUuP9-EvcvGaTT66rqAxg",
@@ -67,17 +40,17 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-  "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-  "time": "2026-12-27T15:21:37+00:00",
-  "brief": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
+  "feed": "ga-terror",
+  "title": "Drone Attacks Kill Two in Pakistan's Khyber Pakhtunkhwa - Khaama Press",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.khaama.com/drone-attacks-kill-two-khyber-pakhtunkhwa/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0jqExjXxA7ySPe3yMWRYPj",
+  "time": "2026-12-27T15:18:10+00:00",
+  "brief": "... bomb blasts during the reporting period, according to the police figures. Violence has continued in recent days. On December 24, a suicide bombing ...",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "TERRORISM"
   ],
-  "country": "Cameroon",
-  "region": "Africa"
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -716,6 +689,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Pakistani cleric urges Taliban leader to stop militants from using Afghan soil - Amu TV",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://amu.tv/259806/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw24I4vtTrQN9iULJ5BitAzM",
+  "time": "2026-12-27T12:02:49+00:00",
+  "brief": "... attacks against other countries. The tensions have unfolded alongside a series of deadly attacks in Pakistan. A suicide bombing at a funeral ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Today in History | Ap | fredericknewspost.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fredericknewspost.com/public/ap/today-in-history/article_27f32d49-479a-50a8-81a1-4dc79d18c7c5.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0zM4hBtCyMyUQFoNuxXQVg",
   "time": "2026-12-27T12:02:49+00:00",
@@ -1156,6 +1142,45 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+  "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+  "time": "2026-12-27T09:00:30+00:00",
+  "brief": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+  "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+  "time": "2026-12-27T08:56:23+00:00",
+  "brief": "Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Italy",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+  "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+  "time": "2026-12-27T08:54:58+00:00",
+  "brief": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "CSI Daily Security Briefing — Saturday, December 26, 2026 - Buttondown",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://buttondown.com/corporatesecurityinstitute/archive/csi-daily-security-briefing-saturday-december-26/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0hWMOlpghLt_kuAKrqXttv",
@@ -1278,6 +1303,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Benazir Bhutto, An Era | Power, Exile and Assassination | Dawn News - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DAhnh9Fp0ZxI&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2MxUZRWHL0ZIYaAoAFMzpF",
+  "time": "2026-12-27T07:01:37+00:00",
+  "brief": "2. Comment... 42:18. Go to channel DawnNews · Khyber Horror! | Suicide Attack On Funeral Prayer | Zara Hat Kay | Dawn News. DawnNews. New. 15K views.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "254 Pakistani police personnel killed, 552 injured in KP this year - Pajhwok Afghan News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://pajhwok.com/2026/12/27/254-pakistani-police-personnel-killed-552-injured-in-kp-this-year/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw05-0BmYk_BIDCBOyQF8U2L",
   "time": "2026-12-27T06:59:10+00:00",
@@ -1317,10 +1355,36 @@
  },
  {
   "feed": "ga-terror",
+  "title": "2 dead, Bangladeshi injured in Houthi attack on Riyadh - The Financial Express",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://thefinancialexpress.com.bd/asia/2-dead-bangladeshi-injured-in-houthi-attack-on-riyadh&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw06FPI-Q1uzjNmon1WjYsDS",
+  "time": "2026-12-27T05:48:55+00:00",
+  "brief": "2 dead, Bangladeshi injured in Houthi attack on Riyadh. 2 dead ... Suicide bomber kills 14, wounds 32 in Pakistan · Asia/South Asia 2 days ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "COSATU demands apology from Cape Town pastor over halaal terrorism claims - IOL",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://iol.co.za/capetimes/news/2026-12-27-cosatu-demands-apology-from-cape-town-pastor-over-halaal-terrorism-claims/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1MfH3RWf8gdokOqRBELNx_",
   "time": "2026-12-27T05:36:12+00:00",
   "brief": "COSATU in the Western Cape has demanded a public apology from pastor Jerome Swartz over allegations linking halaal certification to terrorism and ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Preparations In Full Swing To Observe Benazir Bhutto's Death Anniversary - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D7EeJAZMgSt0&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0dV518Tq9yR8ezWB7xJBl2",
+  "time": "2026-12-27T04:44:48+00:00",
+  "brief": "New. 28K views · 42:18. Go to channel DawnNews · Khyber Horror! | Suicide Attack On Funeral Prayer | Zara Hat Kay | Dawn News. DawnNews. New. 15K ...",
   "ai_summary": "",
   "tags": [
    "TERRORISM"
@@ -1343,19 +1407,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "'Hundreds killed' in Lake Chad battle with Boko Haram - Modern Ghana",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.modernghana.com/videonews/aljazeera/5/778265&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3-EH3O4eb6IhQKwaAsIVJr",
-  "time": "2026-12-27T03:44:48+00:00",
-  "brief": "Suicide attack on funeral kills at least 22 near Pakistan's Peshawar · 25.12 ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Chad",
-  "region": "Africa"
- },
- {
-  "feed": "ga-terror",
   "title": "AU condemns terrorist attack against Chadian Armed Forces in the Lake Chad region",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://africanews.dz/eng/index.php/2026/12/26/au-condemns-terrorist-attack-against-chadian-armed-forces-in-the-lake-chad-region/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3k8gp8unkupjrFxzVeHnai",
   "time": "2026-12-27T03:40:22+00:00",
@@ -1366,19 +1417,6 @@
   ],
   "country": "Chad",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "IDF Says Hezbollah Military Chief Likely Killed in Airstrike South of Beirut - The Media Line",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://themedialine.org/headlines/idf-says-hezbollah-military-chief-likely-killed-in-airstrike-south-of-beirut/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3DpGGWevvMOWuovi6EQ0bJ",
-  "time": "2026-12-27T02:59:41+00:00",
-  "brief": "Lebanese media reported that the attack occurred in Dohat al ... 2 Suicide Bombing at Funeral in Pakistan's Khyber District Kills at Least 27 ?",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1421,19 +1459,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Terror takes a devastating toll on KP in 2026, claiming 549 lives in 1,740 incidents",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.geo.tv/latest/696661-terror-takes-a-devastating-toll-on-kp-in-2026-claiming-549-lives-in-1740-incidents&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2vczHifIA0Z5wDbTWeJgAH",
-  "time": "2026-12-27T01:09:20+00:00",
-  "brief": "KP records 17 suicide attacks and 187 bomb blasts; eight plots foiled. ... Police said the explosion appeared to be a suicide attack , while the ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Watch We need to take Iran's threats seriously, terrorism expert says - FNC | FOX One",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fox.com/watch/clip/6410205627112/we-need-to-take-iran-s-threats-seriously-terrorism-expert-says&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3mRbDMekNd6si_LqvF_HXs",
   "time": "2026-12-27T00:53:14+00:00",
@@ -1444,19 +1469,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Gohar accuses India of fomenting terrorism in Pakistan - The Express Tribune",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://tribune.com.pk/story/2647555/gohar-accuses-india-of-fomenting-terrorism-in-pakistan&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw26puCjs-0u-rGMUCU8dnPT",
-  "time": "2026-12-27T00:30:06+00:00",
-  "brief": "... suicide attack targeting a funeral gathering. He also visited the Khyber Medical Complex in Peshawar to meet those injured in the bombing ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1511,19 +1523,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "IEDs kill, injure 3000 in 10 years – Report - Punch Newspapers",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://punchng.com/ieds-kill-injure-3000-in-10-years-report/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw18y3gHkV32CQn7IOy9sIr2",
-  "time": "2026-12-26T23:31:30+00:00",
-  "brief": "According to the report, “Attacks explicitly reported as targeting civilian ... These include the attack of June 29, 2024, where suicide bombers ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2022,19 +2021,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-  "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-26T00:02:20+00:00",
-  "brief": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "South Africa",
-  "region": "Africa"
  },
  {
   "feed": "thn",
