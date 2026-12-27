@@ -1,6 +1,21 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Hezbollah's top military commander killed in Israeli air strike",
+  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-27T05:17:18+00:00",
+  "brief": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-27T04:12:33+00:00",
@@ -68,10 +83,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+  "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
   "time": "2026-12-27T03:11:59+00:00",
-  "brief": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
+  "brief": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -248,21 +263,6 @@
   "ai_summary": "",
   "tags": [
    "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-27T00:38:41+00:00",
-  "brief": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
   ],
   "country": "Israel",
   "region": "Middle East"
