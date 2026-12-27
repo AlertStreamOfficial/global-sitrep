@@ -1,16 +1,17 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-  "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-  "time": "2026-12-27T08:23:42+00:00",
-  "brief": "UN migration agency says 5,000 people flee the town in a single day.",
+  "feed": "bbc-world",
+  "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+  "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-27T08:33:11+00:00",
+  "brief": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "CONFLICT"
   ],
-  "country": "Sudan",
-  "region": "Africa"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -414,20 +415,6 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-  "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-27T02:07:06+00:00",
-  "brief": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Japan's infrastructure 'time bombs ' - Financial Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583%3Fsyn-25a6b1a6%3D1&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3uVLfx0LLy_WqVg3iaUgjg",
@@ -668,10 +655,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
+  "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
   "time": "2026-12-27T00:00:00+00:00",
-  "brief": "Strikes on commercial shipping continue as Iran says vessels 'in prohibited zone' hit naval mines in key waterway.",
+  "brief": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -1059,6 +1046,20 @@
   ],
   "country": "Ecuador",
   "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Poland and Finland report new Russian military airspace violations",
+  "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+  "time": "2026-12-26T21:25:48+00:00",
+  "brief": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Poland",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1791,7 +1792,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034753",
   "time": "2026-12-26T08:00:42+00:00",
-  "brief": "On 22/12/2026, a forest fire started in Australia, until 26/12/2026.",
+  "brief": "On 22/12/2026, a forest fire started in Australia, until 27/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2103,7 +2104,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747",
   "time": "2026-12-25T16:01:27+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+  "brief": "On 19/12/2026, a forest fire started in Central African Republic, until 27/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2818,7 +2819,7 @@
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
   "time": "2026-12-23T16:00:38+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 26/12/2026.",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 27/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
