@@ -1,20 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "Israeli forces bombard several areas of southern Syria",
-  "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-  "time": "2026-12-27T13:09:16+00:00",
-  "brief": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
   "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
   "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
   "time": "2026-12-27T13:07:15+00:00",
@@ -54,7 +40,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+  "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-27T12:53:59+00:00",
   "brief": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
@@ -556,6 +542,19 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+  "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+  "time": "2026-12-27T06:58:06+00:00",
+  "brief": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza's healthcare.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
