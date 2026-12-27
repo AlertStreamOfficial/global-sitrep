@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-  "time": "2026-12-27T15:06:02+00:00",
-  "brief": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
@@ -25,20 +11,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-  "time": "2026-12-27T15:00:43+00:00",
-  "brief": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -97,6 +69,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Hezbollah warns commander's slaying will have 'dangerous consequences' - Al-Monitor",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.al-monitor.com/originals/2026/12/hezbollah-warns-commanders-slaying-will-have-dangerous-consequences&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1X4UJiIBHQ68lHCxW26c2H",
+  "time": "2026-12-27T14:37:31+00:00",
+  "brief": "... on commander Mohammad Ali Sharaf a \" terrorist act \", while Lebanon's president condemned the latest Israeli attacks as a \"dangerous escalation\".",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning area",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2PDUnl7Q7hNieTyzayOqGZ",
   "time": "2026-12-27T14:28:44+00:00",
@@ -119,6 +104,19 @@
    "TERRORISM"
   ],
   "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Jordan condemns attack on military patrol in Chad - The Jordan News Agency",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://petra.gov.jo/en/news/jordan-condemns-attack-on-military-patrol-in-chad&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw25K_vg5IS5Hck2ljMmm3_m",
+  "time": "2026-12-27T14:15:43+00:00",
+  "brief": "AMMAN, Dec. 27 (Petra) -- The Ministry of Foreign Affairs and Expatriates condemned Sunday the terrorist attack on a military patrol in the Lake ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Jordan",
   "region": "Middle East"
  },
  {
@@ -172,6 +170,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Saudi Arabia condemns terrorist attack on military patrol in Chad",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://saudigazette.com.sa/article/667248/saudi-arabia/saudi-arabia-condemns-terrorist-attack-on-military-patrol-in-chad&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3DbSLCGUk0gDwwoeqLZHQ5",
+  "time": "2026-12-27T13:51:44+00:00",
+  "brief": "The Ministry of Foreign Affairs has expressed Saudi Arabia's strongest condemnation of the terrorist attack targeting a military patrol in the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -238,6 +249,19 @@
    "TERRORISM"
   ],
   "country": "Lebanon",
+  "region": "Middle East"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Iran condemns Israel's killing of Hezbollah commander as ' terrorist act ' - The Times of Israel",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog_entry/iran-condemns-israels-killing-of-hezbollah-commander-as-terrorist-act/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3VjdXmHH_FamjxMWKdahTx",
+  "time": "2026-12-27T13:07:42+00:00",
+  "brief": "“This terrorist act , occurring alongside the ongoing crimes of the ... attack; Eisenkot talks after Shabbat to rabbi, who will be given ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Iran",
   "region": "Middle East"
  },
  {
@@ -386,6 +410,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Boko Haram attacks kill 56 in Chad • FRANCE 24 English - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DiTl_4naXpc0&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Du43LmmAoYtrA1Zo7HTCG",
+  "time": "2026-12-27T12:03:31+00:00",
+  "brief": "Signs of US military buildup near Cuba stoke speculation of attack ... Boko Haram: Inside The Fight Against The World's Most Dangerous Terrorist ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Chad",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -830,6 +867,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+  "time": "2026-12-27T08:36:45+00:00",
+  "brief": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
   "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
@@ -869,6 +920,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+  "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+  "time": "2026-12-27T08:23:42+00:00",
+  "brief": "UN migration agency says 5,000 people flee the town in a single day.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1121,19 +1185,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Secretary-General Strongly Condemns Terrorist Attack by Houthi Militia on Riyadh - OIC",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.oic-oci.org/en/news/9578&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0spsdA1MNLwwfInkVREEBn",
-  "time": "2026-12-27T02:15:53+00:00",
-  "brief": "Mr. Ismail Ould Cheikh Ahmed, condemned in the strongest terms the cowardly terrorist attack carried out today by the terrorist Houthi militia against ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Saudi Arabia",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "'US Embassy Will Be Bombed , LEAVE NOW': Iran Ally's Final Evacuation Warning; Army Steps In",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D4pUoKiWblFQ&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2LQTteCtusVZF-wq7djxwI",
   "time": "2026-12-27T02:11:52+00:00",
@@ -1183,19 +1234,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Egypt follows up on death of citizen killed in Riyadh missile attack - Ahram Online",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.ahram.org.eg/NewsContentP/1/586747/Egypt/Egypt-follows-up-on-death-of-citizen-killed-in-Riy.aspx&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3tANWTKsjjRY_Hj-_Yuurl",
-  "time": "2026-12-27T01:25:35+00:00",
-  "brief": "# Argentine president accusing Palestinians of terrorism 'distortion of historical facts': Egyptian diplomatic source ... # Egypt condemns terrorist ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Egypt",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1409,32 +1447,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://sg.news.yahoo.com/israel-says-targeted-hezbollah-military-222838544.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3B_7M__-3KkZYB0a5dhdHF",
-  "time": "2026-12-26T23:13:56+00:00",
-  "brief": "The Israeli statement said al-Oweiwy was \"involved in carrying out terrorist attacks and advancing terror plots against Israeli civilians and IDF ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June - CNN",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2tO2wttNiEtXae1id3nIxS",
-  "time": "2026-12-26T23:09:34+00:00",
-  "brief": "The Israeli statement said al-Oweiwy was “involved in carrying out terrorist attacks and advancing terror plots against Israeli civilians and IDF ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "Iran lists Australian Navy as terrorist organisation | 7NEWS - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DbEZxSfe4Hfg&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw38OIEBOZLs8FFSBFuhtuI-",
   "time": "2026-12-26T23:08:08+00:00",
@@ -1510,19 +1522,6 @@
   ],
   "country": "Saudi Arabia",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Crimes and Attacks by the Terrorist Houthi Militias Against Civilians Constitute ... - HE GCCSG",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.gcc-sg.org/en/MediaCenter/News/Pages/news-2026-12-26-4.aspx&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw263ol7EVtl8ajb88D7hBxI",
-  "time": "2026-12-26T22:39:18+00:00",
-  "brief": "... attack launched by the terrorist Houthi militias against the ... terrorist acts that threaten regional and international peace and security.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
