@@ -14,34 +14,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Serbia’s student-backed Saicic projected to win presidential election",
-  "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-  "time": "2026-12-27T20:50:19+00:00",
-  "brief": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-  "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-  "time": "2026-12-27T20:45:19+00:00",
-  "brief": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "19 Years After Benazir Bhutto's Assassination, Who Ordered Her Killing Remains a Mystery",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://themedialine.org/by-region/pakistan/19-years-after-benazir-bhuttos-assassination-who-ordered-her-killing-remains-a-mystery/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0CamyaujOjTIohwfUOJEcJ",
@@ -118,6 +90,48 @@
   ],
   "country": "Colombia",
   "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034765",
+  "time": "2026-12-27T20:01:54+00:00",
+  "brief": "On 21/12/2026, a forest fire started in Central African Republic, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034767",
+  "time": "2026-12-27T20:01:28+00:00",
+  "brief": "On 22/12/2026, a forest fire started in Côte d'Ivoire, Burkina Faso, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
+  "time": "2026-12-27T20:00:39+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -950,6 +964,34 @@
   "region": "Middle East"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034764",
+  "time": "2026-12-27T16:01:13+00:00",
+  "brief": "On 23/12/2026, a forest fire started in South Sudan, Central African Republic, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034762",
+  "time": "2026-12-27T16:00:37+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "bleeping",
   "title": "Rogers warns of data breach impacting internet and TV customers",
   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -1439,6 +1481,33 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Israeli forces bombard several areas of southern Syria",
+  "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+  "time": "2026-12-27T13:09:16+00:00",
+  "brief": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+  "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+  "time": "2026-12-27T13:07:15+00:00",
+  "brief": "Arrests and Kataib Hezbollah threats leave Iraq's PM walking a tightrope between disarmament and conflict.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Part of a suicide bomber's leg is seen at the site of a blast in Kabul | Reuters Connect",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/part-of-a-suicide-bombers-leg-is-seen-at-the-site-of-a-blast-in-kabul/dGFnOnJldXRlcnMuY29tLDIwMDg6bmV3c21sX0dNMUU0N00wWDBZMDE%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMDc6bmV3c21sX0dNMURXU1dEV0tBQQ%26position%3D2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0sc88c6UBMrAsqfkuRTLko",
@@ -1517,6 +1586,20 @@
   "region": "Asia"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034758",
+  "time": "2026-12-27T12:02:07+00:00",
+  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
@@ -1529,6 +1612,34 @@
   ],
   "country": "Saudi Arabia",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref",
+  "url": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-escalation-conflict-gedaref",
+  "time": "2026-12-27T11:15:11+00:00",
+  "brief": "Country: Sudan Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident and Humanitarian Coordinator in Sudan Please refer to the attached file. (Khartoum, 27 December 2026) An apparent escalation of conflict in the Sudan, Gedaref State, is a direct threat to…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: IPC Acute Food Insecurity Analysis - September 2026 - September 2027",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-ipc-acute-food-insecurity-analysis-september-2026-september-2027",
+  "time": "2026-12-27T10:14:47+00:00",
+  "brief": "Country: Afghanistan Source: Integrated Food Security Phase Classification Please refer to the attached file. Overview Afghanistan continues to face worsening acute food insecurity and malnutrition. The current analysis reports the highest acute malnutrition levels ever recorded…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -1555,6 +1666,34 @@
    "SURGE"
   ],
   "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen SLSC Situation Update - 27 December 2026 - DTM Displacement Data",
+  "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-dtm-displacement-data",
+  "time": "2026-12-27T08:39:59+00:00",
+  "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
+  "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
+  "time": "2026-12-27T08:36:07+00:00",
+  "brief": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
   "region": "Middle East"
  },
  {
@@ -1599,6 +1738,34 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034760",
+  "time": "2026-12-27T00:01:48+00:00",
+  "brief": "On 22/12/2026, a forest fire started in Australia, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
+  "time": "2026-12-27T00:01:28+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
   "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
@@ -1623,6 +1790,34 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ecuador: ENOS - Lluvia e inundaciones - Flash Update No. 05 (al 26 de diciembre 2026)",
+  "url": "https://reliefweb.int/report/ecuador/ecuador-enos-lluvia-e-inundaciones-flash-update-no-05-al-26-de-diciembre-2026",
+  "time": "2026-12-26T21:27:43+00:00",
+  "brief": "Country: Ecuador Source: UN Country Team in Ecuador Please refer to the attached file. DESTACADOS Al menos 17 personas fallecieron por deslizamientos de tierra en Esmeraldas y Atacames tras las intensas lluvias del 24 y 25 de diciembre, según informó Roberto Luque, ministro de…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496",
+  "time": "2026-12-26T21:18:59+00:00",
+  "brief": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -1708,6 +1903,34 @@
   "region": "Asia"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034755",
+  "time": "2026-12-26T16:00:58+00:00",
+  "brief": "On 23/12/2026, a forest fire started in South Sudan, Central African Republic, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
+  "time": "2026-12-26T16:00:43+00:00",
+  "brief": "On 24/12/2026, a forest fire started in Australia, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "bleeping",
   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
@@ -1747,6 +1970,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+  "time": "2026-12-26T09:18:16+00:00",
+  "brief": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "thn",
   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -1758,6 +1995,48 @@
   ],
   "country": "Italy",
   "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034753",
+  "time": "2026-12-26T08:00:42+00:00",
+  "brief": "On 22/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034752",
+  "time": "2026-12-26T08:00:35+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Australia, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034751",
+  "time": "2026-12-26T08:00:23+00:00",
+  "brief": "On 24/12/2026, a forest fire started in Australia, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -1799,6 +2078,104 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383",
+  "time": "2026-12-25T22:06:14+00:00",
+  "brief": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
+  "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile-situation-report-ndeg2",
+  "time": "2026-12-25T21:27:05+00:00",
+  "brief": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Situation Report N.º 2 Date: 24 December 2026 Reporting cut-off: Afternoon, 24 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related contamination of the…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chile",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (novembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
+  "time": "2026-12-25T20:15:01+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (octobre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
+  "time": "2026-12-25T20:13:11+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (septembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
+  "time": "2026-12-25T20:11:57+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
+  "time": "2026-12-25T20:00:44+00:00",
+  "brief": "On 22/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Brazil",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034748",
+  "time": "2026-12-25T20:00:24+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Brazil, until 25/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
   "feed": "thn",
   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -1823,6 +2200,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034746",
+  "time": "2026-12-25T16:00:33+00:00",
+  "brief": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -1851,6 +2242,48 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
+  "time": "2026-12-25T13:35:03+00:00",
+  "brief": "Country: South Sudan Sources: Health Cluster, World Health Organization Please refer to the attached file. Summary of Crisis and Key Findings South Sudan remains one of the world's most severe humanitarian crises and hunger hotspots. Humanitarian needs are rapidly increasing due…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
+  "time": "2026-12-25T12:00:57+00:00",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
+  "time": "2026-12-25T12:00:31+00:00",
+  "brief": "On 21/12/2026, a forest fire started in Central African Republic, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
@@ -1875,6 +2308,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Novembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
+  "time": "2026-12-25T07:43:21+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Octobre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
+  "time": "2026-12-25T07:40:49+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Septembre 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
+  "time": "2026-12-25T07:38:16+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -1916,6 +2391,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Senegal",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034740",
+  "time": "2026-12-25T04:01:14+00:00",
+  "brief": "On 20/12/2026, a forest fire started in Senegal, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Senegal",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "The Nairobi roundabout home to 50 churches",
   "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
@@ -1929,6 +2418,48 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
+  "time": "2026-12-25T00:00:49+00:00",
+  "brief": "On 22/12/2026, a forest fire started in South Sudan, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti : violence and displacement in Carrefour and Port-au-Prince communes - Situation report no. 1 (as of 19 december 2026)",
+  "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-1-19-december-2026",
+  "time": "2026-12-24T22:19:23+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. About 30,421 people have been displaced in Carrefour and Port-au-Prince since 30 November, according to the International Organization for Migration (IOM). More than…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: HAÏTI : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 1 (au 19 décembre 2026)",
+  "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-1-au-19-decembre-2026",
+  "time": "2026-12-24T22:12:38+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Environ 30 421 personnes ont été déplacées à Carrefour et à Port-au-Prince depuis le 30 novembre, selo n l'Organisation internationale pour les migrations (OIM ). À…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bleeping",
   "title": "Singapore healthcare data breach impacts 1.1 million people",
   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -1940,6 +2471,76 @@
   ],
   "country": "Singapore",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan Humanitarian Update (1-22 December 2026)",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-update-1-22-december-2026",
+  "time": "2026-12-24T19:17:08+00:00",
+  "brief": "Countries: South Sudan, Democratic Republic of the Congo, Kenya Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights A US$5 million allocation from the South Sudan Humanitarian Fund will provide emergency food assistance…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire CWG – Prestataires de services financiers (PSF) – 15 Décembre 2026",
+  "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-cwg-prestataires-de-services-financiers-psf-15-decembre-2026",
+  "time": "2026-12-24T17:00:41+00:00",
+  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file. Le Groupe de Travail sur les Transferts Monétaires en Haïti (GTTM/CWG) est un groupe de coordination humanitaire chargé d’organiser, harmoniser et améliorer l’assistance monétaire fournie par les…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: RD Congo : Situation humanitaire dans la province d'Ituri – rapport de situation #12, 24 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-dituri-rapport-de-situation-12-24-decembre-2026",
+  "time": "2026-12-24T16:44:17+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Le regain de violences dans le territoire de Djugu contraint environ 80 000 personnes au déplacement, exacerbe les…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Sud-Kivu – rapport de situation #12, 24 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-sud-kivu-rapport-de-situation-12-24-decembre-2026",
+  "time": "2026-12-24T16:41:33+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Les affrontements armés ont provoqué le déplacement de plus de 600 000 personnes dans les territoires de Kalehe, Walungu,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
+  "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
+  "time": "2026-12-24T16:06:14+00:00",
+  "brief": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Nearly four years into the conflict, the people of Sudan face the world's largest humanitarian crisis, and in 2027 their resilience is being tested as never before.…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -2176,6 +2777,48 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
+  "time": "2026-12-23T16:00:57+00:00",
+  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
+  "time": "2026-12-23T16:00:47+00:00",
+  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
+  "time": "2026-12-23T16:00:38+00:00",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "thn",
   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
@@ -2307,6 +2950,48 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Argentina",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
+  "time": "2026-12-23T00:00:28+00:00",
+  "brief": "On 22/12/2026, a forest fire started in Argentina, until 23/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
+  "time": "2026-12-22T16:00:15+00:00",
+  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 23/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
+  "time": "2026-12-22T12:00:15+00:00",
+  "brief": "On 20/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "cisa",
   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -2319,6 +3004,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+  "time": "2026-12-22T08:20:34+00:00",
+  "brief": "From 22/12/2026 to 25/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
