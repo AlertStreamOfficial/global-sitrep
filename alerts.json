@@ -41,20 +41,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-  "time": "2026-12-27T16:17:30+00:00",
-  "brief": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Historic Paris BHV department store closes after 170 years",
   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
@@ -1376,6 +1362,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+  "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+  "time": "2026-12-27T09:15:20+00:00",
+  "brief": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
