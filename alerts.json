@@ -1,5 +1,61 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ghana",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034759",
+  "time": "2026-12-27T00:02:40+00:00",
+  "brief": "On 19/12/2026, a forest fire started in Ghana, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ghana",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034758",
+  "time": "2026-12-27T00:02:13+00:00",
+  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034760",
+  "time": "2026-12-27T00:01:48+00:00",
+  "brief": "On 22/12/2026, a forest fire started in Australia, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
+  "time": "2026-12-27T00:01:28+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
@@ -487,48 +543,6 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ghana",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034759",
-  "time": "2026-12-26T20:02:38+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Ghana, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ghana",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034758",
-  "time": "2026-12-26T20:01:41+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
-  "time": "2026-12-26T20:00:51+00:00",
-  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2315,20 +2329,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Chad",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034741",
-  "time": "2026-12-25T00:01:44+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Chad, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Chad",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
