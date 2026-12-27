@@ -1,6 +1,45 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+  "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-27T19:07:14+00:00",
+  "brief": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+  "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+  "time": "2026-12-27T19:04:23+00:00",
+  "brief": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+  "time": "2026-12-27T18:46:51+00:00",
+  "brief": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-27T18:18:37+00:00",
@@ -1235,7 +1274,7 @@
   "title": "Manchester United 2-0 Nottingham Forest LIVE: Premier League",
   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
   "time": "2026-12-27T13:00:54+00:00",
-  "brief": "Follow updates, build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+  "brief": "Follow updates, reaction and interview coverage from our live text commentary stream; Rashford and Tielemans net goals.",
   "ai_summary": "",
   "tags": [
    "SURGE"
@@ -1469,19 +1508,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-  "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
-  "time": "2026-12-27T11:35:26+00:00",
-  "brief": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Qatar Condemns Terrorist Attack Targeting Military Patrol in Chad - Fana News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fananews.com/language/en/qatar-condemns-terrorist-attack-targeting-military-patrol-in-chad/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0dwC7Cr-ZGwJdETJGmLuQ4",
@@ -1493,19 +1519,6 @@
   ],
   "country": "Qatar",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-  "time": "2026-12-27T11:34:26+00:00",
-  "brief": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -1790,20 +1803,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Watch: Landslide captured on CCTV in Indonesia",
-  "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-26T20:33:37+00:00",
-  "brief": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
