@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bleeping",
+  "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+  "time": "2026-12-28T19:59:35+00:00",
+  "brief": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+  "time": "2026-12-28T19:57:42+00:00",
+  "brief": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Air Force F-35s Lead Bombing of Cuba Drone Site",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.airandspaceforces.com/us-strikes-cuba-drone-site/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2XaTWy_vwXfX6seNfzEv9F",
@@ -1391,19 +1417,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Sikh temple shooting in California leaves multiple injured",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-  "time": "2026-12-28T14:19:38+00:00",
-  "brief": "Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -2865,19 +2878,6 @@
   "time": "2026-12-24T13:02:50+00:00",
   "brief": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
   "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-  "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-  "time": "2026-12-24T10:50:25+00:00",
-  "brief": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-  "ai_summary": "Microsoft has published mitigations for an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol in Windows. According to the report, the flaw could allow attackers to read, modify, or delete shared files without valid credentials.",
   "tags": [
    "CYBER"
   ],
