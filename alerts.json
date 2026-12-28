@@ -1,16 +1,16 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Why did Trump strike Cuba now?",
-  "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-  "time": "2026-12-28T22:34:25+00:00",
-  "brief": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+  "feed": "bleeping",
+  "title": "Japan suspends some online services after My Number Portal breach",
+  "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+  "time": "2026-12-28T22:51:08+00:00",
+  "brief": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "CYBER"
   ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
+  "country": "Japan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -825,6 +825,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "7 Nagas killed in militant attack in Manipur's Kamjong - The New Indian Express",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newindianexpress.com/india/2026/Dec/28/7-nagas-killed-in-militant-attack-in-manipurs-kamjong&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0_c5aENvqC0tolOhBsv3S6",
+  "time": "2026-12-28T17:52:51+00:00",
+  "brief": "7 Nagas killed in militant attack in Manipur's Kamjong. The team was travelling on a surveillance mission after reports of Kuki terrorist activities ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Extremist group linked to a Nashville school shooting labeled a terrorist organization",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://wpln.org/post/online-extremist-group-linked-to-a-nashville-school-shooting-labeled-a-foreign-terrorist-organization/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3uDAY6CMt3-WG82THam8dv",
   "time": "2026-12-28T17:41:24+00:00",
@@ -1340,6 +1353,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
+  "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+  "time": "2026-12-28T15:34:24+00:00",
+  "brief": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "As anti-Muslim threats rise, a mosque security guard stands watch - The Detroit News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.detroitnews.com/story/news/nation/2026/12/28/as-anti-muslim-threats-rise-mosque-security-guard-stands-watch/93395693007/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3Qp6iaBiTfqMRNl8atHsSB",
@@ -1364,19 +1390,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Qatar condemns terrorist attack targeting military patrol in Chad",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.qatar-tribune.com/article/271691/front/qatar-condemns-terrorist-attack-targeting-military-patrol-in-chad&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3SyCsTV0so8V2xRc74CVYG",
-  "time": "2026-12-28T15:29:22+00:00",
-  "brief": "QNADohaThe State of Qatar expressed its strong condemnation and denunciation of the terrorist attack that targeted a military patrol in the Lake ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Qatar",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2896,19 +2909,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "bleeping",
-  "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-  "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-  "time": "2026-12-24T14:00:43+00:00",
-  "brief": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Japan",
-  "region": "Asia"
  },
  {
   "feed": "thn",
