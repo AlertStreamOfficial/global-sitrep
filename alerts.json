@@ -1,7 +1,7 @@
 [
  {
   "feed": "bleeping",
-  "title": "Anthropic removes Claude app system scanner after backlash",
+  "title": "Anthropic removes Claude app system scanner after privacy backlash",
   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
   "time": "2026-12-28T15:23:54+00:00",
   "brief": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
@@ -11,6 +11,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US launches strike on Cuba: What we know",
+  "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+  "time": "2026-12-28T15:22:57+00:00",
+  "brief": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -1368,20 +1382,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-  "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-  "time": "2026-12-28T10:15:52+00:00",
-  "brief": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
