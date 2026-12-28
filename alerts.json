@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Why has the US struck Cuba and what do we know so far?",
+  "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-28T10:11:54+00:00",
+  "brief": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "reliefweb",
   "title": "Italy weekly sea arrivals update - 28 December 2026",
   "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-28-december-2026",
@@ -12,20 +26,6 @@
   ],
   "country": "Italy",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Why has the US struck Cuba and what do we know so far?",
-  "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-28T09:53:59+00:00",
-  "brief": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -631,7 +631,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Trump says US launched strike against Cuba",
+  "title": "US launches strike against Cuba, Trump says",
   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
   "time": "2026-12-28T07:14:26+00:00",
   "brief": "US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana.",
