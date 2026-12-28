@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Why has the US struck Cuba and what do we know so far?",
+  "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-28T14:00:17+00:00",
+  "brief": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "reliefweb",
   "title": "Haiti: Haïti : l'ONU débloque 7,5 millions de dollars pour les personnes qui fuient Carrefour, celles qui y restent et les communautés d'accueil du sud d'Haïti",
   "url": "https://reliefweb.int/report/haiti/haiti-lonu-debloque-75-millions-de-dollars-pour-les-personnes-qui-fuient-carrefour-celles-qui-y-restent-et-les-communautes-daccueil-du-sud-dhaiti",
@@ -190,20 +204,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Why has the US struck Cuba and what do we know so far?",
-  "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-28T13:10:17+00:00",
-  "brief": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
