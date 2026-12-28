@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Microsoft to disable Exchange Online basic auth by default in January",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+  "time": "2026-12-28T14:39:18+00:00",
+  "brief": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "MSF Sudan: Teams responds to Christmas Day drone strikes in Blue Nile State",
   "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-responds-christmas-day-drone-strikes-blue-nile-state",
@@ -14,19 +27,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-  "time": "2026-12-28T14:25:55+00:00",
-  "brief": "In 2026, civilians across Ukraine bore the brunt of intensifying attacks amid mounting economic woes.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "bbc-world",
   "title": "Why has the US struck Cuba and what do we know so far?",
   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
@@ -39,19 +39,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Sikh temple shooting in California leaves multiple injured",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-  "time": "2026-12-28T14:19:38+00:00",
-  "brief": "Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -79,19 +66,6 @@
   ],
   "country": "Burkina Faso",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
-  "time": "2026-12-28T14:11:25+00:00",
-  "brief": "Protesters used an excavator to demolish an Awami League office in Bangladesh’s capital, Dhaka.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -561,7 +535,7 @@
   "title": "Green flood alert in Malaysia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331",
   "time": "2026-12-28T12:38:00+00:00",
-  "brief": "On 23/12/2026, a flood started in Malaysia, lasting until 25/12/2026 (last update). The flood caused 0 deaths and 3636 displaced .",
+  "brief": "On 23/12/2026, a flood started in Malaysia, lasting until 28/12/2026 (last update). The flood caused 0 deaths and 3638 displaced .",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -920,14 +894,13 @@
  },
  {
   "feed": "aj-all",
-  "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+  "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
   "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
   "time": "2026-12-28T11:53:44+00:00",
-  "brief": "Israel continues to attack the strip despite the 'ceasefire' as fuel shortages shut off generators at two hospitals.",
+  "brief": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "SURGE"
   ],
   "country": "Israel",
   "region": "Middle East"
@@ -1408,6 +1381,47 @@
   ],
   "country": "Fiji",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why Netanyahu needs chaos",
+  "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+  "time": "2026-12-28T07:21:08+00:00",
+  "brief": "The goal is to bring down the new government but not hold new elections.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+  "time": "2026-12-28T07:20:59+00:00",
+  "brief": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+  "time": "2026-12-28T07:15:58+00:00",
+  "brief": "US fighter jets pound Havana port and military site with 32 strikes as condemnation pours in from around the world.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2844,19 +2858,6 @@
   "time": "2026-12-23T20:56:29+00:00",
   "brief": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
   "ai_summary": "Casio confirmed that a data breach at its third-party service provider, Yotpo, exposed information belonging to its customers. The headline states that the breach exposed 1.35 million customer records.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Australian agencies pause online services over holidays to thwart hackers",
-  "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-  "time": "2026-12-23T20:19:22+00:00",
-  "brief": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-  "ai_summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. The move is intended to thwart hackers during that period.",
   "tags": [
    "CYBER"
   ],
