@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Malaysia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331",
+  "time": "2026-12-28T12:38:00+00:00",
+  "brief": "On 23/12/2026, a flood started in Malaysia, lasting until 25/12/2026 (last update). The flood caused 0 deaths and 3636 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Malaysia",
+  "region": "Asia"
+ },
+ {
   "feed": "reliefweb",
   "title": "Thailand: MMC 4Mi Infographic – Protection risks of Rohingya in Southeast Asia (December 2026)",
   "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-protection-risks-rohingya-southeast-asia-december-2026",
@@ -2876,20 +2890,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
-  "time": "2026-12-23T16:00:57+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
