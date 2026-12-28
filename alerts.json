@@ -1,5 +1,89 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034767",
+  "time": "2026-12-28T16:01:49+00:00",
+  "brief": "On 22/12/2026, a forest fire started in Côte d'Ivoire, Burkina Faso, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034774",
+  "time": "2026-12-28T16:01:11+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
+  "time": "2026-12-28T16:00:46+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034773",
+  "time": "2026-12-28T16:00:39+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Ethiopia, South Sudan, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+  "time": "2026-12-28T16:00:28+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034772",
+  "time": "2026-12-28T16:00:16+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "President Tinubu Reaffirms Nigeria's Solidarity with Chad Against Terrorism",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://von.gov.ng/president-tinubu-reaffirms-nigerias-solidarity-with-chad-against-terrorism/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0PMrtQBqm8IigtN0V8klrv",
@@ -223,6 +307,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "PAU Niger - 2026",
+  "url": "https://reliefweb.int/report/niger/pau-niger-2026",
+  "time": "2026-12-28T14:45:35+00:00",
+  "brief": "Country: Niger Source: UN Country Team in Niger Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Niger",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
@@ -315,6 +413,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "MSF Sudan: Teams responds to Christmas Day drone strikes in Blue Nile State",
+  "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-responds-christmas-day-drone-strikes-blue-nile-state",
+  "time": "2026-12-28T14:27:53+00:00",
+  "brief": "Country: Sudan Source: Médecins Sans Frontières Drone strikes killed at least three people and injured more than 53 in a densely populated displacement camp in Damazin Damazin, Blue Nile State, Sudan, 28 December 2026 - On December 25, drone attacks launched by the Rapid Support…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -422,6 +534,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "Burkina Faso : Aperçu du financement du Plan de réponse humanitaire (HNRP) 2026 (15 décembre 2026)",
+  "url": "https://reliefweb.int/report/burkina-faso/burkina-faso-apercu-du-financement-du-plan-de-reponse-humanitaire-hnrp-2026-15-decembre-2026",
+  "time": "2026-12-28T14:15:30+00:00",
+  "brief": "Country: Burkina Faso Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burkina Faso",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
@@ -446,6 +572,48 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Occupied Palestinian Territory Emergency Response Activity Update #62, 1 - 30 November 2026 [EN/AR]",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-emergency-response-activity-update-62-1-30-november-2026-enar",
+  "time": "2026-12-28T14:09:19+00:00",
+  "brief": "Country: occupied Palestinian territory Source: International Organization for Migration Please refer to the attached files.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Burundi Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/burundi/wfp-burundi-country-brief-december-2026",
+  "time": "2026-12-28T14:07:55+00:00",
+  "brief": "Countries: Burundi, Democratic Republic of the Congo Source: World Food Programme Please refer to the attached file. 798,916 people assisted in November (50.6 percent female) 713 MT food distributed in November USD 2.6 M cash transferred in November USD 65 M required in the next…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burundi",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "South Sudan: MSF halts all activities in Pieri, Jonglei state, due to insecurity and threat of clashes",
+  "url": "https://reliefweb.int/report/south-sudan/msf-halts-all-activities-pieri-jonglei-state-due-insecurity-and-threat-clashes",
+  "time": "2026-12-28T14:07:26+00:00",
+  "brief": "Country: South Sudan Source: Médecins Sans Frontières Doctors Without Borders/Médecins Sans Frontières (MSF) had to halt all activities at Pieri primary healthcare centre (PHCC) in Uror county, Jonglei state, since 24 December, as insecurity and the threat of armed clashes…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -474,6 +642,76 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "reliefweb",
+  "title": "Haiti: Haïti : l'ONU débloque 7,5 millions de dollars pour les personnes qui fuient Carrefour, celles qui y restent et les communautés d'accueil du sud d'Haïti",
+  "url": "https://reliefweb.int/report/haiti/haiti-lonu-debloque-75-millions-de-dollars-pour-les-personnes-qui-fuient-carrefour-celles-qui-y-restent-et-les-communautes-daccueil-du-sud-dhaiti",
+  "time": "2026-12-28T13:40:05+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, 28 décembre 2026 - Le Fonds humanitaire pour Haïti (HHF) a alloué 7,5 millions de dollars américains pour fournir une aide vitale urgente aux…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: UN releases $7.5 million for people fleeing and remaining in Carrefour and host communities in southern Haiti",
+  "url": "https://reliefweb.int/report/haiti/haiti-un-releases-75-million-people-fleeing-and-remaining-carrefour-and-host-communities-southern-haiti",
+  "time": "2026-12-28T13:37:34+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, 28 December 2026 - The Haiti Humanitarian Fund (HHF) has allocated US$7.5 million to deliver urgent live-saving assistance to people affected by…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Honduras",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104336",
+  "time": "2026-12-28T13:37:18+00:00",
+  "brief": "On 25/12/2026, a flood started in Honduras, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 6 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Honduras",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Canada",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335",
+  "time": "2026-12-28T13:37:06+00:00",
+  "brief": "On 24/12/2026, a flood started in Canada, lasting until 26/12/2026 (last update). The flood caused 0 deaths and 91 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Canada",
+  "region": "North America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Uruguay",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104334",
+  "time": "2026-12-28T13:36:50+00:00",
+  "brief": "On 25/12/2026, a flood started in Uruguay, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 276 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Uruguay",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "US attack carried out under 'false' pretext and Cuba has no 'offensive weapons', says ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0s_mRyr3UQ3FImOL1szxPC",
@@ -487,6 +725,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "CAR: In the Yadé region, community violence reduction supports economic reintegration and local reconstruction",
+  "url": "https://reliefweb.int/report/central-african-republic/yade-region-community-violence-reduction-supports-economic-reintegration-and-local-reconstruction",
+  "time": "2026-12-28T13:34:45+00:00",
+  "brief": "Country: Central African Republic Source: UN Multidimensional Integrated Stabilization Mission in the Central African Republic Learning a trade while helping rebuild one’s community: this is the dual objective of MINUSCA’s Community Violence Reduction (CVR) Program in…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
   "url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
@@ -498,6 +750,34 @@
    "POLITICS"
   ],
   "country": "Kenya",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Solomon Islands: Choiseul Logistics and Access Assessment, Field assessment: 29 October – 5 November 2026 (Updated 16 November 2026)",
+  "url": "https://reliefweb.int/report/solomon-islands/choiseul-logistics-and-access-assessment-field-assessment-29-october-5-november-2026-updated-16-november-2026",
+  "time": "2026-12-28T13:31:17+00:00",
+  "brief": "Country: Solomon Islands Source: Humanitarian Assistance And Disaster Relief Institute Please refer to the attached file. KEY FINDINGS Receiving points have differing landing and transfer arrangements. Moli’s pier was unusable in its recorded condition, with shoreline transfer…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Solomon Islands",
+  "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Présence opérationnelle des acteurs de la réponse humanitaire dans les zones affectées par la MVE - au 30 novembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-30-novembre-2026",
+  "time": "2026-12-28T13:29:36+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
   "region": "Africa"
  },
  {
@@ -553,6 +833,20 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "reliefweb",
+  "title": "Indonesia: ASEAN Weekly Disaster Update Week 52 | 21 – 27 Dec 2026",
+  "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-52-21-27-dec-2026",
+  "time": "2026-12-28T13:18:43+00:00",
+  "brief": "Countries: Indonesia, Malaysia, Philippines, Thailand Source: ASEAN Coordinating Centre for Humanitarian Assistance Please refer to the attached Infographic. REGIONAL SUMMARY: During the fifty-second week of 2026, a total of 34 disasters were reported across ASEAN region,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
   "title": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
   "url": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
@@ -605,6 +899,20 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Chile",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104333",
+  "time": "2026-12-28T13:06:47+00:00",
+  "brief": "On 25/12/2026, a flood started in Chile, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 750 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Chile",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Distinguished Flying Crosses Awarded for Afghanistan Withdrawal - VFW",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.vfw.org/media-and-events/latest-releases/archives/2026/12/distinguished-flying-crosses-awarded-for-afghanistan-withdrawal&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3qZ2LSQsVIu_ShaW3baPl9",
@@ -626,6 +934,34 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Brazil",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332",
+  "time": "2026-12-28T13:06:12+00:00",
+  "brief": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Lives on the line as health funding falls short across the Eastern Mediterranean Region",
+  "url": "https://reliefweb.int/report/world/lives-line-health-funding-falls-short-across-eastern-mediterranean-region",
+  "time": "2026-12-28T13:06:07+00:00",
+  "brief": "Countries: World, Afghanistan, Lebanon, Somalia, Sudan, Syrian Arab Republic, Yemen Source: World Health Organization 28 December 2026, Cairo, Egypt — As 2026 draws to a close, a deepening funding crisis across the Eastern Mediterranean Region is forcing health services to…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
   ],
   "country": "Afghanistan",
   "region": "Asia"
@@ -657,6 +993,20 @@
   "region": "Africa"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Présence opérationnelle des acteurs de la réponse humanitaire dans les zones affectées par la MVE - au 31 octobre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-31-octobre-2026",
+  "time": "2026-12-28T13:05:11+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Cuba cuts diplomatic ties with US after attacks, vows to respond forcefully",
   "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
@@ -671,6 +1021,34 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "reliefweb",
+  "title": "UAE: From Abu Dhabi to the world: advancing water security through disaster resilience",
+  "url": "https://reliefweb.int/report/united-arab-emirates/abu-dhabi-world-advancing-water-security-through-disaster-resilience",
+  "time": "2026-12-28T13:03:09+00:00",
+  "brief": "Countries: United Arab Emirates, China, Egypt, Japan, Senegal, Syrian Arab Republic Source: UN Office for Disaster Risk Reduction The 2026 United Nations Water Conference underscores the importance of disaster risk reduction in securing a safer, more resilient, and water-secure…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "United Arab Emirates",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNDRR introduces practical tools to strengthen Egypt’s water infrastructure resilience and recovery readiness",
+  "url": "https://reliefweb.int/report/egypt/undrr-introduces-practical-tools-strengthen-egypts-water-infrastructure-resilience-and-recovery-readiness",
+  "time": "2026-12-28T13:03:07+00:00",
+  "brief": "Country: Egypt Source: UN Office for Disaster Risk Reduction Disruptions to water and wastewater services rarely affect the water sector alone. Their consequences can extend across healthcare, energy, transportation, and food security, affecting the well-being of communities and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Egypt",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "The slow death of media freedom in Pakistan",
   "url": "https://www.aljazeera.com/opinions/2026/12/28/the-slow-death-of-media-freedom-in-pakistan?traffic_source=rss",
@@ -682,6 +1060,20 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Présence opérationnelle des acteurs de la réponse humanitaire dans les zones affectées par la MVE - au 30 septembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-30-septembre-2026",
+  "time": "2026-12-28T13:00:57+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -749,6 +1141,34 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Malaysia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331",
+  "time": "2026-12-28T12:38:00+00:00",
+  "brief": "On 23/12/2026, a flood started in Malaysia, lasting until 28/12/2026 (last update). The flood caused 0 deaths and 3638 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Malaysia",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access | World Food Programme",
+  "url": "https://reliefweb.int/report/somalia/eu-and-wfp-pre-position-boats-somalia-strengthen-flood-preparedness-and-humanitarian-access-world-food-programme",
+  "time": "2026-12-28T12:33:06+00:00",
+  "brief": "Country: Somalia Source: World Food Programme MOGADISHU, Somalia – The Logistics Cluster, managed by the United Nations World Food Programme (WFP), has pre-positioned 70 boats across Somalia with support from the European Union (EU), to ensure humanitarian organizations can…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Somalia",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "OVERNIGHT: US hits Cuba with 32 bombs - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DaSa9-cLsgUQ&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw34C8cvePnngs4gROX-dW5o",
@@ -773,6 +1193,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Thailand: MMC 4Mi Infographic – Protection risks of Rohingya in Southeast Asia (December 2026)",
+  "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-protection-risks-rohingya-southeast-asia-december-2026",
+  "time": "2026-12-28T12:30:22+00:00",
+  "brief": "Countries: Thailand, Indonesia, Malaysia, Myanmar Source: Mixed Migration Centre Please refer to the attached Infographic. Highlights On the journey 83% of respondents named at least one dangerous location. The Andaman Sea was the most dangerous part of the journey. Respondents…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Thailand",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -812,6 +1246,20 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Thailand: MMC 4Mi Infographic – Access to assistance for Rohingya refugees in Southeast Asia (December 2026)",
+  "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-access-assistance-rohingya-refugees-southeast-asia-december-2026",
+  "time": "2026-12-28T12:27:41+00:00",
+  "brief": "Countries: Thailand, Malaysia, Myanmar Source: Mixed Migration Centre Please refer to the attached Infographic. Highlights On the journey 59% of respondents named a location on their journey where they needed assistance and did not receive it. Food (66%), water (59%) and medical…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Thailand",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -955,6 +1403,34 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034769",
+  "time": "2026-12-28T12:01:11+00:00",
+  "brief": "On 24/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034768",
+  "time": "2026-12-28T12:00:56+00:00",
+  "brief": "On 25/12/2026, a forest fire started in South Sudan, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1416,6 +1892,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
+  "time": "2026-12-28T07:25:32+00:00",
+  "brief": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Fiji",
+  "region": "Oceania"
+ },
+ {
   "feed": "bbc-world",
   "title": "Japan executes man who stabbed 19 people in a care home",
   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
@@ -1666,6 +2156,34 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, No people affected in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
+  "time": "2026-12-27T22:04:19+00:00",
+  "brief": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Papua New Guinea",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 UTC, [unknown].",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676",
+  "time": "2026-12-27T21:48:05+00:00",
+  "brief": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Pakistan Police: 1,740 Terrorist Incidents Recorded in Khyber Pakhtunkhwa | Hasht-e Subh",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://8am.media/eng/pakistan-police-terrorist-incidents-khyber-pakhtunkhwa/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2x3rBnyhPyUcPpVzzJl2UN",
@@ -1718,6 +2236,34 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034764",
+  "time": "2026-12-27T16:01:13+00:00",
+  "brief": "On 23/12/2026, a forest fire started in South Sudan, Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034762",
+  "time": "2026-12-27T16:00:37+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "bleeping",
@@ -1801,6 +2347,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
+  "time": "2026-12-27T00:01:28+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Korean food is having a global moment - but is struggling at home",
   "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
@@ -1814,6 +2374,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496",
+  "time": "2026-12-26T21:18:59+00:00",
+  "brief": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
   "feed": "bleeping",
   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -1825,6 +2399,34 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034755",
+  "time": "2026-12-26T16:00:58+00:00",
+  "brief": "On 23/12/2026, a forest fire started in South Sudan, Central African Republic, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
+  "time": "2026-12-26T16:00:43+00:00",
+  "brief": "On 24/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "bleeping",
@@ -1853,6 +2455,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+  "time": "2026-12-26T09:18:16+00:00",
+  "brief": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "thn",
   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -1864,6 +2480,34 @@
   ],
   "country": "Italy",
   "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034752",
+  "time": "2026-12-26T08:00:35+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034751",
+  "time": "2026-12-26T08:00:23+00:00",
+  "brief": "On 24/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -1903,6 +2547,34 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383",
+  "time": "2026-12-25T22:06:14+00:00",
+  "brief": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Brazil",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034748",
+  "time": "2026-12-25T20:00:24+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Brazil, until 25/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Brazil",
+  "region": "South America"
  },
  {
   "feed": "thn",
@@ -2033,6 +2705,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
+  "time": "2026-12-25T00:00:49+00:00",
+  "brief": "On 22/12/2026, a forest fire started in South Sudan, until 26/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -2295,6 +2981,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+  "time": "2026-12-22T08:20:34+00:00",
+  "brief": "From 22/12/2026 to 25/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "France",
+  "region": "Europe"
  },
  {
   "feed": "cisa",
