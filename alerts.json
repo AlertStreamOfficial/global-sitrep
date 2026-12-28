@@ -1,10 +1,37 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Japan executes two death-row inmates, local media report",
+  "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+  "time": "2026-12-28T03:41:31+00:00",
+  "brief": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-28T03:37:58+00:00",
   "brief": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Singapore",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+  "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+  "time": "2026-12-28T03:36:30+00:00",
+  "brief": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chips smuggling scandal.",
   "ai_summary": "",
   "tags": [
    "SURGE"
@@ -612,7 +639,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+  "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
   "time": "2026-12-28T00:00:00+00:00",
   "brief": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
@@ -1554,33 +1581,6 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-  "time": "2026-12-27T18:04:36+00:00",
-  "brief": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Ebola cases soar to 14,000 in DR Congo",
-  "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-  "time": "2026-12-27T18:01:45+00:00",
-  "brief": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
