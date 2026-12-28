@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: Audit participatif de sécurité VBG/EAS, Bunia, Goma et Beni, 30 octobre-4 novembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/audit-participatif-de-securite-vbgeas-bunia-goma-et-beni-30-octobre-4-novembre-2026",
+  "time": "2026-12-28T09:15:56+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: United Nations Population Fund Please refer to the attached file. Audit participatif de sécurité VBG/EAS, Bunia, Goma et Beni, 30 octobre-4 novembre 2026 L'audit conduit par SOFEPADI, avec l'appui de l'UNFPA, montre que la…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Why has the US struck Cuba and what do we know so far?",
   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
@@ -12,20 +26,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-  "time": "2026-12-28T08:55:21+00:00",
-  "brief": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -804,20 +804,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Mali | Bacterial meningitis - Simplified Early Action Protocol (sEAP No: EAP2026ML02 | Operation Number: MDRML024)",
-  "url": "https://reliefweb.int/report/mali/mali-bacterial-meningitis-simplified-early-action-protocol-seap-no-eap2026ml02-operation-number-mdrml024",
-  "time": "2026-12-28T03:37:38+00:00",
-  "brief": "Country: Mali Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. RISK ANALYSIS AND EARLY SELECTION OF ACTIONS Priority over danger and its historical impact. Mali is part of the African meningitis belt, a high-risk…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mali",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
   "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
@@ -1173,6 +1159,20 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+  "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+  "time": "2026-12-28T00:09:28+00:00",
+  "brief": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
