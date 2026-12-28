@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "World reacts to US military attack on Cuba",
-  "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-  "time": "2026-12-28T11:43:04+00:00",
-  "brief": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "Why has the US struck Cuba and what do we know so far?",
   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
@@ -26,20 +12,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Who is Radomir Saicic, Serbia’s new president?",
-  "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-  "time": "2026-12-28T11:40:55+00:00",
-  "brief": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Serbia",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -141,6 +113,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "UNHCR CORE Situation d'urgence au Tchad Mise à jour des arrivées du Soudan 27 Dec. 2026",
+  "url": "https://reliefweb.int/report/chad/unhcr-core-situation-durgence-au-tchad-mise-jour-des-arrivees-du-soudan-27-dec-2026",
+  "time": "2026-12-28T11:03:54+00:00",
+  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Partnering with Pakistan to save children facing severe acute malnutrition",
   "url": "https://reliefweb.int/report/pakistan/partnering-pakistan-save-children-facing-severe-acute-malnutrition",
   "time": "2026-12-28T11:03:27+00:00",
@@ -178,6 +164,19 @@
   ],
   "country": "Bangladesh",
   "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Terrorist Attack on Police Post in Kohat; One Officer Killed and Four Abducted | Raaz News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://t.co/G1FzvggBmy&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0jsSlh-1ldaDhm7ubI22-d",
+  "time": "2026-12-28T10:52:21+00:00",
+  "brief": "The attack comes amid a series of terrorist incidents across different parts of Khyber Pakhtunkhwa in recent weeks. Last week, a suicide attack ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -270,6 +269,19 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "549 lives lost as KP pays a heavy price for terrorism in 2026 - Daily Times",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://dailytimes.com.pk/1602810/549-lives-lost-as-kp-pays-a-heavy-price-for-terrorism-in-2026/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw13NcwgQdiKk1VHki7mjCWY",
+  "time": "2026-12-28T10:17:36+00:00",
+  "brief": "The report said the province saw 17 suicide attacks and 187 bomb blasts in 2026. Security agencies foiled plots for 8 suicide attacks and also ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -572,6 +584,19 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "What we know about the US strikes on Cuba - Brisbane Times",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.brisbanetimes.com.au/world/north-america/what-we-know-about-the-us-strikes-on-cuba-20261228-p61p3g.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1DE4_MGmRft4gdwFqlXrq3",
+  "time": "2026-12-28T09:11:49+00:00",
+  "brief": "... attack” if the island nation retaliates. Here's what we know so far ... Suicide bomber kills dozens of mourners at a funeral in Pakistan · The ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -980,14 +1005,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
+  "title": "US strikes Cuba live: Trump announces Havana port attacks",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
   "time": "2026-12-28T07:15:58+00:00",
-  "brief": "US fighter jets pound Havana port and military site with 32 strikes as condemnation pours in from around the world.",
+  "brief": "US President Donald Trump has said the United States launched a strike against Cuba.",
   "ai_summary": "",
   "tags": [
    "SURGE",
-   "CONFLICT"
+   "POLITICS"
   ],
   "country": "United States",
   "region": "North America"
@@ -1023,10 +1048,11 @@
   "title": "US launches strike against Cuba, Trump says",
   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
   "time": "2026-12-28T07:14:26+00:00",
-  "brief": "Cuban President Miguel Diaz-Canel says assault wounded one person as gov't says 'aggression violates international law'.",
+  "brief": "US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana.",
   "ai_summary": "",
   "tags": [
    "SURGE",
+   "CONFLICT",
    "POLITICS"
   ],
   "country": "United States",
@@ -1287,20 +1313,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Shelter Cluster Afghanistan: Southern Region Monthly Snapshot (January - November 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/shelter-cluster-afghanistan-southern-region-monthly-snapshot-january-november-2026",
-  "time": "2026-12-28T04:33:09+00:00",
-  "brief": "Country: Afghanistan Sources: CCCM Cluster, Housing, Land, and Property Area of Responsibility, International Organization for Migration, Shelter Cluster, UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Foreign Ministry statement condemning Israeli regime's terrorist attack in southern Beirut",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://en.mfa.ir/portal/newsview/800101&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2I8BKPjqdQ7DmL0XtjM5kj",
@@ -1340,6 +1352,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "Thousands flee as fighting rages near Sudan-Ethiopia border - FMT",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.freemalaysiatoday.com/category/world/2026/12/28/thousands-flee-as-fighting-rages-near-sudan-ethiopia-border&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2qw7I7GePWWNrHgN6ZMnWQ",
+  "time": "2026-12-28T04:15:19+00:00",
+  "brief": "... attack its positions. Drone strikes killed three people in Gedaref ... Suicide bomber kills at least 14 in northwest Pakistan · European powers ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
   "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
@@ -1352,6 +1377,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Today in History: Today is Sunday, Dec. 27, the 361st day of 2026. - Wausau Pilot & Review",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://wausaupilotandreview.com/2026/12/27/today-in-history-today-is-sunday-dec-27-the-361st-day-of-2026/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1P1ZvJOGAU5LhOFpVOPJhH",
+  "time": "2026-12-28T03:52:14+00:00",
+  "brief": "On Dec. 27, 2007, former Pakistani Prime Minister Benazir Bhutto was assassinated in a suicide bombing and shooting attack ... bomb attack that ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -1367,11 +1405,38 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Japan executes two death-row inmates",
+  "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+  "time": "2026-12-28T03:41:31+00:00",
+  "brief": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Japan",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-28T03:37:58+00:00",
   "brief": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Singapore",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+  "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+  "time": "2026-12-28T03:36:30+00:00",
+  "brief": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal.",
   "ai_summary": "",
   "tags": [
    "SURGE"
@@ -1418,6 +1483,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Taliban foreign minister says Pakistan's demands are 'unacceptable' - Amu TV",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://amu.tv/259820/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2XebcaqH4HtGxX9LxDprzj",
+  "time": "2026-12-28T02:18:53+00:00",
+  "brief": "4 attack on the Reko Diq mining project in Balochistan, in which eight civilians and one soldier were killed. A day later, a suicide bombing at a ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1920,32 +1998,6 @@
   "region": "Asia"
  },
  {
-  "feed": "ga-terror",
-  "title": "Khyber Pakhtunkhwa Police Report 549 Deaths in Attacks During Current Year",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://atlaspress.news/en/2026/12/27/khyber-pakhtunkhwa-police-report-549-deaths-attacks/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1mYn8DaADp7swlY64UeD36",
-  "time": "2026-12-27T17:20:21+00:00",
-  "brief": "... suicide attack was arrested in Dera Ismail Khan. The police also stated that 16 Afghan nationals were detained in connection with armed attacks.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Former Army Naik allegedly bludgeons wife to death, slashes wrist in suicide bid",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/india/former-army-naik-allegedly-bludgeons-wife-to-death-slashes-wrist-in-suicide-bid-14111960.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2feCQzbKZcDirQVCLrdcwW",
-  "time": "2026-12-27T16:45:43+00:00",
-  "brief": "A retired Army personnel allegedly killed his 38-year-old wife by attacking her with bricks and stones at an under-construction property in Uttar ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bleeping",
   "title": "Vodafone data breach exposes banking details of some UK customers",
   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -1971,19 +2023,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pakistan's Khyber Pakhtunkhwa Reports 1,740 Terror Incidents in 2026, Killing 549 and ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://defence.in/threads/pakistans-khyber-pakhtunkhwa-reports-1-740-terror-incidents-in-2026-killing-549-and-injuring-1-399-people.19403/post-89035&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2fYRMUIn8kH6AgpVWPYbfL",
-  "time": "2026-12-27T16:27:20+00:00",
-  "brief": "... suicide attacks , while a woman suspected of orchestrating a suicide bombing was arrested. ... Reko Diq Attack Exposes Pakistan's Fragile ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -2038,45 +2077,6 @@
   ],
   "country": "Canada",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Drone Attacks Kill Two in Pakistan's Khyber Pakhtunkhwa - Khaama Press",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.khaama.com/drone-attacks-kill-two-khyber-pakhtunkhwa/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0jqExjXxA7ySPe3yMWRYPj",
-  "time": "2026-12-27T15:18:10+00:00",
-  "brief": "... bomb blasts during the reporting period, according to the police figures. Violence has continued in recent days. On December 24, a suicide bombing ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "LIVE: On 27 December 2007, Benazir Bhutto Addressed Rally At Liaquat Bagh | Capital Tv",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D8YsoNng9cRY&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3hx66jz2rA9o1Q-0WZYdwl",
-  "time": "2026-12-27T14:48:05+00:00",
-  "brief": "BNP Office Attacked | 03 PM News Headlines | 27 Dec 2026. SAMAA TV. New ... Suicide Attack | Dunya Meher Bokhari kay Sath. Dunya News. New. 21K views.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pakistan's Khyber Pakhtunkhwa records 60 percent increase in police killings in 2026",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.pk/pakistan/pakistans-khyber-pakhtunkhwa-records-60-percent-increase-in-police-killings-in-2026-3011205&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1IV_Sx6RtA2mAW-aU_otZQ",
-  "time": "2026-12-27T14:46:12+00:00",
-  "brief": "The report added that 17 suicide attacks were reported in 2026, stressing that timely action by CTD and police resulted in eight suicide bombers being ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
