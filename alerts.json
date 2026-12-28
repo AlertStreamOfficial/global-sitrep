@@ -1,5 +1,88 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Why has the US struck Cuba and what do we know so far?",
+  "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-28T13:10:17+00:00",
+  "brief": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Chile",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104333",
+  "time": "2026-12-28T13:06:47+00:00",
+  "brief": "On 25/12/2026, a flood started in Chile, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 750 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Chile",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Brazil",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332",
+  "time": "2026-12-28T13:06:12+00:00",
+  "brief": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: Lives on the line as health funding falls short across the Eastern Mediterranean Region",
+  "url": "https://reliefweb.int/report/yemen/lives-line-health-funding-falls-short-across-eastern-mediterranean-region",
+  "time": "2026-12-28T13:06:07+00:00",
+  "brief": "Countries: Yemen, Afghanistan, Lebanon, Somalia, Sudan, Syrian Arab Republic Source: World Health Organization 28 December 2026, Cairo, Egypt — As 2026 draws to a close, a deepening funding crisis across the Eastern Mediterranean Region is forcing health services to close,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "The slow death of media freedom in Pakistan",
+  "url": "https://www.aljazeera.com/opinions/2026/12/28/the-slow-death-of-media-freedom-in-pakistan?traffic_source=rss",
+  "time": "2026-12-28T13:01:22+00:00",
+  "brief": "Growing censorship is stifling Pakistan’s media and hurting its democracy.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République démocratique du Congo - Présence opérationnelle des acteurs de la réponse humanitaire dans les zones affectées par la MVE - au 30 septembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-30-septembre-2026",
+  "time": "2026-12-28T13:00:57+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "gdacs",
   "title": "Green flood alert in Malaysia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331",
@@ -11,6 +94,20 @@
    "REGIONAL"
   ],
   "country": "Malaysia",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Thailand: MMC 4Mi Infographic – Protection risks of Rohingya in Southeast Asia (December 2026)",
+  "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-protection-risks-rohingya-southeast-asia-december-2026",
+  "time": "2026-12-28T12:30:22+00:00",
+  "brief": "Countries: Thailand, Indonesia, Malaysia, Myanmar Source: Mixed Migration Centre Please refer to the attached Infographic. Highlights On the journey 83% of respondents named at least one dangerous location. The Andaman Sea was the most dangerous part of the journey. Respondents…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Thailand",
   "region": "Asia"
  },
  {
@@ -27,18 +124,32 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "Why has the US struck Cuba and what do we know so far?",
-  "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-28T12:28:29+00:00",
-  "brief": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+  "feed": "reliefweb",
+  "title": "Thailand: MMC 4Mi Infographic – Access to assistance for Rohingya refugees in Southeast Asia (December 2026)",
+  "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-access-assistance-rohingya-refugees-southeast-asia-december-2026",
+  "time": "2026-12-28T12:27:41+00:00",
+  "brief": "Countries: Thailand, Malaysia, Myanmar Source: Mixed Migration Centre Please refer to the attached Infographic. Highlights On the journey 59% of respondents named a location on their journey where they needed assistance and did not receive it. Food (66%), water (59%) and medical…",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": "United States",
-  "region": "North America"
+  "country": "Thailand",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: Compte rendu de la réunion mensuelle du mois de décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/compte-rendu-de-la-reunion-mensuelle-du-mois-de-decembre-2026",
+  "time": "2026-12-28T12:26:15+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: Nutrition Cluster, UN Children's Fund Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -52,6 +163,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Smuggling risks and realities along the Eastern Route to Yemen (December 2026)",
+  "url": "https://reliefweb.int/report/yemen/smuggling-risks-and-realities-along-eastern-route-yemen-december-2026",
+  "time": "2026-12-28T12:20:27+00:00",
+  "brief": "Country: Yemen Source: Mixed Migration Centre Please refer to the attached Infographic. Highlights Why do refugees and migrants travel through Yemen? 97% intended to continue their journey from Yemen and 99% named a destination in the Gulf. Of those moving on, 76% were heading…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: MMC 4Mi Snapshot – Afghans in Malaysia and Thailand: Migration drivers, protection risks and assistance needs (December 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/mmc-4mi-snapshot-afghans-malaysia-and-thailand-migration-drivers-protection-risks-and-assistance-needs-december-2026",
+  "time": "2026-12-28T12:16:57+00:00",
+  "brief": "Countries: Afghanistan, Malaysia, Thailand Source: Mixed Migration Centre Please refer to the attached Infographic. This snapshot examines why Afghans migrate to Malaysia and Thailand, the risks they face on the journey and after arrival, and the assistance they need. It also…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: SitRep – Réponse nutritionnelle à la maladie à virus Ebola (MVE) | novembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/sitrep-reponse-nutritionnelle-la-maladie-virus-ebola-mve-novembre-2026",
+  "time": "2026-12-28T12:13:43+00:00",
+  "brief": "Country: Democratic Republic of the Congo Sources: Nutrition Cluster, UN Children's Fund Please refer to the attached file. HIGHLIGHTS •32 ZS sans appui CTE/CT, dont toutes celles du Haut-Uélé, de la Tshopo et du Bas-Uélé. •12 426 cas confirmés, 6 122 décès et 69 ZS affectées…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -78,6 +231,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Crop Monitor Special Report: El Niño 2026-2027: Regional Outlooks, October 16, 2026",
+  "url": "https://reliefweb.int/report/world/crop-monitor-special-report-el-nino-2026-2027-regional-outlooks-october-16-2026",
+  "time": "2026-12-28T12:04:40+00:00",
+  "brief": "Country: World Source: GEOGLAM Crop Monitor Please refer to the attached file. Highlights El Niño is present, continuing to strengthen, and is forecast to persist through April 2027. The current event is forecast to peak between October and December as a very strong event, often…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "gdacs",
@@ -195,7 +362,7 @@
   "title": "World reacts to US military attack on Cuba",
   "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
   "time": "2026-12-28T11:43:04+00:00",
-  "brief": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+  "brief": "Several officials condemn US strikes as a violation of international law and an attack on Cuba's sovereignty.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -219,6 +386,20 @@
   "region": "Europe"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Rwanda Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/rwanda/wfp-rwanda-country-brief-december-2026",
+  "time": "2026-12-28T11:29:08+00:00",
+  "brief": "Country: Rwanda Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Rwanda",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Bernie Sanders calls for urgent guardrails on AI",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
@@ -231,6 +412,146 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Migration, Displacement and Planned Relocation Related to Climate Change in Brazil [EN/PT]",
+  "url": "https://reliefweb.int/report/brazil/migration-displacement-and-planned-relocation-related-climate-change-brazil-enpt",
+  "time": "2026-12-28T11:23:53+00:00",
+  "brief": "Country: Brazil Source: International Organization for Migration Please refer to the attached files. This publication, developed through a partnership between IOM and Rede Clima, brings together Brazilian research on human mobility related to climate change. It provides an…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Regional Migration Governance in the Middle East and North Africa: Mapping report 2025",
+  "url": "https://reliefweb.int/report/world/regional-migration-governance-middle-east-and-north-africa-mapping-report-2025",
+  "time": "2026-12-28T11:19:59+00:00",
+  "brief": "Country: World Source: International Organization for Migration Please refer to the attached file. The Regional Migration Governance in the Middle East and North Africa (MENA) Mapping Report provides the first comprehensive overview of the regional migration governance…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Nearly US$1 million in new funding to strengthen protection for 16,100 refugees and host community members in Uganda",
+  "url": "https://reliefweb.int/report/uganda/nearly-us1-million-new-funding-strengthen-protection-16100-refugees-and-host-community-members-uganda",
+  "time": "2026-12-28T11:17:56+00:00",
+  "brief": "Countries: Uganda, Democratic Republic of the Congo, South Sudan Source: Danish Refugee Council Kampala, 18 December 2026 – More than 16,000 refugees and vulnerable host community members in Uganda's West Nile region are expected to benefit from protection services and essential…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WHO supports national emergency medical teams to deliver lifesaving care across three governorates in Yemen",
+  "url": "https://reliefweb.int/report/yemen/who-supports-national-emergency-medical-teams-deliver-lifesaving-care-across-three-governorates-yemen",
+  "time": "2026-12-28T11:09:07+00:00",
+  "brief": "Country: Yemen Source: World Health Organization Nine deployments, three governorates: WHO supportslifesaving care in Yemen 23 December 2026, Aden, Yemen – The World Health Organization (WHO) is supporting Yemen’s national emergency medical teams expand access to lifesaving…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WHO refocuses polio support as Nigeria faces funding constraints",
+  "url": "https://reliefweb.int/report/nigeria/who-refocuses-polio-support-nigeria-faces-funding-constraints",
+  "time": "2026-12-28T11:05:32+00:00",
+  "brief": "Country: Nigeria Source: World Health Organization Abuja – The World Health Organization (WHO) is refocusing its polio eradication support in Nigeria to strengthen government leadership, protect essential vaccination and disease surveillance services, and sustain progress amid…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNHCR CORE Situation d'urgence au Tchad - Mise à jour des arrivées du Soudan 27 dec. 2026",
+  "url": "https://reliefweb.int/report/chad/unhcr-core-situation-durgence-au-tchad-mise-jour-des-arrivees-du-soudan-27-dec-2026",
+  "time": "2026-12-28T11:03:54+00:00",
+  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNHCR CORE Emergency Situation in Chad - Update on arrivals from Sudan (27 Dec 2026)",
+  "url": "https://reliefweb.int/report/chad/unhcr-core-emergency-situation-chad-update-arrivals-sudan-27-dec-2026",
+  "time": "2026-12-28T11:03:42+00:00",
+  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Partnering with Pakistan to save children facing severe acute malnutrition",
+  "url": "https://reliefweb.int/report/pakistan/partnering-pakistan-save-children-facing-severe-acute-malnutrition",
+  "time": "2026-12-28T11:03:27+00:00",
+  "brief": "Country: Pakistan Source: World Health Organization 23 December 2026, Islamabad – Zubaida's seven-month-old son, Muhammad, was acutely malnourished and suffering from a fever when they visited the hospital. He received life-saving care and therapeutic food at the Nutrition…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNHCR Situation d'urgence au Tchad - Mise à jour des arrivées du Soudan (28 déc. 2026)",
+  "url": "https://reliefweb.int/report/chad/unhcr-situation-durgence-au-tchad-mise-jour-des-arrivees-du-soudan-28-dec-2026",
+  "time": "2026-12-28T11:03:17+00:00",
+  "brief": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Chad",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Routes Monitor Key Updates - December 2026",
+  "url": "https://reliefweb.int/report/world/routes-monitor-key-updates-december-2026",
+  "time": "2026-12-28T11:03:09+00:00",
+  "brief": "Countries: World, Algeria, Bangladesh, Eritrea, Italy, Malaysia, Myanmar, Spain Source: UN High Commissioner for Refugees Please refer to the attached file. NEW FEATURES Find route reports in one place. The Routes Monitor now has a central report list under About → Resources .…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Algeria",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1076,19 +1397,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Residents flee flooded homes in Paraguay as river rises to a record level",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
-  "time": "2026-12-28T06:31:39+00:00",
-  "brief": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Paraguay",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "Plot to kill Sheikh Hasina at Petrapole border? West Bengal Police arrest three suspects",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theweek.in/news/india/2026/12/28/plot-to-kill-sheikh-hasina-at-petrapole-border-west-bengal-police-arrest-three-suspects.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2HGCY7E9mO11aAllNRFTPO",
@@ -1843,7 +2151,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034762",
   "time": "2026-12-27T16:00:37+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2232,20 +2540,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034746",
-  "time": "2026-12-25T16:00:33+00:00",
-  "brief": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -2610,20 +2904,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
-  "time": "2026-12-23T16:00:47+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "thn",
