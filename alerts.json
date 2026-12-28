@@ -1,5 +1,46 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Israeli air strike interrupts live report in eastern Lebanon",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+  "time": "2026-12-28T07:12:14+00:00",
+  "brief": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+  "time": "2026-12-28T07:11:29+00:00",
+  "brief": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Glimmer of hope for Manchester United amid fan protests",
+  "url": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
+  "time": "2026-12-28T07:10:07+00:00",
+  "brief": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -78,6 +119,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Bombing at funeral in Pakistan killed at least 19, say police | The National",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenational.com.pg/bombing-at-funeral-in-pakistan-killed-at-least-19-say-police/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2ls3sfAALri61p3srlngKJ",
+  "time": "2026-12-28T05:39:46+00:00",
+  "brief": "ISLAMABAD: A suspected suicide bombing at a funeral in the Khyber ... The separatists carried out a major attack on a copper and gold mining project in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -400,7 +454,7 @@
   "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
   "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
   "time": "2026-12-28T03:36:30+00:00",
-  "brief": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal.",
+  "brief": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal.",
   "ai_summary": "",
   "tags": [
    "SURGE"
@@ -1234,20 +1288,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-  "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-  "time": "2026-12-27T20:45:19+00:00",
-  "brief": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "19 Years After Benazir Bhutto's Assassination, Who Ordered Her Killing Remains a Mystery",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://themedialine.org/by-region/pakistan/19-years-after-benazir-bhuttos-assassination-who-ordered-her-killing-remains-a-mystery/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0CamyaujOjTIohwfUOJEcJ",
@@ -1297,19 +1337,6 @@
    "TERRORISM"
   ],
   "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-  "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-  "time": "2026-12-27T20:37:26+00:00",
-  "brief": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Yemen",
   "region": "Middle East"
  },
  {
@@ -1389,20 +1416,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Can Iraq’s PM bring armed factions under government control?",
-  "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-  "time": "2026-12-27T19:53:49+00:00",
-  "brief": "He has pledged to end their activities within six months.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -1981,19 +1994,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pakistan's Khyber Pakhtunkhwa Records 1740 Terror Incidents, 549 Deaths In 2026",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://wenewsenglish.com/pakistans-khyber-pakhtunkhwa-records-1740-terror-incidents-549-deaths-in-2026/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0FyiHDn2hqUNmiYfK-hTwR",
-  "time": "2026-12-27T13:17:26+00:00",
-  "brief": "The province recorded 17 suicide attacks and 187 incidents involving improvised explosive devices (IEDs) and other bomb blasts during the reporting ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "gdacs",
