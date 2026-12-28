@@ -14,6 +14,19 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+  "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+  "time": "2026-12-28T14:25:55+00:00",
+  "brief": "In 2026, civilians across Ukraine bore the brunt of intensifying attacks amid mounting economic woes.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Why has the US struck Cuba and what do we know so far?",
   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
@@ -26,6 +39,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Sikh temple shooting in California leaves multiple injured",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+  "time": "2026-12-28T14:19:38+00:00",
+  "brief": "Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -53,6 +79,19 @@
   ],
   "country": "Burkina Faso",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
+  "time": "2026-12-28T14:11:25+00:00",
+  "brief": "Protesters used an excavator to demolish an Awami League office in Bangladesh’s capital, Dhaka.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -881,13 +920,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+  "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
   "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
   "time": "2026-12-28T11:53:44+00:00",
-  "brief": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+  "brief": "Israel continues to attack the strip despite the 'ceasefire' as fuel shortages shut off generators at two hospitals.",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "CONFLICT"
   ],
   "country": "Israel",
   "region": "Middle East"
@@ -1368,47 +1408,6 @@
   ],
   "country": "Fiji",
   "region": "Oceania"
- },
- {
-  "feed": "aj-all",
-  "title": "Why Netanyahu needs chaos",
-  "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
-  "time": "2026-12-28T07:21:08+00:00",
-  "brief": "The goal is to bring down the new government but not hold new elections.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-  "time": "2026-12-28T07:20:59+00:00",
-  "brief": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-  "time": "2026-12-28T07:15:58+00:00",
-  "brief": "US fighter jets pound Havana port and military site with 32 strikes as condemnation pours in from around the world.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
