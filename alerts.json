@@ -1,5 +1,47 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "CAR: RCA_Analyse_Alertes_Janvier_Novembre_2026_Finale",
+  "url": "https://reliefweb.int/report/central-african-republic/rcaanalysealertesjanviernovembre2026finale",
+  "time": "2026-12-28T07:53:39+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Du 1er janvier au 30 novembre 2026, OCHA a recensé en République centrafricaine (RCA) 81 alertes validées à la suite de chocs ayant touché 92 467…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "CAR: Note_methodologique_Alertes_RCA_2026",
+  "url": "https://reliefweb.int/report/central-african-republic/notemethodologiquealertesrca2026",
+  "time": "2026-12-28T07:51:57+00:00",
+  "brief": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Analyse des besoins humanitaires liés aux chocs Quels besoins le choc a-t-il créés ou aggravés, où et pour qui ? L’analyse rapproche les alertes,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
+  "time": "2026-12-28T07:25:32+00:00",
+  "brief": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Fiji",
+  "region": "Oceania"
+ },
+ {
   "feed": "aj-all",
   "title": "Why Netanyahu needs chaos",
   "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
@@ -542,34 +584,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: El CICR llama a que se protejan las instalaciones de salud en un contexto de tensión para los hospitales a causa de las hostilidades",
-  "url": "https://reliefweb.int/report/yemen/yemen-el-cicr-llama-que-se-protejan-las-instalaciones-de-salud-en-un-contexto-de-tension-para-los-hospitales-causa-de-las-hostilidades",
-  "time": "2026-12-28T03:22:18+00:00",
-  "brief": "Country: Yemen Source: International Committee of the Red Cross Saná, Yemen (CICR) – En las últimas semanas, las instalaciones médicas, las ambulancias y los trabajadores de la salud en varias partes de Yemen se han visto afectados por una serie de incidentes de efectos…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Alertes de maladies épidémiques et émergentes en Océanie le 22 décembre 2026",
-  "url": "https://reliefweb.int/map/world/alertes-de-maladies-epidemiques-et-emergentes-en-oceanie-le-22-decembre-2026",
-  "time": "2026-12-28T03:13:54+00:00",
-  "brief": "Countries: World, American Samoa, Australia, French Polynesia (France), Germany, Guam, Kiribati, Marshall Islands, Micronesia (Federated States of), New Caledonia (France), New Zealand, Papua New Guinea, Samoa, Tonga, Vanuatu, Wallis and Futuna (France) Source: Pacific Community…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Samoa",
-  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -2417,20 +2431,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747",
-  "time": "2026-12-25T16:01:27+00:00",
-  "brief": "On 19/12/2026, a forest fire started in Central African Republic, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
