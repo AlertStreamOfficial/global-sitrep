@@ -1,6 +1,76 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Haiti: Haïti : l'ONU débloque 7,5 millions de dollars pour les personnes qui fuient Carrefour, celles qui y restent et les communautés d'accueil du sud d'Haïti",
+  "url": "https://reliefweb.int/report/haiti/haiti-lonu-debloque-75-millions-de-dollars-pour-les-personnes-qui-fuient-carrefour-celles-qui-y-restent-et-les-communautes-daccueil-du-sud-dhaiti",
+  "time": "2026-12-28T13:40:05+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, 28 décembre 2026 - Le Fonds humanitaire pour Haïti (HHF) a alloué 7,5 millions de dollars américains pour fournir une aide vitale urgente aux…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Haiti: UN releases $7.5 million for people fleeing and remaining in Carrefour and host communities in southern Haiti",
+  "url": "https://reliefweb.int/report/haiti/haiti-un-releases-75-million-people-fleeing-and-remaining-carrefour-and-host-communities-southern-haiti",
+  "time": "2026-12-28T13:37:34+00:00",
+  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, 28 December 2026 - The Haiti Humanitarian Fund (HHF) has allocated US$7.5 million to deliver urgent live-saving assistance to people affected by…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Honduras",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104336",
+  "time": "2026-12-28T13:37:18+00:00",
+  "brief": "On 25/12/2026, a flood started in Honduras, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 6 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Honduras",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Canada",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335",
+  "time": "2026-12-28T13:37:06+00:00",
+  "brief": "On 24/12/2026, a flood started in Canada, lasting until 26/12/2026 (last update). The flood caused 0 deaths and 91 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Canada",
+  "region": "North America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Uruguay",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104334",
+  "time": "2026-12-28T13:36:50+00:00",
+  "brief": "On 25/12/2026, a flood started in Uruguay, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 276 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Uruguay",
+  "region": "South America"
+ },
+ {
+  "feed": "reliefweb",
   "title": "CAR: In the Yadé region, community violence reduction supports economic reintegration and local reconstruction",
   "url": "https://reliefweb.int/report/central-african-republic/yade-region-community-violence-reduction-supports-economic-reintegration-and-local-reconstruction",
   "time": "2026-12-28T13:34:45+00:00",
@@ -11,20 +81,6 @@
    "REGIONAL"
   ],
   "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
-  "url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
-  "time": "2026-12-28T13:33:10+00:00",
-  "brief": "The ​24-team Africa Cup of Nations is scheduled ⁠⁠to kick off in June, with fixtures in Kenya, Tanzania and Uganda.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Kenya",
   "region": "Africa"
  },
  {
@@ -204,6 +260,20 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UAE: From Abu Dhabi to the world: advancing water security through disaster resilience",
+  "url": "https://reliefweb.int/report/united-arab-emirates/abu-dhabi-world-advancing-water-security-through-disaster-resilience",
+  "time": "2026-12-28T13:03:09+00:00",
+  "brief": "Countries: United Arab Emirates, China, Egypt, Japan, Senegal, Syrian Arab Republic Source: UN Office for Disaster Risk Reduction The 2026 United Nations Water Conference underscores the importance of disaster risk reduction in securing a safer, more resilient, and water-secure…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "United Arab Emirates",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -645,62 +715,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Lebanon Situation Analysis: (07/12/2026 - 13/12/2026)",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-07122026-13122026",
-  "time": "2026-12-28T12:03:25+00:00",
-  "brief": "Country: Lebanon Source: Data Friendly Space Please refer to the attached file. Executive Summary This Lebanon SituationHub report provides comprehensive situational analysis and actionable intelligence for humanitarian decision-makers responding to the ongoing crisis in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Lebanon Situation Analysis: (23/11/2026 - 29/11/2026)",
-  "url": "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-23112026-29112026",
-  "time": "2026-12-28T12:03:20+00:00",
-  "brief": "Country: Lebanon Source: Data Friendly Space Please refer to the attached file. Executive Summary This Lebanon SituationHub report provides comprehensive situational analysis and actionable intelligence for humanitarian decision-makers responding to the ongoing crisis in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Myanmar Situation Analysis: (14/12/2026 - 20/12/2026)",
-  "url": "https://reliefweb.int/report/myanmar/myanmar-situation-analysis-14122026-20122026",
-  "time": "2026-12-28T12:03:14+00:00",
-  "brief": "Country: Myanmar Source: Data Friendly Space Please refer to the attached file. Executive Summary Myanmar faces a protracted humanitarian emergency characterized by widespread displacement, ongoing armed conflict, severe economic deterioration, and compounding natural disasters.…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Myanmar",
-  "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034765",
-  "time": "2026-12-28T12:02:23+00:00",
-  "brief": "On 21/12/2026, a forest fire started in Central African Republic, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1395,6 +1409,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli air strike interrupts live report in eastern Lebanon",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+  "time": "2026-12-28T07:12:14+00:00",
+  "brief": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2500,20 +2528,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
-  "time": "2026-12-25T20:00:44+00:00",
-  "brief": "On 22/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Brazil",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034748",
   "time": "2026-12-25T20:00:24+00:00",
@@ -2577,20 +2591,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
-  "time": "2026-12-25T12:00:31+00:00",
-  "brief": "On 21/12/2026, a forest fire started in Central African Republic, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "thn",
