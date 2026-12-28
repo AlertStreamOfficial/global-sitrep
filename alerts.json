@@ -531,6 +531,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "ga-terror",
+  "title": "SBU Says It Foiled Over 400 Sabotage, Terrorist Plots - Kyiv Post",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kyivpost.com/post/94064&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0vRrn0MRwXec1OEi5Hw1uF",
+  "time": "2026-12-27T19:56:49+00:00",
+  "brief": "The Security Service of Ukraine (SBU) has thwarted more than 400 acts of sabotage and terrorism since Russia's full-scale invasion in 2022, ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Can Iraq’s PM bring armed factions under government control?",
   "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
@@ -1442,19 +1455,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "PTI Accused of Promoting Terrorism and Extremism | Breaking News - YouTube",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dy77PDMzZY9c&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0-bHevanaiju6-Fuuzp32M",
-  "time": "2026-12-27T15:11:50+00:00",
-  "brief": "... Terrorism #Extremism #PakistanPolitics #PoliticalNews #PakistanNews #DawnNews Dawn News TV is one of the leading news channels in Pakistan ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
@@ -1750,6 +1750,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "UNHCR Afghanistan: Monthly Protection Update (As of November 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/unhcr-afghanistan-monthly-protection-update-november-2026",
+  "time": "2026-12-27T04:03:09+00:00",
+  "brief": "Countries: Afghanistan, Iran (Islamic Republic of), Pakistan, Tajikistan, Turkmenistan, Uzbekistan Source: UN High Commissioner for Refugees Please refer to the attached file. This monthly protection update for Afghanistan provides a comprehensive overview of UNHCR’s different…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -2340,6 +2354,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "Burundi : Afflux de personnes en provenance de l'est de la RD Congo (au 23 décembre 2026)",
+  "url": "https://reliefweb.int/report/burundi/burundi-afflux-de-personnes-en-provenance-de-lest-de-la-rd-congo-au-23-decembre-2026",
+  "time": "2026-12-25T14:03:09+00:00",
+  "brief": "Countries: Burundi, Democratic Republic of the Congo Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burundi",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
   "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
   "time": "2026-12-25T13:35:03+00:00",
@@ -2541,34 +2569,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 31, Data as of 13 December 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-31-data-13-december-2026",
-  "time": "2026-12-24T23:03:06+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Please refer to the attached file. Event description The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues, with high and sustained level of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti : violence and displacement in Carrefour and Port-au-Prince communes - Situation report no. 1 (as of 19 december 2026)",
-  "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-1-19-december-2026",
-  "time": "2026-12-24T22:19:23+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. About 30,421 people have been displaced in Carrefour and Port-au-Prince since 30 November, according to the International Organization for Migration (IOM). More than…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bleeping",
