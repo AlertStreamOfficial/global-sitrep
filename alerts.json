@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+  "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "time": "2026-12-28T05:46:55+00:00",
+  "brief": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory,…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Red rebellion: Fans protest as United climb off bottom of table",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
@@ -521,7 +534,7 @@
   "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
   "time": "2026-12-28T02:00:39+00:00",
-  "brief": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
+  "brief": "Authorities say the ousted PM, who faces death sentence, will be immediately arrested if she returns.",
   "ai_summary": "",
   "tags": [
    "SURGE"
@@ -2942,19 +2955,6 @@
   "time": "2026-12-23T12:16:48+00:00",
   "brief": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to…",
   "ai_summary": "The Linux kernel project announced 548 CVEs in a single day, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read k",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-  "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-  "time": "2026-12-23T12:09:21+00:00",
-  "brief": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional…",
-  "ai_summary": "Redis said yesterday that credentials exposed in last week's breach of its development systems were used to gain unauthorized access. The company has restricted the access it found, continues to see attempts to use the exposed credentials, and has identified no additional access.",
   "tags": [
    "CYBER"
   ],
