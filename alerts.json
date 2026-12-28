@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "World reacts to US military attack on Cuba",
+  "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+  "time": "2026-12-28T11:43:04+00:00",
+  "brief": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Why has the US struck Cuba and what do we know so far?",
   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
@@ -12,6 +26,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Who is Radomir Saicic, Serbia’s new president?",
+  "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+  "time": "2026-12-28T11:40:55+00:00",
+  "brief": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Serbia",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -1005,14 +1033,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "US strikes Cuba live: Trump announces Havana port attacks",
+  "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
   "time": "2026-12-28T07:15:58+00:00",
-  "brief": "US President Donald Trump has said the United States launched a strike against Cuba.",
+  "brief": "US fighter jets pound Havana port and military site with 32 strikes as condemnation pours in from around the world.",
   "ai_summary": "",
   "tags": [
    "SURGE",
-   "POLITICS"
+   "CONFLICT"
   ],
   "country": "United States",
   "region": "North America"
@@ -1048,11 +1076,10 @@
   "title": "US launches strike against Cuba, Trump says",
   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
   "time": "2026-12-28T07:14:26+00:00",
-  "brief": "US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana.",
+  "brief": "Cuban President Miguel Diaz-Canel says assault wounded one person as gov't says 'aggression violates international law'.",
   "ai_summary": "",
   "tags": [
    "SURGE",
-   "CONFLICT",
    "POLITICS"
   ],
   "country": "United States",
@@ -1405,38 +1432,11 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Japan executes two death-row inmates",
-  "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
-  "time": "2026-12-28T03:41:31+00:00",
-  "brief": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Japan",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-28T03:37:58+00:00",
   "brief": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Singapore",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-  "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-  "time": "2026-12-28T03:36:30+00:00",
-  "brief": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal.",
   "ai_summary": "",
   "tags": [
    "SURGE"
