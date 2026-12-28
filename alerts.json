@@ -1,5 +1,75 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034765",
+  "time": "2026-12-28T08:02:32+00:00",
+  "brief": "On 21/12/2026, a forest fire started in Central African Republic, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034767",
+  "time": "2026-12-28T08:02:25+00:00",
+  "brief": "On 22/12/2026, a forest fire started in Côte d'Ivoire, Burkina Faso, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034769",
+  "time": "2026-12-28T08:01:13+00:00",
+  "brief": "On 24/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
+  "time": "2026-12-28T08:00:55+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034768",
+  "time": "2026-12-28T08:00:33+00:00",
+  "brief": "On 25/12/2026, a forest fire started in South Sudan, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "CAR: RCA_Analyse_Alertes_Janvier_Novembre_2026_Finale",
   "url": "https://reliefweb.int/report/central-african-republic/rcaanalysealertesjanviernovembre2026finale",
@@ -959,20 +1029,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034765",
-  "time": "2026-12-28T00:02:13+00:00",
-  "brief": "On 21/12/2026, a forest fire started in Central African Republic, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Israel pounds Lebanon's Bekaa after killing top Hezbollah commander - Al Jazeera",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0pAuSzsrWDl3LtgaB9TSFG",
@@ -997,34 +1053,6 @@
   ],
   "country": "Palestine",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034767",
-  "time": "2026-12-28T00:01:30+00:00",
-  "brief": "On 22/12/2026, a forest fire started in Côte d'Ivoire, Burkina Faso, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Côte d'Ivoire",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
-  "time": "2026-12-28T00:00:46+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "aj-all",
@@ -2013,20 +2041,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034758",
-  "time": "2026-12-27T12:02:07+00:00",
-  "brief": "On 20/12/2026, a forest fire started in Central African Republic, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
@@ -2881,20 +2895,6 @@
    "REGIONAL"
   ],
   "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
-  "time": "2026-12-23T16:00:38+00:00",
-  "brief": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
   "region": "Africa"
  },
  {
