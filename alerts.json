@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-  "time": "2026-12-28T14:55:28+00:00",
-  "brief": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
   "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
@@ -1408,6 +1394,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Basketball court set on fire by flares during Turkish women’s cup final",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+  "time": "2026-12-28T09:41:47+00:00",
+  "brief": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Turkey",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
