@@ -1,5 +1,103 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Colombia: Reporte Plan de Respuesta a Necesidades Humanitarias HNRP 2026 en el Sistema 5W entre enero y noviembre de 2026",
+  "url": "https://reliefweb.int/report/colombia/colombia-reporte-plan-de-respuesta-necesidades-humanitarias-hnrp-2026-en-el-sistema-5w-entre-enero-y-noviembre-de-2026",
+  "time": "2026-12-28T20:03:47+00:00",
+  "brief": "Country: Colombia Sources: El Equipo Humanitario País Colombia, Grupo Interagencial sobre Flujos Migratorios Mixtos, R4V, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. En lo corrido de 2026, socios humanitarios han estado…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Colombia",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034774",
+  "time": "2026-12-28T20:02:04+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ghana",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034778",
+  "time": "2026-12-28T20:01:55+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Ghana, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ghana",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034777",
+  "time": "2026-12-28T20:01:25+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Côte d'Ivoire, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
+  "time": "2026-12-28T20:01:20+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+  "time": "2026-12-28T20:01:02+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
+  "time": "2026-12-28T20:00:21+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bleeping",
   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
@@ -11,19 +109,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-  "time": "2026-12-28T19:57:42+00:00",
-  "brief": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -50,6 +135,19 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Pres. Tinubu Describes Boko Haram Attack In Chad As Senseless Act of Terrorism",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DyBYV7xjvtzQ&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0RrthAW4DfQ6HbqS6Vkm53",
+  "time": "2026-12-28T19:26:37+00:00",
+  "brief": "President Bola Tinubu extends his condolences to Chad following the Boko Haram attack , describing the incident as a senseless act of terrorism .",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Chad",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -542,6 +640,19 @@
   "region": "North America"
  },
  {
+  "feed": "ga-terror",
+  "title": "Trump attacks Cuba to escape the humiliation of defeat in Iran - Middle East Monitor",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.middleeastmonitor.com/20261228-trump-attacks-cuba-to-escape-the-humiliation-of-defeat-in-iran/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1lEyiBsLwC9Yi8LGCyaLYb",
+  "time": "2026-12-28T16:54:56+00:00",
+  "brief": "In the early hours of 28 December, US military aircraft violated Cuban sovereignty and bombed facilities in Havana. The terrorist attack injured ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "aj-all",
   "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
   "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
@@ -808,34 +919,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034767",
-  "time": "2026-12-28T16:01:49+00:00",
-  "brief": "On 22/12/2026, a forest fire started in Côte d'Ivoire, Burkina Faso, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Côte d'Ivoire",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034774",
-  "time": "2026-12-28T16:01:11+00:00",
-  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Benin, Nigeria Launch Joint Border Patrols to Stop Terror Spread - Africa Defense Forum",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://adf-magazine.com/2026/12/benin-nigeria-launch-joint-border-patrols-to-stop-terror-spread/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3d8AQlk3cyK_oEeofWDusZ",
@@ -850,20 +933,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
-  "time": "2026-12-28T16:00:46+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034773",
   "time": "2026-12-28T16:00:39+00:00",
@@ -875,20 +944,6 @@
   ],
   "country": "Ethiopia",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
-  "time": "2026-12-28T16:00:28+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -1419,6 +1474,19 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Sikh temple shooting in California leaves multiple injured",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+  "time": "2026-12-28T14:19:38+00:00",
+  "brief": "Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Why has the US launched an attack on Cuba?",
   "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
@@ -1459,19 +1527,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "The United States military launches strike on Cuba's Havana Shipyard - The Detroit News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.detroitnews.com/picture-gallery/news/world/2026/12/28/us-military-launches-precision-strike-against-cuba-world-reacts/93394834007/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2VOcs5DGVcq4HVQjnyU3ZI",
-  "time": "2026-12-28T14:18:23+00:00",
-  "brief": "The Cuban embassy in Berlin called the strike a \" terrorist attack \" and said the United States used \"false arguments to cynically depict Cuba as a ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
   "title": "Explosion in illegal coal mine in Meghalaya, U.S. restriction on chip exports and more",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehindu.com/news/explosion-in-illegal-coal-mine-in-meghalaya-us-restriction-on-chip-exports-and-more-the-week-in-5-charts/article71858433.ece&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0vgr1XXSs6oSiaKtWxGtZO",
   "time": "2026-12-28T14:17:55+00:00",
@@ -1496,19 +1551,6 @@
   ],
   "country": "Burkina Faso",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "SBU prevents over 150 Russian terror attacks and sabotage plots in 2026",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.nv.ua/nation/sbu-says-it-has-prevented-over-400-russian-terror-attacks-and-sabotage-plots-since-2023-50671462.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw141ghfb65Pb10Wwp1GFais",
-  "time": "2026-12-28T14:10:33+00:00",
-  "brief": "Ukraine's SBU said it stopped over 400 terror attacks ... Tags: terror attack Russian sabotage Ukraine SBU SBU counterintelligence operation Oleksandr ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -1862,20 +1904,6 @@
   "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-protection-risks-rohingya-southeast-asia-december-2026",
   "time": "2026-12-28T12:30:22+00:00",
   "brief": "Countries: Thailand, Indonesia, Malaysia, Myanmar Source: Mixed Migration Centre Please refer to the attached Infographic. Highlights On the journey 83% of respondents named at least one dangerous location. The Andaman Sea was the most dangerous part of the journey. Respondents…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Thailand",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Thailand: MMC 4Mi Infographic – Access to assistance for Rohingya refugees in Southeast Asia (December 2026)",
-  "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-access-assistance-rohingya-refugees-southeast-asia-december-2026",
-  "time": "2026-12-28T12:27:41+00:00",
-  "brief": "Countries: Thailand, Malaysia, Myanmar Source: Mixed Migration Centre Please refer to the attached Infographic. Highlights On the journey 59% of respondents named a location on their journey where they needed assistance and did not receive it. Food (66%), water (59%) and medical…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -2793,20 +2821,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
-  "time": "2026-12-25T00:00:49+00:00",
-  "brief": "On 22/12/2026, a forest fire started in South Sudan, until 26/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Singapore healthcare data breach impacts 1.1 million people",
   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -2989,20 +3003,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
-  "time": "2026-12-22T08:20:34+00:00",
-  "brief": "From 22/12/2026 to 25/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "cisa",
