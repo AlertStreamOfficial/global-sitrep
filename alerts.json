@@ -26,6 +26,32 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+  "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+  "time": "2026-12-29T14:41:51+00:00",
+  "brief": "US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "South Africa beat England by 191 runs in second Test to level the series",
+  "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
+  "time": "2026-12-29T14:39:27+00:00",
+  "brief": "South Africa's fast-bowling duo of Anrich Nortje and Kagiso Rabada led South Africa to victory in Centurion.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "South Africa",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "One dead and five injured after California Sikh temple shooting",
   "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
@@ -49,62 +75,6 @@
    "SURGE"
   ],
   "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine: Humanitarian Response and Funding Snapshot (November 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-response-and-funding-snapshot-november-2026",
-  "time": "2026-12-29T14:24:22+00:00",
-  "brief": "Country: Ukraine Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Les porteurs de messages au cœur de la riposte à Ebola",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/les-porteurs-de-messages-au-coeur-de-la-riposte-ebola",
-  "time": "2026-12-29T14:15:26+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Résumé exécutif L’efficacité de la riposte à la 17e épidémie d’Ebola en RDC (République démocratique du Congo) repose sur deux conditions indissociables : la qualité des…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Trusted messengers at the heart of the Ebola response",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/trusted-messengers-heart-ebola-response",
-  "time": "2026-12-29T14:11:09+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Executive summary The effectiveness of the response to the 17th Ebola outbreak in the Democratic Republic of the Congo (DRC) depends on two closely linked factors: the quality of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Kenya: Moyale Emergency: Inter-Agency Education Rapid Assessment",
-  "url": "https://reliefweb.int/report/kenya/moyale-emergency-inter-agency-education-rapid-assessment",
-  "time": "2026-12-29T14:03:10+00:00",
-  "brief": "Countries: Kenya, Ethiopia Sources: Government of Kenya, UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Kenya",
   "region": "Africa"
  },
  {
@@ -161,76 +131,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
-  "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
-  "time": "2026-12-29T13:47:05+00:00",
-  "brief": "Countries: World, Nigeria, occupied Palestinian territory, Somalia, South Sudan, Sudan, Yemen Source: World Food Programme Please refer to the attached file. Key Messages • Acute food insecurity remained at very high levels in 2026, driven by conflict and insecurity, increasing…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Democratic Republic of the Congo: Comprehensive Food Security, Nutrition and Vulnerability Analysis (CFSVA) December 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-comprehensive-food-security-nutrition-and-vulnerability-analysis-cfsva-december-2026",
-  "time": "2026-12-29T13:42:46+00:00",
-  "brief": "Country: Democratic Republic of the Congo Sources: Government of the Democratic Republic of the Congo, World Food Programme Please refer to the attached file. The Democratic Republic of the Congo (DRC) is experiencing one of the most severe and protracted food crises in the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo: Analyse globale de la vulnérabilité, de la sécurité alimentaire et nutritionnelle (AGVSAN/CFSVA) Décembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-analyse-globale-de-la-vulnerabilite-de-la-securite-alimentaire-et-nutritionnelle-agvsancfsva-decembre-2026",
-  "time": "2026-12-29T13:35:33+00:00",
-  "brief": "Country: Democratic Republic of the Congo Sources: Government of the Democratic Republic of the Congo, World Food Programme Please refer to the attached file. La République démocratique du Congo (RDC) traverse l'une des crises alimentaires les plus graves et les plus durables au…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Weekly Mobility and Needs Monitoring (20 – 26 December 2026)",
-  "url": "https://reliefweb.int/report/yemen/yemen-weekly-mobility-and-needs-monitoring-20-26-december-2026",
-  "time": "2026-12-29T13:33:14+00:00",
-  "brief": "Country: Yemen Source: International Organization for Migration Please refer to the attached Infographic. The Mobility and Needs Monitoring (MNM) report provides weekly updates on newly recorded displacement and return movements across Yemen, examining origins, destinations,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Household Winter Preparedness in Khersonska Oblast | Ukraine",
-  "url": "https://reliefweb.int/report/ukraine/household-winter-preparedness-khersonska-oblast-ukraine",
-  "time": "2026-12-29T13:33:05+00:00",
-  "brief": "Country: Ukraine Source: REACH Initiative Please refer to the attached file. Introduction Residents of frontline areas of Khersonska Oblast are entering their fifth winter since the full-scale invasion, with damaged housing, frequent power outages and continued attacks on energy…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Gardaí outline new and emerging threats facing Ireland - RTE",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.rte.ie/news/2026-in-review/2026/1229/1604178-reynolds-crime-2026/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2Dg5cJFA_slKq_mq8yvpPX",
@@ -241,34 +141,6 @@
    "TERRORISM"
   ],
   "country": "Ireland",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Joint Monitor of Food Security and Nutrition Risks in Cambodia in the context of El Niño and Compounding Shocks - November 2026 | Published 15 Dec 2026 - Issue 2",
-  "url": "https://reliefweb.int/report/cambodia/joint-monitor-food-security-and-nutrition-risks-cambodia-context-el-nino-and-compounding-shocks-november-2026-published-15-dec-2026-issue-2",
-  "time": "2026-12-29T13:28:30+00:00",
-  "brief": "Country: Cambodia Sources: Food and Agriculture Organization of the United Nations, Government of Cambodia, World Food Programme Please refer to the attached file. In 2026–27 Cambodia faces compounding shocks: an El Niño expected to bring drought to crops, fisheries and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cambodia",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine: Homeowners Associations/OSBB Prioritisation Scorecard for Winter Group Cash Transfers (GCT) [EN/UK]",
-  "url": "https://reliefweb.int/report/ukraine/homeowners-associationsosbb-prioritisation-scorecard-winter-group-cash-transfers-gct-enuk",
-  "time": "2026-12-29T13:23:34+00:00",
-  "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached files. The Ukraine Cash Working Group (CWG) has developed an indicative prioritisation scorecard to support transparent, consistent and needs-based selection of homeowners’ associations (HOAs/OSBBs)…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
   "region": "Europe"
  },
  {
@@ -285,20 +157,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Data for Afghanistan: Needs & Monitoring — Provincial Urgency Index, November 2026",
-  "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-needs-monitoring-provincial-urgency-index-november-2026",
-  "time": "2026-12-29T13:07:27+00:00",
-  "brief": "Country: Afghanistan Source: Data for Afghanistan Please refer to the attached file. Summary: Per the latest Provincial Urgency Index for November 2026, the top 5 provinces in terms of urgency of needs and monitoring include Kandahar, Hilmand, Kabul, Nangarhar, and Herat. The…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Mozambique: At least 34 Christians reportedly killed in church attack claimed by Islamic State",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://orthodoxtimes.com/mozambique-at-least-34-christians-reportedly-killed-in-church-attack-claimed-by-islamic-state/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3GAnC8_Bx6r4CmvO_Z2862",
@@ -310,20 +168,6 @@
   ],
   "country": "Mozambique",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Data for Afghanistan: Afghanistan Food Prices & Food Insecurity Report — December 2026",
-  "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-afghanistan-food-prices-food-insecurity-report-december-2026",
-  "time": "2026-12-29T13:04:37+00:00",
-  "brief": "Country: Afghanistan Source: Data for Afghanistan Please refer to the attached file. Summary: • The median Flour Purchasing Power (FPP) is 9.4 kg of low-quality wheat flour for a day's unskilled wage. In total, 14 provinces fall below this median (midpoint), meaning workers…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -366,34 +210,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Sudan Market Monitor - December 2026",
-  "url": "https://reliefweb.int/report/sudan/wfp-sudan-market-monitor-december-2026",
-  "time": "2026-12-29T12:55:28+00:00",
-  "brief": "Country: Sudan Sources: Logistics Cluster, World Food Programme Please refer to the attached file. Market and Food Security Overview -(November 2026) For the third consecutive month, prices of most monitored food commodities in Sudan increased sharply in November 2026, reaching…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Palestine Flood 2026: DREF Operation - Appeal MDRPS016",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
-  "time": "2026-12-29T12:51:05+00:00",
-  "brief": "Country: occupied Palestinian territory Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event On the night of 16–17 December 2026, a winter storm with heavy rain and strong winds caused flooding and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "aj-all",
   "title": "What ties does Cuba have to Russia and China, and could they act?",
   "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
@@ -420,48 +236,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Cameroon: NWSW MSNA 2026 Child Protection Snapshot",
-  "url": "https://reliefweb.int/report/cameroon/cameroon-nwsw-msna-2026-child-protection-snapshot",
-  "time": "2026-12-29T12:43:45+00:00",
-  "brief": "Country: Cameroon Sources: Child Protection Area of Responsibility, IMPACT Initiatives, REACH Initiative, UN Children's Fund, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Overall Needs Protection : 76% of North West households…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cameroon",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP South Sudan Weekly Market Monitor (30 November–6 December 2026)",
-  "url": "https://reliefweb.int/report/south-sudan/wfp-south-sudan-weekly-market-monitor-30-november-6-december-2026",
-  "time": "2026-12-29T12:37:11+00:00",
-  "brief": "Country: South Sudan Source: World Food Programme Please refer to the attached file. KEY MESSAGES • Food basket costs reached SSP 162,191 per person, up 2 percent week-on-week and 11 percent month-on-month, masking increases of 40-70 percent in Fangak, Maban and Pariang in the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "El Niño-related Drought Assessment June-August 2026 | Sudan",
-  "url": "https://reliefweb.int/report/sudan/el-nino-related-drought-assessment-june-august-2026-sudan",
-  "time": "2026-12-29T12:33:06+00:00",
-  "brief": "Country: Sudan Source: REACH Initiative Please refer to the attached file. Key Messages Drought is widespread across Sudan's productive areas: between June and August 2026, 11 of the 18 states were more affected than the national average. Together they hold 54% of the country's…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
@@ -486,34 +260,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Somalia | Baidoa and Southwest Market and Supply Chain Flash Update No.1 (14 December 2026)",
-  "url": "https://reliefweb.int/report/somalia/somalia-baidoa-and-southwest-market-and-supply-chain-flash-update-no1-14-december-2026",
-  "time": "2026-12-29T12:27:08+00:00",
-  "brief": "Country: Somalia Source: World Food Programme Please refer to the attached file. KEY MESSAGES Market closed, then reopened. Fighting since 6 December has disrupted movement, services and humanitarian operations [1]. The main market closed for three days and reopened on 9…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Cameroon: North West & South West Regions Nutrition Cluster 5Ws Quarterly Reach and Operational Presence (July-Sept. 2026)",
-  "url": "https://reliefweb.int/report/cameroon/cameroon-north-west-south-west-regions-nutrition-cluster-5ws-quarterly-reach-and-operational-presence-july-sept-2026",
-  "time": "2026-12-29T12:26:46+00:00",
-  "brief": "Country: Cameroon Sources: Nutrition Cluster, UN Children's Fund Please refer to the attached Infographic. The 5Ws database records 5 partners for NWSW, reporting in 39 subdivisions. Reach was reported in 10 divisions in Q3. A total of 3,972 people (14.3% of the annual target…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cameroon",
-  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -1088,20 +834,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "aj-all",
-  "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-  "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
-  "time": "2026-12-29T07:52:57+00:00",
-  "brief": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Malaysia",
-  "region": "Asia"
- },
- {
   "feed": "thn",
   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
@@ -1113,19 +845,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Children in Yemen’s Sanaa live in fear of going to school",
-  "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-  "time": "2026-12-29T07:42:50+00:00",
-  "brief": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
