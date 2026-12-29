@@ -1,5 +1,88 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034774",
+  "time": "2026-12-29T08:01:56+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034782",
+  "time": "2026-12-29T08:01:24+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
+  "time": "2026-12-29T08:01:11+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
+  "time": "2026-12-29T08:00:47+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+  "time": "2026-12-29T08:00:35+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Children in Yemen’s Sanaa live in fear of going to school",
+  "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+  "time": "2026-12-29T07:42:50+00:00",
+  "brief": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
   "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
@@ -981,34 +1064,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034774",
-  "time": "2026-12-29T00:02:03+00:00",
-  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
-  "time": "2026-12-29T00:01:38+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034777",
   "time": "2026-12-29T00:01:29+00:00",
@@ -1019,48 +1074,6 @@
    "REGIONAL"
   ],
   "country": "Côte d'Ivoire",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034782",
-  "time": "2026-12-29T00:01:20+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
-  "time": "2026-12-29T00:01:00+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
-  "time": "2026-12-29T00:00:27+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
   "region": "Africa"
  },
  {
@@ -1295,19 +1308,6 @@
   "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
   "time": "2026-12-28T21:57:04+00:00",
   "brief": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "World reacts to US strikes on Cuba",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-  "time": "2026-12-28T21:54:37+00:00",
-  "brief": "Protests have erupted around the world following US strikes on Cuba.",
   "ai_summary": "",
   "tags": [
    "SURGE"
