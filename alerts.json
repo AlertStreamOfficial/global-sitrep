@@ -1,10 +1,38 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Türkiye",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340",
+  "time": "2026-12-29T08:26:48+00:00",
+  "brief": "On 27/12/2026, a flood started in Türkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "WFP Sudan Country Brief - December 2026",
+  "url": "https://reliefweb.int/report/sudan/wfp-sudan-country-brief-december-2026",
+  "time": "2026-12-29T08:19:20+00:00",
+  "brief": "Country: Sudan Source: World Food Programme Please refer to the attached file. In November, WFP assisted 2.5 million people, including 478,000 people in areas classified as at Risk of Famine (RoF). November marked WFP’s lowest monthly reach in 2026, down from 3.4 million people…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "WFP Sudan Monthly Snapshot - November 2026",
   "url": "https://reliefweb.int/report/sudan/wfp-sudan-monthly-snapshot-november-2026",
   "time": "2026-12-29T08:16:39+00:00",
-  "brief": "Country: Sudan Source: World Food Programme Please refer to the attached file.",
+  "brief": "Country: Sudan Source: World Food Programme Please refer to the attached Infographic.",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -2145,20 +2173,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "MSF Sudan: Teams respond to Christmas Day drone strikes in Blue Nile State",
-  "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-respond-christmas-day-drone-strikes-blue-nile-state",
-  "time": "2026-12-28T14:27:53+00:00",
-  "brief": "Country: Sudan Source: Médecins Sans Frontières Drone strikes killed at least three people and injured more than 53 in a densely populated displacement camp in Damazin Damazin, Blue Nile State, Sudan, 28 December 2026 - On December 25, drone attacks launched by the Rapid Support…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Afghan policeman keeps watch at the site of a suicide attack in Kabul, Afghanistan",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/afghan-policeman-keeps-watch-at-the-site-of-a-suicide-attack-in-kabul-afghanistan/dGFnOnJldXRlcnMuY29tLDIwMTU6bmV3c21sX0dGMjAwMDAwMTcxNjQ%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMTY6bmV3c21sX0dGMTAwMDAyOTE4ODg%26position%3D2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1zNWW-8KVt2BbiTyGciymm",
@@ -2713,20 +2727,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034755",
-  "time": "2026-12-26T16:00:58+00:00",
-  "brief": "On 23/12/2026, a forest fire started in South Sudan, Central African Republic, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
