@@ -1,5 +1,44 @@
 [
  {
+  "feed": "thn",
+  "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+  "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+  "time": "2026-12-29T04:18:04+00:00",
+  "brief": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "thn",
+  "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+  "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+  "time": "2026-12-29T04:07:44+00:00",
+  "brief": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "For VB restaurant owner, Cuba bombing hits too close to home - WAVY.com",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wavy.com/news/local-news/virginia-beach/for-vb-restaurant-owner-cuba-bombing-hits-too-close-to-home/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0askoyP9DSimwN7zH1T_5V",
+  "time": "2026-12-29T04:03:59+00:00",
+  "brief": "For VB restaurant owner, Cuba bombing hits too close to home ... VIRGINIA BEACH, Va. (WAVY) — For Kristopher Ramil, what's happening in Cuba hits too ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "aj-all",
   "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
   "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
@@ -11,6 +50,19 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "thn",
+  "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+  "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+  "time": "2026-12-29T03:48:40+00:00",
+  "brief": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -37,6 +89,32 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "thn",
+  "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+  "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+  "time": "2026-12-29T03:36:54+00:00",
+  "brief": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Trump calls Cuba 'a direct threat' in effort to justify US strikes - AP News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2KyIh68it1UPyTt3N269Do",
+  "time": "2026-12-29T03:28:37+00:00",
+  "brief": "Bomb the cities?” Gomez said. “That's not going to help anything.” 11:43 AM PST. Timely prediction market bets on US military action once again ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "reliefweb",
@@ -66,6 +144,19 @@
   "region": "Europe"
  },
  {
+  "feed": "thn",
+  "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+  "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+  "time": "2026-12-29T03:18:00+00:00",
+  "brief": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard.…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Iraq: 2027 emergency and resilience requirements",
   "url": "https://reliefweb.int/report/iraq/iraq-2027-emergency-and-resilience-requirements",
@@ -78,6 +169,19 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
+ },
+ {
+  "feed": "thn",
+  "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+  "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+  "time": "2026-12-29T03:17:05+00:00",
+  "brief": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "thn",
@@ -213,6 +317,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "European politicians slam Trump's attack on Cuba as 'state terrorism' - Politico",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.politico.com/news/2026/12/28/europe-slams-trumps-attack-on-cuba-as-state-terrorism&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw15CmCh5r8cC2FkLxjBOjT5",
+  "time": "2026-12-29T01:53:34+00:00",
+  "brief": "“Trump is bombing Cuba. Europe, the United Nations, governments around the world, where are you, what are you waiting for to act?” former Spanish ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -1079,32 +1196,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "ga-terror",
-  "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/cuba-us-military-strikes/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1d8-kbgrUstWfowRIr7eWU",
-  "time": "2026-12-28T20:20:08+00:00",
-  "brief": "In a separate interview with Fox News, he said U.S. fighter jets dropped 32 guided bombs on targets, and that American aircraft faced no ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Trump's Cuba folly - Dallas Morning News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dallasnews.com/opinion/editorials/article/cuba-trump-castro-iran-war-22600050.php&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0cIJ9oI5PbVEyrRPsSOS5j",
-  "time": "2026-12-28T20:09:39+00:00",
-  "brief": "I'm going to stop wars.” In the two years since, he has launched a war in Iran, sent U.S. troops into Venezuela and now has decided to bomb Cuba.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "reliefweb",
   "title": "Colombia: Reporte Plan de Respuesta a Necesidades Humanitarias HNRP 2026 en el Sistema 5W entre enero y noviembre de 2026",
   "url": "https://reliefweb.int/report/colombia/colombia-reporte-plan-de-respuesta-necesidades-humanitarias-hnrp-2026-en-el-sistema-5w-entre-enero-y-noviembre-de-2026",
@@ -1169,19 +1260,6 @@
   ],
   "country": "Sudan",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "What exactly is Trump hoping to accomplish by attacking Cuba?",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://slate.com/news-and-politics/2026/12/trump-cuba-attack-bomb-why.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw192IZLBiw4umfTINSYpUNy",
-  "time": "2026-12-28T19:49:42+00:00",
-  "brief": "President Donald Trump, who still thinks he deserves to win the Nobel Peace Prize, launched his third unprovoked war this year, bombing Cuban ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -2904,84 +2982,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "thn",
-  "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-  "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-  "time": "2026-12-24T14:06:20+00:00",
-  "brief": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "thn",
-  "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-  "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-  "time": "2026-12-24T09:24:19+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named…",
-  "ai_summary": "Cybersecurity researchers at JFrog have reported a coordinated campaign that uses more than 40 systematically named Hugging Face repositories to develop methods for attacking AI model infrastructure. The excerpt is cut off, so the remaining details of the campaign are unavailable.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-  "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-  "time": "2026-12-24T09:24:16+00:00",
-  "brief": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host…",
-  "ai_summary": "Multiple vulnerabilities in Trellix HX appliances, including a flaw with a CVSS score of 10.0 that allows command execution, are reportedly being actively exploited, according to European cybersecurity agencies. The excerpt lists three critical-severity flaws, including CVE-2026-107101 (CVSS 9.2), which is described as an authentication bypass, though the excerpt is cut off before detailing the others.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-  "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-  "time": "2026-12-24T06:32:03+00:00",
-  "brief": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session…",
-  "ai_summary": "Microsoft has warned of an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, affecting Windows 11",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-  "time": "2026-12-24T05:48:28+00:00",
-  "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities…",
-  "ai_summary": "On Wednesday,",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "thn",
-  "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-  "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-  "time": "2026-12-23T19:36:16+00:00",
-  "brief": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "cisa",
