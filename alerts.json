@@ -14,6 +14,21 @@
   "region": "North America"
  },
  {
+  "feed": "bbc-world",
+  "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+  "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-29T05:11:42+00:00",
+  "brief": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
@@ -1263,6 +1278,21 @@
   "region": "South America"
  },
  {
+  "feed": "bbc-world",
+  "title": "Putin admits Russian cruise missile entered Finnish airspace",
+  "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-28T20:03:17+00:00",
+  "brief": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Experts say US strike on Cuba violates domestic and international law",
   "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
@@ -1417,6 +1447,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+  "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-28T19:00:14+00:00",
+  "brief": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Italy",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2260,19 +2303,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "bbc-world",
-  "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-  "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-28T08:29:23+00:00",
-  "brief": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
@@ -2353,19 +2383,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-  "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-28T03:37:58+00:00",
-  "brief": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Singapore",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
   "title": "Serbia's student-led movement declares victory in presidential election",
   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-28T03:10:33+00:00",
@@ -2405,19 +2422,6 @@
   ],
   "country": "Cameroon",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-  "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-27T23:05:52+00:00",
-  "brief": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
