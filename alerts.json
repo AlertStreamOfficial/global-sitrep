@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Citrix discloses breach, urges customers to rotate credentials",
+  "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+  "time": "2026-12-29T08:14:58+00:00",
+  "brief": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034774",
@@ -82,6 +95,19 @@
   ],
   "country": "Malaysia",
   "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+  "time": "2026-12-29T07:50:25+00:00",
+  "brief": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1789,7 +1815,7 @@
  },
  {
   "feed": "thn",
-  "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+  "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
   "time": "2026-12-28T17:00:39+00:00",
   "brief": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached…",
@@ -1870,7 +1896,7 @@
   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
   "time": "2026-12-28T16:27:40+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed…",
+  "brief": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and…",
   "ai_summary": "",
   "tags": [
    "CYBER"
@@ -2955,19 +2981,6 @@
   "region": "Global"
  },
  {
-  "feed": "bleeping",
-  "title": "Singapore healthcare data breach impacts 1.1 million people",
-  "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-  "time": "2026-12-24T20:35:45+00:00",
-  "brief": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Singapore",
-  "region": "Asia"
- },
- {
   "feed": "thn",
   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
@@ -2979,19 +2992,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-  "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-  "time": "2026-12-24T14:09:37+00:00",
-  "brief": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "cisa",
