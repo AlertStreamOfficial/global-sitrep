@@ -1,6 +1,20 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034791",
+  "time": "2026-12-29T16:06:16+00:00",
+  "brief": "On 24/12/2026, a forest fire started in South Sudan, Central African Republic, until 29/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034784",
   "time": "2026-12-29T16:05:12+00:00",
@@ -294,6 +308,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "How the rivalry between the US and Cuba began",
+  "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-29T15:02:48+00:00",
+  "brief": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "bleeping",
@@ -731,6 +758,19 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "US strike on Havana in maps and images",
+  "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-29T13:34:52+00:00",
+  "brief": "Satellite images showed at least one building had been almost entirely destroyed.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
@@ -2109,19 +2149,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "bbc-world",
-  "title": "How Canada is turning its cultural hits into a soft power play",
-  "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-29T00:08:40+00:00",
-  "brief": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Afghan men look outside a broken window at the site of a suicide attack in Kabul",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/afghan-men-look-outside-a-broken-window-at-the-site-of-a-suicide-attack-in-kabul/dGFnOnJldXRlcnMuY29tLDIwMTg6bmV3c21sX1JDMTU0NzIzMzRDMA%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMTQ6bmV3c21sX0dNMUVBQlIxSFNLMDE%26position%3D2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2IAg1N-cBvrtqytRE_BbUx",
@@ -2337,7 +2364,7 @@
   "title": "Green forest fire notification in Ethiopia, South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034773",
   "time": "2026-12-28T16:00:39+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Ethiopia, South Sudan, until 28/12/2026.",
+  "brief": "On 25/12/2026, a forest fire started in Ethiopia, South Sudan, until 29/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2533,20 +2560,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034769",
-  "time": "2026-12-28T12:01:11+00:00",
-  "brief": "On 24/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
