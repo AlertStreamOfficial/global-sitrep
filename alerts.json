@@ -1,5 +1,31 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+  "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-29T23:46:29+00:00",
+  "brief": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "The latest on U.S. strikes on Cuba | PBS News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3mqNmNPhHAPCnZA7XycpIZ",
+  "time": "2026-12-29T23:35:07+00:00",
+  "brief": "... attack to happen. In a CNN interview Tuesday, Waltz reiterated the arguments he made at the U.N., accusing Cuba of \"developing a one-way, suicide - ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "reliefweb",
   "title": "Secretary-General's remarks to the Security Council - on Cuba (29 December 2026)",
   "url": "https://reliefweb.int/report/cuba/secretary-generals-remarks-security-council-cuba-29-december-2026",
@@ -39,6 +65,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Poland: Protection Sector - Presentation by Right to Protection (30 October 2026) [EN/PL]",
+  "url": "https://reliefweb.int/report/poland/poland-protection-sector-presentation-right-protection-30-october-2026-enpl",
+  "time": "2026-12-29T23:14:36+00:00",
+  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached files.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Poland",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -158,19 +198,6 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "bbc-world",
-  "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-  "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-29T22:06:58+00:00",
-  "brief": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -1827,19 +1854,6 @@
   "region": "Global"
  },
  {
-  "feed": "ga-terror",
-  "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mcall.com/2026/12/29/militant-attacks-pakistan-2026/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2dGmtppt0Fb00JdC3wCW-x",
-  "time": "2026-12-29T14:54:41+00:00",
-  "brief": "Another significant development was the increasingly organized involvement of female suicide bombers in attacks in Balochistan, he said. ... Cuba attack ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "Hidden Claude Code data collector used on less than 10% of users",
   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
@@ -2031,20 +2045,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Joint Monitor of Food Security and Nutrition Risks in Cambodia in the context of El Niño and Compounding Shocks - November 2026 | Published 15 Dec 2026 - Issue 2",
-  "url": "https://reliefweb.int/report/cambodia/joint-monitor-food-security-and-nutrition-risks-cambodia-context-el-nino-and-compounding-shocks-november-2026-published-15-dec-2026-issue-2",
-  "time": "2026-12-29T13:28:30+00:00",
-  "brief": "Country: Cambodia Sources: Food and Agriculture Organization of the United Nations, Government of Cambodia, World Food Programme Please refer to the attached file. In 2026–27 Cambodia faces compounding shocks: an El Niño expected to bring drought to crops, fisheries and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cambodia",
-  "region": "Asia"
  },
  {
   "feed": "thn",
