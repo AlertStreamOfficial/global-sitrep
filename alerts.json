@@ -13,32 +13,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-  "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-  "time": "2026-12-29T09:43:25+00:00",
-  "brief": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
-  "url": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
-  "time": "2026-12-29T09:38:12+00:00",
-  "brief": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Italy",
-  "region": "Europe"
- },
- {
   "feed": "reliefweb",
   "title": "UNICEF Viet Nam El Niño Early Warning Situation Report No. 3 (13 October to 28 December 2026)",
   "url": "https://reliefweb.int/report/viet-nam/unicef-viet-nam-el-nino-early-warning-situation-report-no-3-13-october-28-december-2026",
@@ -120,6 +94,19 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Why has the US struck Cuba and what do we know so far? - BBC",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/ckz66p2x3lzeo&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0N_fX4-qO9SpgwadSPgxV5",
+  "time": "2026-12-29T09:03:58+00:00",
+  "brief": "Bombs and severed ties: What's next after US strikes on Cuba? President Donald Trump said the US carried out a \"precision strike\" on Cuba on ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -396,6 +383,19 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "ga-terror",
+  "title": "F-35s bomb Havana facility and naval shipyard targeting alleged drone, missile program",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DdESvyCWl8CI&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1fZ7EyxulvQ-6367gH0cfd",
+  "time": "2026-12-29T06:42:08+00:00",
+  "brief": "... bombs on the facility in Havana. \"The most foolish thing they could do is attempt to retaliate, because if they do retaliate, they will be met ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
   "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
@@ -555,6 +555,19 @@
   "tags": [
    "SURGE",
    "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Statement from Mayor Mamdani on U.S. Military Strikes on Cuba - NYC.gov",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nyc.gov/mayors-office/news/2026/12/statement-from-mayor-mamdani-on-u-s--military-strikes-on-cuba&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1CtoMgAhustuyvbFdw4xtv",
+  "time": "2026-12-29T05:16:14+00:00",
+  "brief": "“Overnight, our federal government bombed Cuba in an act of war and a clear violation of international law. I condemn this illegal attack in the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
   ],
   "country": "United States",
   "region": "North America"
@@ -1333,6 +1346,20 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+  "time": "2026-12-29T00:00:00+00:00",
+  "brief": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Civil Rights and Nonprofit Organizations File Amicus Brief in Challenge to Florida's ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.naacpldf.org/press-release/civil-rights-and-nonprofit-organizations-file-amicus-brief-in-challenge-to-floridas-unprecedented-and-unconstitutional-designation-of-cair-as-a-domestic-terrorist-organization/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw265WfeV_EhVOJFi27oxIlk",
@@ -1370,6 +1397,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "British couple imprisoned in Iran plead for international help",
+  "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+  "time": "2026-12-28T23:34:13+00:00",
+  "brief": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1450,19 +1490,6 @@
   "region": "Asia"
  },
  {
-  "feed": "ga-terror",
-  "title": "Trump's Reason for Bombing Cuba Is So Disgustingly Obvious - Esquire",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.esquire.com/news-politics/politics/a74804005/cuba-cobalt-trump-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0f27IvRM3TDWy4WVFQzAFW",
-  "time": "2026-12-28T22:31:18+00:00",
-  "brief": "Okay, so now that we've started bombing , who gets all the cobalt? From NBC News: The United States launched military strikes against Cuba early ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "reliefweb",
   "title": "Children face growing humanitarian needs as floods hit Ecuador",
   "url": "https://reliefweb.int/report/ecuador/children-face-growing-humanitarian-needs-floods-hit-ecuador",
@@ -1504,19 +1531,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana | Reuters",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2y-HI6Vpwrb1ETiLZySXuD",
-  "time": "2026-12-28T21:45:09+00:00",
-  "brief": "US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to destroy drones and other weapons, ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "ga-terror",
   "title": "I thought he took bombs to kill fish, says accused of Tumakuru crude bomb suicide case as ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://timesofindia.indiatimes.com/city/bengaluru/i-thought-he-took-bombs-to-kill-fish-says-accused-of-tumakuru-crude-bomb-suicide-case-as-police-file-chargesheet/articleshow/137119465.cms&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0sgy8plucEui-rSplqweDZ",
   "time": "2026-12-28T21:38:39+00:00",
@@ -1553,19 +1567,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Justin Ling: In bombing Cuba, Trump makes clear he can bomb anyone - Toronto Star",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thestar.com/opinion/star-columnists/in-bombing-cuba-trump-makes-clear-he-can-bomb-anyone/article_34b2a247-2ec8-4374-a4ad-c1e510d53aca.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw33UsERAiouzJR79lWyoWzS",
-  "time": "2026-12-28T21:36:46+00:00",
-  "brief": "U.S. President Donald Trump stands as Chairman of the Joint Chiefs of Staff Gen. Dan Caine, left, speaks at a news conference Monday at Mar-a-Lago.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
