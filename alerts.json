@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Hidden Claude Code data collector used on less than 10% of users",
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+  "time": "2026-12-29T14:43:10+00:00",
+  "brief": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "One dead and five injured after California Sikh temple shooting",
   "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
@@ -11,6 +24,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+  "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
+  "time": "2026-12-29T14:24:30+00:00",
+  "brief": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -25,6 +51,20 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: Trusted messengers at the heart of the Ebola response",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/trusted-messengers-heart-ebola-response",
+  "time": "2026-12-29T14:11:09+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Executive summary The effectiveness of the response to the 17th Ebola outbreak in the Democratic Republic of the Congo (DRC) depends on two closely linked factors: the quality of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "reliefweb",
@@ -192,8 +232,8 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Ukraine: Homeowners Associations/OSBB Prioritisation Scorecard for Winter Group Cash Transfers (GCT)",
-  "url": "https://reliefweb.int/report/ukraine/homeowners-associationsosbb-prioritisation-scorecard-winter-group-cash-transfers-gct",
+  "title": "Ukraine: Homeowners Associations/OSBB Prioritisation Scorecard for Winter Group Cash Transfers (GCT) [EN/UK]",
+  "url": "https://reliefweb.int/report/ukraine/homeowners-associationsosbb-prioritisation-scorecard-winter-group-cash-transfers-gct-enuk",
   "time": "2026-12-29T13:23:34+00:00",
   "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached files. The Ukraine Cash Working Group (CWG) has developed an indicative prioritisation scorecard to support transparent, consistent and needs-based selection of homeowners’ associations (HOAs/OSBBs)…",
   "ai_summary": "",
@@ -500,20 +540,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Tajikistan’s National Disaster Risk Reduction Platform works through priorities for 2027",
-  "url": "https://reliefweb.int/report/tajikistan/tajikistans-national-disaster-risk-reduction-platform-works-through-priorities-2027",
-  "time": "2026-12-29T12:03:07+00:00",
-  "brief": "Country: Tajikistan Source: UN Office for Disaster Risk Reduction Dushanbe — On 17 December 2026, at the meeting of the National Platform of the Republic of Tajikistan for Disaster Risk Reduction, organized with the support of the joint project of the United Nations Office for…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Tajikistan",
-  "region": "Asia"
  },
  {
   "feed": "thn",
@@ -1086,20 +1112,6 @@
    "SURGE"
   ],
   "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-  "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-  "time": "2026-12-29T07:39:20+00:00",
-  "brief": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Palestine",
   "region": "Middle East"
  },
  {
@@ -2836,19 +2848,6 @@
   ],
   "country": "Indonesia",
   "region": "Asia"
- },
- {
-  "feed": "bleeping",
-  "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-  "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-  "time": "2026-12-26T16:49:38+00:00",
-  "brief": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
