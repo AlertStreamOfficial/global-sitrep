@@ -14,6 +14,19 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+  "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+  "time": "2026-12-29T12:07:57+00:00",
+  "brief": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034774",
@@ -82,6 +95,19 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+  "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+  "time": "2026-12-29T11:55:12+00:00",
+  "brief": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -961,19 +987,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "aj-all",
-  "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-  "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-  "time": "2026-12-29T03:57:13+00:00",
-  "brief": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
@@ -1077,19 +1090,6 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "At least two dead, several missing in western Germany building collapse",
-  "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-  "time": "2026-12-29T03:20:50+00:00",
-  "brief": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Germany",
-  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -1436,20 +1436,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ghana",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034778",
-  "time": "2026-12-29T00:02:07+00:00",
-  "brief": "On 23/12/2026, a forest fire started in Ghana, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ghana",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -2737,6 +2723,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
+  "time": "2026-12-27T00:01:28+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
