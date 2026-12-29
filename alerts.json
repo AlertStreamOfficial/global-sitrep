@@ -1,5 +1,103 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Ghana",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034778",
+  "time": "2026-12-29T00:02:07+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Ghana, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ghana",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034774",
+  "time": "2026-12-29T00:02:03+00:00",
+  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
+  "time": "2026-12-29T00:01:38+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Côte d'Ivoire",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034777",
+  "time": "2026-12-29T00:01:29+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Côte d'Ivoire, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034782",
+  "time": "2026-12-29T00:01:20+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+  "time": "2026-12-29T00:01:00+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
+  "time": "2026-12-29T00:00:27+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Civil Rights and Nonprofit Organizations File Amicus Brief in Challenge to Florida's ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.naacpldf.org/press-release/civil-rights-and-nonprofit-organizations-file-amicus-brief-in-challenge-to-floridas-unprecedented-and-unconstitutional-designation-of-cair-as-a-domestic-terrorist-organization/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw265WfeV_EhVOJFi27oxIlk",
@@ -513,90 +611,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034774",
-  "time": "2026-12-28T20:02:04+00:00",
-  "brief": "On 23/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ghana",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034778",
-  "time": "2026-12-28T20:01:55+00:00",
-  "brief": "On 23/12/2026, a forest fire started in Ghana, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ghana",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Côte d'Ivoire",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034777",
-  "time": "2026-12-28T20:01:25+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Côte d'Ivoire, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Côte d'Ivoire",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
-  "time": "2026-12-28T20:01:20+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
-  "time": "2026-12-28T20:01:02+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
-  "time": "2026-12-28T20:00:21+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -1378,6 +1392,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "reliefweb",
+  "title": "Inclusion of Refugees in National Social Protection Systems in Mauritania (November 2026)",
+  "url": "https://reliefweb.int/report/mauritania/inclusion-refugees-national-social-protection-systems-mauritania-november-2026",
+  "time": "2026-12-28T16:03:20+00:00",
+  "brief": "Countries: Mauritania, Mali Source: UN High Commissioner for Refugees Please refer to the attached file. Mauritania has started including refugees in its national social protection system since its pledge at the 2023 Global Refugee Forum. Refugees were included in the national…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Mauritania",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Benin, Nigeria Launch Joint Border Patrols to Stop Terror Spread - Africa Defense Forum",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://adf-magazine.com/2026/12/benin-nigeria-launch-joint-border-patrols-to-stop-terror-spread/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3d8AQlk3cyK_oEeofWDusZ",
@@ -1973,20 +2001,6 @@
   ],
   "country": "Malaysia",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-  "url": "https://reliefweb.int/report/somalia/eu-and-wfp-pre-position-boats-somalia-strengthen-flood-preparedness-and-humanitarian-access",
-  "time": "2026-12-28T12:33:06+00:00",
-  "brief": "Country: Somalia Source: World Food Programme MOGADISHU, Somalia – The Logistics Cluster, managed by the United Nations World Food Programme (WFP), has pre-positioned 70 boats across Somalia with support from the European Union (EU), to ensure humanitarian organizations can…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -2713,20 +2727,6 @@
   ],
   "country": "Indonesia",
   "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Brazil",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034748",
-  "time": "2026-12-25T20:00:24+00:00",
-  "brief": "On 23/12/2026, a forest fire started in Brazil, until 25/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Brazil",
-  "region": "South America"
  },
  {
   "feed": "thn",
