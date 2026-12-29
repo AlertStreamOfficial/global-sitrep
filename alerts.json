@@ -1,6 +1,19 @@
 [
  {
   "feed": "bleeping",
+  "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+  "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+  "time": "2026-12-29T15:00:16+00:00",
+  "brief": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bleeping",
   "title": "Hidden Claude Code data collector used on less than 10% of users",
   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
   "time": "2026-12-29T14:43:10+00:00",
@@ -2739,19 +2752,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "bleeping",
-  "title": "Rogers warns of data breach impacting internet and TV customers",
-  "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-  "time": "2026-12-27T15:37:46+00:00",
-  "brief": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Canada",
-  "region": "North America"
  },
  {
   "feed": "bbc-world",
