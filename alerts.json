@@ -1,5 +1,32 @@
 [
  {
+  "feed": "thn",
+  "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+  "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+  "time": "2026-12-29T03:01:25+00:00",
+  "brief": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 27.12.2026 midnight)",
+  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-27122026-midnight",
+  "time": "2026-12-29T02:59:19+00:00",
+  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sri Lanka",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "Why has the US struck Cuba and what do we know so far?",
   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
@@ -12,6 +39,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine: Gender in Humanitarian Action Working Group Time: 14:00–15:30 Date: 09.12.2026 [Meeting Minutes] [EN/UK]",
+  "url": "https://reliefweb.int/report/ukraine/gender-humanitarian-action-working-group-time-1400-1530-date-09122026-meeting-minutes-enuk",
+  "time": "2026-12-29T02:35:40+00:00",
+  "brief": "Country: Ukraine Sources: CARE, NGO Girls, Ukraine Gender in Humanitarian Action Working Group, UN Women Please refer to the attached files.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -1970,20 +2011,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: République démocratique du Congo - Présence opérationnelle des acteurs de la réponse humanitaire dans les zones affectées par la MVE - au 30 novembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-30-novembre-2026",
-  "time": "2026-12-28T13:29:36+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Microsoft Teams now lets admins block custom file extensions",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
@@ -1995,20 +2022,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Indonesia: ASEAN Weekly Disaster Update Week 52 | 21 – 27 Dec 2026",
-  "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-52-21-27-dec-2026",
-  "time": "2026-12-28T13:18:43+00:00",
-  "brief": "Countries: Indonesia, Malaysia, Philippines, Thailand Source: ASEAN Coordinating Centre for Humanitarian Assistance Please refer to the attached Infographic. REGIONAL SUMMARY: During the fifty-second week of 2026, a total of 34 disasters were reported across ASEAN region,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
  },
  {
   "feed": "gdacs",
@@ -2967,19 +2980,6 @@
   "time": "2026-12-23T19:36:16+00:00",
   "brief": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077…",
   "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-  "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-  "time": "2026-12-23T16:50:51+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over…",
-  "ai_summary": "Cybersecurity researchers have reported a large WhatsApp account-theft campaign targeting small and medium businesses in the Asia-Pacific region, particularly Southeast Asia. According to the excerpt, a single or small group of threat actors is taking over accounts via a single corrupted agent, and the malware is described as stealing WhatsApp Web sessions, browser cookies, and saved passwords.",
   "tags": [
    "CYBER"
   ],
