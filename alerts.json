@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "One dead and five injured after California Sikh temple shooting",
+  "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-29T14:27:41+00:00",
+  "brief": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Ukraine: Humanitarian Response and Funding Snapshot (November 2026)",
   "url": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-response-and-funding-snapshot-november-2026",
@@ -14,17 +27,17 @@
   "region": "Europe"
  },
  {
-  "feed": "bbc-world",
-  "title": "One dead and five injured after California Sikh temple shooting",
-  "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-29T14:21:57+00:00",
-  "brief": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+  "feed": "ga-terror",
+  "title": "Attacks rise 54% in Pakistan; terrorist fatalities highest since 2015: PICSS",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://picss.net/attacks-rise-54-in-pakistan-terrorist-fatalities-highest-since-2015-picss/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0f7AMSOrJXLIEfjAb34pJw",
+  "time": "2026-12-29T14:00:26+00:00",
+  "brief": "PICSS annual security assessment 2026: 1,643 terrorist attacks and 2,957 terrorists killed. ... attack. In 2026, this figure fell to 2.07, a ...",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "TERRORISM"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
@@ -107,6 +120,47 @@
   ],
   "country": "Democratic Republic of the Congo",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: Weekly Mobility and Needs Monitoring (20 – 26 December 2026)",
+  "url": "https://reliefweb.int/report/yemen/yemen-weekly-mobility-and-needs-monitoring-20-26-december-2026",
+  "time": "2026-12-29T13:33:14+00:00",
+  "brief": "Country: Yemen Source: International Organization for Migration Please refer to the attached Infographic. The Mobility and Needs Monitoring (MNM) report provides weekly updates on newly recorded displacement and return movements across Yemen, examining origins, destinations,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Household Winter Preparedness in Khersonska Oblast | Ukraine",
+  "url": "https://reliefweb.int/report/ukraine/household-winter-preparedness-khersonska-oblast-ukraine",
+  "time": "2026-12-29T13:33:05+00:00",
+  "brief": "Country: Ukraine Source: REACH Initiative Please refer to the attached file. Introduction Residents of frontline areas of Khersonska Oblast are entering their fifth winter since the full-scale invasion, with damaged housing, frequent power outages and continued attacks on energy…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Gardaí outline new and emerging threats facing Ireland - RTE",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.rte.ie/news/2026-in-review/2026/1229/1604178-reynolds-crime-2026/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2Dg5cJFA_slKq_mq8yvpPX",
+  "time": "2026-12-29T13:30:38+00:00",
+  "brief": "The head of the counter terrorist unit said the terrorist threat has been evolving over the past few years with new threats emerging. ... attack and ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ireland",
+  "region": "Europe"
  },
  {
   "feed": "reliefweb",
@@ -557,6 +611,19 @@
   "region": "Africa"
  },
  {
+  "feed": "ga-terror",
+  "title": "“Drones or visions, what is it.” Blogger Ded Arkhimed was fined for posts about UAV attacks",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://ovd.info/en/express-news/2026/12/29/drones-or-visions-what-it-blogger-ded-arkhimed-was-fined-posts-about-uav&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2QBzOnfIPXe7NEtJq9Gnux",
+  "time": "2026-12-29T11:45:06+00:00",
+  "brief": "In May, Moscow banned the publication of photos and videos showing the aftermath of terrorist attacks and drone attacks before official statements ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "In Miami, US strikes on Cuba draw mixed emotions",
   "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
@@ -638,34 +705,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: How Rapid Response Teams are reinforcing Ebola response",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/how-rapid-response-teams-are-reinforcing-ebola-response",
-  "time": "2026-12-29T11:12:15+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: World Health Organization **Oicha, Democratic Republic of the Congo—**In the fastest-growing Ebola outbreak in history, speed is crucial to every aspect of the response. When there are multiple alerts across health zones and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "From cholera response to stronger health care across Nigeria",
-  "url": "https://reliefweb.int/report/nigeria/cholera-response-stronger-health-care-across-nigeria",
-  "time": "2026-12-29T11:10:57+00:00",
-  "brief": "Country: Nigeria Source: World Health Organization Maiduguri, – Four weeks treating cholera patients in Borno State have equipped Dr Hirhyel Charles with skills she is now taking to another part of Nigeria. During the 2026 cholera outbreak, Charles was among 70 health workers…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Fresh terrorist attack foiled in Nigeria, one insurgent kiiled, army says",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://gazettengr.com/fresh-terrorist-attack-foiled-in-nigeria-one-insurgent-kiiled-army-says/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1i9fW_cI4BryNKRuP8xwaR",
@@ -743,6 +782,32 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Terrorism Update Details - three- terrorists -and-one-police-constable-killed-in-separate ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.satp.org/terrorism-update/three-terrorists-and-one-police-constable-killed-in-separate-incidents-in-khyber-pakhtunkhwa&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3dN50sZVXo6r02x8gYzD3x",
+  "time": "2026-12-29T10:51:40+00:00",
+  "brief": "TTP claimed responsibility of the attack. According to ... Terrorist attacks also claimed the lives of 295 civilians and left 847 others wounded.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Russian plot to assassinate Poltava Oblast district official disrupted by SBU",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.nv.ua/nation/sbu-says-it-foiled-russian-assassination-plot-against-district-official-in-poltava-oblast-50671688.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3ajOAKHjy9kLUyDbdzkddx",
+  "time": "2026-12-29T10:47:39+00:00",
+  "brief": "The agency uncovered the preparations for the planned terrorist attack , documented the actions of those involved and gathered information on the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1681,19 +1746,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Troops Neutralise Five Terrorists After Attack on Adamawa Community, Two Civilians Killed",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://zagazola.org/index.php/breaking-news/troops-neutralise-five-terrorists-after-attack-on-adamawa-community-two-civilians-killed&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2ZZzI9SfxTbUIBdXz6GX4a",
-  "time": "2026-12-28T23:39:49+00:00",
-  "brief": "Troops Neutralise Five Terrorists After Attack on Adamawa Community, Two Civilians Killed ... terrorist attack on the community. The troops reportedly ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
   "title": "Cuban leaders vow no surrender after US bombing - AFP.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.com/en/cuban-leaders-vow-no-surrender-after-us-bombing&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0bMgeGGSxI87K1zOPlx0Ob",
   "time": "2026-12-28T23:22:20+00:00",
@@ -1876,19 +1928,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Indiana lawmakers split over U.S. airstrikes in Cuba - WRTV",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wrtv.com/news/politics/indiana-lawmakers-split-over-u-s-airstrikes-in-cuba/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw04-4T7pVXtYdNCdQ0-u1KA",
-  "time": "2026-12-28T21:01:53+00:00",
-  "brief": "... threat of attack. Carson said the mere presence of those weapons in ... terrorist attack on U.S. soil. Indiana Republicans largely supported ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "ga-terror",
   "title": "Live Updates: Trump Says Cuba Poses 'Direct' Threat to U.S. as He Seeks to Justify Strikes",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw17WnH0TfuNpRhvDiXAMPmp",
   "time": "2026-12-28T20:23:46+00:00",
@@ -1969,36 +2008,10 @@
  },
  {
   "feed": "ga-terror",
-  "title": "IDF eliminates Hamas, Islamic Jihad terrorists in Gaza | JNS | clevelandjewishnews.com",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.clevelandjewishnews.com/jns/idf-eliminates-hamas-islamic-jihad-terrorists-in-gaza/article_8ea1ff4a-4499-59c7-80c1-b23136387a65.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3_VhMnmZW7kDujDF8wtVfa",
-  "time": "2026-12-28T19:30:37+00:00",
-  "brief": "... attack Israeli soldiers and civilians, while working to restore the terror groups' capabilities \"in systematic violation\" of the U.S.-brokered ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "Pres. Tinubu Describes Boko Haram Attack In Chad As Senseless Act of Terrorism",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DyBYV7xjvtzQ&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0RrthAW4DfQ6HbqS6Vkm53",
   "time": "2026-12-28T19:26:37+00:00",
   "brief": "... terrorism . Hashtags: #PresidentTinubu #Chad #BokoHaram # Terrorism #Security #InternationalNews #TVCNews #NaijaNews #breakingnews #tinubu ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Chad",
-  "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Pres. Tinubu Describes Boko Haram Attack In Chad As Senseless Act of Terrorism",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DyBYV7xjvtzQ&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0RrthAW4DfQ6HbqS6Vkm53",
-  "time": "2026-12-28T19:26:37+00:00",
-  "brief": "President Bola Tinubu extends his condolences to Chad following the Boko Haram attack , describing the incident as a senseless act of terrorism .",
   "ai_summary": "",
   "tags": [
    "TERRORISM"
@@ -2018,19 +2031,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "In Mozambique, Christians beheaded, kidnapped before Christmas - OSV News",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.osvnews.com/in-mozambique-christians-beheaded-kidnapped-before-christmas/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0yTBqPUZuuAC3HmPlRMOOy",
-  "time": "2026-12-28T19:13:40+00:00",
-  "brief": "... attack in Manlia, which falls under the jurisdiction of the Diocese of Lichinga, ACN said. A series of attacks . The murders are the latest in a ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
