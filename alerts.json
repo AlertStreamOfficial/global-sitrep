@@ -14,21 +14,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Seven killed as ethnic violence flares in India’s Manipur",
-  "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
-  "time": "2026-12-29T09:17:09+00:00",
-  "brief": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "bleeping",
   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
@@ -1345,6 +1330,21 @@
   ],
   "country": "Spain",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+  "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+  "time": "2026-12-28T23:01:08+00:00",
+  "brief": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
