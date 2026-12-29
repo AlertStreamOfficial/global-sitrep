@@ -1,6 +1,74 @@
 [
  {
   "feed": "reliefweb",
+  "title": "Joint Monitor of Food Security and Nutrition Risks in Cambodia in the context of El Niño and Compounding Shocks - November 2026 | Published 15 Dec 2026 - Issue 2",
+  "url": "https://reliefweb.int/report/cambodia/joint-monitor-food-security-and-nutrition-risks-cambodia-context-el-nino-and-compounding-shocks-november-2026-published-15-dec-2026-issue-2",
+  "time": "2026-12-29T13:28:30+00:00",
+  "brief": "Country: Cambodia Sources: Food and Agriculture Organization of the United Nations, Government of Cambodia, World Food Programme Please refer to the attached file. In 2026–27 Cambodia faces compounding shocks: an El Niño expected to bring drought to crops, fisheries and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cambodia",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine: Homeowners Associations/OSBB Prioritisation Scorecard for Winter Group Cash Transfers (GCT)",
+  "url": "https://reliefweb.int/report/ukraine/homeowners-associationsosbb-prioritisation-scorecard-winter-group-cash-transfers-gct",
+  "time": "2026-12-29T13:23:34+00:00",
+  "brief": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached files. The Ukraine Cash Working Group (CWG) has developed an indicative prioritisation scorecard to support transparent, consistent and needs-based selection of homeowners’ associations (HOAs/OSBBs)…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+  "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+  "time": "2026-12-29T13:11:16+00:00",
+  "brief": "Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year's truce.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Data for Afghanistan: Needs & Monitoring — Provincial Urgency Index, November 2026",
+  "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-needs-monitoring-provincial-urgency-index-november-2026",
+  "time": "2026-12-29T13:07:27+00:00",
+  "brief": "Country: Afghanistan Source: Data for Afghanistan Please refer to the attached file. Summary: Per the latest Provincial Urgency Index for November 2026, the top 5 provinces in terms of urgency of needs and monitoring include Kandahar, Hilmand, Kabul, Nangarhar, and Herat. The…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Mozambique: At least 34 Christians reportedly killed in church attack claimed by Islamic State",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://orthodoxtimes.com/mozambique-at-least-34-christians-reportedly-killed-in-church-attack-claimed-by-islamic-state/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3GAnC8_Bx6r4CmvO_Z2862",
+  "time": "2026-12-29T13:05:48+00:00",
+  "brief": "At least 34 Christians, including children, were reportedly killed following a terrorist attack on a Roman Catholic church in the village of ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Mozambique",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Data for Afghanistan: Afghanistan Food Prices & Food Insecurity Report — December 2026",
   "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-afghanistan-food-prices-food-insecurity-report-december-2026",
   "time": "2026-12-29T13:04:37+00:00",
@@ -12,6 +80,46 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+  "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
+  "time": "2026-12-29T13:03:00+00:00",
+  "brief": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+  "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
+  "time": "2026-12-29T13:01:13+00:00",
+  "brief": "India's army says the soldiers were killed while on operational duty in Kupwara district on Monday.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Lebanon’s second airport brings optimism over potential economic boost",
+  "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
+  "time": "2026-12-29T13:00:27+00:00",
+  "brief": "Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Lebanon",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -204,6 +312,19 @@
   "region": "Asia"
  },
  {
+  "feed": "ga-terror",
+  "title": "The eight countries where Trump has ordered military strikes this year - SMH",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.smh.com.au/world/north-america/the-eight-countries-where-trump-has-ordered-military-strikes-this-year-20261229-p61p5l.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0E4bpOpb4JrEROOnBbvWMh",
+  "time": "2026-12-29T12:03:48+00:00",
+  "brief": "Throughout 2026, the Trump administration carried out more attacks than the Bush, Obama and Biden administrations combined on terrorists in the east ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "Tajikistan’s National Disaster Risk Reduction Platform works through priorities for 2027",
   "url": "https://reliefweb.int/report/tajikistan/tajikistans-national-disaster-risk-reduction-platform-works-through-priorities-2027",
@@ -299,6 +420,19 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Several Terrorists Eliminated as Troops Foil Attack on Borno Military Base - PRNigeria News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://prnigeria.com/2026/12/29/terrorists-eliminated-troops/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1jvnjze0CZ8phCzD0UkVaS",
+  "time": "2026-12-29T11:58:19+00:00",
+  "brief": "... terrorist attack on a military Forward Operating Base (FOB) in ... Several Terrorists Eliminated as Troops Foil Attack on Borno Military Base.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -423,6 +557,32 @@
   "region": "Africa"
  },
  {
+  "feed": "ga-terror",
+  "title": "Fresh terrorist attack foiled in Nigeria, one insurgent kiiled, army says",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://gazettengr.com/fresh-terrorist-attack-foiled-in-nigeria-one-insurgent-kiiled-army-says/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1i9fW_cI4BryNKRuP8xwaR",
+  "time": "2026-12-29T11:08:07+00:00",
+  "brief": "Troops of Operation Fansan Yamma have foiled a terrorist attack , killed one, and recovered two AK-47 rifles and one motorcycle in Katsina and ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "At least 15 killed in reported Saudi attack on Yemen's Mocha | The Jerusalem Post",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/middle-east/article-919634&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2SxEFJWLIpj4NP2y7FxgFQ",
+  "time": "2026-12-29T11:04:20+00:00",
+  "brief": "... attack on the Red Sea port city of ... Hezbollah terrorists march in the funeral of senior terrorist Haytham Ali Tabatabai, others killed in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Saudi Arabia",
+  "region": "Middle East"
+ },
+ {
   "feed": "reliefweb",
   "title": "UNHCR South Sudan: Refugees and Asylum-seekers - Persons with Specific Needs (November 2026)",
   "url": "https://reliefweb.int/report/south-sudan/unhcr-south-sudan-refugees-and-asylum-seekers-persons-specific-needs-november-2026",
@@ -465,6 +625,19 @@
   "region": "Africa"
  },
  {
+  "feed": "ga-terror",
+  "title": "Is Cuba a threat to US security? How Trump built the case for a military attack on the island",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.elpais.com/international/2026-12-29/is-cuba-a-threat-to-us-security-how-trump-built-the-case-for-a-military-attack-on-the-island.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2-g34AodfyODaGbNBH7j64",
+  "time": "2026-12-29T11:01:41+00:00",
+  "brief": "... terrorist groups, claims the Cuban government denies. Satellite images show buildings at Havana's port before and after the U.S. attack .Planet Labs ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "aj-all",
   "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
   "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
@@ -505,6 +678,19 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "ga-terror",
+  "title": "Ukraine's security service foils Russian assassination plot against local official - Hromadske",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://hromadske.ua/en/ukraine/276701-ukraines-security-service-foils-russian-assassination-plot-against-local-official&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3FFgcbOjmK1xPkH_dwGLOc",
+  "time": "2026-12-29T10:46:46+00:00",
+  "brief": "... terrorist attack is ongoing under the supervision of the regional prosecutor's office. More about: murder · Poltava · terrorist attacks . Share:.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "aj-all",
   "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
   "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
@@ -516,6 +702,19 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "SBU foils Russian-ordered terrorist attack and assassination plot against district military ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://glavnoe.in.ua/en/news-en/sbu-foils-russian-ordered-terrorist-attack-and-assassination-plot-against-district-military-administration-head-in-poltava-region&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3UUWR-mwJAaaqdum15dQyQ",
+  "time": "2026-12-29T10:39:29+00:00",
+  "brief": "The terrorist attack was planned by Russian intelligence services. This was reported by the Security Service of Ukraine. According to the SBU, Russian ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -545,48 +744,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "South Sudan - Refugee Population in Wedwil - 30 November 2026",
-  "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-wedwil-30-november-2026",
-  "time": "2026-12-29T10:03:48+00:00",
-  "brief": "Countries: South Sudan, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "South Sudan - Refugee Population - Jamjang - 30 November 2026",
-  "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-jamjang-30-november-2026",
-  "time": "2026-12-29T10:03:36+00:00",
-  "brief": "Countries: South Sudan, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR RBWCA - Democratic Republic of the Congo Refugees Situation - November 2026",
-  "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-november-2026",
-  "time": "2026-12-29T10:03:28+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Angola, Botswana, Burundi, Chad, Comoros, Congo, Djibouti, Eswatini, Ethiopia, Lesotho, Madagascar, Malawi, Mozambique, Namibia, Rwanda, South Africa, South Sudan, Sudan, Uganda, United Republic of Tanzania, Zambia, Zimbabwe Source:…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
   "url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
@@ -598,6 +755,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "In Poltava region, the SBU foiled a bomb attack plot against the head of the district military ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://unn.ua/en/news/in-poltava-region-an-attempt-on-the-head-of-the-rma-with-a-bomb-was-foiled-sbu&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0PBPXr-7Ou5UoBwc7MvWpS",
+  "time": "2026-12-29T09:44:32+00:00",
+  "brief": "The Security Service of Ukraine reports, UNN reports. Details. \"The Security Service's counterintelligence thwarted a high-profile terrorist attack in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -637,6 +807,19 @@
   ],
   "country": "Italy",
   "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Al-Qaeda in the Arabian Peninsula Glorifies Actions of Slain Defender in Milwaukee Mosque ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hstoday.us/subject-matter-areas/counterterrorism/al-qaeda-in-the-arabian-peninsula-glorifies-actions-of-slain-defender-in-milwaukee-mosque-attack-as-jihad/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1K1UZgSNDDjyxojwwUtxeu",
+  "time": "2026-12-29T09:24:43+00:00",
+  "brief": "On December 28, 2026, the Middle East Media Research Institute (MEMRI) Jihad and Terrorism Threat Monitor (JTTM) project reported on a pamphlet ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -908,33 +1091,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-  "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-  "time": "2026-12-29T06:31:25+00:00",
-  "brief": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-  "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-  "time": "2026-12-29T06:25:22+00:00",
-  "brief": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Satellite photos show destruction by U.S. strikes on Cuba's Port of Havana - Miami Herald",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318766782.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2q6UaQHE5z6UoRb452sgUN",
@@ -972,36 +1128,6 @@
   ],
   "country": "India",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-  "time": "2026-12-29T05:45:00+00:00",
-  "brief": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Thousands march in Havana to condemn US military strikes",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-  "time": "2026-12-29T05:22:18+00:00",
-  "brief": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -1896,19 +2022,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "In Mozambique, Christians beheaded, kidnapped before Christmas - Detroit Catholic",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.detroitcatholic.com/news/in-mozambique-christians-beheaded-kidnapped-before-christmas&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0IhssIhiBQk3Gk-4E_LETN",
-  "time": "2026-12-28T19:03:19+00:00",
-  "brief": "20 attack in the rural village of Manlia, located in the Niassa province. ... terrorist group, ISIS-Mozambique (ISIS-M). In a statement published ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
- },
- {
-  "feed": "ga-terror",
   "title": "'The Regime's Survival Only Continues With TERRORISM !' | Ex-US Navy Admiral On Cuba",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dubk4RILC3w4&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2POx5gmx1n3Xb8PJhh8F43",
   "time": "2026-12-28T19:02:39+00:00",
@@ -1974,19 +2087,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Six security incidents, terror attacks occur within a few hours in Judea and Samaria - JNS",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.jns.org/news/israel-news/six-security-incidents-terror-attacks-occur-within-a-few-hours-in-judea-and-samaria&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw21FU0fHGsuzBffifMKkPsu",
-  "time": "2026-12-28T18:09:27+00:00",
-  "brief": "... Israeli Border Police officers at the scene of a car-ramming and stabbing terrorist attack at a checkpoint near Ma'ale Adumim in ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "\"A blow to Putin is a blow to Trump\": Rashkin explained how Congress can help Ukraine",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://24tv.ua/en/designating-russia-as-state-sponsor-of-terrorism-how-congress_n3234719&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw08xLpCf7ZjhlUj2_AhU_4p",
   "time": "2026-12-28T18:05:13+00:00",
@@ -1997,19 +2097,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "ga-terror",
-  "title": "7 Nagas killed in militant attack in Manipur's Kamjong - The New Indian Express",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.newindianexpress.com/india/2026/Dec/28/7-nagas-killed-in-militant-attack-in-manipurs-kamjong&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0_c5aENvqC0tolOhBsv3S6",
-  "time": "2026-12-28T17:52:51+00:00",
-  "brief": "7 Nagas killed in militant attack in Manipur's Kamjong. The team was travelling on a surveillance mission after reports of Kuki terrorist activities ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -2026,32 +2113,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Breaking: Fulani Jihadists Kill 10 Christians in Boxing-Day Massacre in Benue",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://truthnigeria.com/2026/12/breaking-fulani-jihadists-kill-10-christians-in-boxing-day-massacre-in-benue/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw12iXFcSPzwkhfbKJ9MyGbS",
-  "time": "2026-12-28T17:28:00+00:00",
-  "brief": "... terrorist attack on Tuesday Credit: Otukpo Press · Fulani Ethnic Militia Kill 22 Christians in Renewed Attacks Across Benue State. Residents Accuse ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Statement of the African Union Commission on the military strikes against the Republic of Cuba",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://au.int/en/pressreleases/20261228/statement-african-union-commission-military-strikes-against-cuba&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0cVlGHZHysRkE0YOc89hCk",
-  "time": "2026-12-28T17:24:11+00:00",
-  "brief": "... threat or use of force and the peaceful settlement of disputes ... 2026-12-26 AUC Chairperson strongly condemns terrorist attack in Chad, reaffirms ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "ga-terror",
   "title": "US attacked Cuba in 'bad weather' to prevent civilian deaths, Gen. Caine says",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://nypost.com/2026/12/28/us-news/us-attacked-cuba-in-bad-weather-to-prevent-civilian-deaths-gen-caine-says/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw28cvG2ar8e6wr6IdcKaonq",
   "time": "2026-12-28T17:19:51+00:00",
@@ -2062,19 +2123,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Yemeni army says it repels hours-long Houthi attack on eastern front of Taiz",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aa.com.tr/en/middle-east/yemeni-army-says-it-repels-hours-long-houthi-attack-on-eastern-front-of-taiz/4173904&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0gd7OyhkmNpKRR_27dR6J_",
-  "time": "2026-12-28T17:15:10+00:00",
-  "brief": "\"Our armed forces, backed by the popular resistance and warplanes, broke an attack by the terrorist Houthi militia on the eastern front of Taiz ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2104,19 +2152,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Trump attacks Cuba to escape the humiliation of defeat in Iran - Middle East Monitor",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.middleeastmonitor.com/20261228-trump-attacks-cuba-to-escape-the-humiliation-of-defeat-in-iran/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1lEyiBsLwC9Yi8LGCyaLYb",
-  "time": "2026-12-28T16:54:56+00:00",
-  "brief": "In the early hours of 28 December, US military aircraft violated Cuban sovereignty and bombed facilities in Havana. The terrorist attack injured ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "ga-terror",
   "title": "Witness in Havana Recounts Moment U.S. Attacked - The New York Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1GaFd1o7cMzQF_anm-VatA",
   "time": "2026-12-28T16:53:05+00:00",
@@ -2127,45 +2162,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "ga-terror",
-  "title": "Trump Launches Unprovoked Terrorist Attack on Cuba — Condemnations of 3rd War in One ...",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://obrag.org/2026/12/trump-launches-unprovoked-terrorist-attack-on-cuba-condemnations-of-3rd-war-in-one-year-pour-in-across-america-and-around-world/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1txmEF3xnXUIe7yIxsgk4g",
-  "time": "2026-12-28T16:38:46+00:00",
-  "brief": "Cuba represents no imminent threat against the United States — and condemnations of the attack have come pouring in from across America and from ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "ga-terror",
-  "title": "Tinubu: Attack on Chadian troops threatens security of Lake Chad region - TheCable",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thecable.ng/tinubu-attack-on-chadian-troops-threatens-security-of-lake-chad-region/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2fRFUO7bnQx-4aChoRrXoI",
-  "time": "2026-12-28T16:38:11+00:00",
-  "brief": "He described the attack as a senseless act of terrorism against ... terrorist organisations operating around the Lake Chad Basin. The ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Chad",
-  "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Gardaí hunt 'groomers' behind new terrorism threats hitting Ireland - Irish Examiner",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.irishexaminer.com/news/spotlight/arid-41954590.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw16Yhnv5BrO-wuXHXUj97Vn",
-  "time": "2026-12-28T16:30:48+00:00",
-  "brief": "His bag contained a USB stick which had alleged terrorist ... Khan's was the first prosecution for a jihadist attack under the Terrorism Offences Act ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Ireland",
-  "region": "Europe"
  },
  {
   "feed": "thn",
