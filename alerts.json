@@ -56,20 +56,6 @@
   "region": "South America"
  },
  {
-  "feed": "aj-all",
-  "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-  "time": "2026-12-29T16:39:01+00:00",
-  "brief": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "bleeping",
   "title": "Wyoming declares state of emergency after flood of cyberattacks",
   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
@@ -1716,6 +1702,19 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Cubans describe shrapnel falling on homes during US attack",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
+  "time": "2026-12-29T10:18:34+00:00",
+  "brief": "Cubans describe shrapnel falling on homes during US attack",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
