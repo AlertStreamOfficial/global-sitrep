@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+  "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+  "time": "2026-12-30T15:26:18+00:00",
+  "brief": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "NJ.COM: N.J. Dems question, condemn Trump's Cuba bombing | Representative Nellie Pou",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://pou.house.gov/media/in-the-news/njcom-nj-dems-question-condemn-trumps-cuba-bombing&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1Eb2OwXWbDufoy0CZH2FB9",
@@ -26,6 +39,32 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+  "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+  "time": "2026-12-30T15:08:04+00:00",
+  "brief": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Germany questions legality of US strikes on Cuba",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+  "time": "2026-12-30T15:02:12+00:00",
+  "brief": "Germany has said the US strikes on Cuba have no basis in international law.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
@@ -37,6 +76,20 @@
   ],
   "country": "Mozambique",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+  "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
+  "time": "2026-12-30T15:00:00+00:00",
+  "brief": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "reliefweb",
@@ -1888,7 +1941,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+  "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
   "time": "2026-12-30T09:10:03+00:00",
   "brief": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
@@ -1912,46 +1965,6 @@
   ],
   "country": "Mongolia",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "From Saddam to Khamenei, the US has learned little about regime change",
-  "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
-  "time": "2026-12-30T09:00:00+00:00",
-  "brief": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-  "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-  "time": "2026-12-30T08:56:02+00:00",
-  "brief": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Fire breaks out as fighter jets collide on US airport runway",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
-  "time": "2026-12-30T08:43:10+00:00",
-  "brief": "Two F-16 fighter jets belonging to Taiwan’s air force caught fire after colliding at Tucson Airport in Arizona.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "gdacs",
@@ -2747,19 +2760,6 @@
   ],
   "country": "Côte d'Ivoire",
   "region": "Africa"
- },
- {
-  "feed": "bleeping",
-  "title": "Japan suspends some online services after My Number Portal breach",
-  "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-  "time": "2026-12-28T22:51:08+00:00",
-  "brief": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Japan",
-  "region": "Asia"
  },
  {
   "feed": "thn",
