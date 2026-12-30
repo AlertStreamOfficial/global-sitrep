@@ -13,6 +13,60 @@
   "region": "Global"
  },
  {
+  "feed": "reliefweb",
+  "title": "WFP Sri Lanka Country Brief, December 2026",
+  "url": "https://reliefweb.int/report/sri-lanka/wfp-sri-lanka-country-brief-december-2026",
+  "time": "2026-12-30T08:12:30+00:00",
+  "brief": "Country: Sri Lanka Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sri Lanka",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "In 2026, everyone could block and no one could build",
+  "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+  "time": "2026-12-30T08:09:45+00:00",
+  "brief": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+  "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+  "time": "2026-12-30T08:07:37+00:00",
+  "brief": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Turkiye says Russian-made S-400 missile systems leave the country",
+  "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+  "time": "2026-12-30T08:06:36+00:00",
+  "brief": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to purchase F-35 fighter jets from the US.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Ethiopia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034790",
@@ -109,6 +163,33 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Burundi - 29 décembre 2026 - Afflux de personnes en provenance de l'est de la RD Congo",
+  "url": "https://reliefweb.int/report/burundi/burundi-29-decembre-2026-afflux-de-personnes-en-provenance-de-lest-de-la-rd-congo",
+  "time": "2026-12-30T08:03:20+00:00",
+  "brief": "Countries: Burundi, Democratic Republic of the Congo Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Burundi",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel considers 427 new settlement homes in occupied West Bank",
+  "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+  "time": "2026-12-30T07:59:31+00:00",
+  "brief": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -962,34 +1043,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-  "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-  "time": "2026-12-30T00:01:08+00:00",
-  "brief": "Border residents weigh security concerns against family ties and livelihoods.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Niger",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-  "time": "2026-12-30T00:00:00+00:00",
-  "brief": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Five Pakistani Security Personnel Killed in TTP Attack in Khyber Pakhtunkhwa, Say Sources",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afintl.com/en/202612296577&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1SYwAsDVxYdCGN8sVAQLrI",
@@ -1001,32 +1054,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Astronauts complete spacewalk to repair ISS cooling system",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
-  "time": "2026-12-29T23:58:34+00:00",
-  "brief": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Manchester City draw at Everton to stumble in Premier League title race",
-  "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-  "time": "2026-12-29T23:52:07+00:00",
-  "brief": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1159,34 +1186,6 @@
   ],
   "country": "Niger",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Poland: Protection Sector - Presentation by Right to Protection (30 October 2026) [EN/PL]",
-  "url": "https://reliefweb.int/report/poland/poland-protection-sector-presentation-right-protection-30-october-2026-enpl",
-  "time": "2026-12-29T23:14:36+00:00",
-  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached files.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Poland",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Poland: Protection Sector meeting - Meeting Minutes (30 October 2026) [EN/PL]",
-  "url": "https://reliefweb.int/report/poland/poland-protection-sector-meeting-meeting-minutes-30-october-2026-enpl",
-  "time": "2026-12-29T23:14:02+00:00",
-  "brief": "Country: Poland Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Poland",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
