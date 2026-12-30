@@ -1,6 +1,33 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T13:14:06+00:00",
+  "brief": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "bleeping",
+  "title": "Webinar: Why protecting passwords is no longer enough",
+  "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+  "time": "2026-12-30T13:10:18+00:00",
+  "brief": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T13:03:45+00:00",
@@ -469,20 +496,6 @@
    "CONFLICT"
   ],
   "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-  "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T11:29:11+00:00",
-  "brief": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
   "region": "Europe"
  },
  {
@@ -2662,19 +2675,6 @@
   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
   "time": "2026-12-28T21:37:41+00:00",
   "brief": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-  "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-  "time": "2026-12-28T19:59:35+00:00",
-  "brief": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
   "ai_summary": "",
   "tags": [
    "CYBER"
