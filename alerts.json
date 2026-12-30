@@ -1887,6 +1887,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "cisa",
+  "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+  "time": "2026-12-30T12:00:00+00:00",
+  "brief": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "reliefweb",
   "title": "QRCS provides food, better shelter for refugees in Bangladesh [EN/AR]",
   "url": "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar",
@@ -3248,20 +3262,6 @@
  },
  {
   "feed": "cisa",
-  "title": "LPD-MAX LPD-503",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-  "time": "2026-12-17T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "cisa",
   "title": "Netis Systems MW5360",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
   "time": "2026-12-17T12:00:00+00:00",
@@ -3290,6 +3290,20 @@
  },
  {
   "feed": "cisa",
+  "title": "LPD-MAX LPD-503",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+  "time": "2026-12-17T12:00:00+00:00",
+  "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "cisa",
   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
   "time": "2026-12-16T12:00:00+00:00",
@@ -3304,122 +3318,10 @@
  },
  {
   "feed": "cisa",
-  "title": "Siemens WIBU CodeMeter Runtime",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+  "title": "Schneider Electric Google Brotli Decoder",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
   "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens SICAM FCM Configurator",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens SIMATIC S7-1500",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens SIMATIC S7 PLCs Web Server",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United Kingdom",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-  "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "cisa",
-  "title": "Advance Care IP Nurse Call System",
-  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/*…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens Building X Access for Android/iOS",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data.…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens debsbom",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Schneider Electric PowerLogic Engineering Suite",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment…",
+  "brief": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components,…",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -3430,10 +3332,10 @@
  },
  {
   "feed": "cisa",
-  "title": "Siemens Tecnomatix Plant Simulation",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+  "title": "Siemens debsbom",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
   "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to…",
+  "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -3458,16 +3360,114 @@
  },
  {
   "feed": "cisa",
-  "title": "Schneider Electric Google Brotli Decoder",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+  "title": "Siemens Tecnomatix Plant Simulation",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
   "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components,…",
+  "brief": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Schneider Electric PowerLogic Engineering Suite",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment…",
   "ai_summary": "",
   "tags": [
    "SURGE",
    "CYBER"
   ],
   "country": "France",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens WIBU CodeMeter Runtime",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens Building X Access for Android/iOS",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data.…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens SIMATIC S7 PLCs Web Server",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens SIMATIC S7-1500",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens SICAM FCM Configurator",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
   "region": "Europe"
  }
 ]
