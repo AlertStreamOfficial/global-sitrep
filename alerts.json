@@ -1,5 +1,45 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+  "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T12:01:59+00:00",
+  "brief": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+  "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T11:56:25+00:00",
+  "brief": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Corsican crime figure shot dead in French Riviera",
+  "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T11:50:23+00:00",
+  "brief": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "France",
+  "region": "Europe"
+ },
+ {
   "feed": "thn",
   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
@@ -1472,20 +1512,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-  "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T03:31:51+00:00",
-  "brief": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
@@ -1500,19 +1526,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-  "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T02:28:36+00:00",
-  "brief": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T02:07:07+00:00",
@@ -1522,19 +1535,6 @@
    "SURGE"
   ],
   "country": "Mongolia",
-  "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "India's biggest corporate feuds that went public in 2026",
-  "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T01:40:10+00:00",
-  "brief": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
   "region": "Asia"
  },
  {
