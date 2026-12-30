@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Amsterdam protesters condemn US military strikes on Cuba",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+  "time": "2026-12-30T10:15:46+00:00",
+  "brief": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Bombing of a Ukrainian Armed Forces soldier's car in the Kyiv region: arrest | Censor.NET",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://censor.net/en/news/4041300/woman-suspected-of-blowing-up-afu-soldier-s-car-on-behalf-of-russian-federation-has-been-detained&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1rh-5raVY9GYaH-smOfbz3",
@@ -148,8 +162,8 @@
  },
  {
   "feed": "reliefweb",
-  "title": "Burundi Situation: Population Dashboard - 30 November 2026",
-  "url": "https://reliefweb.int/report/burundi/burundi-situation-population-dashboard-30-november-2026",
+  "title": "Burundi Situation: Population of Concern to UNHCR - 30 November 2026",
+  "url": "https://reliefweb.int/report/burundi/burundi-situation-population-concern-unhcr-30-november-2026",
   "time": "2026-12-30T09:03:58+00:00",
   "brief": "Countries: Burundi, Democratic Republic of the Congo, Kenya, Rwanda, Uganda, United Republic of Tanzania, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
   "ai_summary": "",
@@ -285,7 +299,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Two fighter jets collide on airport runway",
+  "title": "Two US fighter jets collide on airport runway",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
   "time": "2026-12-30T08:43:10+00:00",
   "brief": "Two F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona.",
@@ -293,8 +307,8 @@
   "tags": [
    "SURGE"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1102,20 +1116,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "At least 41 killed in truck crash in central Nigeria",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-  "time": "2026-12-30T04:05:12+00:00",
-  "brief": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Amreen Bhui, actor who plays suicide bomber in King, feels she did full justice to ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.hindustantimes.com/entertainment/bollywood/amreen-bhui-actor-who-plays-suicide-bomber-in-king-feels-she-did-full-justice-to-controversial-scene-opens-up-on-working-in-shah-rukh-khan-film-101798594015244.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2GnyYcT0VaXih9KXQ5t4LU",
@@ -1262,6 +1262,19 @@
    "SURGE"
   ],
   "country": "Mongolia",
+  "region": "Asia"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "India's biggest corporate feuds that went public in 2026",
+  "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T01:40:10+00:00",
+  "brief": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
   "region": "Asia"
  },
  {
@@ -2537,20 +2550,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-  "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-29T02:49:28+00:00",
-  "brief": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
