@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Princess Cruises phishing emails use real customer booking data",
+  "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+  "time": "2026-12-30T16:31:42+00:00",
+  "brief": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
@@ -2653,19 +2666,6 @@
   "tags": [
    "SURGE",
    "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Citrix discloses breach, urges customers to rotate credentials",
-  "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-  "time": "2026-12-29T08:14:58+00:00",
-  "brief": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
   ],
   "country": null,
   "region": "Global"
