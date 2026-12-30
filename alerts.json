@@ -1,10 +1,49 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+  "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T15:35:16+00:00",
+  "brief": "The latest attacks have drawn condemnation from countries around the world.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Mozambique",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+  "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T15:32:19+00:00",
+  "brief": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bleeping",
   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
   "time": "2026-12-30T15:26:18+00:00",
   "brief": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "thn",
+  "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+  "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+  "time": "2026-12-30T15:18:58+00:00",
+  "brief": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints…",
   "ai_summary": "",
   "tags": [
    "CYBER"
@@ -52,6 +91,19 @@
   "region": "Asia"
  },
  {
+  "feed": "thn",
+  "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+  "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+  "time": "2026-12-30T15:07:26+00:00",
+  "brief": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) -…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Germany questions legality of US strikes on Cuba",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
@@ -63,19 +115,6 @@
   ],
   "country": "Germany",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-  "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T15:01:36+00:00",
-  "brief": "The latest attacks have drawn condemnation from countries around the world.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -2444,19 +2483,6 @@
   "region": "Global"
  },
  {
-  "feed": "bbc-world",
-  "title": "US strike on Havana in maps and images",
-  "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-29T13:34:52+00:00",
-  "brief": "Satellite images showed at least one building had been almost entirely destroyed.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "thn",
   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
@@ -2991,19 +3017,6 @@
   "region": "Global"
  },
  {
-  "feed": "thn",
-  "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-  "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-  "time": "2026-12-28T03:04:29+00:00",
-  "brief": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change,…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI III.",
   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
@@ -3072,19 +3085,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "thn",
-  "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-  "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-  "time": "2026-12-26T08:47:44+00:00",
-  "brief": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "Italy",
-  "region": "Europe"
  },
  {
   "feed": "cisa",
