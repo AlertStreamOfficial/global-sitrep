@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "US mother arrested for leaving baby alone in car while shopping",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
-  "time": "2026-12-30T07:40:23+00:00",
-  "brief": "A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "gdacs",
   "title": "Green flood alert in Seychelles",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341",
@@ -105,6 +92,20 @@
   ],
   "country": "India",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 52 - à la date du 27 décembre 2026",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-52-la-date-du-27-decembre-2026",
+  "time": "2026-12-30T07:10:27+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -1002,6 +1003,19 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+  "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+  "time": "2026-12-29T23:44:52+00:00",
+  "brief": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Noncredible bomb threat on flight from Detroit to LaGuardia Airport sparks massive law ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/newyork/news/noncredible-bomb-threat-flight-detroit-laguardia/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0qiEMD_HNAX2G5p3u1fRPY",
@@ -1251,20 +1265,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Spain reinforces its commitment to ending female genital mutilation with multi-year funding",
-  "url": "https://reliefweb.int/report/world/spain-reinforces-its-commitment-ending-female-genital-mutilation-multi-year-funding",
-  "time": "2026-12-29T22:14:54+00:00",
-  "brief": "Countries: World, Spain Source: United Nations Population Fund UNITED NATIONS, New York – The Government of Spain has reaffirmed its commitment to the UNFPA-UNICEF Joint Programme on the Elimination of Female Genital Mutilation with a new three-year contribution of $3.29 million…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Spain",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
