@@ -1,5 +1,46 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "WFP Haiti Country Brief December 2026",
+  "url": "https://reliefweb.int/report/haiti/wfp-haiti-country-brief-december-2026",
+  "time": "2026-12-30T11:12:43+00:00",
+  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+  "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+  "time": "2026-12-30T10:53:25+00:00",
+  "brief": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "TERRORISM"
+  ],
+  "country": "Bangladesh",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+  "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+  "time": "2026-12-30T10:49:17+00:00",
+  "brief": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Google says cutting-edge AI code stolen in Christmas hack",
   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -1195,20 +1236,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine: Emergency and Early Recovery Response Plan 2026 - 2028 (2027 update)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-emergency-and-early-recovery-response-plan-2026-2028-2027-update",
-  "time": "2026-12-30T05:51:28+00:00",
-  "brief": "Country: Ukraine Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Why act now Ukraine enters 2027 with the war continuing to disrupt rural livelihoods, destroy productive assets and weaken the capacity of farmers and rural…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "aj-all",
   "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
@@ -1248,20 +1275,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-  "time": "2026-12-30T05:30:00+00:00",
-  "brief": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "thn",
@@ -1339,19 +1352,6 @@
    "SURGE"
   ],
   "country": "Singapore",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-  "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-  "time": "2026-12-30T04:59:25+00:00",
-  "brief": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "North Korea",
   "region": "Asia"
  },
  {
