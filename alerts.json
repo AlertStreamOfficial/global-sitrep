@@ -1,5 +1,44 @@
 [
  {
+  "feed": "bleeping",
+  "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+  "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+  "time": "2026-12-30T09:16:32+00:00",
+  "brief": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+  "time": "2026-12-30T09:00:49+00:00",
+  "brief": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Mongolia",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "From Saddam to Khamenei, the US has learned little about regime change",
+  "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
+  "time": "2026-12-30T09:00:00+00:00",
+  "brief": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
   "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
@@ -932,21 +971,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-  "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-  "time": "2026-12-30T02:30:36+00:00",
-  "brief": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
@@ -972,20 +996,6 @@
   ],
   "country": "Ecuador",
   "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
-  "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-  "time": "2026-12-30T02:19:40+00:00",
-  "brief": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -2738,19 +2748,6 @@
   ],
   "country": "France",
   "region": "Europe"
- },
- {
-  "feed": "bleeping",
-  "title": "Anthropic removes Claude app system scanner after privacy backlash",
-  "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-  "time": "2026-12-28T15:23:54+00:00",
-  "brief": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
