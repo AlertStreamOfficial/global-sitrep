@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
-  "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
-  "time": "2026-12-30T13:59:10+00:00",
-  "brief": "Yair Fink, a Democrats party lawmaker, says appointment of 'convicted terrorist' as head of committee 'makes no sense'.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bleeping",
   "title": "Apache Software Foundation discloses breach, resets credentials",
   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
@@ -25,19 +11,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Israel joining UNICEF board despite killing more than 20,000 children",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-  "time": "2026-12-30T13:56:46+00:00",
-  "brief": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -1511,6 +1484,33 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+  "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+  "time": "2026-12-30T08:06:36+00:00",
+  "brief": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israel considers 427 new settlement homes in occupied West Bank",
+  "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+  "time": "2026-12-30T07:59:31+00:00",
+  "brief": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "thn",
