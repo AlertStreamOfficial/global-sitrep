@@ -56,6 +56,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "bbc-world",
+  "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+  "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T21:03:27+00:00",
+  "brief": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796",
@@ -469,7 +483,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Ukrainians hope for respite as two-day ceasefire begins",
+  "title": "Ukrainians hope for respite ahead of new year ceasefire",
   "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T18:33:47+00:00",
   "brief": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
@@ -638,20 +652,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-  "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T17:46:28+00:00",
-  "brief": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
