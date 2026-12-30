@@ -140,6 +140,20 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Giant hailstones pelt Argentina during severe storm",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+  "time": "2026-12-30T11:59:18+00:00",
+  "brief": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
@@ -151,6 +165,19 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+  "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+  "time": "2026-12-30T11:51:06+00:00",
+  "brief": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Arab Emirates",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -729,7 +756,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+  "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
   "time": "2026-12-30T09:10:03+00:00",
   "brief": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
@@ -1383,19 +1410,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "aj-all",
-  "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-  "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
-  "time": "2026-12-30T06:05:55+00:00",
-  "brief": "Delhi-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to islands.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "'The space mission that's kept me awake at night'",
   "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
@@ -1404,20 +1418,6 @@
   "ai_summary": "",
   "tags": [
    "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Google says hackers stole code from Gemini AI models",
-  "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-  "time": "2026-12-30T06:03:52+00:00",
-  "brief": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
   ],
   "country": null,
   "region": "Global"
@@ -1687,7 +1687,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034794",
   "time": "2026-12-30T00:03:51+00:00",
-  "brief": "On 28/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
+  "brief": "On 28/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
