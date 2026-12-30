@@ -39,6 +39,20 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+  "time": "2026-12-30T15:31:35+00:00",
+  "brief": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "bleeping",
   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
@@ -50,6 +64,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+  "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+  "time": "2026-12-30T15:25:56+00:00",
+  "brief": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "thn",
@@ -1977,33 +2005,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
-  "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-  "time": "2026-12-30T09:10:03+00:00",
-  "brief": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-  "time": "2026-12-30T09:00:49+00:00",
-  "brief": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Mongolia",
-  "region": "Asia"
  },
  {
   "feed": "gdacs",
