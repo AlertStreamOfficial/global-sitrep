@@ -1,20 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-  "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-  "time": "2026-12-30T10:53:25+00:00",
-  "brief": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "TERRORISM"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
   "title": "Why Iran has warned South Korea over naval operations near Hormuz",
   "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
   "time": "2026-12-30T10:49:17+00:00",
@@ -93,6 +79,20 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Niños, niñas y adolescentes enfrentan crecientes necesidades humanitarias por las inundaciones en Ecuador",
+  "url": "https://reliefweb.int/report/ecuador/ninos-ninas-y-adolescentes-enfrentan-crecientes-necesidades-humanitarias-por-las-inundaciones-en-ecuador",
+  "time": "2026-12-30T10:33:05+00:00",
+  "brief": "Country: Ecuador Source: UN Children's Fund El impacto del fenómeno de El Niño aumenta los riesgos de enfermedades y desnutrición, limita el acceso a agua segura e interrumpe la educación, al tiempo que incrementa la exposición de niños, niñas y adolescentes a la violencia y la…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
  },
  {
   "feed": "reliefweb",
@@ -1222,20 +1222,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "Cuba: Necesidades de emergencia y resiliencia para 2027",
-  "url": "https://reliefweb.int/report/cuba/cuba-necesidades-de-emergencia-y-resiliencia-para-2027",
-  "time": "2026-12-30T05:48:09+00:00",
-  "brief": "Country: Cuba Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Synopsis (short abstract) En Cuba, la crisis energética y los efectos acumulados de los huracanes siguen amenazando la producción local de alimentos y los medios de…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "aj-all",
   "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
@@ -1275,6 +1261,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+  "time": "2026-12-30T05:30:00+00:00",
+  "brief": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "thn",
