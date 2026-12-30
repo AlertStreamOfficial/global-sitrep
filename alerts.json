@@ -15,6 +15,33 @@
  },
  {
   "feed": "aj-all",
+  "title": "Fan violence halts football game in Mogadishu",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+  "time": "2026-12-30T11:33:35+00:00",
+  "brief": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T11:29:11+00:00",
+  "brief": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
   "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
   "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
   "time": "2026-12-30T11:28:25+00:00",
@@ -42,10 +69,10 @@
  },
  {
   "feed": "reliefweb",
-  "title": "WFP Haiti Country Brief December 2026",
+  "title": "WFP Haiti Country Brief, December 2026",
   "url": "https://reliefweb.int/report/haiti/wfp-haiti-country-brief-december-2026",
   "time": "2026-12-30T11:12:43+00:00",
-  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file.",
+  "brief": "Country: Haiti Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • In November, WFP reached 711,194 people, bringing its 2026 reach to more than 2.7 million people and surpassing its full-year 2025 coverage. • Renewed armed violence in Carrefour and…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -53,6 +80,20 @@
   ],
   "country": "Haiti",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Ukraine Situation - Moldova : Socio-Economic Insights Survey (SEIS) 2026 Key Findings",
+  "url": "https://reliefweb.int/report/moldova/ukraine-situation-moldova-socio-economic-insights-survey-seis-2026-key-findings",
+  "time": "2026-12-30T11:03:22+00:00",
+  "brief": "Countries: Moldova, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. CONTEXT & RATIONALE More than four years after the escalation of the conflict in Ukraine in February 2022, displacement remains protracted, with the refugee response in…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -496,6 +537,20 @@
  },
  {
   "feed": "reliefweb",
+  "title": "Spain: IOM-UNHCR - Western Mediterranean Route Factsheet - Jan-Jun 2026",
+  "url": "https://reliefweb.int/report/spain/iom-unhcr-western-mediterranean-route-factsheet-jan-jun-2026",
+  "time": "2026-12-30T09:04:44+00:00",
+  "brief": "Countries: Spain, Algeria, Burkina Faso, Chad, Guinea, Libya, Mali, Mauritania, Morocco, Niger, Somalia, Sudan, Western Sahara, World Sources: International Organization for Migration, UN High Commissioner for Refugees Please refer to the attached file. OVERVIEW 1 Country of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
   "title": "Senegal: IOM-UNHCR - Western African Atlantic Route Factsheet - Jan-Jun 2026",
   "url": "https://reliefweb.int/report/senegal/iom-unhcr-western-african-atlantic-route-factsheet-jan-jun-2026",
   "time": "2026-12-30T09:04:36+00:00",
@@ -687,20 +742,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: ADI Working Group Meeting (30 December 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/adi-working-group-meeting-30-december-2026",
-  "time": "2026-12-30T08:46:42+00:00",
-  "brief": "Country: Afghanistan Sources: Agency Coordinating Body for Afghan Relief and Development, United Nations Population Fund Please refer to the attached file. Meeting Agenda Welcome, Introductions and Overview of the Agenda Reflection on Key Achievements in 2026 ADIWG Strategic…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Two US fighter jets collide on airport runway",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
@@ -778,20 +819,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Sri Lanka Country Brief, December 2026",
-  "url": "https://reliefweb.int/report/sri-lanka/wfp-sri-lanka-country-brief-december-2026",
-  "time": "2026-12-30T08:12:30+00:00",
-  "brief": "Country: Sri Lanka Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP supported the Disaster Management Centre in developing sectoral El Niño Preparedness Plans as part of supporting national efforts on anticipatory action. • Through the Sow and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sri Lanka",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -1286,21 +1313,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-  "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
-  "time": "2026-12-30T05:46:39+00:00",
-  "brief": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2258,19 +2270,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "US strike on Havana in maps and images",
-  "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-29T13:34:52+00:00",
-  "brief": "Satellite images showed at least one building had been almost entirely destroyed.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "thn",
