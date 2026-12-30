@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bleeping",
+  "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+  "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "time": "2026-12-30T22:47:28+00:00",
+  "brief": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Israeli attorney targets terrorist groups and alleged backers in court - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DmeRj2QKPhGw&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2LUgCsEE2MTiWJgIFcTrBm",
@@ -903,6 +916,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Cuba's ambassador calls US bombing 'illegal, unjustified and unprovoked' - YouTube",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D7rW0RdJoPAg&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1Pxy5x1Vs-E0T3r3quLMIC",
+  "time": "2026-12-30T17:36:38+00:00",
+  "brief": "Cuba's ambassador calls US bombing 'illegal, unjustified and unprovoked'. @WHAS11News 5 likes 246 views 6h ago. more. Subscribe ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "ga-terror",
   "title": "Troops Kill Six Terrorists , Repel Multiple Attacks On Borno Military Base - - TVC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tvcnews.tv/troops-kill-six-terrorists-repel-multiple-attacks-on-borno-military-base/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2htvLA02dTkRikdSqB2XQ8",
   "time": "2026-12-30T17:31:16+00:00",
@@ -1020,6 +1046,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Trade unionists in Britain blast US bombing of Cuba - Socialist Worker",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://socialistworker.co.uk/international/trade-unionists-in-britain-blast-us-bombing-of-cuba/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3Xf5Wu1XF8wrd0hQ0i1iEh",
+  "time": "2026-12-30T16:58:13+00:00",
+  "brief": "Sharon Graham, leader of the Unite union, issued a statement on Tuesday condemning the attack on Cuba, saying the bombing breached international law.",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -1656,32 +1695,6 @@
   ],
   "country": "Mozambique",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "Trump defends Cuba bombing as world leaders condemn attack - ABC30 Fresno",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://abc30.com/videoClip/20207945/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3QH3afkU5xcu0xxQTqFKCy",
-  "time": "2026-12-30T14:21:46+00:00",
-  "brief": "President Trump is defending his decision to bomb Cuba, arguing their weapon technology may have come from Iran.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "ga-terror",
-  "title": "Readers respond: Cuba bombing shows Trump unfit for office - oregonlive.com",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.oregonlive.com/opinion/2026/12/readers-respond-cuba-bombing-shows-trump-unfit-for-office.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw31OjJXfdyKuX1MYWunCiJr",
-  "time": "2026-12-30T14:19:32+00:00",
-  "brief": "The time is long past. President Donald Trump appears deranged and needs to be removed from office. His decision to bomb Cuba, a country that ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -2649,19 +2662,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-  "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-  "time": "2026-12-29T09:16:32+00:00",
-  "brief": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "gdacs",
