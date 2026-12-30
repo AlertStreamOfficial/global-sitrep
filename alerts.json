@@ -1,6 +1,89 @@
 [
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+  "time": "2026-12-30T08:05:19+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
+  "time": "2026-12-30T08:04:46+00:00",
+  "brief": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034788",
+  "time": "2026-12-30T08:04:09+00:00",
+  "brief": "On 26/12/2026, a forest fire started in South Sudan, Central African Republic, until 29/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034785",
+  "time": "2026-12-30T08:03:34+00:00",
+  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034786",
+  "time": "2026-12-30T08:03:23+00:00",
+  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US mother arrested for leaving baby alone in car while shopping",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
+  "time": "2026-12-30T07:40:23+00:00",
+  "brief": "A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green flood alert in Seychelles",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341",
   "time": "2026-12-30T07:39:56+00:00",
@@ -18,7 +101,7 @@
   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T07:34:28+00:00",
-  "brief": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.",
+  "brief": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
   "ai_summary": "",
   "tags": [
    "SURGE"
@@ -94,20 +177,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 52 - à la date du 27 décembre 2026",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-52-la-date-du-27-decembre-2026",
-  "time": "2026-12-30T07:10:27+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
   "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
@@ -161,20 +230,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Humanitarian Needs and Response Plan 2026, Response Overview (1 January - 31 October 2026)",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-needs-and-response-plan-2026-response-overview-1-january-31-october-2026",
-  "time": "2026-12-30T06:06:28+00:00",
-  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. OVERVIEW From January to October, humanitarian partners reached 10.8 million people with at least one form of assistance, including 1.6 million with…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
   "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
@@ -213,34 +268,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine: Emergency and Early Recovery Response Plan 2026 - 2028 (2027 update)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-emergency-and-early-recovery-response-plan-2026-2028-2027-update",
-  "time": "2026-12-30T05:51:28+00:00",
-  "brief": "Country: Ukraine Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Why act now Ukraine enters 2027 with the war continuing to disrupt rural livelihoods, destroy productive assets and weaken the capacity of farmers and rural…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Cuba: Necesidades de emergencia y resiliencia para 2027",
-  "url": "https://reliefweb.int/report/cuba/cuba-necesidades-de-emergencia-y-resiliencia-para-2027",
-  "time": "2026-12-30T05:48:09+00:00",
-  "brief": "Country: Cuba Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Synopsis (short abstract) En Cuba, la crisis energética y los efectos acumulados de los huracanes siguen amenazando la producción local de alimentos y los medios de…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -350,20 +377,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 29.12.2026 midnight)",
-  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-29122026-midnight",
-  "time": "2026-12-30T04:20:55+00:00",
-  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sri Lanka",
-  "region": "Asia"
- },
- {
   "feed": "aj-all",
   "title": "At least 41 killed in truck crash in central Nigeria",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
@@ -432,34 +445,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "DR Congo: La MONUSCO dote le territoire de la Nyiragongo d’un espace de dialogue communautaire",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/la-monusco-dote-le-territoire-de-la-nyiragongo-dun-espace-de-dialogue-communautaire",
-  "time": "2026-12-30T03:11:54+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo Dans un contexte marqué par les tensions communautaires, les déplacements de populations et les conséquences des conflits dans la province du…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: MONUSCO provides the Nyiragongo territory with a community dialogue space",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/monusco-provides-nyiragongo-territory-community-dialogue-space",
-  "time": "2026-12-30T03:10:27+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo Against a backdrop of community tensions, population displacement and the consequences of conflict in North Kivu Province, residents of Nyiragongo…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
   "feed": "aj-all",
   "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
@@ -471,48 +456,6 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: El CICR lleva insumos médicos urgentes a Taiz, y pide que el acceso humanitario no se interrumpa",
-  "url": "https://reliefweb.int/report/yemen/yemen-el-cicr-lleva-insumos-medicos-urgentes-taiz-y-pide-que-el-acceso-humanitario-no-se-interrumpa",
-  "time": "2026-12-30T02:49:57+00:00",
-  "brief": "Country: Yemen Source: International Committee of the Red Cross Taiz, Yemen (CICR) – El Comité Internacional de la Cruz Roja (CICR) entregó hoy en la ciudad de Taiz insumos médicos esenciales, como material quirúrgico, para ayudar a tres hospitales y otros nueve centros de…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: Yémen : le CICR achemine du matériel médical d’urgence à Taïz et appelle à assurer durablement l’accès humanitaire",
-  "url": "https://reliefweb.int/report/yemen/yemen-le-cicr-achemine-du-materiel-medical-durgence-taiz-et-appelle-assurer-durablement-lacces-humanitaire",
-  "time": "2026-12-30T02:48:28+00:00",
-  "brief": "Country: Yemen Source: International Committee of the Red Cross Taïz, Yémen (CICR) – Le Comité international de la Croix-Rouge (CICR) a acheminé aujourd’hui à Taïz des secours médicaux essentiels comprenant du matériel chirurgical, destinés à aider trois hôpitaux et neuf autres…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Yemen: ICRC delivers urgent medical supplies to Taiz, calls for sustained humanitarian access [EN/AR/DE/RU/ZH]",
-  "url": "https://reliefweb.int/report/yemen/yemen-icrc-delivers-urgent-medical-supplies-taiz-calls-sustained-humanitarian-access-enarderuzh",
-  "time": "2026-12-30T02:43:45+00:00",
-  "brief": "Country: Yemen Source: International Committee of the Red Cross Please refer to the attached files. Taiz, Yemen (ICRC) – The International Committee of the Red Cross (ICRC) today delivered essential medical supplies, including surgical materials, to Taiz city to help three…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Yemen",
-  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -556,20 +499,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ecuador Floods and Oil Spill El Niño: Emergency in Esmeraldas Province: Flash Update #1 (December 29th 2026)",
-  "url": "https://reliefweb.int/report/ecuador/ecuador-floods-and-oil-spill-el-nino-emergency-esmeraldas-province-flash-update-1-december-29th-2026",
-  "time": "2026-12-30T02:20:06+00:00",
-  "brief": "Country: Ecuador Source: ChildFund International Please refer to the attached file. Situation: Heavy rains on 24–25 December 2026 triggered deadly landslides and flooding in Ecuador’s northern Esmeraldas Province, compounding a nationwide El Niño emergency with a reported oil…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ecuador",
-  "region": "South America"
- },
- {
   "feed": "aj-all",
   "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
   "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
@@ -595,34 +524,6 @@
   ],
   "country": "Mongolia",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Republic of Korea commits US$500,000 to help families in Fiji affected by El Niño drought",
-  "url": "https://reliefweb.int/report/fiji/republic-korea-commits-us500000-help-families-fiji-affected-el-nino-drought",
-  "time": "2026-12-30T01:56:23+00:00",
-  "brief": "Countries: Fiji, Republic of Korea Sources: Government of Fiji, Government of the Republic of Korea, UN Children's Fund Please refer to the attached file. Suva, Fiji, Wednesday 30 December 2026 – As the El Niño -induced drought continues to affect communities, the Government of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: Statement: INGOs Alarmed by Regional Escalation & Displacement in Gedaref State",
-  "url": "https://reliefweb.int/report/sudan/statement-ingos-alarmed-regional-escalation-displacement-gedaref-state",
-  "time": "2026-12-30T01:41:29+00:00",
-  "brief": "Country: Sudan Source: Sudan INGO Forum Please refer to the attached file. 28 December 2026 – The Sudan INGO Forum is deeply alarmed by the escalation in hostilities in Gedaref State and along Sudan’s border with Ethiopia. Since mid-December, intermittent drone strikes have hit…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -717,34 +618,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "South Sudan - Key Message Update: Famine projected in three areas of Jonglei; risk of Famine persists in neighboring areas, November 2026 - May 2027",
-  "url": "https://reliefweb.int/report/south-sudan/south-sudan-key-message-update-famine-projected-three-areas-jonglei-risk-famine-persists-neighboring-areas-november-2026-may-2027",
-  "time": "2026-12-30T00:32:59+00:00",
-  "brief": "Country: South Sudan Source: Famine Early Warning System Network Please refer to the attached file. Key Messages The IPC Famine Review Committee (FRC) has found it plausible that Famine (IPC Phase 5) with reasonable evidence will emerge in Nyirol, Akobo West, and Uror (Jonglei)…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Dominican Rep.: DOM: Epidemia - 12-2026 - brote de dengue #3 (2026-12-29)",
-  "url": "https://reliefweb.int/report/dominican-republic/dom-epidemia-12-2026-brote-de-dengue-3-2026-12-29",
-  "time": "2026-12-30T00:23:36+00:00",
-  "brief": "Country: Dominican Republic Sources: Cruz Roja Dominicana, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Fuentes para datos marcados como Otros Las cifras numéricas corresponden al acumulado nacional de la SE 1 a la SE 49 de…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Dominican Republic",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "ga-terror",
   "title": "Former 10TV anchor shares perspective on recent bombing on Cuba",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.10tv.com/video/news/local/former-10tv-anchor-shares-perspective-on-recent-bombing-on-cuba/530-4cef4c91-968f-48b5-bd97-4cdf131e2239&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2-W1HDpHBMVvVuzt58Cgs3",
@@ -756,20 +629,6 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Uruguay: URY: Inundación - 12-2026 - Tormentas fuertes y lluvias abundantes #2 (2026-12-29)",
-  "url": "https://reliefweb.int/report/uruguay/ury-inundacion-12-2026-tormentas-fuertes-y-lluvias-abundantes-2-2026-12-29",
-  "time": "2026-12-30T00:17:59+00:00",
-  "brief": "Country: Uruguay Sources: Cruz Roja Uruguaya, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Análisis de riesgos A partir de la madrugada del miércoles 30, se prevé una desmejora de las condiciones del tiempo por el litoral…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Uruguay",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -837,76 +696,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
-  "time": "2026-12-30T00:09:38+00:00",
-  "brief": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
-  "time": "2026-12-30T00:09:26+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034788",
-  "time": "2026-12-30T00:09:12+00:00",
-  "brief": "On 26/12/2026, a forest fire started in South Sudan, Central African Republic, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034785",
-  "time": "2026-12-30T00:08:29+00:00",
-  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034786",
-  "time": "2026-12-30T00:07:01+00:00",
-  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -1003,19 +792,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-  "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-  "time": "2026-12-29T23:44:52+00:00",
-  "brief": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Noncredible bomb threat on flight from Detroit to LaGuardia Airport sparks massive law ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/newyork/news/noncredible-bomb-threat-flight-detroit-laguardia/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0qiEMD_HNAX2G5p3u1fRPY",
@@ -1050,20 +826,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Secretary-General's remarks to the Security Council - on Cuba (29 December 2026)",
-  "url": "https://reliefweb.int/report/cuba/secretary-generals-remarks-security-council-cuba-29-december-2026",
-  "time": "2026-12-29T23:31:45+00:00",
-  "brief": "Country: Cuba Source: UN Secretary-General New York, UN Mr. President, Thank you for convening this meeting. Excellencies, I will make some introductory remarks before asking Assistant Secretary-General Khaled Khiari to brief the Council on the latest developments. Allow me to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
@@ -1119,48 +881,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Niger : Mécanisme de Réponse Rapide (RRM) - Aperçu novembre 2026",
-  "url": "https://reliefweb.int/report/niger/niger-mecanisme-de-reponse-rapide-rrm-apercu-novembre-2026",
-  "time": "2026-12-29T23:14:51+00:00",
-  "brief": "Country: Niger Sources: Action contre la Faim France, Agency for Technical Cooperation and Development, Danish Refugee Council, Government of Niger, International Rescue Committee, UN Children's Fund, UN Office for the Coordination of Humanitarian Affairs, World Food Programme…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Niger",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Poland: Protection Sector - Presentation by Right to Protection (30 October 2026) [EN/PL]",
-  "url": "https://reliefweb.int/report/poland/poland-protection-sector-presentation-right-protection-30-october-2026-enpl",
-  "time": "2026-12-29T23:14:36+00:00",
-  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached files.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Poland",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Poland: Protection Sector meeting - Meeting Minutes (30 October 2026) [EN/PL]",
-  "url": "https://reliefweb.int/report/poland/poland-protection-sector-meeting-meeting-minutes-30-october-2026-enpl",
-  "time": "2026-12-29T23:14:02+00:00",
-  "brief": "Country: Poland Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Poland",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2121,7 +1841,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034789",
   "time": "2026-12-29T16:04:42+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2266,7 +1986,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
   "time": "2026-12-29T12:00:56+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
