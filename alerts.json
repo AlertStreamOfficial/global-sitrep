@@ -3,7 +3,7 @@
   "feed": "bbc-world",
   "title": "Google says cutting-edge AI code stolen in Christmas hack",
   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T03:05:57+00:00",
+  "time": "2026-12-30T03:24:29+00:00",
   "brief": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
   "ai_summary": "",
   "tags": [
@@ -12,19 +12,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-  "time": "2026-12-30T02:59:33+00:00",
-  "brief": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "reliefweb",
@@ -81,6 +68,19 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
+ },
+ {
+  "feed": "thn",
+  "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+  "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+  "time": "2026-12-30T02:38:42+00:00",
+  "brief": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1451,6 +1451,20 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+  "time": "2026-12-29T18:52:52+00:00",
+  "brief": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -3048,19 +3062,6 @@
   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
   "time": "2026-12-25T18:28:52+00:00",
   "brief": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-  "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-  "time": "2026-12-25T17:19:21+00:00",
-  "brief": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and…",
   "ai_summary": "",
   "tags": [
    "CYBER"
