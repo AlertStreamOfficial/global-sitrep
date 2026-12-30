@@ -14,6 +14,34 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Ethiopia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034790",
+  "time": "2026-12-30T08:06:13+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Ethiopia, until 29/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
+  "time": "2026-12-30T08:05:41+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
   "time": "2026-12-30T08:05:19+00:00",
@@ -81,19 +109,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Israel considers 427 new settlement homes in occupied West Bank",
-  "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-  "time": "2026-12-30T07:59:31+00:00",
-  "brief": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -920,20 +935,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034790",
-  "time": "2026-12-30T00:10:38+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Ethiopia, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wnep.com/article/syndication/associatedpress/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/616-189787f6-b1c2-46c3-b4f5-4883e6edcf07&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2hXLEMS69NBKXV1ex8p6yG",
@@ -945,20 +946,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
-  "time": "2026-12-30T00:10:22+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "gdacs",
@@ -1021,6 +1008,19 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
   "time": "2026-12-29T23:58:34+00:00",
   "brief": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Manchester City draw at Everton to stumble in Premier League title race",
+  "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+  "time": "2026-12-29T23:52:07+00:00",
+  "brief": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
   "ai_summary": "",
   "tags": [
    "SURGE"
