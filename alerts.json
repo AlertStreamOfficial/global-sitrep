@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Google says cutting-edge AI code stolen in Christmas hack",
+  "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T03:43:45+00:00",
+  "brief": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
   "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T03:31:51+00:00",
@@ -14,18 +28,32 @@
   "region": "Africa"
  },
  {
-  "feed": "bbc-world",
-  "title": "Google says cutting-edge AI code stolen in Christmas hack",
-  "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T03:24:29+00:00",
-  "brief": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+  "feed": "reliefweb",
+  "title": "DR Congo: La MONUSCO dote le territoire de la Nyiragongo d’un espace de dialogue communautaire",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/la-monusco-dote-le-territoire-de-la-nyiragongo-dun-espace-de-dialogue-communautaire",
+  "time": "2026-12-30T03:11:54+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo Dans un contexte marqué par les tensions communautaires, les déplacements de populations et les conséquences des conflits dans la province du…",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CYBER"
+   "CONFLICT",
+   "REGIONAL"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "DR Congo: MONUSCO provides the Nyiragongo territory with a community dialogue space",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/monusco-provides-nyiragongo-territory-community-dialogue-space",
+  "time": "2026-12-30T03:10:27+00:00",
+  "brief": "Country: Democratic Republic of the Congo Source: UN Organization Stabilization Mission in the Democratic Republic of the Congo Against a backdrop of community tensions, population displacement and the consequences of conflict in North Kivu Province, residents of Nyiragongo…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -39,6 +67,62 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 28.12.2026 midnight)",
+  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-28122026-midnight",
+  "time": "2026-12-30T02:54:52+00:00",
+  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sri Lanka",
+  "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: El CICR lleva insumos médicos urgentes a Taiz, y pide que el acceso humanitario no se interrumpa",
+  "url": "https://reliefweb.int/report/yemen/yemen-el-cicr-lleva-insumos-medicos-urgentes-taiz-y-pide-que-el-acceso-humanitario-no-se-interrumpa",
+  "time": "2026-12-30T02:49:57+00:00",
+  "brief": "Country: Yemen Source: International Committee of the Red Cross Taiz, Yemen (CICR) – El Comité Internacional de la Cruz Roja (CICR) entregó hoy en la ciudad de Taiz insumos médicos esenciales, como material quirúrgico, para ayudar a tres hospitales y otros nueve centros de…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: Yémen : le CICR achemine du matériel médical d’urgence à Taïz et appelle à assurer durablement l’accès humanitaire",
+  "url": "https://reliefweb.int/report/yemen/yemen-le-cicr-achemine-du-materiel-medical-durgence-taiz-et-appelle-assurer-durablement-lacces-humanitaire",
+  "time": "2026-12-30T02:48:28+00:00",
+  "brief": "Country: Yemen Source: International Committee of the Red Cross Taïz, Yémen (CICR) – Le Comité international de la Croix-Rouge (CICR) a acheminé aujourd’hui à Taïz des secours médicaux essentiels comprenant du matériel chirurgical, destinés à aider trois hôpitaux et neuf autres…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Yemen: ICRC delivers urgent medical supplies to Taiz, calls for sustained humanitarian access [EN/AR/DE/RU/ZH]",
+  "url": "https://reliefweb.int/report/yemen/yemen-icrc-delivers-urgent-medical-supplies-taiz-calls-sustained-humanitarian-access-enarderuzh",
+  "time": "2026-12-30T02:43:45+00:00",
+  "brief": "Country: Yemen Source: International Committee of the Red Cross Please refer to the attached files. Taiz, Yemen (ICRC) – The International Committee of the Red Cross (ICRC) today delivered essential medical supplies, including surgical materials, to Taiz city to help three…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -82,6 +166,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "Ecuador Floods and Oil Spill El Niño: Emergency in Esmeraldas Province: Flash Update #1 (December 29th 2026)",
+  "url": "https://reliefweb.int/report/ecuador/ecuador-floods-and-oil-spill-el-nino-emergency-esmeraldas-province-flash-update-1-december-29th-2026",
+  "time": "2026-12-30T02:20:06+00:00",
+  "brief": "Country: Ecuador Source: ChildFund International Please refer to the attached file. Situation: Heavy rains on 24–25 December 2026 triggered deadly landslides and flooding in Ecuador’s northern Esmeraldas Province, compounding a nationwide El Niño emergency with a reported oil…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Ecuador",
+  "region": "South America"
+ },
+ {
   "feed": "aj-all",
   "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
   "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
@@ -107,6 +205,34 @@
   ],
   "country": "Mongolia",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Republic of Korea commits US$500,000 to help families in Fiji affected by El Niño drought",
+  "url": "https://reliefweb.int/report/fiji/republic-korea-commits-us500000-help-families-fiji-affected-el-nino-drought",
+  "time": "2026-12-30T01:56:23+00:00",
+  "brief": "Countries: Fiji, Republic of Korea Sources: Government of Fiji, Government of the Republic of Korea, UN Children's Fund Please refer to the attached file. Suva, Fiji, Wednesday 30 December 2026 – As the El Niño -induced drought continues to affect communities, the Government of…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan: Statement: INGOs Alarmed by Regional Escalation & Displacement in Gedaref State",
+  "url": "https://reliefweb.int/report/sudan/statement-ingos-alarmed-regional-escalation-displacement-gedaref-state",
+  "time": "2026-12-30T01:41:29+00:00",
+  "brief": "Country: Sudan Source: Sudan INGO Forum Please refer to the attached file. 28 December 2026 – The Sudan INGO Forum is deeply alarmed by the escalation in hostilities in Gedaref State and along Sudan’s border with Ethiopia. Since mid-December, intermittent drone strikes have hit…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -227,6 +353,34 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "South Sudan - Key Message Update: Famine projected in three areas of Jonglei; risk of Famine persists in neighboring areas, November 2026 - May 2027",
+  "url": "https://reliefweb.int/report/south-sudan/south-sudan-key-message-update-famine-projected-three-areas-jonglei-risk-famine-persists-neighboring-areas-november-2026-may-2027",
+  "time": "2026-12-30T00:32:59+00:00",
+  "brief": "Country: South Sudan Source: Famine Early Warning System Network Please refer to the attached file. Key Messages The IPC Famine Review Committee (FRC) has found it plausible that Famine (IPC Phase 5) with reasonable evidence will emerge in Nyirol, Akobo West, and Uror (Jonglei)…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Dominican Rep.: DOM: Epidemia - 12-2026 - brote de dengue #3 (2026-12-29)",
+  "url": "https://reliefweb.int/report/dominican-republic/dom-epidemia-12-2026-brote-de-dengue-3-2026-12-29",
+  "time": "2026-12-30T00:23:36+00:00",
+  "brief": "Country: Dominican Republic Sources: Cruz Roja Dominicana, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Fuentes para datos marcados como Otros Las cifras numéricas corresponden al acumulado nacional de la SE 1 a la SE 49 de…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Dominican Republic",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "ga-terror",
   "title": "Former 10TV anchor shares perspective on recent bombing on Cuba",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.10tv.com/video/news/local/former-10tv-anchor-shares-perspective-on-recent-bombing-on-cuba/530-4cef4c91-968f-48b5-bd97-4cdf131e2239&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2-W1HDpHBMVvVuzt58Cgs3",
@@ -238,6 +392,20 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Uruguay: URY: Inundación - 12-2026 - Tormentas fuertes y lluvias abundantes #2 (2026-12-29)",
+  "url": "https://reliefweb.int/report/uruguay/ury-inundacion-12-2026-tormentas-fuertes-y-lluvias-abundantes-2-2026-12-29",
+  "time": "2026-12-30T00:17:59+00:00",
+  "brief": "Country: Uruguay Sources: Cruz Roja Uruguaya, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Análisis de riesgos A partir de la madrugada del miércoles 30, se prevé una desmejora de las condiciones del tiempo por el litoral…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Uruguay",
+  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -511,6 +679,20 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "reliefweb",
+  "title": "Secretary-General's remarks to the Security Council - on Cuba (29 December 2026)",
+  "url": "https://reliefweb.int/report/cuba/secretary-generals-remarks-security-council-cuba-29-december-2026",
+  "time": "2026-12-29T23:31:45+00:00",
+  "brief": "Country: Cuba Source: UN Secretary-General New York, UN Mr. President, Thank you for convening this meeting. Excellencies, I will make some introductory remarks before asking Assistant Secretary-General Khaled Khiari to brief the Council on the latest developments. Allow me to…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "ga-terror",
   "title": "IDF: Troops in northern Gaza killed Palestinian who crossed Yellow Line, posed 'immediate threat '",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog_entry/idf-troops-in-northern-gaza-killed-palestinian-who-crossed-yellow-line-posed-immediate-threat/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1X8VV8dlFwNe0ad2uCNdc9",
@@ -575,6 +757,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Niger : Mécanisme de Réponse Rapide (RRM) - Aperçu novembre 2026",
+  "url": "https://reliefweb.int/report/niger/niger-mecanisme-de-reponse-rapide-rrm-apercu-novembre-2026",
+  "time": "2026-12-29T23:14:51+00:00",
+  "brief": "Country: Niger Sources: Action contre la Faim France, Agency for Technical Cooperation and Development, Danish Refugee Council, Government of Niger, International Rescue Committee, UN Children's Fund, UN Office for the Coordination of Humanitarian Affairs, World Food Programme…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Niger",
+  "region": "Africa"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Poland: Protection Sector - Presentation by Right to Protection (30 October 2026) [EN/PL]",
+  "url": "https://reliefweb.int/report/poland/poland-protection-sector-presentation-right-protection-30-october-2026-enpl",
+  "time": "2026-12-29T23:14:36+00:00",
+  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached files.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Poland",
+  "region": "Europe"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Poland: Protection Sector meeting - Meeting Minutes (30 October 2026) [EN/PL]",
+  "url": "https://reliefweb.int/report/poland/poland-protection-sector-meeting-meeting-minutes-30-october-2026-enpl",
+  "time": "2026-12-29T23:14:02+00:00",
+  "brief": "Country: Poland Source: UN High Commissioner for Refugees Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Poland",
+  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -679,6 +903,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "World: Spain reinforces its commitment to ending female genital mutilation with multi-year funding",
+  "url": "https://reliefweb.int/report/world/spain-reinforces-its-commitment-ending-female-genital-mutilation-multi-year-funding",
+  "time": "2026-12-29T22:14:54+00:00",
+  "brief": "Countries: World, Spain Source: United Nations Population Fund UNITED NATIONS, New York – The Government of Spain has reaffirmed its commitment to the UNFPA-UNICEF Joint Programme on the Elimination of Female Genital Mutilation with a new three-year contribution of $3.29 million…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Spain",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1059,6 +1297,20 @@
   "region": "North America"
  },
  {
+  "feed": "reliefweb",
+  "title": "Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]",
+  "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-overview-humanitarian-response-january-november-2026-enar",
+  "time": "2026-12-29T19:53:06+00:00",
+  "brief": "Country: Syrian Arab Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Syria",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Is Cuba Preparing to Respond to US Bombing ? And What Is Its President's Message to ... - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/shorts/ObqmOdyoNok&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw21wrp3Xqr1oN2pSaV5Wwiq",
@@ -1308,6 +1560,20 @@
   "region": "Africa"
  },
  {
+  "feed": "reliefweb",
+  "title": "DR Congo: Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026",
+  "time": "2026-12-29T18:36:25+00:00",
+  "brief": "Countries: Democratic Republic of the Congo, South Sudan, Uganda Source: International Medical Corps Please refer to the attached file. FAST FACTS On May 15, the DRC declared an outbreak of Ebola virus disease (EVD), later confirmed to be caused by the Bundibugyo strain. As…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Cuba experts weigh in on U.S. strikes and island's future | PBS News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pbs.org/newshour/show/cuba-experts-weigh-in-on-u-s-strikes-and-islands-future&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw206I_skwJSsvGVB1Jky_-o",
@@ -1515,6 +1781,20 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Pronóstico del desplazamiento forzado en Colombia - Panorama 2026",
+  "url": "https://reliefweb.int/report/colombia/pronostico-del-desplazamiento-forzado-en-colombia-panorama-2026",
+  "time": "2026-12-29T17:15:18+00:00",
+  "brief": "Country: Colombia Sources: 3iS, Blumont Please refer to the attached file. Este informe presenta un ejercicio de pronóstico del desplazamiento forzado individual y masivo en Colombia para 2026, enmarcado en el enfoque de acción anticipatoria. Su propósito es aportar evidencia…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Colombia",
+  "region": "South America"
  },
  {
   "feed": "ga-terror",
