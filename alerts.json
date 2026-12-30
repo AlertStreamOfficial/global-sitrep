@@ -1,6 +1,33 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+  "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T02:28:36+00:00",
+  "brief": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+  "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+  "time": "2026-12-30T02:19:40+00:00",
+  "brief": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Google says cutting-edge AI code stolen in Christmas hack",
   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T02:07:18+00:00",
@@ -132,20 +159,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Dominican Rep.: DOM: Epidemia - 12-2026 - brote de dengue #3 (2026-12-29)",
-  "url": "https://reliefweb.int/report/dominican-republic/dom-epidemia-12-2026-brote-de-dengue-3-2026-12-29",
-  "time": "2026-12-30T00:23:36+00:00",
-  "brief": "Country: Dominican Republic Sources: Cruz Roja Dominicana, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Fuentes para datos marcados como Otros Las cifras numéricas corresponden al acumulado nacional de la SE 1 a la SE 49 de…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Dominican Republic",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "ga-terror",
   "title": "Former 10TV anchor shares perspective on recent bombing on Cuba",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.10tv.com/video/news/local/former-10tv-anchor-shares-perspective-on-recent-bombing-on-cuba/530-4cef4c91-968f-48b5-bd97-4cdf131e2239&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2-W1HDpHBMVvVuzt58Cgs3",
@@ -157,20 +170,6 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Uruguay: URY: Inundación - 12-2026 - Tormentas fuertes y lluvias abundantes #2 (2026-12-29)",
-  "url": "https://reliefweb.int/report/uruguay/ury-inundacion-12-2026-tormentas-fuertes-y-lluvias-abundantes-2-2026-12-29",
-  "time": "2026-12-30T00:17:59+00:00",
-  "brief": "Country: Uruguay Sources: Cruz Roja Uruguaya, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Análisis de riesgos A partir de la madrugada del miércoles 30, se prevé una desmejora de las condiciones del tiempo por el litoral…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Uruguay",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -378,19 +377,6 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-  "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-29T23:46:29+00:00",
-  "brief": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "aj-all",
   "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
   "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
@@ -452,20 +438,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Secretary-General's remarks to the Security Council - on Cuba (29 December 2026)",
-  "url": "https://reliefweb.int/report/cuba/secretary-generals-remarks-security-council-cuba-29-december-2026",
-  "time": "2026-12-29T23:31:45+00:00",
-  "brief": "Country: Cuba Source: UN Secretary-General New York, UN Mr. President, Thank you for convening this meeting. Excellencies, I will make some introductory remarks before asking Assistant Secretary-General Khaled Khiari to brief the Council on the latest developments. Allow me to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
@@ -535,48 +507,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Niger : Mécanisme de Réponse Rapide (RRM) - Aperçu novembre 2026",
-  "url": "https://reliefweb.int/report/niger/niger-mecanisme-de-reponse-rapide-rrm-apercu-novembre-2026",
-  "time": "2026-12-29T23:14:51+00:00",
-  "brief": "Country: Niger Sources: Action contre la Faim France, Agency for Technical Cooperation and Development, Danish Refugee Council, Government of Niger, International Rescue Committee, UN Children's Fund, UN Office for the Coordination of Humanitarian Affairs, World Food Programme…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Niger",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Poland: Protection Sector - Presentation by Right to Protection (30 October 2026) [EN/PL]",
-  "url": "https://reliefweb.int/report/poland/poland-protection-sector-presentation-right-protection-30-october-2026-enpl",
-  "time": "2026-12-29T23:14:36+00:00",
-  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached files.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Poland",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Poland: Protection Sector meeting - Meeting Minutes (30 October 2026) [EN/PL]",
-  "url": "https://reliefweb.int/report/poland/poland-protection-sector-meeting-meeting-minutes-30-october-2026-enpl",
-  "time": "2026-12-29T23:14:02+00:00",
-  "brief": "Country: Poland Source: UN High Commissioner for Refugees Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Poland",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -681,20 +611,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "World: Spain reinforces its commitment to ending female genital mutilation with multi-year funding",
-  "url": "https://reliefweb.int/report/world/spain-reinforces-its-commitment-ending-female-genital-mutilation-multi-year-funding",
-  "time": "2026-12-29T22:14:54+00:00",
-  "brief": "Countries: World, Spain Source: United Nations Population Fund UNITED NATIONS, New York – The Government of Spain has reaffirmed its commitment to the UNFPA-UNICEF Joint Programme on the Elimination of Female Genital Mutilation with a new three-year contribution of $3.29 million…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Spain",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1075,20 +991,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-overview-humanitarian-response-january-november-2026-enar",
-  "time": "2026-12-29T19:53:06+00:00",
-  "brief": "Country: Syrian Arab Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Is Cuba Preparing to Respond to US Bombing ? And What Is Its President's Message to ... - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/shorts/ObqmOdyoNok&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw21wrp3Xqr1oN2pSaV5Wwiq",
@@ -1339,19 +1241,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "US expands Tesla door handle probe to almost all vehicles in the country",
-  "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-  "time": "2026-12-29T18:48:27+00:00",
-  "brief": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.greenwichtime.com/news/world/article/militant-attacks-surged-in-pakistan-in-2026-as-22600987.php&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw22yRq8LuWkLXF3spc-RYUX",
@@ -1388,20 +1277,6 @@
    "TERRORISM"
   ],
   "country": "Cameroon",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026",
-  "time": "2026-12-29T18:36:25+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, South Sudan, Uganda Source: International Medical Corps Please refer to the attached file. FAST FACTS On May 15, the DRC declared an outbreak of Ebola virus disease (EVD), later confirmed to be caused by the Bundibugyo strain. As…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
   "region": "Africa"
  },
  {
@@ -1614,20 +1489,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Pronóstico del desplazamiento forzado en Colombia - Panorama 2026",
-  "url": "https://reliefweb.int/report/colombia/pronostico-del-desplazamiento-forzado-en-colombia-panorama-2026",
-  "time": "2026-12-29T17:15:18+00:00",
-  "brief": "Country: Colombia Sources: 3iS, Blumont Please refer to the attached file. Este informe presenta un ejercicio de pronóstico del desplazamiento forzado individual y masivo en Colombia para 2026, enmarcado en el enfoque de acción anticipatoria. Su propósito es aportar evidencia…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Colombia",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3pU_cR2hptcBCoeBreS-TL",
@@ -1665,34 +1526,6 @@
   ],
   "country": "Bangladesh",
   "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Mali: UNHCR Route Snapshot: Western Africa Atlantic Route (January - June 2026)",
-  "url": "https://reliefweb.int/report/mali/unhcr-route-snapshot-western-africa-atlantic-route-january-june-2026",
-  "time": "2026-12-29T17:03:24+00:00",
-  "brief": "Countries: Mali, Burkina Faso, Canary Islands (Spain), Mauritania, Morocco, Niger Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mali",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Mali: UNHCR Route Report: Western Africa Atlantic Route - Mixed Movements and Protection (January - June 2026)",
-  "url": "https://reliefweb.int/report/mali/unhcr-route-report-western-africa-atlantic-route-mixed-movements-and-protection-january-june-2026",
-  "time": "2026-12-29T17:03:13+00:00",
-  "brief": "Countries: Mali, Benin, Burkina Faso, Canary Islands (Spain), Côte d'Ivoire, Gambia, Ghana, Guinea, Mauritania, Morocco, Senegal, Togo Source: UN High Commissioner for Refugees Please refer to the attached file. Key highlights • Fewer arrivals in Spain, but movements continued…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mali",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -1773,62 +1606,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Venezuela 5W - Presencia Operativa Humanitaria 2026 - ¿Quién hace qué, dónde, cuándo y para quién? (Al 30 de noviembre de 2026)",
-  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-5w-presencia-operativa-humanitaria-2026-quien-hace-que-donde-cuando-y-para-quien-al-30-de-noviembre-de-2026",
-  "time": "2026-12-29T16:39:50+00:00",
-  "brief": "Country: Venezuela (Bolivarian Republic of) Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Venezuela",
-  "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Venezuela: Humanitarian Response - Who does what, where, when and for whom? (As of 30 November 2026)",
-  "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-humanitarian-response-who-does-what-where-when-and-whom-30-november-2026",
-  "time": "2026-12-29T16:39:17+00:00",
-  "brief": "Country: Venezuela (Bolivarian Republic of) Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Venezuela",
-  "region": "South America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Remarks by Assistant Secretary-General at the Security Council on Threats to international peace and security (Cuba) [as delivered] (29 December 2026)",
-  "url": "https://reliefweb.int/report/cuba/remarks-assistant-secretary-general-security-council-threats-international-peace-and-security-cuba-delivered-29-december-2026",
-  "time": "2026-12-29T16:33:14+00:00",
-  "brief": "Country: Cuba Source: UN Department of Political and Peacebuilding Affairs Khaled Khiari, Assistant Secretary-General for the Middle East, Europe, the Americas, Asia and the Pacific Mr. President, Excellencies, As the Secretary-General has just emphasized, these developments…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 32 (14 - 20 December 2026)",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-32-14-20-december-2026",
-  "time": "2026-12-29T16:33:05+00:00",
-  "brief": "Countries: Democratic Republic of the Congo, Burundi, Ethiopia, Kenya, Rwanda, South Sudan Source: International Organization for Migration Please refer to the attached file. IOM REGIONAL RESPONSE AT A GLANCE Across affected and priority preparedness countries, IOM has supported…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -2013,62 +1790,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine: Humanitarian Response and Funding Snapshot (November 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-response-and-funding-snapshot-november-2026",
-  "time": "2026-12-29T14:24:22+00:00",
-  "brief": "Country: Ukraine Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Les porteurs de messages au cœur de la riposte à Ebola",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/les-porteurs-de-messages-au-coeur-de-la-riposte-ebola",
-  "time": "2026-12-29T14:15:26+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Résumé exécutif L’efficacité de la riposte à la 17e épidémie d’Ebola en RDC (République démocratique du Congo) repose sur deux conditions indissociables : la qualité des…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026",
-  "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026",
-  "time": "2026-12-29T14:14:32+00:00",
-  "brief": "Country: Mozambique Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. As of 28 December 2026, INGD Niassa reported 5,928 displaced people (1,299 households) across Nipepe, Marrupa, Cuamba and Maúa districts. Nipepe is the most…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "DR Congo: Trusted messengers at the heart of the Ebola response",
-  "url": "https://reliefweb.int/report/democratic-republic-congo/trusted-messengers-heart-ebola-response",
-  "time": "2026-12-29T14:11:09+00:00",
-  "brief": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Executive summary The effectiveness of the response to the 17th Ebola outbreak in the Democratic Republic of the Congo (DRC) depends on two closely linked factors: the quality of…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Democratic Republic of the Congo",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
