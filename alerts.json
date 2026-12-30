@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, 2 thousand in MMI>=III.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585181",
+  "time": "2026-12-30T13:27:41+00:00",
+  "brief": "On 12/30/2026 1:08:41 PM, an earthquake occurred in Argentina potentially affecting 2 thousand in MMI>=III. The earthquake had Magnitude 6M, Depth:186.875km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
@@ -2843,20 +2857,6 @@
   ],
   "country": "Brazil",
   "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034768",
-  "time": "2026-12-28T12:00:56+00:00",
-  "brief": "On 25/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "cisa",
