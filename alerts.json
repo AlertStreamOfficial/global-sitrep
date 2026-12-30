@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Google says cutting-edge AI code stolen in Christmas hack",
+  "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T02:58:57+00:00",
+  "brief": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T02:28:36+00:00",
@@ -28,20 +42,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Google says cutting-edge AI code stolen in Christmas hack",
-  "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T02:07:18+00:00",
-  "brief": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T02:07:07+00:00",
@@ -52,6 +52,20 @@
   ],
   "country": "Mongolia",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan: Statement: INGOs Alarmed by Regional Escalation & Displacement in Gedaref State",
+  "url": "https://reliefweb.int/report/sudan/statement-ingos-alarmed-regional-escalation-displacement-gedaref-state",
+  "time": "2026-12-30T01:41:29+00:00",
+  "brief": "Country: Sudan Source: Sudan INGO Forum Please refer to the attached file. 28 December 2026 – The Sudan INGO Forum is deeply alarmed by the escalation in hostilities in Gedaref State and along Sudan’s border with Ethiopia. Since mid-December, intermittent drone strikes have hit…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -2055,20 +2069,6 @@
    "REGIONAL"
   ],
   "country": "Democratic Republic of the Congo",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026",
-  "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026",
-  "time": "2026-12-29T14:14:32+00:00",
-  "brief": "Country: Mozambique Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. As of 28 December 2026, INGD Niassa reported 5,928 displaced people (1,299 households) across Nipepe, Marrupa, Cuamba and Maúa districts. Nipepe is the most…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mozambique",
   "region": "Africa"
  },
  {
