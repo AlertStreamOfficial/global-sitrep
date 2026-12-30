@@ -1,15 +1,30 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-  "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
-  "time": "2026-12-30T06:05:55+00:00",
-  "brief": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands.",
+  "feed": "bbc-world",
+  "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-30T06:20:15+00:00",
+  "brief": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
   "ai_summary": "",
   "tags": [
-   "SURGE"
+   "SURGE",
+   "POLITICS"
   ],
-  "country": "India",
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Humanitarian Needs and Response Plan 2026, Response Overview (1 January - 31 October 2026)",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-needs-and-response-plan-2026-response-overview-1-january-31-october-2026",
+  "time": "2026-12-30T06:06:28+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. OVERVIEW From January to October, humanitarian partners reached 10.8 million people with at least one form of assistance, including 1.6 million with…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
   "region": "Asia"
  },
  {
@@ -21,20 +36,6 @@
   "ai_summary": "",
   "tags": [
    "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Google says hackers stole code from Gemini AI models",
-  "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-  "time": "2026-12-30T06:03:52+00:00",
-  "brief": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
   ],
   "country": null,
   "region": "Global"
@@ -147,20 +148,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-  "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T05:08:30+00:00",
-  "brief": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -650,20 +637,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034790",
-  "time": "2026-12-30T00:10:38+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Ethiopia, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wnep.com/article/syndication/associatedpress/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/616-189787f6-b1c2-46c3-b4f5-4883e6edcf07&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2hXLEMS69NBKXV1ex8p6yG",
@@ -675,104 +648,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
-  "time": "2026-12-30T00:10:22+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
-  "time": "2026-12-30T00:09:38+00:00",
-  "brief": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
-  "time": "2026-12-30T00:09:26+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034788",
-  "time": "2026-12-30T00:09:12+00:00",
-  "brief": "On 26/12/2026, a forest fire started in South Sudan, Central African Republic, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034785",
-  "time": "2026-12-30T00:08:29+00:00",
-  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034786",
-  "time": "2026-12-30T00:07:01+00:00",
-  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034794",
-  "time": "2026-12-30T00:03:51+00:00",
-  "brief": "On 28/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1344,6 +1219,19 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+  "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+  "time": "2026-12-29T21:06:31+00:00",
+  "brief": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "World powers urge US not to strike Cuba again - AFP.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.com/en/world-powers-urge-us-not-strike-cuba-again&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0fveP333B72Tu6pWu4BJwF",
@@ -1368,6 +1256,19 @@
   ],
   "country": "Bangladesh",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why a white man is fighting to keep a Caribbean island Black",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+  "time": "2026-12-29T20:45:22+00:00",
+  "brief": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1485,20 +1386,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]",
-  "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-overview-humanitarian-response-january-november-2026-enar",
-  "time": "2026-12-29T19:53:06+00:00",
-  "brief": "Country: Syrian Arab Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Syria",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2077,34 +1964,6 @@
   "region": "Europe"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034784",
-  "time": "2026-12-29T16:05:12+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034789",
-  "time": "2026-12-29T16:04:42+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
@@ -2236,20 +2095,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
-  "time": "2026-12-29T12:00:56+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "cisa",
   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -2318,20 +2163,6 @@
   "region": "North America"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Türkiye",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340",
-  "time": "2026-12-29T08:26:48+00:00",
-  "brief": "On 27/12/2026, a flood started in Türkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bleeping",
   "title": "Citrix discloses breach, urges customers to rotate credentials",
   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
@@ -2343,20 +2174,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034782",
-  "time": "2026-12-29T08:01:24+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
@@ -2518,20 +2335,6 @@
   "region": "Asia"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Côte d'Ivoire",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034777",
-  "time": "2026-12-29T00:01:29+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Côte d'Ivoire, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Côte d'Ivoire",
-  "region": "Africa"
- },
- {
   "feed": "bleeping",
   "title": "Japan suspends some online services after My Number Portal breach",
   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
@@ -2636,34 +2439,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia, South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034773",
-  "time": "2026-12-28T16:00:39+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Ethiopia, South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034772",
-  "time": "2026-12-28T16:00:16+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
   "feed": "thn",
   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
@@ -2716,104 +2491,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Honduras",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104336",
-  "time": "2026-12-28T13:37:18+00:00",
-  "brief": "On 25/12/2026, a flood started in Honduras, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 6 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Honduras",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Canada",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335",
-  "time": "2026-12-28T13:37:06+00:00",
-  "brief": "On 24/12/2026, a flood started in Canada, lasting until 26/12/2026 (last update). The flood caused 0 deaths and 91 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Uruguay",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104334",
-  "time": "2026-12-28T13:36:50+00:00",
-  "brief": "On 25/12/2026, a flood started in Uruguay, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 276 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Uruguay",
-  "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Chile",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104333",
-  "time": "2026-12-28T13:06:47+00:00",
-  "brief": "On 25/12/2026, a flood started in Chile, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 750 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Chile",
-  "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Brazil",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332",
-  "time": "2026-12-28T13:06:12+00:00",
-  "brief": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Brazil",
-  "region": "South America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034769",
-  "time": "2026-12-28T12:01:11+00:00",
-  "brief": "On 24/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034768",
-  "time": "2026-12-28T12:00:56+00:00",
-  "brief": "On 25/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
   "feed": "cisa",
   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -2826,20 +2503,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
-  "time": "2026-12-28T07:25:32+00:00",
-  "brief": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Fiji",
-  "region": "Oceania"
  },
  {
   "feed": "bbc-world",
@@ -2949,34 +2612,6 @@
   "region": "Africa"
  },
  {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI III.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
-  "time": "2026-12-27T22:04:19+00:00",
-  "brief": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Papua New Guinea",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676",
-  "time": "2026-12-27T21:48:05+00:00",
-  "brief": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -2990,62 +2625,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034762",
-  "time": "2026-12-27T16:00:37+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 100km.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496",
-  "time": "2026-12-26T21:18:59+00:00",
-  "brief": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
-  "time": "2026-12-26T16:00:43+00:00",
-  "brief": "On 24/12/2026, a forest fire started in Australia, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
-  "time": "2026-12-26T09:18:16+00:00",
-  "brief": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "thn",
