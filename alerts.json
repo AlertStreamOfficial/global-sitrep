@@ -1596,6 +1596,20 @@
   "region": "Asia"
  },
  {
+  "feed": "cisa",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "time": "2026-12-31T12:00:00+00:00",
+  "brief": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "reliefweb",
   "title": "Ukraine Needs Assessment - Final Report (September-November 2026)",
   "url": "https://reliefweb.int/report/ukraine/ukraine-needs-assessment-final-report-september-november-2026",
@@ -3332,34 +3346,6 @@
  },
  {
   "feed": "cisa",
-  "title": "Schneider Electric Google Brotli Decoder",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components,…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
-  "title": "Siemens debsbom",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-  "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CYBER"
-  ],
-  "country": "Germany",
-  "region": "Europe"
- },
- {
-  "feed": "cisa",
   "title": "Siemens SIMATIC S7 PLCs Web Server",
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
   "time": "2026-12-15T12:00:00+00:00",
@@ -3374,10 +3360,10 @@
  },
  {
   "feed": "cisa",
-  "title": "Siemens Tecnomatix Plant Simulation",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+  "title": "Siemens debsbom",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
   "time": "2026-12-15T12:00:00+00:00",
-  "brief": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to…",
+  "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -3406,6 +3392,20 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CYBER"
+  ],
+  "country": "Germany",
+  "region": "Europe"
+ },
+ {
+  "feed": "cisa",
+  "title": "Siemens Tecnomatix Plant Simulation",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+  "time": "2026-12-15T12:00:00+00:00",
+  "brief": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to…",
   "ai_summary": "",
   "tags": [
    "SURGE",
