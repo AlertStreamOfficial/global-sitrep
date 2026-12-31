@@ -78,6 +78,19 @@
   "region": "Europe"
  },
  {
+  "feed": "thn",
+  "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+  "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "time": "2026-12-31T15:17:26+00:00",
+  "brief": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22,…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "Why has the US banned Chinese cars?",
   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
@@ -2720,19 +2733,6 @@
   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
   "time": "2026-12-28T17:00:39+00:00",
   "brief": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-  "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-  "time": "2026-12-28T16:27:40+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and…",
   "ai_summary": "",
   "tags": [
    "CYBER"
