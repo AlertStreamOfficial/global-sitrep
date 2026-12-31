@@ -1,7 +1,33 @@
 [
  {
   "feed": "bbc-world",
-  "title": "New year ceasefire between Russia and Ukraine appears to hold",
+  "title": "Trump signs legislation to ban Chinese cars from US market",
+  "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T07:20:23+00:00",
+  "brief": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Trump signs order banning money transfers to Somalia from or through US",
+  "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+  "time": "2026-12-31T06:53:03+00:00",
+  "brief": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Somalia",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "New year ceasefire between Russia and Ukraine appears to be holding",
   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T06:49:42+00:00",
   "brief": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
@@ -120,19 +146,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump signs legislation to ban Chinese cars from US market",
-  "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-31T05:26:06+00:00",
-  "brief": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -985,20 +998,6 @@
    "TERRORISM"
   ],
   "country": "United Arab Emirates",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-  "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-  "time": "2026-12-30T23:29:19+00:00",
-  "brief": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
   "region": "Middle East"
  },
  {
