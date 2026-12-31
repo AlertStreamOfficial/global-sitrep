@@ -1,5 +1,102 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+  "time": "2026-12-31T08:04:37+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
+  "time": "2026-12-31T08:04:24+00:00",
+  "brief": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034814",
+  "time": "2026-12-31T08:03:55+00:00",
+  "brief": "On 27/12/2026, a forest fire started in Australia, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Argentina",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
+  "time": "2026-12-31T08:03:39+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034813",
+  "time": "2026-12-31T08:03:09+00:00",
+  "brief": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Nigeria",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812",
+  "time": "2026-12-31T08:02:32+00:00",
+  "brief": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+  "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+  "time": "2026-12-31T07:55:36+00:00",
+  "brief": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
   "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
@@ -415,34 +512,6 @@
  {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
-  "time": "2026-12-31T04:06:04+00:00",
-  "brief": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
-  "time": "2026-12-31T04:05:58+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034811",
   "time": "2026-12-31T04:04:07+00:00",
   "brief": "On 28/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
@@ -453,20 +522,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Argentina",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
-  "time": "2026-12-31T04:03:59+00:00",
-  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Argentina",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
@@ -700,20 +755,6 @@
   ],
   "country": "Mexico",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-  "time": "2026-12-31T02:25:41+00:00",
-  "brief": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2382,20 +2423,6 @@
   "region": "Global"
  },
  {
-  "feed": "gdacs",
-  "title": "Green flood alert in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104343",
-  "time": "2026-12-30T08:28:38+00:00",
-  "brief": "On 25/12/2026, a flood started in Australia, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "bbc-world",
   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
@@ -2934,34 +2961,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Honduras",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104336",
-  "time": "2026-12-28T13:37:18+00:00",
-  "brief": "On 25/12/2026, a flood started in Honduras, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 6 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Honduras",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Uruguay",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104334",
-  "time": "2026-12-28T13:36:50+00:00",
-  "brief": "On 25/12/2026, a flood started in Uruguay, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 276 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Uruguay",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
