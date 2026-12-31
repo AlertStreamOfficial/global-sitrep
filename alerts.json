@@ -107,20 +107,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "California hit with record breaking storm, impacting millions",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-  "time": "2026-12-31T00:30:02+00:00",
-  "brief": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Concerns for tourism numbers after Canary Wharf bombing - RTE",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.rte.ie/news/2026/1231/1604273-canary-wharf-bombing-tourism/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw12QcmIZcWyFPEm4nZxPfNR",
@@ -1440,6 +1426,19 @@
   "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T17:22:24+00:00",
   "brief": "Local police released footage showing the vehicle inside the damaged store.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+  "time": "2026-12-30T17:15:00+00:00",
+  "brief": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.",
   "ai_summary": "",
   "tags": [
    "SURGE"
