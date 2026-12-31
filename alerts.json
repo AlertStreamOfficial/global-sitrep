@@ -1,7 +1,7 @@
 [
  {
   "feed": "bbc-world",
-  "title": "Ukraine-Russia new year ceasefire appears to hold",
+  "title": "New year ceasefire between Russia and Ukraine appears to hold",
   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T06:49:42+00:00",
   "brief": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
@@ -10,22 +10,8 @@
    "SURGE",
    "CONFLICT"
   ],
-  "country": "Ukraine",
+  "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "I study war for a living. Here’s why I’m hopeful about 2027",
-  "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-  "time": "2026-12-31T06:35:08+00:00",
-  "brief": "The world is at war. But that’s not the whole story.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -1142,6 +1128,20 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+  "time": "2026-12-30T21:48:32+00:00",
+  "brief": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
