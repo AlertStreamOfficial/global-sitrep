@@ -1,5 +1,89 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034811",
+  "time": "2026-12-31T04:04:07+00:00",
+  "brief": "On 28/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Argentina",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
+  "time": "2026-12-31T04:03:59+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+  "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T04:03:45+00:00",
+  "brief": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796",
+  "time": "2026-12-31T04:03:39+00:00",
+  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804",
+  "time": "2026-12-31T04:03:04+00:00",
+  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Sudan: MSF concludes activities at Bashair teaching hospital in Khartoum",
+  "url": "https://reliefweb.int/report/sudan/sudan-msf-concludes-activities-bashair-teaching-hospital-khartoum",
+  "time": "2026-12-31T03:56:18+00:00",
+  "brief": "Country: Sudan Source: Médecins Sans Frontières The streets grow busier as you head south through Khartoum, the capital of Sudan . Families are returning to their neighbourhoods, and daily life is gradually resuming, even as the effects of the war remain visible. At Bashair…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "Myanmar Health Cluster Bulletin November-December 2026",
   "url": "https://reliefweb.int/report/myanmar/myanmar-health-cluster-bulletin-november-december-2026",
@@ -257,6 +341,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "transformation of terrorist threat into the digital domain: optimizing the role of indonesian ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://scholarhub.ui.ac.id/jts/vol8/iss2/4/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1h6qfXGkCii_L2DFj3KOVQ",
+  "time": "2026-12-31T02:17:14+00:00",
+  "brief": "The expansion of terrorist activities into the cyber domain has created new challenges for Indonesia's counterterrorism efforts, particularly in ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -530,20 +627,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
-  "time": "2026-12-31T00:06:53+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
   "time": "2026-12-31T00:06:33+00:00",
@@ -589,7 +672,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034805",
   "time": "2026-12-31T00:06:13+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 31/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -597,20 +680,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Argentina",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
-  "time": "2026-12-31T00:04:38+00:00",
-  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Argentina",
-  "region": "South America"
  },
  {
   "feed": "ga-terror",
@@ -624,34 +693,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804",
-  "time": "2026-12-31T00:04:22+00:00",
-  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796",
-  "time": "2026-12-31T00:03:34+00:00",
-  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "reliefweb",
@@ -1265,19 +1306,6 @@
  {
   "feed": "ga-terror",
   "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3LlY9qSEp0k2z7DRSP935s",
-  "time": "2026-12-30T20:17:18+00:00",
-  "brief": "... terrorist purpose; damaging, disabling and endangering an aircraft; endangering the public; and terrorism promotion. The Emirati authorities have ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
-  "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3LlY9qSEp0k2z7DRSP935s",
   "time": "2026-12-30T20:17:18+00:00",
   "brief": "... terrorism charges, the Emirati attorney general said on Wednesday. The prosecutors' investigation of the violent attack uncovered a “ terrorist ...",
@@ -1750,20 +1778,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Paraguay: Latin America & The Caribbean - Situation Update: El Niño (as of 28 December 2026)",
-  "url": "https://reliefweb.int/report/paraguay/latin-america-caribbean-situation-update-el-nino-28-december-2026",
-  "time": "2026-12-30T17:02:40+00:00",
-  "brief": "Countries: Paraguay, Argentina, Barbados, Bolivia (Plurinational State of), Brazil, Dominica, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Jamaica, Peru, Saint Lucia, Trinidad and Tobago Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Paraguay",
-  "region": "South America"
- },
- {
   "feed": "ga-terror",
   "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - ARAB NEWS",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.jp/en/middle-east/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel-3002156&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0QTVgnJs_XL2OE8t4dGz_l",
@@ -2217,7 +2231,7 @@
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034786",
   "time": "2026-12-30T12:03:49+00:00",
-  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 30/12/2026.",
+  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2231,7 +2245,7 @@
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034785",
   "time": "2026-12-30T12:03:45+00:00",
-  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 30/12/2026.",
+  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -2467,20 +2481,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-  "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T03:31:51+00:00",
-  "brief": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "thn",
