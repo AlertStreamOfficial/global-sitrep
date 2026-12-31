@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "California's Rose Parade postponed for first time ever over relentless storm",
+  "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T02:19:56+00:00",
+  "brief": "It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T01:52:39+00:00",
@@ -9,20 +23,6 @@
   "tags": [
    "SURGE",
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "California's Rose Parade postponed for first time ever over relentless storm",
-  "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-31T01:34:18+00:00",
-  "brief": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
   ],
   "country": null,
   "region": "Global"
@@ -108,14 +108,15 @@
  },
  {
   "feed": "aj-all",
-  "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+  "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
   "time": "2026-12-31T00:40:46+00:00",
-  "brief": "This is a breaking news story.",
+  "brief": "Al Jazeera's Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
   "ai_summary": "",
   "tags": [
    "SURGE",
-   "CONFLICT"
+   "CONFLICT",
+   "REGIONAL"
   ],
   "country": "Sudan",
   "region": "Africa"
@@ -156,6 +157,20 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "California hit with record breaking storm, impacting millions",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+  "time": "2026-12-31T00:30:02+00:00",
+  "brief": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
   ],
   "country": null,
   "region": "Global"
@@ -1454,19 +1469,6 @@
   "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T17:22:24+00:00",
   "brief": "Local police released footage showing the vehicle inside the damaged store.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
-  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-  "time": "2026-12-30T17:15:00+00:00",
-  "brief": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.",
   "ai_summary": "",
   "tags": [
    "SURGE"
