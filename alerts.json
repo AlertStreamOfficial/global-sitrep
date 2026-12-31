@@ -4,7 +4,20 @@
   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T13:29:33+00:00",
-  "brief": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+  "brief": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Dozens killed after avalanche buries village in Kashmir",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+  "time": "2026-12-31T13:28:38+00:00",
+  "brief": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -14,18 +27,17 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "UNICEF Zambia Humanitarian Flash Update No.1 (Cholera Outbreak), 24 December 2026",
-  "url": "https://reliefweb.int/report/zambia/unicef-zambia-humanitarian-flash-update-no1-cholera-outbreak-24-december-2026",
-  "time": "2026-12-31T13:23:42+00:00",
-  "brief": "Country: Zambia Source: UN Children's Fund Please refer to the attached file. Highlights By 17 December 2026, Zambia had reported 4,964 cumulative cholera cases and 111 deaths across 35 districts in eight provinces. Since the second update on 2 December, cases increased from…",
+  "feed": "aj-all",
+  "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+  "time": "2026-12-31T13:28:29+00:00",
+  "brief": "Hundreds of aspiring teachers are protesting in India's Prayagraj over allegations of AI-generated question papers.",
   "ai_summary": "",
   "tags": [
-   "CONFLICT",
-   "REGIONAL"
+   "SURGE"
   ],
-  "country": "Zambia",
-  "region": "Africa"
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -40,20 +52,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
-  "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
-  "time": "2026-12-31T13:03:06+00:00",
-  "brief": "Country: Ukraine Source: International Atomic Energy Agency The Zaporizhzhya Nuclear Power Plant (ZNPP) this week lost off-site power twice in one day, highlighting the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security during the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -80,48 +78,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Reported impact snapshot | Gaza Strip (30 December 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
-  "time": "2026-12-31T12:42:47+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Disclaimer: Figures that are yet-to-be verified by the UN are attributed to their source. Casualty numbers have been provided by the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Humanitarian Situation Report | 31 December 2026",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
-  "time": "2026-12-31T12:41:21+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Key Highlights UN and humanitarian partners appeal for US$4.6 billion to assist 3 million people across the Occupied Palestinian Territory in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Lebanon: Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
-  "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate",
-  "time": "2026-12-31T12:36:22+00:00",
-  "brief": "Country: Lebanon Source: Office of the UN Special Coordinator for Lebanon 31 December 2026 | Security Council Resolution 1701 Today, the United Nations Interim Force in Lebanon (UNIFIL) concludes its mandate. The Mission will now begin an orderly and safe drawdown and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -248,20 +204,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "reliefweb",
-  "title": "Middle East respiratory syndrome (MERS) - China",
-  "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
-  "time": "2026-12-31T12:03:06+00:00",
-  "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in Nigeria",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812",
@@ -274,20 +216,6 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Ukraine Needs Assessment - Final Report (September-November 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-needs-assessment-final-report-september-november-2026",
-  "time": "2026-12-31T11:56:41+00:00",
-  "brief": "Country: Ukraine Source: Finn Church Aid Please refer to the attached file. EXECUTIVE SUMMARY Between September and November 2026, FCA conducted a multi-sectoral Needs Assessment (NA 2026) in Chernihiv, Kharkiv, Dnipro, Sumy, Poltava and Odesa to understand the education,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -385,20 +313,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Togo Country Brief December 2026",
-  "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
-  "time": "2026-12-31T11:14:33+00:00",
-  "brief": "Country: Togo Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Togo",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
@@ -480,20 +394,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Senegal Country Brief November 2026",
-  "url": "https://reliefweb.int/report/senegal/wfp-senegal-country-brief-november-2026",
-  "time": "2026-12-31T10:34:08+00:00",
-  "brief": "Country: Senegal Source: World Food Programme Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Senegal",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
@@ -557,76 +457,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR Ukraine Operational Update - 11 December 2026",
-  "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
-  "time": "2026-12-31T10:03:31+00:00",
-  "brief": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT & HIGHLIGHTS: • Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:27+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
-  "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-126-arrest-and-detentionflow-monitoring-15-september-2023-26-december-2026",
-  "time": "2026-12-31T10:03:22+00:00",
-  "brief": "Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:15+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:07+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -719,34 +549,6 @@
    "CONFLICT"
   ],
   "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "Poland: Economic Inclusion Working Group - Meeting Minutes (30 July 2026)",
-  "url": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-30-july-2026",
-  "time": "2026-12-31T09:03:20+00:00",
-  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION This month's meeting focused on the economic inclusion and integration of women with forced migration experience in Poland, specifically examining their…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Poland",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Afghanistan: Bi-Weekly Market Report, Issue 320: Second Half – December 2026",
-  "url": "https://reliefweb.int/report/afghanistan/afghanistan-bi-weekly-market-report-issue-320-second-half-december-2026",
-  "time": "2026-12-31T08:54:58+00:00",
-  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file. Key Highlights Market Overview Afghanistan's markets experienced mixed price movements during the second half of December, with most staple food commodities remaining relatively stable. However,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
   "region": "Asia"
  },
  {
@@ -869,20 +671,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Ethiopia Country Brief December 2026",
-  "url": "https://reliefweb.int/report/ethiopia/wfp-ethiopia-country-brief-december-2026",
-  "time": "2026-12-31T08:24:35+00:00",
-  "brief": "Country: Ethiopia Source: World Food Programme Please refer to the attached file. In November, WFP assisted around 2.1 million people across all activities, distributing 10,814 mt of food and transferring USD 2.5 million in cash assistance. WFP provided relief assistance to…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "International outcry after deadly Mozambique attacks on Christians - The Africa Report",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theafricareport.com/440868/international-outcry-after-deadly-mozambique-attacks-on-christians/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1AhmapgnA3pKhmMLdhIwou",
@@ -989,19 +777,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "aj-all",
-  "title": "Who can hold the US accountable for the Havana strike?",
-  "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
-  "time": "2026-12-31T07:24:23+00:00",
-  "brief": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "Trump signs legislation to ban Chinese cars from US market",
   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -1013,19 +788,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-  "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-  "time": "2026-12-31T07:17:31+00:00",
-  "brief": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1276,34 +1038,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "reliefweb",
-  "title": "Zambia Cholera Readiness and Response 2026: DREF Operational Update 2 (MDRZM027)",
-  "url": "https://reliefweb.int/report/zambia/zambia-cholera-readiness-and-response-2026-dref-operational-update-2-mdrzm027",
-  "time": "2026-12-31T04:16:18+00:00",
-  "brief": "Country: Zambia Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date when the trigger was met 29-09-2026 What happened, where and when? Zambia has experienced recurrent cholera outbreaks, with…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Zambia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 30.12.2026 midnight)",
-  "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-30122026-midnight",
-  "time": "2026-12-31T04:09:03+00:00",
-  "brief": "Country: Sri Lanka Source: Government of Sri Lanka Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sri Lanka",
-  "region": "Asia"
- },
- {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034811",
@@ -1357,20 +1091,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Sudan: MSF concludes activities at Bashair teaching hospital in Khartoum",
-  "url": "https://reliefweb.int/report/sudan/sudan-msf-concludes-activities-bashair-teaching-hospital-khartoum",
-  "time": "2026-12-31T03:56:18+00:00",
-  "brief": "Country: Sudan Source: Médecins Sans Frontières The streets grow busier as you head south through Khartoum, the capital of Sudan . Families are returning to their neighbourhoods, and daily life is gradually resuming, even as the effects of the war remain visible. At Bashair…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
