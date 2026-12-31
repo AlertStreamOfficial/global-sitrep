@@ -1,6 +1,34 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Ukraine-Russia new year ceasefire appears to hold",
+  "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T06:49:42+00:00",
+  "brief": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "I study war for a living. Here’s why I’m hopeful about 2027",
+  "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+  "time": "2026-12-31T06:35:08+00:00",
+  "brief": "The world is at war. But that’s not the whole story.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bbc-world",
   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T06:32:41+00:00",
@@ -12,6 +40,19 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Cuba is no Venezuela",
+  "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+  "time": "2026-12-31T06:28:33+00:00",
+  "brief": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -1103,20 +1144,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-  "time": "2026-12-30T21:48:32+00:00",
-  "brief": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Statement on President Trump's latest attack on Cuba",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://armscontrolcenter.org/statement-on-president-trumps-latest-attack-on-cuba/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0A_HtiU1YMM1wTbpfbPeqv",
@@ -1207,33 +1234,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "bbc-world",
-  "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-  "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T21:03:27+00:00",
-  "brief": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-  "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-  "time": "2026-12-30T21:02:50+00:00",
-  "brief": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
