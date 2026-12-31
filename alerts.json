@@ -179,6 +179,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "reliefweb",
+  "title": "Middle East respiratory syndrome (MERS) - China",
+  "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
+  "time": "2026-12-31T12:03:06+00:00",
+  "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Nigeria",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812",
@@ -530,6 +544,20 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
+  "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
+  "time": "2026-12-31T10:03:15+00:00",
+  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -1396,20 +1424,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Data for Afghanistan: Afghanistan Consumer Price Index (CPI) Report — November 2026",
-  "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-afghanistan-consumer-price-index-cpi-report-november-2026",
-  "time": "2026-12-31T03:21:29+00:00",
-  "brief": "Country: Afghanistan Source: Data for Afghanistan Please refer to the attached file. Summary: • Overall prices fell by 0.2% month-on-month and rose by 5.0% year-on-year in November 2026. Because the overall change was small, the split is shown in percentage points: food prices…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Afghanistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Trump signs law banning betting on war, terrorism via online prediction markets - NBC 7 San Diego",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nbcsandiego.com/video/videos/trump-signs-law-banning-betting-on-war-terrorism-via-online-prediction-markets/4119816/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1UkQBCLLTcuNmgeFxc3BO5",
@@ -1421,20 +1435,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Peru: Lluvias intensas e inundaciones asociadas al Fenómeno El Niño en Perú - Reporte de situación N.º 2 (30 de diciembre de 2026)",
-  "url": "https://reliefweb.int/report/peru/lluvias-intensas-e-inundaciones-asociadas-al-fenomeno-el-nino-en-peru-reporte-de-situacion-no-2-30-de-diciembre-de-2026",
-  "time": "2026-12-31T02:49:19+00:00",
-  "brief": "Country: Peru Source: Plan International Please refer to the attached file. Inundaciones: el río Piura se desbordó en Tambogrande y casi duplicó el umbral rojo el 28 de diciembre. Se recomendó evacuar zonas críticas, incluidas partes de La Arena y La Unión. Acceso: Tambogrande,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Peru",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
