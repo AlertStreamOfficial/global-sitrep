@@ -1,5 +1,158 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
+  "time": "2026-12-31T00:06:53+00:00",
+  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
+  "time": "2026-12-31T00:06:33+00:00",
+  "brief": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+  "time": "2026-12-31T00:06:28+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why does Gadarif matter in Sudan’s war?",
+  "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+  "time": "2026-12-31T00:06:23+00:00",
+  "brief": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034805",
+  "time": "2026-12-31T00:06:13+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Argentina",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
+  "time": "2026-12-31T00:04:38+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804",
+  "time": "2026-12-31T00:04:22+00:00",
+  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796",
+  "time": "2026-12-31T00:03:34+00:00",
+  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Poland: Economic Inclusion Working Group Meeting Minutes - 29 October 2026",
+  "url": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-29-october-2026",
+  "time": "2026-12-31T00:03:21+00:00",
+  "brief": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Poland",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Hong Kong lights up skies with its largest-ever drone show",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+  "time": "2026-12-31T00:00:45+00:00",
+  "brief": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+  "time": "2026-12-31T00:00:00+00:00",
+  "brief": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
@@ -224,76 +377,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Ethiopia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034790",
-  "time": "2026-12-30T21:06:13+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Ethiopia, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
-  "time": "2026-12-30T21:05:40+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 27/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
-  "time": "2026-12-30T21:04:52+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034805",
-  "time": "2026-12-30T21:04:44+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
-  "time": "2026-12-30T21:04:41+00:00",
-  "brief": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034797",
   "time": "2026-12-30T21:04:15+00:00",
@@ -321,20 +404,6 @@
   "region": "Europe"
  },
  {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796",
-  "time": "2026-12-30T21:03:19+00:00",
-  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
   "feed": "aj-all",
   "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
   "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
@@ -346,20 +415,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804",
-  "time": "2026-12-30T21:02:38+00:00",
-  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -1423,19 +1478,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-  "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-  "time": "2026-12-30T16:23:27+00:00",
-  "brief": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Vessel ablaze after being struck off the United Arab Emirates' coast, and other Mideast news",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.myjournalcourier.com/business/article/a-vessel-is-ablaze-after-a-projectile-strike-off-22602547.php&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2I3F4xCr7hE1y2rinCRC6O",
@@ -1558,19 +1600,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-  "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-  "time": "2026-12-30T15:56:32+00:00",
-  "brief": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Indian-origin pilot attacked : Omani flydubai co-pilot to stand trial over Israel plane plot",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://indianexpress.com/article/world/omani-flydubai-co-pilot-trial-uae-ben-gurion-airport-plot-indian-captain-smit-machchhar-11027206/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3i9-UZSaN2Qz1UMVFxg3qI",
@@ -1686,20 +1715,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-  "time": "2026-12-30T15:31:35+00:00",
-  "brief": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2171,20 +2186,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "reliefweb",
-  "title": "QRCS provides food, better shelter for refugees in Bangladesh [EN/AR]",
-  "url": "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar",
-  "time": "2026-12-30T11:59:51+00:00",
-  "brief": "Country: Bangladesh Source: Qatar Red Crescent Society Please refer to the attached files. In cooperation with Bangladesh Red Crescent Society (BDRCS), the representation mission of Qatar Red Crescent Society (QRCS) in Bangladesh has completed relief projects aimed at improving…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Bangladesh",
-  "region": "Asia"
  },
  {
   "feed": "bbc-world",
