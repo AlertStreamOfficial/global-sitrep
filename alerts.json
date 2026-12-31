@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "California hit with record breaking storm, impacting millions",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+  "time": "2026-12-31T00:30:02+00:00",
+  "brief": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
@@ -1383,19 +1397,6 @@
    "TERRORISM"
   ],
   "country": "Russia",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-  "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-  "time": "2026-12-30T16:51:37+00:00",
-  "brief": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Switzerland",
   "region": "Europe"
  },
  {
