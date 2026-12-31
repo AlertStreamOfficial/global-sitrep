@@ -2295,6 +2295,20 @@
   "region": "Europe"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034805",
+  "time": "2026-12-31T00:06:13+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "bleeping",
   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -2573,6 +2587,20 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034788",
+  "time": "2026-12-30T12:03:56+00:00",
+  "brief": "On 26/12/2026, a forest fire started in South Sudan, Central African Republic, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "gdacs",
@@ -3092,34 +3120,6 @@
   ],
   "country": "Fiji",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI III.",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
-  "time": "2026-12-27T22:04:19+00:00",
-  "brief": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Papua New Guinea",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 UTC, [unknown].",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676",
-  "time": "2026-12-27T21:48:05+00:00",
-  "brief": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "cisa",
