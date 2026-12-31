@@ -1,5 +1,19 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Sudan Protection Cluster Flash Alert on Gedaref",
+  "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
+  "time": "2026-12-31T14:34:24+00:00",
+  "brief": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "aj-all",
   "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
   "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
@@ -804,7 +818,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Updates: Avalanche in Indian-administered Kashmir kills at least 65 people",
+  "title": "Updates: Avalanche in India-administered Kashmir kills at least 65 people",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
   "time": "2026-12-31T09:03:59+00:00",
   "brief": "At least 65 people killed after avalanche buries Gund Gul Sheikh village in Gurez area of the disputed Himalayan region.",
@@ -1303,20 +1317,6 @@
   ],
   "country": "Syria",
   "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Zambia Cholera Readiness and Response 2026: DREF Operational Update 2 (MDRZM027)",
-  "url": "https://reliefweb.int/report/zambia/zambia-cholera-readiness-and-response-2026-dref-operational-update-2-mdrzm027",
-  "time": "2026-12-31T04:16:18+00:00",
-  "brief": "Country: Zambia Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date when the trigger was met 29-09-2026 What happened, where and when? Zambia has experienced recurrent cholera outbreaks, with…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Zambia",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
