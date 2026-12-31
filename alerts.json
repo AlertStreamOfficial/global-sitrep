@@ -55,6 +55,62 @@
   "region": "Asia"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
+  "time": "2026-12-31T04:06:04+00:00",
+  "brief": "On 26/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+  "time": "2026-12-31T04:05:58+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034811",
+  "time": "2026-12-31T04:04:07+00:00",
+  "brief": "On 28/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Argentina",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
+  "time": "2026-12-31T04:03:59+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
@@ -67,6 +123,34 @@
   ],
   "country": "Sudan",
   "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796",
+  "time": "2026-12-31T04:03:39+00:00",
+  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804",
+  "time": "2026-12-31T04:03:04+00:00",
+  "brief": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "reliefweb",
@@ -202,6 +286,20 @@
   "ai_summary": "",
   "tags": [
    "SURGE"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585305",
+  "time": "2026-12-31T02:32:30+00:00",
+  "brief": "On 12/31/2026 2:17:00 AM, an earthquake occurred in South Of Java, Indonesia potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:67km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
   ],
   "country": "Indonesia",
   "region": "Asia"
@@ -623,6 +721,20 @@
   "region": "Africa"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034805",
+  "time": "2026-12-31T00:06:13+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Trump signs law banning betting on war, terrorism via online prediction markets - NBC 7 San Diego",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nbcsandiego.com/news/local/trump-signs-law-banning-betting-on-war-terrorism-on-online-prediction-markets/4119687/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0UCDC7JW1Ve6NShJ1qqwvx",
@@ -989,6 +1101,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034797",
+  "time": "2026-12-30T21:04:15+00:00",
+  "brief": "On 27/12/2026, a forest fire started in Australia, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "bbc-world",
@@ -1782,6 +1908,48 @@
   "region": "Middle East"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034800",
+  "time": "2026-12-30T16:03:42+00:00",
+  "brief": "On 27/12/2026, a forest fire started in South Sudan, Central African Republic, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034799",
+  "time": "2026-12-30T16:03:23+00:00",
+  "brief": "On 27/12/2026, a forest fire started in Central African Republic, South Sudan, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034798",
+  "time": "2026-12-30T16:03:19+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Indian-origin pilot attacked : Omani flydubai co-pilot to stand trial over Israel plane plot",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://indianexpress.com/article/world/omani-flydubai-co-pilot-trial-uae-ben-gurion-airport-plot-indian-captain-smit-machchhar-11027206/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3i9-UZSaN2Qz1UMVFxg3qI",
@@ -1977,6 +2145,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, Few people affected in MMI IV.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585181",
+  "time": "2026-12-30T13:27:41+00:00",
+  "brief": "On 12/30/2026 1:08:41 PM, an earthquake occurred in Argentina potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 6M, Depth:186.875km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
   "feed": "bleeping",
   "title": "Webinar: Why protecting passwords is no longer enough",
   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
@@ -2027,6 +2209,48 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan, Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034788",
+  "time": "2026-12-30T12:03:56+00:00",
+  "brief": "On 26/12/2026, a forest fire started in South Sudan, Central African Republic, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034786",
+  "time": "2026-12-30T12:03:49+00:00",
+  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034785",
+  "time": "2026-12-30T12:03:45+00:00",
+  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
  },
  {
   "feed": "cisa",
@@ -2150,6 +2374,20 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104343",
+  "time": "2026-12-30T08:28:38+00:00",
+  "brief": "On 25/12/2026, a flood started in Australia, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "bbc-world",
   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
@@ -2187,6 +2425,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Seychelles",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341",
+  "time": "2026-12-30T07:39:56+00:00",
+  "brief": "On 28/12/2026, a flood started in Seychelles, lasting until 30/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Seychelles",
+  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -2253,6 +2505,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034794",
+  "time": "2026-12-30T00:03:51+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Central African Republic, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -2331,6 +2597,20 @@
   ],
   "country": "Germany",
   "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034789",
+  "time": "2026-12-29T16:04:42+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
  },
  {
   "feed": "bleeping",
@@ -2424,6 +2704,20 @@
   "region": "North America"
  },
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
+  "time": "2026-12-29T12:00:56+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
   "feed": "cisa",
   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -2446,6 +2740,20 @@
   "ai_summary": "",
   "tags": [
    "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Türkiye",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340",
+  "time": "2026-12-29T08:26:48+00:00",
+  "brief": "On 27/12/2026, a flood started in Türkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
   ],
   "country": null,
   "region": "Global"
@@ -2620,6 +2928,62 @@
   "region": "Global"
  },
  {
+  "feed": "gdacs",
+  "title": "Green flood alert in Honduras",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104336",
+  "time": "2026-12-28T13:37:18+00:00",
+  "brief": "On 25/12/2026, a flood started in Honduras, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 6 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Honduras",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Uruguay",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104334",
+  "time": "2026-12-28T13:36:50+00:00",
+  "brief": "On 25/12/2026, a flood started in Uruguay, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 276 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Uruguay",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Chile",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104333",
+  "time": "2026-12-28T13:06:47+00:00",
+  "brief": "On 25/12/2026, a flood started in Chile, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 750 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Chile",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green flood alert in Brazil",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332",
+  "time": "2026-12-28T13:06:12+00:00",
+  "brief": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
   "feed": "cisa",
   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -2634,6 +2998,20 @@
   "region": "North America"
  },
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
+  "time": "2026-12-28T07:25:32+00:00",
+  "brief": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Fiji",
+  "region": "Oceania"
+ },
+ {
   "feed": "thn",
   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
@@ -2645,6 +3023,48 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI III.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
+  "time": "2026-12-27T22:04:19+00:00",
+  "brief": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Papua New Guinea",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 UTC, [unknown].",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676",
+  "time": "2026-12-27T21:48:05+00:00",
+  "brief": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034762",
+  "time": "2026-12-27T16:00:37+00:00",
+  "brief": "On 26/12/2026, a forest fire started in Australia, until 28/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
  },
  {
   "feed": "cisa",
