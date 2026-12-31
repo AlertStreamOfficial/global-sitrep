@@ -1,5 +1,47 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Argentina",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
+  "time": "2026-12-31T12:04:25+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034815",
+  "time": "2026-12-31T12:04:09+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Australia, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Nigeria",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812",
+  "time": "2026-12-31T12:02:40+00:00",
+  "brief": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
   "feed": "reliefweb",
   "title": "Ukraine Needs Assessment - Final Report (September-November 2026)",
   "url": "https://reliefweb.int/report/ukraine/ukraine-needs-assessment-final-report-september-november-2026",
@@ -598,20 +640,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Argentina",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
-  "time": "2026-12-31T08:03:39+00:00",
-  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Argentina",
-  "region": "South America"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034813",
   "time": "2026-12-31T08:03:09+00:00",
@@ -623,20 +651,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Nigeria",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812",
-  "time": "2026-12-31T08:02:32+00:00",
-  "brief": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -653,10 +667,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "At least 65 dead as avalanche hits village in India-administered Kashmir",
+  "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
   "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
   "time": "2026-12-31T07:46:48+00:00",
-  "brief": "The heaviest snowfall in decades has hit the region, with extreme weather impeding rescue efforts in a remote village.",
+  "brief": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
   "ai_summary": "",
   "tags": [
    "SURGE"
@@ -3004,20 +3018,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Chile",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104333",
-  "time": "2026-12-28T13:06:47+00:00",
-  "brief": "On 25/12/2026, a flood started in Chile, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 750 displaced .",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Chile",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
