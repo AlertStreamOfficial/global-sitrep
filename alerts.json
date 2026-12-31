@@ -1,6 +1,19 @@
 [
  {
   "feed": "bleeping",
+  "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+  "time": "2026-12-31T16:14:11+00:00",
+  "brief": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "bleeping",
   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
   "time": "2026-12-31T15:49:47+00:00",
@@ -11,20 +24,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-  "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-  "time": "2026-12-31T15:49:08+00:00",
-  "brief": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "France",
-  "region": "Europe"
  },
  {
   "feed": "aj-all",
@@ -1171,6 +1170,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+  "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+  "time": "2026-12-31T08:39:21+00:00",
+  "brief": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2796,19 +2808,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "bleeping",
-  "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-  "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-  "time": "2026-12-29T15:00:16+00:00",
-  "brief": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "thn",
