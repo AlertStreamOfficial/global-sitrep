@@ -14,6 +14,45 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "After Bombing Cuba, Trump Now Planning Military Strikes On Iran: Reports - NDTV",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ndtv.com/world-news/after-bombing-cuba-trump-now-planning-military-strikes-on-iran-axios-nyt-reports-12532813&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0UCZkm_1kvJuhRH8lNZyUg",
+  "time": "2026-12-31T02:18:45+00:00",
+  "brief": "After Bombing Cuba, Trump Now Planning Military Strikes On Iran: Reports · The developments come after Israel's new Prime Minister Gadi Eisenkot met ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "thn",
+  "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+  "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+  "time": "2026-12-31T02:17:50+00:00",
+  "brief": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Why Bomb Cuba? Epstein, Cobalt, and Trump Junior, of Course - Santa Barbara Independent",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.independent.com/posts/why-bomb-cuba-epstein-cobalt-and-trump-junior-of-course&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1U0_oHslwpJH4QzEWVa8Wy",
+  "time": "2026-12-31T01:52:49+00:00",
+  "brief": "Trump's rationale for dropping 32 bombs on four Havana warehouses allegedly bursting with drones and other offensive weapons that can inflict harm and ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bbc-world",
   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
@@ -40,6 +79,19 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "thn",
+  "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+  "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+  "time": "2026-12-31T01:18:44+00:00",
+  "brief": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "bbc-world",
@@ -108,15 +160,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+  "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
   "time": "2026-12-31T00:40:46+00:00",
-  "brief": "Al Jazeera's Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
+  "brief": "This is a breaking news story.",
   "ai_summary": "",
   "tags": [
    "SURGE",
-   "CONFLICT",
-   "REGIONAL"
+   "CONFLICT"
   ],
   "country": "Sudan",
   "region": "Africa"
@@ -200,6 +251,20 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "reliefweb",
+  "title": "Brazil: BRA: Inundación - 12-2026 - lluvias intensas e inundaciones en Mato Grosso do Sul (2026-12-30)",
+  "url": "https://reliefweb.int/report/brazil/bra-inundacion-12-2026-lluvias-intensas-e-inundaciones-en-mato-grosso-do-sul-2026-12-30",
+  "time": "2026-12-31T00:18:04+00:00",
+  "brief": "Country: Brazil Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Fuentes para datos marcados como Otros Cobertura territorial: el MPMS registró daños en 75 de los 79 municipios (acto publicado el 22/12, datos del 21/12).…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Brazil",
+  "region": "South America"
  },
  {
   "feed": "gdacs",
@@ -452,6 +517,19 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://abcnews.com/Politics/trumps-cuba-strike-threatens-stretch-strained-military-thinner/story%3Fid%3D139239667&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3J0mtSvwmFo4JrDRWZkOyC",
   "time": "2026-12-30T23:08:27+00:00",
   "brief": "Trump's bombing of Cuba raised the prospect of another military campaign miles from Florida as the Pentagon struggles to keep pace with the ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Likely Illegal, Hard to Stop - The Atlantic",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theatlantic.com/national-security/2026/12/cuba-strikes-legality-trump-constraints/689992/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0P285lwsjWvXTFPwVDsVu0",
+  "time": "2026-12-30T23:04:10+00:00",
+  "brief": "... bombing targets in even more foreign countries. Read: Trump makes his move on Cuba. Democrats can try to pass war-powers resolutions designed to ...",
   "ai_summary": "",
   "tags": [
    "TERRORISM"
@@ -1583,45 +1661,6 @@
   "region": "North America"
  },
  {
-  "feed": "ga-terror",
-  "title": "Bomb threat targeting Frontier Airlines flight triggers emergency response at LaGuardia",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DA2ly8_SC0x8&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2Wh4tSPp5ELBEi1GcV5CsV",
-  "time": "2026-12-30T16:43:54+00:00",
-  "brief": "Bomb threat targeting Frontier Airlines flight triggers emergency response at LaGuardia. @abc7NY 79 likes 22K views 12h ago.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Trump's Taiwan comment, bombing of Cuba could embolden Xi: Analyst | ABC NEWS",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DkXcEreI1_o0&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2LCAvJxx7fraC1gbe91XEm",
-  "time": "2026-12-30T16:42:19+00:00",
-  "brief": "US President Donald Trump has described Taiwan as a 'part of China' in a post on Truth Social, sparking fears of a shift in US policy on Taiwan.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Taiwan",
-  "region": "Asia"
- },
- {
-  "feed": "ga-terror",
-  "title": "Cuba After the Bombing - Americas Quarterly",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://americasquarterly.org/article/cuba-after-the-bombing/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2skb_ZiOGyTRard0iUMjGL",
-  "time": "2026-12-30T16:41:56+00:00",
-  "brief": "Cuba After the Bombing . By Brian Fonseca and Liany Diaz Gonzalez | December 30, 2026. U.S. military pressure may force Havana to negotiate, but a ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "reliefweb",
   "title": "World: UNHCR urges action; even with declining maritime arrivals, deaths are rising in places",
   "url": "https://reliefweb.int/report/world/unhcr-urges-action-even-declining-maritime-arrivals-deaths-are-rising-places",
@@ -2142,20 +2181,6 @@
    "REGIONAL"
   ],
   "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #52, Date: 21 to 27 Dec 2026",
-  "url": "https://reliefweb.int/report/south-sudan/who-weekly-situation-update-ongoing-health-emergency-events-south-sudan-week-52-date-21-27-dec-2026",
-  "time": "2026-12-30T12:20:31+00:00",
-  "brief": "Countries: South Sudan, Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Please refer to the attached file. Priority Actions ▸ Roll out the ICG-approved yellow fever reactive campaign, 758,900 doses for 683,694 people (9 months to 60 years) in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
   "region": "Africa"
  },
  {
@@ -2993,32 +3018,6 @@
   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
   "time": "2026-12-28T05:46:55+00:00",
   "brief": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory,…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-  "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-  "time": "2026-12-28T04:34:56+00:00",
-  "brief": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
-  "feed": "thn",
-  "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-  "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-  "time": "2026-12-28T04:16:20+00:00",
-  "brief": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw…",
   "ai_summary": "",
   "tags": [
    "CYBER"
