@@ -1,5 +1,45 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+  "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+  "time": "2026-12-31T02:33:12+00:00",
+  "brief": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 6.1M, Depth:72.102km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585305",
+  "time": "2026-12-31T02:32:30+00:00",
+  "brief": "On 12/31/2026 2:17:00 AM, an earthquake occurred in South Of Java, Indonesia potentially affecting [unknown]. The earthquake had Magnitude 6.1M, Depth:72.102km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+  "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+  "time": "2026-12-31T02:27:02+00:00",
+  "brief": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
   "feed": "reliefweb",
   "title": "Somalia Nutrition Cluster: Somalia Nutrition Response Highlights 2026 (January - November 2026)",
   "url": "https://reliefweb.int/report/somalia/somalia-nutrition-cluster-somalia-nutrition-response-highlights-2026-january-november-2026",
@@ -12,6 +52,33 @@
   ],
   "country": "Somalia",
   "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+  "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+  "time": "2026-12-31T02:26:07+00:00",
+  "brief": "The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Mexico",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+  "time": "2026-12-31T02:25:41+00:00",
+  "brief": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -1217,19 +1284,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-  "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-  "time": "2026-12-30T19:21:53+00:00",
-  "brief": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Israel arrests second suspect in 2001 murder of Moti Cohen - Ynetnews",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/article/bk4odimmxx&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2wOtw-P6EO5m4IbzYRM1LR",
@@ -1254,19 +1308,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-  "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-  "time": "2026-12-30T19:08:05+00:00",
-  "brief": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "reliefweb",
@@ -1309,19 +1350,6 @@
   ],
   "country": "Angola",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-  "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-  "time": "2026-12-30T18:56:01+00:00",
-  "brief": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -1532,20 +1560,6 @@
   ],
   "country": "Mozambique",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-  "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-  "time": "2026-12-30T17:42:11+00:00",
-  "brief": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Spain",
-  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -2745,20 +2759,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034782",
-  "time": "2026-12-29T08:01:24+00:00",
-  "brief": "On 25/12/2026, a forest fire started in Australia, until 28/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "thn",
