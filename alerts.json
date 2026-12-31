@@ -1,5 +1,45 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Afghanistan: Bi-Weekly Market Report, Issue 320: Second Half – December 2026",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-bi-weekly-market-report-issue-320-second-half-december-2026",
+  "time": "2026-12-31T08:54:58+00:00",
+  "brief": "Country: Afghanistan Source: World Food Programme Please refer to the attached file. Key Highlights Market Overview Afghanistan's markets experienced mixed price movements during the second half of December, with most staple food commodities remaining relatively stable. However,…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
+  "feed": "thn",
+  "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+  "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+  "time": "2026-12-31T08:51:31+00:00",
+  "brief": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "thn",
+  "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+  "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+  "time": "2026-12-31T08:48:35+00:00",
+  "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Dozens feared dead after avalanche buries Kashmir village",
   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
@@ -51,6 +91,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "thn",
+  "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+  "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+  "time": "2026-12-31T08:34:19+00:00",
+  "brief": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -1786,20 +1839,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Mexico: Protection Monitoring (July – September 2026)",
-  "url": "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026",
-  "time": "2026-12-30T19:03:33+00:00",
-  "brief": "Countries: Mexico, Cuba, El Salvador, Haiti, Honduras, Venezuela (Bolivarian Republic of) Sources: UN Children's Fund, UN High Commissioner for Refugees, World Food Programme Please refer to the attached Infographic.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mexico",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
@@ -2965,32 +3004,6 @@
   "region": "Global"
  },
  {
-  "feed": "thn",
-  "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-  "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-  "time": "2026-12-28T16:04:50+00:00",
-  "brief": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-  "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-  "time": "2026-12-28T15:47:05+00:00",
-  "brief": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "gdacs",
   "title": "Green flood alert in Chile",
   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104333",
@@ -3045,19 +3058,6 @@
   ],
   "country": "Fiji",
   "region": "Oceania"
- },
- {
-  "feed": "thn",
-  "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-  "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-  "time": "2026-12-28T05:46:55+00:00",
-  "brief": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory,…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
