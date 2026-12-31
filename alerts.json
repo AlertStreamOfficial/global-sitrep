@@ -1,5 +1,46 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+  "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
+  "time": "2026-12-31T11:31:33+00:00",
+  "brief": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Egypt",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+  "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+  "time": "2026-12-31T11:29:04+00:00",
+  "brief": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Turkey",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+  "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+  "time": "2026-12-31T11:28:13+00:00",
+  "brief": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Hungary",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -26,6 +67,20 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+  "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+  "time": "2026-12-31T11:18:21+00:00",
+  "brief": "The Trump administration claims to be in talks with Cuba's leaders, but won't be drawn on who.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "reliefweb",
@@ -286,7 +341,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
+  "title": "LIVE: At least 65 people dead as avalanche hits India-administered Kashmir",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
   "time": "2026-12-31T09:03:59+00:00",
   "brief": "Around 60 people are buried under avalanche that hit Gund Gul Sheikh village in Gurez area of disputed Himalayan region.",
@@ -688,19 +743,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Trump signs order banning money transfers to Somalia from or through US",
-  "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
-  "time": "2026-12-31T06:53:03+00:00",
-  "brief": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Somalia",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Former Liberia vice-president ordered back to prison over drug charges",
   "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
@@ -715,33 +757,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-  "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
-  "time": "2026-12-31T06:48:30+00:00",
-  "brief": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Why is Palestine uniting football’s fiercest rivals?",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
-  "time": "2026-12-31T06:44:51+00:00",
-  "brief": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "IDF says 5 senior Iranian commanders killed in Beirut hotel strike - ABC7 New York",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://abc7ny.com/live-updates/iran-live-updates-trump-says-major-combat-operations-have-begun/18660347/entry/18693285/%3Fuserab%3Dabcn_article_nfy_v2-691*v2_model_enabled-3729,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_c_share_plus_google_button-3496,otv_search_page_design_unification-546*variant_b_search_redesign-2300,follow_otv_on_google-683*variant_b_share_drop_down-3661,otv_web_live-581*variant_b_live_redesign-2511,abcn_news_for_you_exp-757*variant_b_one_article-4048,otv_web_content_rec_v2-703*variant_b_content_recs-3789,abcn_sfv_ad_ratios-658*variant_a-3506,otvlink_abcnnav-576*variant_c_localnews-3316,abcn_verts_article_entry-747*variant_c_bottom_entry-4049,abcn_verts_temporal_ctx-749*variant_a_control-4003,abcn_verts_carousel_pos-746*variant_c_highest-4045,abcn_verts_duration_badge-748*variant_b_no_badge-4002&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0BKIJUupv0YGwlg7Kkchmw",
@@ -753,20 +768,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "I study war for a living. Here’s why I’m hopeful about 2027",
-  "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-  "time": "2026-12-31T06:35:08+00:00",
-  "brief": "The world is at war. But that’s not the whole story.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
