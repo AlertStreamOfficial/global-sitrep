@@ -1,17 +1,17 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
-  "time": "2026-12-31T06:24:18+00:00",
-  "brief": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+  "feed": "bbc-world",
+  "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+  "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T06:32:41+00:00",
+  "brief": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
   "ai_summary": "",
   "tags": [
    "SURGE",
-   "POLITICS"
+   "CONFLICT"
   ],
-  "country": "Brazil",
-  "region": "South America"
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -38,6 +38,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why is Palestine uniting football’s fiercest rivals?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+  "time": "2026-12-31T05:45:53+00:00",
+  "brief": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -201,20 +214,6 @@
   ],
   "country": "Argentina",
   "region": "South America"
- },
- {
-  "feed": "bbc-world",
-  "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-  "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-31T04:03:45+00:00",
-  "brief": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "gdacs",
