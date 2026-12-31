@@ -1,32 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Photos: New Year 2027 celebrations around the world",
-  "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-  "time": "2026-12-31T10:38:07+00:00",
-  "brief": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-  "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-  "time": "2026-12-31T10:37:01+00:00",
-  "brief": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "reliefweb",
   "title": "WFP Senegal Country Brief November 2026",
   "url": "https://reliefweb.int/report/senegal/wfp-senegal-country-brief-november-2026",
@@ -66,6 +39,19 @@
   ],
   "country": "Nigeria",
   "region": "Africa"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "High Court Calls Violent West Bank Settlers 'Jewish Terrorists ,' Urges IDF Action - Haaretz",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.haaretz.com/west-bank/2026-12-31/ty-article/.premium/israels-high-court-urges-government-crackdown-on-west-bank-jewish-terrorists/000001a2-c858-d9fe-a1b3-db5ac7b20000&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw079bYE1Lvb7GpWhv-pdWHE",
+  "time": "2026-12-31T10:23:05+00:00",
+  "brief": "... Terrorism Law.\" \"The fact that these Jewish terrorists do not shy away from violent attacks against Palestinians, soldiers and Border Police ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -741,6 +727,20 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "aj-all",
+  "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+  "time": "2026-12-31T06:24:18+00:00",
+  "brief": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Brazil",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "After the bombing of Cuba: Trump's “Shield of the Americas,” an impotent UN and the ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wsws.org/en/articles/2026/12/31/rtvg-d31.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2Q7Rbw6-Y4c2AHhaNZifJI",
@@ -791,6 +791,19 @@
   ],
   "country": "Israel",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+  "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+  "time": "2026-12-31T06:01:34+00:00",
+  "brief": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
  },
  {
   "feed": "ga-terror",
@@ -1580,6 +1593,19 @@
  },
  {
   "feed": "ga-terror",
+  "title": "Terrorist Attack on Police Vehicle in DI Khan | 5 Police Personnel Martyred | Breaking News",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DMrf4RDbczVM&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3aGgUeFBCbUi8QrZHTfcP7",
+  "time": "2026-12-30T23:00:07+00:00",
+  "brief": "dikhan # terroristattack #police #khyberpakhtunkhwa #pakistan #securityforces #arynews Terrorist Attack on Police Vehicle in DI Khan | 5 Police ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "ga-terror",
   "title": "UAE orders trial of Flydubai's Omani co-pilot who attacked Indian captain Smit Machchhar",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wionews.com/world/uae-orders-trial-of-flydubai-co-pilot-who-attacked-indian-captain-smit-machchhar-1798624287150&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2KMvGuz16SLaEzncqm8tLn",
   "time": "2026-12-30T22:56:30+00:00",
@@ -1931,6 +1957,19 @@
   "region": "Global"
  },
  {
+  "feed": "ga-terror",
+  "title": "The SBU established the circumstances of the double terrorist attack in Dnipro — a 19-year ...",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://unn.ua/en/news/the-sbu-established-the-circumstances-of-the-double-terrorist-attack-in-dnipro-a-19-year-old-female-accomplice-was-detained&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw29hEYGLofdgHjNnproeYIh",
+  "time": "2026-12-30T19:14:23+00:00",
+  "brief": "УНН Society ✎ According to the investigation, a 24-year-old man recruited an acquaintance to prepare a terrorist attack on behalf of Russian ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
   "feed": "bbc-world",
   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
@@ -2127,19 +2166,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "ga-terror",
-  "title": "Russian intelligence killed its own recruit in Dnipro terrorist attack , Ukraine's security service says",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://hromadske.ua/en/kryminal/276771-russian-intelligence-killed-its-own-recruit-in-dnipro-terrorist-attack-ukraines-security-service-says&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2DaEX-LdH1viX_uPNsb3SR",
-  "time": "2026-12-30T16:53:33+00:00",
-  "brief": "Ukrainian authorities detained a 19-year-old suspect following a Russian-directed terrorist attack in Dnipro that killed an alleged Russian ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "bleeping",
   "title": "Princess Cruises phishing emails use real customer booking data",
   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
@@ -2164,19 +2190,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "ga-terror",
-  "title": "Vessel ablaze after being struck off the United Arab Emirates' coast, and other Mideast news",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.myjournalcourier.com/business/article/a-vessel-is-ablaze-after-a-projectile-strike-off-22602547.php&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2I3F4xCr7hE1y2rinCRC6O",
-  "time": "2026-12-30T16:21:58+00:00",
-  "brief": "... terrorist attack . Advertisement. Article continues below this ad ... terrorist purposes, endangering an aircraft and promoting terrorism, WAM said.",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Arab Emirates",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2234,19 +2247,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "ga-terror",
-  "title": "UAE to try Flydubai co-pilot for terrorism - Financial Times",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386%3Fsyn-25a6b1a6%3D1&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0ZO7F3_A47wBmJn2gQxy2E",
-  "time": "2026-12-30T15:42:28+00:00",
-  "brief": "Colombia · Colombian president claims to be target of 'narco- terrorist ' drone attack ... Pakistan and Afghanistan trade attacks after copper mine ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "United Arab Emirates",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
