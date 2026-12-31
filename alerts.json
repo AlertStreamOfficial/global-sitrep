@@ -1,5 +1,19 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+  "time": "2026-12-31T13:48:53+00:00",
+  "brief": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iraq",
+  "region": "Middle East"
+ },
+ {
   "feed": "reliefweb",
   "title": "Haiti: Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 2 (au 30 décembre 2026)",
   "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026",
@@ -11,6 +25,20 @@
    "REGIONAL"
   ],
   "country": "Haiti",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+  "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+  "time": "2026-12-31T13:42:20+00:00",
+  "brief": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Cuba",
   "region": "Central America & Caribbean"
  },
  {
@@ -39,6 +67,33 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Dozens killed after avalanche buries village in Kashmir",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+  "time": "2026-12-31T13:28:38+00:00",
+  "brief": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+  "time": "2026-12-31T13:28:29+00:00",
+  "brief": "Hundreds of aspiring teachers are protesting in India's Prayagraj over allegations of AI-generated question papers.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "reliefweb",
@@ -416,7 +471,7 @@
   "title": "WFP Togo Country Brief December 2026",
   "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
   "time": "2026-12-31T11:14:33+00:00",
-  "brief": "Country: Togo Source: World Food Programme Please refer to the attached file.",
+  "brief": "Country: Togo Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Togo has experienced relatively strong economic and agricultural performance in recent years, with real GDP growth of over six percent since 2023, supported by public investments…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -511,7 +566,7 @@
   "title": "WFP Senegal Country Brief November 2026",
   "url": "https://reliefweb.int/report/senegal/wfp-senegal-country-brief-november-2026",
   "time": "2026-12-31T10:34:08+00:00",
-  "brief": "Country: Senegal Source: World Food Programme Please refer to the attached file.",
+  "brief": "Country: Senegal Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Household resilience is deteriorating as climatic shocks, declining agricultural production and weakening purchasing power intensify food insecurity. During the 2027 lean…",
   "ai_summary": "",
   "tags": [
    "CONFLICT",
@@ -977,32 +1032,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "aj-all",
-  "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-  "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-  "time": "2026-12-31T07:55:36+00:00",
-  "brief": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "At least 65 dead as avalanche hits village in India-administered Kashmir",
-  "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-  "time": "2026-12-31T07:46:48+00:00",
-  "brief": "The heaviest snowfall in decades has hit the region, with extreme weather impeding rescue efforts in a remote village.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Cuba vows never to 'kneel' before US in wake of airstrike - AFP.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.com/en/cuba-vows-never-kneel-us-wake-airstrike&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1WAsK7__3fO-9edWjDtBS2",
@@ -1016,19 +1045,6 @@
   "region": "Central America & Caribbean"
  },
  {
-  "feed": "aj-all",
-  "title": "Who can hold the US accountable for the Havana strike?",
-  "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
-  "time": "2026-12-31T07:24:23+00:00",
-  "brief": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "Trump signs legislation to ban Chinese cars from US market",
   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -1040,19 +1056,6 @@
   ],
   "country": "China",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-  "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-  "time": "2026-12-31T07:17:31+00:00",
-  "brief": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
