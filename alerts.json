@@ -15,20 +15,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-  "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-  "time": "2026-12-31T00:40:46+00:00",
-  "brief": "This is a breaking news story.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
   "title": "California hit with record breaking storm, impacting millions",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
   "time": "2026-12-31T00:30:02+00:00",
@@ -1370,6 +1356,21 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+  "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+  "time": "2026-12-30T16:57:55+00:00",
+  "brief": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "reliefweb",
