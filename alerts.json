@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+  "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T11:19:18+00:00",
+  "brief": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "reliefweb",
   "title": "WFP Togo Country Brief December 2026",
   "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
@@ -14,32 +28,17 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "What happened to the year of peacemaking?",
-  "url": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
-  "time": "2026-12-31T11:01:45+00:00",
-  "brief": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
-  "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-  "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-31T10:56:55+00:00",
-  "brief": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+  "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+  "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T11:08:35+00:00",
+  "brief": "The vehicle had been travelling to Georgia for New Year's celerations before it plunge 50ft into a ravine.",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "SURGE"
   ],
-  "country": null,
-  "region": "Global"
+  "country": "Turkey",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -767,6 +766,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Cuba is no Venezuela",
+  "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+  "time": "2026-12-31T06:28:33+00:00",
+  "brief": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -2605,19 +2617,6 @@
   "ai_summary": "",
   "tags": [
    "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "The end of the world? Why some experts are worried - and others aren't",
-  "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T01:03:49+00:00",
-  "brief": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
