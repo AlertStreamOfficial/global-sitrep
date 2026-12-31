@@ -14,33 +14,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Dozens killed after avalanche buries village in Kashmir",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-  "time": "2026-12-31T13:28:38+00:00",
-  "brief": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Protests rock Indian city over ‘AI-generated exam paper’",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-  "time": "2026-12-31T13:28:29+00:00",
-  "brief": "Hundreds of aspiring teachers are protesting in India's Prayagraj over allegations of AI-generated question papers.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "reliefweb",
   "title": "UNICEF Zambia Humanitarian Flash Update No.1 (Cholera Outbreak), 24 December 2026",
   "url": "https://reliefweb.int/report/zambia/unicef-zambia-humanitarian-flash-update-no1-cholera-outbreak-24-december-2026",
@@ -1016,6 +989,19 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "aj-all",
+  "title": "Who can hold the US accountable for the Havana strike?",
+  "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+  "time": "2026-12-31T07:24:23+00:00",
+  "brief": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump signs legislation to ban Chinese cars from US market",
   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -1027,6 +1013,19 @@
   ],
   "country": "China",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+  "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+  "time": "2026-12-31T07:17:31+00:00",
+  "brief": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
