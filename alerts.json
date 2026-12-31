@@ -1,6 +1,32 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+  "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T01:16:09+00:00",
+  "brief": "The latest attacks have drawn condemnation from countries around the world.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Mozambique",
+  "region": "Africa"
+ },
+ {
+  "feed": "thn",
+  "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+  "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+  "time": "2026-12-31T01:14:13+00:00",
+  "brief": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "bbc-world",
   "title": "California's Rose Parade postponed for first time ever over relentless storm",
   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T01:09:09+00:00",
@@ -65,20 +91,6 @@
   ],
   "country": "Sudan",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "California hit with record breaking storm, impacting millions",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-  "time": "2026-12-31T00:30:02+00:00",
-  "brief": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1422,6 +1434,21 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Record crises, eroding rules: Is the world becoming more unstable?",
+  "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+  "time": "2026-12-30T17:00:00+00:00",
+  "brief": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Cuban Artists Respond to US Bombing —and More Art News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.artnews.com/art-news/news/cuban-artists-respond-us-bombing-alma-allen-morning-links-1234811967/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2zwMdRp42aCJOdo8adZdnY",
@@ -1700,19 +1727,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-  "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T15:35:16+00:00",
-  "brief": "The latest attacks have drawn condemnation from countries around the world.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -3003,19 +3017,6 @@
   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
   "time": "2026-12-28T04:16:20+00:00",
   "brief": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-  "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-  "time": "2026-12-28T03:49:24+00:00",
-  "brief": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that…",
   "ai_summary": "",
   "tags": [
    "CYBER"
