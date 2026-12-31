@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+  "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T10:21:51+00:00",
+  "brief": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T10:11:44+00:00",
@@ -121,14 +135,13 @@
  },
  {
   "feed": "aj-all",
-  "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+  "title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
   "time": "2026-12-31T09:03:59+00:00",
-  "brief": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
+  "brief": "Around 60 people are buried under avalanche that hit Gund Gul Sheikh village in Gurez area of disputed Himalayan region.",
   "ai_summary": "",
   "tags": [
-   "SURGE",
-   "CONFLICT"
+   "SURGE"
   ],
   "country": "India",
   "region": "Asia"
@@ -616,20 +629,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-  "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-31T06:32:41+00:00",
-  "brief": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
