@@ -111,6 +111,19 @@
   "region": "Europe"
  },
  {
+  "feed": "thn",
+  "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+  "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "time": "2026-12-31T11:54:01+00:00",
+  "brief": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
   "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
@@ -2999,19 +3012,6 @@
   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
   "time": "2026-12-28T16:27:40+00:00",
   "brief": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and…",
-  "ai_summary": "",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-  "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-  "time": "2026-12-28T16:09:24+00:00",
-  "brief": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions…",
   "ai_summary": "",
   "tags": [
    "CYBER"
