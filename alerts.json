@@ -1,5 +1,89 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+  "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "time": "2026-12-31T20:05:30+00:00",
+  "brief": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034819",
+  "time": "2026-12-31T20:04:45+00:00",
+  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Nigeria",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034823",
+  "time": "2026-12-31T20:04:10+00:00",
+  "brief": "On 27/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034822",
+  "time": "2026-12-31T20:04:05+00:00",
+  "brief": "On 28/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Argentina",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
+  "time": "2026-12-31T20:03:56+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Argentina",
+  "region": "South America"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034821",
+  "time": "2026-12-31T20:03:44+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Australia, until 31/12/2026.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "aj-all",
   "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
@@ -595,20 +679,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034819",
-  "time": "2026-12-31T17:03:44+00:00",
-  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034818",
   "time": "2026-12-31T17:03:25+00:00",
@@ -634,20 +704,6 @@
   ],
   "country": "Australia",
   "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Argentina",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
-  "time": "2026-12-31T17:03:08+00:00",
-  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Argentina",
-  "region": "South America"
  },
  {
   "feed": "gdacs",
@@ -1256,20 +1312,6 @@
   "region": "Africa"
  },
  {
-  "feed": "bbc-world",
-  "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-  "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-31T14:55:56+00:00",
-  "brief": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Trump wants Cuba's communist government gone. Its president has a message for him",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.sbs.com.au/news/article/us-strikes-cuba-trump-diaz-canel-talks/jn32dlqkr&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw16hyVG4mexnkU-3x_ezUQK",
@@ -1618,20 +1660,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
-  "time": "2026-12-31T12:06:08+00:00",
-  "brief": "On 26/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2519,20 +2547,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034788",
-  "time": "2026-12-30T12:03:56+00:00",
-  "brief": "On 26/12/2026, a forest fire started in South Sudan, Central African Republic, until 31/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034786",
   "time": "2026-12-30T12:03:49+00:00",
@@ -2837,20 +2851,6 @@
   ],
   "country": "Germany",
   "region": "Europe"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034789",
-  "time": "2026-12-29T16:04:42+00:00",
-  "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
  },
  {
   "feed": "thn",
