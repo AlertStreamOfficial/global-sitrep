@@ -27,6 +27,19 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+  "time": "2026-12-31T00:45:45+00:00",
+  "brief": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Butte residents protest the bombing of Cuba",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kxlf.com/news/butte-residents-protest-the-bombing-of-cuba&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1H4C9oUtxJndi2fhs2lBJx",
@@ -38,6 +51,20 @@
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+  "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+  "time": "2026-12-31T00:40:46+00:00",
+  "brief": "This is a breaking news story.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Sudan",
+  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1395,21 +1422,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Record crises, eroding rules: Is the world becoming more unstable?",
-  "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-  "time": "2026-12-30T17:00:00+00:00",
-  "brief": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Cuban Artists Respond to US Bombing —and More Art News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.artnews.com/art-news/news/cuban-artists-respond-us-bombing-alma-allen-morning-links-1234811967/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2zwMdRp42aCJOdo8adZdnY",
@@ -1434,21 +1446,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-  "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-  "time": "2026-12-30T16:57:55+00:00",
-  "brief": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "reliefweb",
