@@ -14,6 +14,33 @@
  },
  {
   "feed": "aj-all",
+  "title": "New Year floods and landslides hit Indonesia",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+  "time": "2027-01-01T17:11:11+00:00",
+  "brief": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+  "ai_summary": "Floods and landslides have hit at least six provinces in Indonesia, killing at least five people. The disasters occurred around the New Year period, according to the headline.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Indonesia",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+  "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+  "time": "2027-01-01T17:06:40+00:00",
+  "brief": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+  "ai_summary": "Two Palestinian children were injured during an Israeli settler attack in the West Bank, according to the Palestine Red Crescent Society. The society reported that the children were pepper-sprayed by Israeli settlers.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
   "title": "Israeli tanks advance in southern Syria on first day of 2027",
   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
   "time": "2027-01-01T16:47:45+00:00",
@@ -947,19 +974,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-  "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-  "time": "2027-01-01T11:49:00+00:00",
-  "brief": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
-  "ai_summary": "Beijing's latest move makes Mandarin the primary language in Xinjiang, ending the Uighur language's equal status with it. The headline frames this as part of a series of new Chinese rules affecting how the Uighur language is used in the region.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "bbc-world",
   "title": "In pictures: World rings in new year with spectacular celebrations",
   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
@@ -984,19 +998,6 @@
   ],
   "country": "Ukraine",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Who did New Year best? The world welcomes 2027",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
-  "time": "2027-01-01T11:37:19+00:00",
-  "brief": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1846,7 +1847,7 @@
   "url": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
   "time": "2026-12-31T17:58:22+00:00",
   "brief": "Country: Mozambique Source: International Organization for Migration Please refer to the attached file. Between 21 and 23 December 2026, the International Organization for Migration (IOM), through its Camp Coordination and Camp Management (CCCM) programme, in coordination with…",
-  "ai_summary": "",
+  "ai_summary": "Between 21 and 23 December 2026, the International Organization for Migration (IOM), through its Camp Coordination and Camp Management (CCCM) programme and in coordination with others, conducted a community consultation in Balama, Mozambique. The excerpt ends before giving details of the consultation's findings, and the full report is only available in an attached file.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
