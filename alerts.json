@@ -1,11 +1,24 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Truck explosion in New York City injures eight people",
+  "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T20:38:39+00:00",
+  "brief": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+  "ai_summary": "A truck exploded at midday in New York City",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
   "time": "2027-01-01T20:18:34+00:00",
   "brief": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
-  "ai_summary": "",
+  "ai_summary": "UN peacekeepers have begun withdrawing from Lebanon following the end of their mandate. The UNIFIL force has acted as a buffer between Israel and Lebanon since 1978.",
   "tags": [
    "SURGE"
   ],
@@ -88,7 +101,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034837",
   "time": "2027-01-01T20:03:51+00:00",
   "brief": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic, until 01/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in South Sudan, Central African Republic, on 29/12/2026, according to the notification. The excerpt indicates the fire was active until 01/01/2027.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -102,7 +115,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034836",
   "time": "2027-01-01T20:03:44+00:00",
   "brief": "On 30/12/2026, a forest fire started in Central African Republic, Sudan, until 01/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire notification was issued",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -305,19 +318,6 @@
   "tags": [
    "SURGE",
    "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
-  "title": "Truck explosion in New York City injures eight people",
-  "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-01T19:12:43+00:00",
-  "brief": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
-  "ai_summary": "A truck exploded at midday in New York City",
-  "tags": [
-   "SURGE"
   ],
   "country": null,
   "region": "Global"
