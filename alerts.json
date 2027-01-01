@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Iran to host meeting with five regional countries: Why it matters",
-  "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
-  "time": "2027-01-01T13:20:02+00:00",
-  "brief": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
-  "ai_summary": "Iran is set to host a meeting with five regional countries, according to the headline. The",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
@@ -788,6 +775,19 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+  "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+  "time": "2027-01-01T06:02:08+00:00",
+  "brief": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
+  "region": "Europe"
  },
  {
   "feed": "thn",
@@ -2797,7 +2797,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T11:30:30+00:00",
   "brief": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-  "ai_summary": "",
+  "ai_summary": "A German building collapse has killed eight people, including a seven-year-old girl, and a resident",
   "tags": [
    "SURGE",
    "CONFLICT"
