@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034822",
+  "time": "2027-01-01T00:05:04+00:00",
+  "brief": "On 28/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
+  "ai_summary": "A forest fire started in South Sudan on 28/12/2026 and was reported as lasting until 31/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, location, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -58,7 +72,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
   "time": "2026-12-31T22:27:48+00:00",
   "brief": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
-  "ai_summary": "",
+  "ai_summary": "President Tr",
   "tags": [
    "SURGE"
   ],
@@ -267,7 +281,7 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
   "time": "2026-12-31T21:17:56+00:00",
   "brief": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-  "ai_summary": "",
+  "ai_summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed an Al Jazeera cameraman. The excerpt identifies the condemnation as coming from the UN and the strike as targeting a hotel, but it provides no further details about the attack.",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -333,7 +347,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
   "time": "2026-12-31T20:56:54+00:00",
   "brief": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
-  "ai_summary": "",
+  "ai_summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies. According to the excerpt, these threats are fueled by artificial intelligence.",
   "tags": [
    "CYBER"
   ],
@@ -413,7 +427,7 @@
   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
   "time": "2026-12-31T20:34:16+00:00",
   "brief": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-  "ai_summary": "",
+  "ai_summary": "Colombian President Abelardo de la Espriella warned of an \"intensified offensive\" following a new drone attack. He",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -493,7 +507,7 @@
   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T20:15:31+00:00",
   "brief": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-  "ai_summary": "",
+  "ai_summary": "Russia and Ukraine exchanged more prisoners as a 48-hour New Year ceasefire appeared to be largely holding despite claims of violations from both sides. Ukraine reported that three people were killed on the first day of the truce.",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -580,20 +594,6 @@
    "REGIONAL"
   ],
   "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034822",
-  "time": "2026-12-31T20:04:05+00:00",
-  "brief": "On 28/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
-  "ai_summary": "A forest fire started in South Sudan on 28/12/2026 and was reported as lasting until 31/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, location, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
   "region": "Africa"
  },
  {
@@ -944,7 +944,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T18:59:27+00:00",
   "brief": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-  "ai_summary": "",
+  "ai_summary": "California's Rose Parade has been post",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1110,20 +1110,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Mozambique: BALAMA CCCM COMMUNITY CONSULTATION REPORT",
-  "url": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
-  "time": "2026-12-31T17:58:22+00:00",
-  "brief": "Country: Mozambique Source: International Organization for Migration Please refer to the attached file. Between 21 and 23 December 2026, the International Organization for Migration (IOM), through its Camp Coordination and Camp Management (CCCM) programme, in coordination with…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "1985 Elizabeth City Terrorism Reaction WAVY Archive - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DhIFlWmp-0Og&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3yyTutyls192m5I7n8n_Vh",
@@ -1202,20 +1188,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
-  "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-2-30-december-2026",
-  "time": "2026-12-31T17:44:14+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. ore than 39,000 people (10,855 households) had been displaced as of 23 December, according to the International Organization for Migration (IOM). Humanitarian access…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "ga-terror",
   "title": "Iran war live: Araghchi warns any US attack threatens the entire region",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2g2oET1kfwURTdPeBA6n9d",
@@ -1292,20 +1264,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Nigeria: Call to Action Quarterly Report: Second and Third Quarters of 2026 to Action Quarterly Report Second and third quarters of 2026",
-  "url": "https://reliefweb.int/report/nigeria/call-action-quarterly-report-second-and-third-quarters-2026-action-quarterly-report-second-and-third-quarters-2026",
-  "time": "2026-12-31T17:07:26+00:00",
-  "brief": "Country: Nigeria Sources: Call to Action on Protection from Gender-Based Violence in Emergencies, Gender Based Violence Area of Responsibility Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1662,7 +1620,7 @@
   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
   "time": "2026-12-31T15:17:26+00:00",
   "brief": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22,…",
-  "ai_summary": "",
+  "ai_summary": "ZeroTier disclosed a breach in which unauthorized actors accessed its systems by exploiting a suspected zero-day vulnerability in its Legacy Central platform. The incident occurred between December 18 and 22, and the company is urging users to recreate their networks.",
   "tags": [
    "CYBER"
   ],
@@ -1735,20 +1693,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Sudan Protection Cluster Flash Alert on Gedaref",
-  "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
-  "time": "2026-12-31T14:34:24+00:00",
-  "brief": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "AI network on Russian ship neutralizes suicide drone attack . - Vietnam.vn",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.vietnam.vn/en/mang-luoi-ai-tren-tau-nga-vo-hieu-hoa-cuoc-tan-cong-cua-xuong-khong-nguoi-lai-cam-tu&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1KfqelMJNYD2NwIrAbCSIX",
@@ -1760,104 +1704,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 2 (au 30 décembre 2026)",
-  "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026",
-  "time": "2026-12-31T13:44:57+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Plus de 39 000 personnes déplacées (10 855 ménages) au 23 décembre selon l'Organisation International des Migrations (OIM). L’accès humanitaire à Carrefour demeure…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Pakistan: Multi-Sector Rapid Needs Assessment (MSRNA): drought in Tharparkar and Umer Kot, Sindh",
-  "url": "https://reliefweb.int/report/pakistan/multi-sector-rapid-needs-assessment-msrna-drought-tharparkar-and-umer-kot-sindh",
-  "time": "2026-12-31T13:39:15+00:00",
-  "brief": "Country: Pakistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. The 2026 monsoon largely failed across Tharparkar and Umer Kot. Mirpur Khas Division (Tharparkar, Umer Kot and Mirpur Khas districts) received 144 mm of rain…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Zambia Humanitarian Flash Update No.1 (Cholera Outbreak), 24 December 2026",
-  "url": "https://reliefweb.int/report/zambia/unicef-zambia-humanitarian-flash-update-no1-cholera-outbreak-24-december-2026",
-  "time": "2026-12-31T13:23:42+00:00",
-  "brief": "Country: Zambia Source: UN Children's Fund Please refer to the attached file. Highlights By 17 December 2026, Zambia had reported 4,964 cumulative cholera cases and 111 deaths across 35 districts in eight provinces. Since the second update on 2 December, cases increased from…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Zambia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
-  "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
-  "time": "2026-12-31T13:03:06+00:00",
-  "brief": "Country: Ukraine Source: International Atomic Energy Agency The Zaporizhzhya Nuclear Power Plant (ZNPP) this week lost off-site power twice in one day, highlighting the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security during the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Reported impact snapshot | Gaza Strip (30 December 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
-  "time": "2026-12-31T12:42:47+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Disclaimer: Figures that are yet-to-be verified by the UN are attributed to their source. Casualty numbers have been provided by the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Humanitarian Situation Report | 31 December 2026",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
-  "time": "2026-12-31T12:41:21+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Key Highlights UN and humanitarian partners appeal for US$4.6 billion to assist 3 million people across the Occupied Palestinian Territory in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Lebanon: Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
-  "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate",
-  "time": "2026-12-31T12:36:22+00:00",
-  "brief": "Country: Lebanon Source: Office of the UN Special Coordinator for Lebanon 31 December 2026 | Security Council Resolution 1701 Today, the United Nations Interim Force in Lebanon (UNIFIL) concludes its mandate. The Mission will now begin an orderly and safe drawdown and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -1879,27 +1725,13 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034787",
   "time": "2026-12-31T12:06:08+00:00",
   "brief": "On 26/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Sudan on 26/12/2026, according to a notification with the headline \"Green forest fire notification.\" The excerpt indicates the fire was active until 31/12/2026.",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Middle East respiratory syndrome (MERS) - China",
-  "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
-  "time": "2026-12-31T12:03:06+00:00",
-  "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
-  "ai_summary": "The World Health Organization's Disease Outbreak News reports",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
  },
  {
   "feed": "cisa",
@@ -1916,45 +1748,17 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine Needs Assessment - Final Report (September-November 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-needs-assessment-final-report-september-november-2026",
-  "time": "2026-12-31T11:56:41+00:00",
-  "brief": "Country: Ukraine Source: Finn Church Aid Please refer to the attached file. EXECUTIVE SUMMARY Between September and November 2026, FCA conducted a multi-sectoral Needs Assessment (NA 2026) in Chernihiv, Kharkiv, Dnipro, Sumy, Poltava and Odesa to understand the education,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
   "time": "2026-12-31T11:54:01+00:00",
   "brief": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise…",
-  "ai_summary": "",
+  "ai_summary": "GitHub disclosed that it immediately acted to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows, which temporarily disrupted Actions. The excerpt indicates the company became aware of the issue the previous night and moved quickly to fix it.",
   "tags": [
    "CYBER"
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Togo Country Brief December 2026",
-  "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
-  "time": "2026-12-31T11:14:33+00:00",
-  "brief": "Country: Togo Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Togo has experienced relatively strong economic and agricultural performance in recent years, with real GDP growth of over six percent since 2023, supported by public investments…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Togo",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -1984,20 +1788,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Senegal Country Brief November 2026",
-  "url": "https://reliefweb.int/report/senegal/wfp-senegal-country-brief-november-2026",
-  "time": "2026-12-31T10:34:08+00:00",
-  "brief": "Country: Senegal Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Household resilience is deteriorating as climatic shocks, declining agricultural production and weakening purchasing power intensify food insecurity. During the 2027 lean…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Senegal",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
@@ -2024,76 +1814,6 @@
   "region": "Europe"
  },
  {
-  "feed": "reliefweb",
-  "title": "UNHCR Ukraine Operational Update - 11 December 2026",
-  "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
-  "time": "2026-12-31T10:03:31+00:00",
-  "brief": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT & HIGHLIGHTS: • Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:27+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
-  "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-126-arrest-and-detentionflow-monitoring-15-september-2023-26-december-2026",
-  "time": "2026-12-31T10:03:22+00:00",
-  "brief": "Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:15+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:07+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "thn",
   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
@@ -2112,7 +1832,7 @@
   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
   "time": "2026-12-31T08:48:35+00:00",
   "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…",
-  "ai_summary": "",
+  "ai_summary": "CISA added eight security flaws affecting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities catalog on Wednesday, citing evidence of active exploitation. The headline identifies these as actively exploited flaws in those three products.",
   "tags": [
    "CYBER"
   ],
@@ -2125,7 +1845,7 @@
   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
   "time": "2026-12-31T08:34:19+00:00",
   "brief": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs…",
-  "ai_summary": "",
+  "ai_summary": "Google is upgrading Android's network stack to resist future quantum computing threats, rolling out the hybrid post-quantum key exchange X25519MLKEM768 for supported Android 12 and newer devices. The excerpt indicates this hybrid scheme pairs X25519 with ML-KEM768, though it is cut off before describing the pairing in full.",
   "tags": [
    "CYBER"
   ],
@@ -2275,7 +1995,7 @@
   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
   "time": "2026-12-31T01:18:44+00:00",
   "brief": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and…",
-  "ai_summary": "",
+  "ai_summary": "Zoho says attackers used social engineering to take over the work accounts of two employees and used one of them to copy information from the system storing customer records. The excerpt states that no login credentials, including passwords, were among the data taken, but it is cut off and does not say what other information was accessed.",
   "tags": [
    "CYBER"
   ],
@@ -2301,7 +2021,7 @@
   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
   "time": "2026-12-31T01:14:13+00:00",
   "brief": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to…",
-  "ai_summary": "",
+  "ai_summary": "AAccording to the headline and excerpt, an AI-assisted operation abused the anonymous ticket-creation functionality of HaloPSA 24 days before details of the Halo2Shell vulnerability became public. The excerpt states that the activity involved Numa, an AI agent harness assessed to be used by a Russian-speaking operator, but the excerpt is cut off, so the purpose of the operation is not stated.",
   "tags": [
    "CYBER"
   ],
@@ -2381,7 +2101,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T17:50:01+00:00",
   "brief": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-  "ai_summary": "",
+  "ai_summary": "Judi Dench has paid t",
   "tags": [
    "SURGE"
   ],
@@ -2420,7 +2140,7 @@
   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T16:12:12+00:00",
   "brief": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-  "ai_summary": "",
+  "ai_summary": "Cuban President Miguel Díaz-Canel has declared that Cuba \"will not kneel before the empire,\" striking a defiant tone. His remarks came two days after the US military launched an attack on a shipyard in Havana.",
   "tags": [
    "SURGE",
    "CONFLICT",
@@ -2449,7 +2169,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034799",
   "time": "2026-12-30T16:03:23+00:00",
   "brief": "On 27/12/2026, a forest fire started in Central African Republic, South Sudan, until 31/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire was reported in the Central African Republic and South Sudan, beginning on 27 December 2026. The excerpt states the fire lasted until 31 December 2026, and the headline identifies it as a green forest fire notification.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2516,7 +2236,7 @@
   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
   "time": "2026-12-30T15:07:26+00:00",
   "brief": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) -…",
-  "ai_summary": "",
+  "ai_summary": "Ubiquiti has released security updates for UniFi OS that address 10",
   "tags": [
    "CYBER"
   ],
@@ -2569,7 +2289,7 @@
   "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T13:02:34+00:00",
   "brief": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
-  "ai_summary": "",
+  "ai_summary": "Oleh Tokar splits his time between working backstage at the ballet and hunting down Russian drones headed for Kyiv. The headline presents this as a video piece on combining life on the city's front line with backstage ballet work.",
   "tags": [
    "SURGE"
   ],
@@ -2595,7 +2315,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T12:51:21+00:00",
   "brief": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-  "ai_summary": "",
+  "ai_summary": "A new Dune film will be released in China despite the cancellation of its premiere there.",
   "tags": [
    "SURGE"
   ],
@@ -2783,7 +2503,7 @@
   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
   "time": "2026-12-30T05:18:45+00:00",
   "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…",
-  "ai_summary": "",
+  "ai_summary": "CISA added four actively exploited vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities catalog on Tuesday, citing evidence of active exploitation. The headline also links these flaws to a W3C breach, though the excerpt does not provide details of that connection.",
   "tags": [
    "CYBER"
   ],
@@ -2796,7 +2516,7 @@
   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
   "time": "2026-12-30T02:38:42+00:00",
   "brief": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management…",
-  "ai_summary": "",
+  "ai_summary": "The Apache Software Foundation disclosed in a security notice that an intruder accessed some of its internal systems, backups, and stored credentials. The attacker reportedly gained entry through a public demo of Apache Syncope, the foundation's identity management software.",
   "tags": [
    "CYBER"
   ],
@@ -2862,7 +2582,7 @@
   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
   "time": "2026-12-29T16:11:45+00:00",
   "brief": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued…",
-  "ai_summary": "",
+  "ai_summary": "An",
   "tags": [
    "CYBER"
   ],
@@ -2901,7 +2621,7 @@
   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
   "time": "2026-12-29T12:31:15+00:00",
   "brief": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA)…",
-  "ai_summary": "",
+  "ai_summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical vulnerability that could lead to remote code execution if successfully exploited. The flaw has no CVE identifier and is tracked through GitHub Security Advisories (GHSA) instead.",
   "tags": [
    "CYBER"
   ],
@@ -2927,7 +2647,7 @@
   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
   "time": "2026-12-29T12:03:05+00:00",
   "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited…",
-  "ai_summary": "",
+  "ai_summary": "CISA added three security flaws affecting Six Apart Movable Type, SonicWall SMA 1000 series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities catalog on a Monday, according to the excerpt. The headline states that these flaws are being actively exploited in attacks.",
   "tags": [
    "CYBER"
   ],
@@ -2968,7 +2688,7 @@
   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
   "time": "2026-12-29T07:50:25+00:00",
   "brief": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical…",
-  "ai_summary": "",
+  "ai_summary": "A maximum-severity vulnerability (CVE-2026-81735, CVSS 10.0) in ByteDance's open-source UI-TARS AI agent is reportedly being actively exploited in the wild. The excerpt describes it as a missing authentication issue for a critical function, and the headline indicates the flaw remains unpatched in three npm packages.",
   "tags": [
    "CYBER"
   ],
@@ -2981,7 +2701,7 @@
   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
   "time": "2026-12-29T04:18:04+00:00",
   "brief": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some…",
-  "ai_summary": "",
+  "ai_summary": "Halo has confirmed limited exploitation of a newly disclosed critical zero-day flaw, referred to as Halo2Shell, in the HaloPSA Professional Services Automation platform. The attacks are reported to target unpatched, self-hosted HaloPSA servers.",
   "tags": [
    "CYBER"
   ],
@@ -3007,7 +2727,7 @@
   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
   "time": "2026-12-29T03:48:40+00:00",
   "brief": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential…",
-  "ai_summary": "",
+  "ai_summary": "Citrix said an attacker broke into its Citrix Endpoint Management (CEM) cloud service, which companies use to manage employee devices, and copied customer data the previous Thursday. Although the theft affected only some customers, Citrix advised all customers to rotate every credential.",
   "tags": [
    "CYBER"
   ],
@@ -3020,7 +2740,7 @@
   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
   "time": "2026-12-29T03:36:54+00:00",
   "brief": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven…",
-  "ai_summary": "",
+  "ai_summary": "PaperCut released security updates (versions 26.0.8 and 25.0.15) for its NG and MF print management software after attackers chained up to four vulnerabilities to execute code remotely on internet-facing servers. The patches address seven flaws in total, according to the company.",
   "tags": [
    "CYBER"
   ],
@@ -3046,7 +2766,7 @@
   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
   "time": "2026-12-29T03:17:05+00:00",
   "brief": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's…",
-  "ai_summary": "",
+  "ai_summary": "Attackers compromised Ansible Galaxy, the public registry for shared Ansible automation code, and uploaded malicious collections designed to run on its servers and steal credentials, according to StepSecurity. The latest upload reportedly queries Galaxy's servers, and the campaign targets users' GitHub OAuth tokens.",
   "tags": [
    "CYBER"
   ],
@@ -3059,7 +2779,7 @@
   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
   "time": "2026-12-29T03:01:25+00:00",
   "brief": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing…",
-  "ai_summary": "",
+  "ai_summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that mailcow enables by default, according to a warning from the mailcow project after it received reports of attacks. The bug allows anyone to read files inside the SOGo container without signing in, and the headline indicates it can expose every mailbox on a server.",
   "tags": [
    "CYBER"
   ],
@@ -3183,7 +2903,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected:…",
-  "ai_summary": "",
+  "ai_summary": "A vulnerability affects Lantronix Inc. EDS5000 devices. Successful",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3197,7 +2917,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906,…",
-  "ai_summary": "",
+  "ai_summary": "DPS Telecom NetG",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3253,7 +2973,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0…",
-  "ai_summary": "",
+  "ai_summary": "Tozed Kangwei ZLT X300 5G CPE Router is affected by a vulnerability that, if successfully exploited, could allow an attacker to inject arbitrary commands and achieve code execution. The excerpt states that ZLT X300 and X300A 5G CPE Routers at version V7.0.0.0 and earlier are affected.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3267,7 +2987,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon…",
-  "ai_summary": "",
+  "ai_summary": "Tycon Systems TPDIN-SC48-20 is affected by vulnerabilities that, if successfully exploited, could let an attacker operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The excerpt indicates that specific versions of the product are affected, but it is truncated and does not identify them.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3281,7 +3001,7 @@
   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031,…",
-  "ai_summary": "",
+  "ai_summary": "OFFIS DCMTK is affected by vulnerabilities that could allow an attacker to cause a memory leak or denial-of-service condition. The excerpt states that versions of the Toolkit earlier than 3.6.9 and earlier than 3.7.1 are affected, and it references CVE-2026-125131 and CVE-2026-44031, among others.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3309,7 +3029,7 @@
   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS…",
-  "ai_summary": "",
+  "ai_summary": "A CSAF advisory reports that successful exploitation of vulnerabilities in Oxford Instruments",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3323,7 +3043,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor…",
-  "ai_summary": "",
+  "ai_summary": "The LPD-MAX LPD-503 is aff",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3337,7 +3057,7 @@
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
   "time": "2026-12-16T12:00:00+00:00",
   "brief": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write…",
-  "ai_summary": "",
+  "ai_summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulner",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3351,7 +3071,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery.…",
-  "ai_summary": "",
+  "ai_summary": "Siemens SIMATIC S7-1500 PLCs contain multiple vulnerabilities in their integrated web server. These flaws could allow remote attackers to keep unauthorized access through active sessions or to make unintended PLC variable writes via cross-site request forgery.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3379,7 +3099,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment…",
-  "ai_summary": "",
+  "ai_summary": "Schneider Electric has disclosed a vulnerability in its PowerLogic Engineering Suite (PLES), a configuration software for digital protection, metering, and control devices that provides a unified environment. The excerpt does not describe the nature, severity, or remediation of the vulnerability.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3393,7 +3113,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected…",
-  "ai_summary": "",
+  "ai_summary": "Siemens has published information about multiple vulnerabilities in WIBU Systems' CodeMeter Runtime, a product used in several Siemens industrial products, along with associated fix releases. Siemens has released new versions for several of the affected products.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3407,7 +3127,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to…",
-  "ai_summary": "",
+  "ai_summary": "Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, the vulnerabilities could cause the application to crash or lead to further impact (the excerpt is truncated).",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3421,7 +3141,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data.…",
-  "ai_summary": "",
+  "ai_summary": "Siemens has disclosed that its Building X Access app for Android and iOS contains multiple vulnerabilities related to OAuth authorization handling. According to the excerpt, these flaws could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3449,7 +3169,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate…",
-  "ai_summary": "",
+  "ai_summary": "Siemens SIMATIC S7-1500 PLCs contain two HTTP request smuggling vulnerabilities in their integrated web server. The excerpt indicates that an unauthenticated remote attacker could cause HTTP request desynchronization when the affected devices are deployed behind an intermediate component.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3463,7 +3183,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and…",
-  "ai_summary": "",
+  "ai_summary": "Siemens SIMATIC S7-1500 devices contain two vulnerabilities in the PUT/GET and BRCV SFB functions. These vulnerabilities could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising confidentiality and availability.",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3477,7 +3197,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not…",
-  "ai_summary": "",
+  "ai_summary": "Siemens reports that SICAM FCM Configurator contains a directory path traversal vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not yet available.",
   "tags": [
    "SURGE",
    "CYBER"
