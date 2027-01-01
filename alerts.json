@@ -13,6 +13,35 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+  "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+  "time": "2027-01-01T18:19:04+00:00",
+  "brief": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+  "ai_summary": "Yemen's government has accused the Houthis of shelling a mosque in Taiz. Separately, the army says it has launched a counterattack in Mashraa and Hadnan, mountain areas overlooking Taiz.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Yemen",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+  "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T18:18:02+00:00",
+  "brief": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "ga-terror",
   "title": "Investors, Terrorism and AI: Three Major Challenges of 2027 | Aaj Shahzeb Khanzada ...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DeROs6BZRHeo&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2E1ZGY0jQTPaE1QhbMUQou",
@@ -1153,20 +1182,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Indian-administered Kashmir mourns avalanche victims",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-  "time": "2027-01-01T12:01:22+00:00",
-  "brief": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Operation Meridian: The Fleet Air Arm's Palembang Raids, January 1945",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://migflug.com/afterburner/operation-meridian-palembang-raids-1945-british-pacific-fleet/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0OYj-XUjdBhvgxSydr77aP",
@@ -1308,20 +1323,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-  "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-01T10:41:37+00:00",
-  "brief": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-  "ai_summary": "President Trump said the US is working to get stranded Americans out of Cuba",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -2064,7 +2065,7 @@
   "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
   "time": "2026-12-31T13:03:06+00:00",
   "brief": "Country: Ukraine Source: International Atomic Energy Agency The Zaporizhzhya Nuclear Power Plant (ZNPP) this week lost off-site power twice in one day, highlighting the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security during the…",
-  "ai_summary": "",
+  "ai_summary": "The IAEA Director General issued a statement on the situation in Ukraine, noting that the Zaporizhzhya Nuclear Power Plant lost off-site power twice in one day during the week. The excerpt highlights the growing vulnerability of the electricity grid that the plant relies on for nuclear safety and security.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
