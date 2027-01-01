@@ -1,46 +1,6 @@
 [
  {
   "feed": "aj-all",
-  "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-  "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-  "time": "2027-01-01T07:19:03+00:00",
-  "brief": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Eisenkot is carrying on Netanyahu’s settlement project",
-  "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-  "time": "2027-01-01T07:10:41+00:00",
-  "brief": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-  "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-  "time": "2027-01-01T07:10:27+00:00",
-  "brief": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-  "ai_summary": "Sudan says it has evidence that the Rapid Support Forces (RSF) launched drone attacks from Ethiopia, and the fighting's shift toward the Ethiopian border has raised fears of a wider conflict. The headline and excerpt do not provide further details on the attacks or on any response from Ethiopia.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
   "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
   "time": "2027-01-01T07:08:24+00:00",
@@ -72,7 +32,7 @@
   "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
   "time": "2027-01-01T07:04:16+00:00",
   "brief": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
-  "ai_summary": "",
+  "ai_summary": "Iraqi Prime Minister Ali al-Zaidi's efforts to curb Iranian influence and push disarmament are straining his relations with the Shia alliance that backed his appointment. The rift with this key Shia bloc has reportedly deepened.",
   "tags": [
    "SURGE"
   ],
@@ -772,6 +732,20 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Iran war live: Tehran to host talks as Trump says no attack ‘imminent’",
+  "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+  "time": "2027-01-01T00:00:00+00:00",
+  "brief": "Tehran is set to host six-nation regional talks as Trump says no attack on Iran is imminent.",
+  "ai_summary": "Tehran is set to host six-nation regional talks, according to the report. U.S. President Trump has said that no attack on Iran is imminent.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "For Cubans hit by sanctions, bombs add fear to hunger - Chinadaily.com.cn",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.chinadaily.com.cn/a/202701/01/WS6b36ebfde4b03ebf851a5833.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1ygWMdFBVryF0d1z_faW3c",
@@ -783,6 +757,33 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+  "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+  "time": "2026-12-31T23:47:25+00:00",
+  "brief": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+  "ai_summary": "Chinese President Xi Jinping urged Taiwanese to support \"reunification\" in his New Year address. The call came days after Trump suggested Taiwan was part of China, which raised concerns in Taipei about US policy.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+  "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+  "time": "2026-12-31T23:45:46+00:00",
+  "brief": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+  "ai_summary": "The Democratic Republic of Congo and a rebel alliance have announced a \"humanitarian pause\" in fighting. The cessation of hostilities could allow much-needed humanitarian access to areas hit hard by the Ebola virus.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa"
  },
  {
   "feed": "ga-terror",
