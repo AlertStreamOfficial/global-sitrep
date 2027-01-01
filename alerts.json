@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Truck explosion in New York City injures eight people",
+  "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T19:12:43+00:00",
+  "brief": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+  "ai_summary": "A truck exploded at midday in New York City",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Cuba confirms it was manufacturing drones at site bombed by U.S. - NBC 6 South Florida",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nbcmiami.com/news/local/cuba/cuba-confirms-it-was-manufacturing-drones-at-site-bombed-by-u-s/3906332/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2KYolIXv9KTTsufan88UWS",
@@ -144,19 +157,6 @@
   ],
   "country": "Mozambique",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Truck explosion in New York City injures at least three",
-  "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-01T17:52:19+00:00",
-  "brief": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
-  "ai_summary": "A truck exploded at midday in New York City",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
