@@ -27,6 +27,33 @@
   "region": "Central America & Caribbean"
  },
  {
+  "feed": "aj-all",
+  "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+  "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+  "time": "2027-01-01T02:47:11+00:00",
+  "brief": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Gaza families live in dire conditions as world ushers in New Year",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+  "time": "2027-01-01T02:45:44+00:00",
+  "brief": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "California's Rose Parade postponed for first time ever over relentless storm",
   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
@@ -153,7 +180,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dydm0ke63CV0&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw21s1zqkFO671Ctxoc6z7M4",
   "time": "2027-01-01T01:05:07+00:00",
   "brief": "A tornado struck Altadena on Thursday, the National Weather Service confirmed, as a powerful bomb cyclone is expected to hit SoCal for New Year's ...",
-  "ai_summary": "",
+  "ai_summary": "A tornado struck Altadena on Thursday, according to the National Weather Service. A powerful bomb cyclone is expected to hit Southern California around New Year's.",
   "tags": [
    "TERRORISM"
   ],
@@ -214,15 +241,14 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+  "title": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
   "time": "2027-01-01T00:16:17+00:00",
   "brief": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
   "ai_summary": "Iran's foreign minister has said Tehran is \"ready for war\" while the United States weighs its next steps. Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the two countries.",
   "tags": [
    "SURGE",
-   "CONFLICT",
-   "POLITICS"
+   "CONFLICT"
   ],
   "country": "Iran",
   "region": "Middle East"
@@ -1208,19 +1234,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-  "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-  "time": "2026-12-31T19:18:22+00:00",
-  "brief": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Pakistan kills 4813 terrorists in counter- terrorism operations in 2026",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tbsnews.net/world/south-asia/pakistan-kills-4813-terrorists-counter-terrorism-operations-2026-1647936&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2PQPP3IrHb3SvbF7wr5aJQ",
@@ -1247,25 +1260,12 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "FCC approves second US data centre project in space",
-  "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-  "time": "2026-12-31T19:05:20+00:00",
-  "brief": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
-  "ai_summary": "The US Federal Communications Commission (FCC) has approved Starcloud's plan to deploy 88,000 orbital satellites that will serve as data centres in low-Earth orbit. It is the second approval of a data centre project in space in the US.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Drone attack kills two Colombian troops - Courthouse News Service",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.courthousenews.com/articles/drone-attack-kills-two-colombian-troops&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0WRS5gEKO0uKXMpus26K0E",
   "time": "2026-12-31T19:03:17+00:00",
   "brief": "A soldier and a sergeant “were killed in a terrorist attack with explosives dropped from drones” in a rural area of the Segovia municipality in ...",
-  "ai_summary": "",
+  "ai_summary": "Two Colombian troops, a soldier and a sergeant, were killed in what the excerpt describes as a \"terrorist attack with explosives dropped from drones.\" The attack took place in a rural area of the",
   "tags": [
    "TERRORISM"
   ],
