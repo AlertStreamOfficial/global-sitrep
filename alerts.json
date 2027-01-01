@@ -1,5 +1,61 @@
 [
  {
+  "feed": "aj-all",
+  "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+  "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+  "time": "2027-01-01T06:02:08+00:00",
+  "brief": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Spain",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Putin hails war effort as Russians wish for peace",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+  "time": "2027-01-01T06:01:15+00:00",
+  "brief": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Russia",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+  "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+  "time": "2027-01-01T05:59:38+00:00",
+  "brief": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Turkey",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+  "time": "2027-01-01T05:54:42+00:00",
+  "brief": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+  "ai_summary": "Ukrainian President Volodymyr Zelenskyy urged Ukrainians to stand strong and keep up the fight against Russia's invasion. The headline and excerpt do not provide further details about the context or specific actions.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "thn",
   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
@@ -123,7 +179,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesunion.com/news/article/cuba-protest-albany-22604685.php&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw22tkTbVSb1v6hUgVbP-t70",
   "time": "2027-01-01T03:03:59+00:00",
   "brief": "Demonstrators gathered at Albany's Townsend Park to protest the U.S. bombing of Cuba as Rep. Paul Tonko attended.",
-  "ai_summary": "",
+  "ai_summary": "Demonstrators gathered at",
   "tags": [
    "TERRORISM"
   ],
@@ -244,7 +300,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2CxoibsrSUKfNbm6MtHsDp",
   "time": "2027-01-01T01:47:18+00:00",
   "brief": "The deployment of mines along global trade routes is an act of \"maritime terrorism ,\" al-Maliki said. \"These actions are attempts to undermine ...",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "TERRORISM"
   ],
@@ -850,7 +906,7 @@
   "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
   "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T22:01:34+00:00",
-  "brief": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+  "brief": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
   "ai_summary": "Asia, the Middle East, Africa and large parts of Europe have welcomed 2027. Celebr",
   "tags": [
    "SURGE"
@@ -1071,21 +1127,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-  "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-  "time": "2026-12-31T20:34:16+00:00",
-  "brief": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Military neutralises 2357 terrorists , rescues 4486 abductees in 2026 – DHQ - ICIR Nigeria",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.icirnigeria.org/military-neutralises-2357-terrorists-rescues-4486-abductees-in-2026-dhq/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw24HMWky1kkooey6KMntA0p",
@@ -1110,19 +1151,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Gurez avalanche in Kashmir region reported days after it struck",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-  "time": "2026-12-31T20:28:53+00:00",
-  "brief": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1150,19 +1178,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Cities across the world are welcoming 2027",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-  "time": "2026-12-31T20:14:31+00:00",
-  "brief": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Japan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -1230,19 +1245,6 @@
   ],
   "country": "United Arab Emirates",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-  "time": "2026-12-31T19:53:38+00:00",
-  "brief": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
-  "ai_summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual in which they lay in coffins. The headline describes the event as a symbolic rebirth ahead of 2027.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Thailand",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
