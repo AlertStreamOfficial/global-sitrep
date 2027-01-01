@@ -1,32 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-  "time": "2027-01-01T19:23:44+00:00",
-  "brief": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-  "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-  "time": "2027-01-01T19:15:02+00:00",
-  "brief": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
-  "ai_summary": "Venezuelan opposition leader María Corina Machado has called for protests demanding elections. She is seeking to pressure the country's interim government to commit to a presidential vote.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Truck explosion in New York City injures eight people",
   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
@@ -1141,6 +1114,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Iran to host meeting with five regional countries: Why it matters",
+  "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+  "time": "2027-01-01T13:20:02+00:00",
+  "brief": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+  "ai_summary": "Iran is set to host a meeting with five regional countries, according to a news headline. The accompanying excerpt re",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Presidency warns of continued Israeli genocide and displacement in Gaza, condemns ... - WAFA",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://english.wafa.ps/Pages/Details/178296&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw29JGGkxi7x_ZqOVJ6JHjl-",
@@ -1191,6 +1177,20 @@
   ],
   "country": "India",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+  "time": "2027-01-01T12:54:02+00:00",
+  "brief": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
