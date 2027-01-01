@@ -1,11 +1,24 @@
 [
  {
+  "feed": "bleeping",
+  "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+  "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+  "time": "2027-01-01T13:31:39+00:00",
+  "brief": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+  "ai_summary": "A new iOS exploit kit named \"d0wnp0ur,\" which the excerpt says targets iOS 27, is being deployed on hacked websites. According to the excerpt, it is used to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
   "time": "2027-01-01T13:10:09+00:00",
   "brief": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-  "ai_summary": "",
+  "ai_summary": "Villagers told the BBC that news of an avalanche in Kashmir did not reach the outside world for days. They said they were left to search for survivors on their own because mobile networks were down and roads were blocked.",
   "tags": [
    "SURGE"
   ],
@@ -452,7 +465,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.commondreams.org/news/trump-cuba-war-impeachment&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1pneMLh2vS-x3WnEm1DEBn",
   "time": "2027-01-01T08:27:38+00:00",
   "brief": "Khanna, Gonzales-Torres Crafting Articles of Impeachment Against Trump for 'Blatantly Unconstitutional' Cuba Bombing . \"We need to be very clear ...",
-  "ai_summary": "",
+  "ai_summary": "Reps. Ro Khanna and",
   "tags": [
    "TERRORISM"
   ],
@@ -2918,19 +2931,6 @@
   "time": "2026-12-29T20:36:45+00:00",
   "brief": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
   "ai_summary": "PaperCut has released emergency security updates for its NG and MF print management software to fix seven flaws. Some of these flaws have been exploited in attacks against internet-exposed servers.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bleeping",
-  "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-  "time": "2026-12-29T19:17:32+00:00",
-  "brief": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-  "ai_summary": "A critical vulnerability, tracked as CVE-2026-81735, in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks. The flaw allows attackers to execute commands without authentication.",
   "tags": [
    "CYBER"
   ],
