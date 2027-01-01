@@ -1,5 +1,18 @@
 [
  {
+  "feed": "thn",
+  "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+  "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+  "time": "2027-01-01T10:32:44+00:00",
+  "brief": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent…",
+  "ai_summary": "Anthropic has confirmed that it unintentionally sent chat, project, and artifact titles from Claude to the fraud prevention firm Sift for over two years, shortly after removing a fingerprinting module from its Claude Desktop app. The excerpt is truncated, so it does not provide further details about the scope or the circumstances of the disclosure.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "US working to get stranded Americans out of Cuba, Trump says",
   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -1926,7 +1939,7 @@
   "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
   "time": "2026-12-31T13:03:06+00:00",
   "brief": "Country: Ukraine Source: International Atomic Energy Agency The Zaporizhzhya Nuclear Power Plant (ZNPP) this week lost off-site power twice in one day, highlighting the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security during the…",
-  "ai_summary": "",
+  "ai_summary": "The IAEA Director General issued a statement on the situation in Ukraine, noting that the Zaporizhzhya Nuclear Power Plant lost off-site power twice in one day during the week. The excerpt says this highlights the growing vulnerability of the electricity grid the plant relies on for nuclear safety and security.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3058,19 +3071,6 @@
   "time": "2026-12-29T03:48:40+00:00",
   "brief": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential…",
   "ai_summary": "Citrix said an attacker broke into its Citrix Endpoint Management (CEM) cloud service, which companies use to manage employee devices, and copied customer data the previous Thursday. Although the theft affected only some customers, Citrix advised all customers to rotate every credential.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-  "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-  "time": "2026-12-29T03:36:54+00:00",
-  "brief": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven…",
-  "ai_summary": "PaperCut released security updates (versions 26.0.8 and 25.0.15) for its NG and MF print management software after attackers chained up to four vulnerabilities to execute code remotely on internet-facing servers. The patches address seven flaws in total, according to the company.",
   "tags": [
    "CYBER"
   ],
