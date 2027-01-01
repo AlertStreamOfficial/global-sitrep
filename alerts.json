@@ -1,5 +1,60 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Danes brave icy North Sea for New Year’s Eve swim",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+  "time": "2027-01-01T00:06:57+00:00",
+  "brief": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea.",
+  "ai_summary": "Thousands of people gathered in Sondervig, on Denmark's west coast, for an annual New Year's Eve swim in the icy North Sea. The headline describes Danes bravING the cold waters as part of this New Year's Eve tradition.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Denmark",
+  "region": "Europe"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Nigeria",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034823",
+  "time": "2027-01-01T00:06:52+00:00",
+  "brief": "On 27/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
+  "ai_summary": "A forest fire in Nigeria started on 27/12/2026 and continued until 31/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Nigeria",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in South Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034819",
+  "time": "2027-01-01T00:06:40+00:00",
+  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
+  "ai_summary": "A forest fire in South Sudan was reported as starting on 27 December 2026 and continuing until 31 December 2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "South Sudan",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034814",
+  "time": "2027-01-01T00:05:34+00:00",
+  "brief": "On 27/12/2026, a forest fire started in Australia, until 31/12/2026.",
+  "ai_summary": "A forest fire started in Australia on 27/12/2026, and the excerpt indicates it ran until 31/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about the fire's cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034822",
@@ -601,7 +656,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aa.com.tr/en/middle-east/senior-isis-terrorist-group-leader-arrested-in-southern-syria/4177084&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3Qy-4wNoWuD2rlbiWR0xHC",
   "time": "2026-12-31T20:08:46+00:00",
   "brief": "Syrian security forces arrested a senior leader of the terrorist group ISIS (Daesh) in southern Syria, state media reported Thursday. The arrest ...",
-  "ai_summary": "",
+  "ai_summary": "Syrian security forces arrested a senior leader of ISIS (Daesh) in southern Syria, according to state media reported on Thursday. The excerpt is cut off, so further details about the arrest are not available.",
   "tags": [
    "TERRORISM"
   ],
@@ -610,52 +665,10 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034814",
-  "time": "2026-12-31T20:05:11+00:00",
-  "brief": "On 27/12/2026, a forest fire started in Australia, until 31/12/2026.",
-  "ai_summary": "A forest fire started in Australia on 27/12/2026, and the excerpt indicates it ran until 31/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about the fire's cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034819",
-  "time": "2026-12-31T20:04:45+00:00",
-  "brief": "On 27/12/2026, a forest fire started in South Sudan, until 31/12/2026.",
-  "ai_summary": "A forest fire in South Sudan was reported as starting on 27 December 2026 and continuing until 31 December 2026. The notification is labeled \"Green,\" but the provided information does not explain what that designation means.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Nigeria",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034823",
-  "time": "2026-12-31T20:04:10+00:00",
-  "brief": "On 27/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
-  "ai_summary": "A forest fire in Nigeria started on 27/12/2026 and continued until 31/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Argentina",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
   "time": "2026-12-31T20:03:56+00:00",
-  "brief": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
+  "brief": "On 28/12/2026, a forest fire started in Argentina, until 31/12/2026.",
   "ai_summary": "A forest fire started in Argentina on 28/12/2026 and continued until 30/12/2026. The headline describes it as a green forest fire notification, but no further details about its cause, size, or impact are provided.",
   "tags": [
    "SURGE",
@@ -814,7 +827,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fox13news.com/news/one-person-custody-following-bomb-threat-largo-wells-fargo-bank-police-say&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1KNxhyHI5_Fa50XcTgfuUY",
   "time": "2026-12-31T19:30:30+00:00",
   "brief": "The Tampa Police Department's Bomb Squad is responding to check the bank for safety measures. Ongoing Largo police investigation. What we don't know:.",
-  "ai_summary": "",
+  "ai_summary": "Police have taken one person into custody after a bomb threat at a Wells Fargo Bank in Largo. The Tampa Police Department's Bomb Squad is responding to check the bank for safety, and the Largo Police Department's investigation is ongoing.",
   "tags": [
    "TERRORISM"
   ],
@@ -827,7 +840,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.haaretz.com/israel-news/israel-security/2026-12-31/ty-article/central-israeli-city-opens-bomb-shelters-for-drill-amid-heightened-iran-tensions/000001a2-cc43-d295-a7ef-decb73930000&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3g6mksEo9voUGNxbuF9yHx",
   "time": "2026-12-31T19:28:05+00:00",
   "brief": "The central Israeli cities of Ramat Gan and Herzliya opened their public bomb shelters on Thursday as part of an emergency preparedness drill, amid ...",
-  "ai_summary": "",
+  "ai_summary": "Ramat Gan and Herzliya, two central Israeli cities, opened their public bomb shelters on Thursday as part of an emergency preparedness drill. The drill took place amid heightened tensions with Iran.",
   "tags": [
    "TERRORISM"
   ],
@@ -1051,7 +1064,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.pravda.com.ua/eng/news/2026/12/31/8070268/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0kLB74uxj2RCwZNvBB-I8Q",
   "time": "2026-12-31T18:27:28+00:00",
   "brief": "Bomb disposal experts from the State Emergency Service of Ukraine (SES) have made safe a 500kg Russian aerial bomb found in a residential area in ...",
-  "ai_summary": "",
+  "ai_summary": "Ukrainian bomb disposal experts from the State Emergency Service (SES) have rendered safe a 500kg Russian aerial bomb discovered in a residential area in Zaporizhzhia. The excerpt is cut off, so further details about the incident are not available.",
   "tags": [
    "TERRORISM"
   ],
@@ -1164,20 +1177,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Mozambique: BALAMA CCCM COMMUNITY CONSULTATION REPORT",
-  "url": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
-  "time": "2026-12-31T17:58:22+00:00",
-  "brief": "Country: Mozambique Source: International Organization for Migration Please refer to the attached file. Between 21 and 23 December 2026, the International Organization for Migration (IOM), through its Camp Coordination and Camp Management (CCCM) programme, in coordination with…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Mozambique",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "1985 Elizabeth City Terrorism Reaction WAVY Archive - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DhIFlWmp-0Og&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3yyTutyls192m5I7n8n_Vh",
@@ -1256,20 +1255,6 @@
   "region": "Asia"
  },
  {
-  "feed": "reliefweb",
-  "title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
-  "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-2-30-december-2026",
-  "time": "2026-12-31T17:44:14+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. ore than 39,000 people (10,855 households) had been displaced as of 23 December, according to the International Organization for Migration (IOM). Humanitarian access…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "ga-terror",
   "title": "Former Howard minister Nick Minchin has doubts about 9/11 Pentagon plane attack - SMH",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.smh.com.au/politics/federal/former-howard-minister-nick-minchin-has-doubts-about-9-11-pentagon-plane-attack-20270101-p61nzd.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2lnQg3LAREtunwccYFf-Z9",
@@ -1333,20 +1318,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "Nigeria: Call to Action Quarterly Report: Second and Third Quarters of 2026 to Action Quarterly Report Second and third quarters of 2026",
-  "url": "https://reliefweb.int/report/nigeria/call-action-quarterly-report-second-and-third-quarters-2026-action-quarterly-report-second-and-third-quarters-2026",
-  "time": "2026-12-31T17:07:26+00:00",
-  "brief": "Country: Nigeria Sources: Call to Action on Protection from Gender-Based Violence in Emergencies, Gender Based Violence Area of Responsibility Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1577,20 +1548,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-  "time": "2026-12-31T16:12:15+00:00",
-  "brief": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-  "ai_summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref, Sudan. The headline identifies him as a colleague killed in a drone strike in Sudan.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "Former Howard minister Nick Minchin has doubts about 9/11 Pentagon plane attack",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.theage.com.au/politics/federal/former-howard-minister-nick-minchin-has-doubts-about-9-11-pentagon-plane-attack-20270101-p61nzd.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1fADJqSUcOhLe8sMA9g0Oz",
@@ -1674,7 +1631,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.middleeasteye.net/news/egypt-refers-exiled-actors-and-writers-terrorism-trial&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1r4iY7HjYhF5oEsP5P5c59",
   "time": "2026-12-31T14:59:13+00:00",
   "brief": "Range of creative figures in exile are accused of joining and financing an unspecified terrorist group.",
-  "ai_summary": "",
+  "ai_summary": "Egypt has referred exiled actor Amr Waked and other creative figures living abroad to a terrorism trial. They are accused of joining and financing an unspecified terrorist group.",
   "tags": [
    "TERRORISM"
   ],
@@ -1687,7 +1644,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/a-man-who-was-injured-by-a-suicide-bomb-attack-is-helped-out-of-the-lady-reading-hospital-after-treatment-in-peshawar/dGFnOnJldXRlcnMuY29tLDIwMDk6bmV3c21sX0dNMUU1QkcxNVAwMDE%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMDk6bmV3c21sX0dNMUU1QkcxNU5CMDE%26position%3D2&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3kowpbDEPwtgHHqG-Phe5O",
   "time": "2026-12-31T14:59:11+00:00",
   "brief": "A man, who was injured by a suicide bomb attack , is helped out of the Lady Reading hospital after treatment in Peshawar November 16, 2009.",
-  "ai_summary": "",
+  "ai_summary": "A man injured in a suicide bomb attack was helped out of Lady Reading Hospital in Peshawar on November 16, 2009, after receiving treatment. The photo caption describes his departure from the hospital following that treatment, but it provides no further details about the attack or his condition.",
   "tags": [
    "TERRORISM"
   ],
@@ -1700,7 +1657,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.businessinsurance.com/trump-signs-terrorism-risk-program-extension-through-2034/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw0zygxin1M8prWUoQ1un9jy",
   "time": "2026-12-31T14:54:15+00:00",
   "brief": "President Donald Trump on Wednesday signed a bipartisan bill extending the federal terrorism insurance program through 2034.",
-  "ai_summary": "",
+  "ai_summary": "President Donald Trump signed a bipartisan bill on Wednesday that extends the federal terrorism insurance program through 2034. The headline identifies the source as Business Insurance.",
   "tags": [
    "TERRORISM"
   ],
@@ -1734,20 +1691,6 @@
   "region": "Global"
  },
  {
-  "feed": "reliefweb",
-  "title": "Sudan Protection Cluster Flash Alert on Gedaref",
-  "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
-  "time": "2026-12-31T14:34:24+00:00",
-  "brief": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "AI network on Russian ship neutralizes suicide drone attack . - Vietnam.vn",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.vietnam.vn/en/mang-luoi-ai-tren-tau-nga-vo-hieu-hoa-cuoc-tan-cong-cua-xuong-khong-nguoi-lai-cam-tu&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1KfqelMJNYD2NwIrAbCSIX",
@@ -1759,104 +1702,6 @@
   ],
   "country": "Russia",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "Haiti: Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 2 (au 30 décembre 2026)",
-  "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026",
-  "time": "2026-12-31T13:44:57+00:00",
-  "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Plus de 39 000 personnes déplacées (10 855 ménages) au 23 décembre selon l'Organisation International des Migrations (OIM). L’accès humanitaire à Carrefour demeure…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Haiti",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "reliefweb",
-  "title": "Pakistan: Multi-Sector Rapid Needs Assessment (MSRNA): drought in Tharparkar and Umer Kot, Sindh",
-  "url": "https://reliefweb.int/report/pakistan/multi-sector-rapid-needs-assessment-msrna-drought-tharparkar-and-umer-kot-sindh",
-  "time": "2026-12-31T13:39:15+00:00",
-  "brief": "Country: Pakistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. The 2026 monsoon largely failed across Tharparkar and Umer Kot. Mirpur Khas Division (Tharparkar, Umer Kot and Mirpur Khas districts) received 144 mm of rain…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNICEF Zambia Humanitarian Flash Update No.1 (Cholera Outbreak), 24 December 2026",
-  "url": "https://reliefweb.int/report/zambia/unicef-zambia-humanitarian-flash-update-no1-cholera-outbreak-24-december-2026",
-  "time": "2026-12-31T13:23:42+00:00",
-  "brief": "Country: Zambia Source: UN Children's Fund Please refer to the attached file. Highlights By 17 December 2026, Zambia had reported 4,964 cumulative cholera cases and 111 deaths across 35 districts in eight provinces. Since the second update on 2 December, cases increased from…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Zambia",
-  "region": "Africa"
- },
- {
-  "feed": "reliefweb",
-  "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
-  "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
-  "time": "2026-12-31T13:03:06+00:00",
-  "brief": "Country: Ukraine Source: International Atomic Energy Agency The Zaporizhzhya Nuclear Power Plant (ZNPP) this week lost off-site power twice in one day, highlighting the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security during the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Reported impact snapshot | Gaza Strip (30 December 2026)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
-  "time": "2026-12-31T12:42:47+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Disclaimer: Figures that are yet-to-be verified by the UN are attributed to their source. Casualty numbers have been provided by the…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: Humanitarian Situation Report | 31 December 2026",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
-  "time": "2026-12-31T12:41:21+00:00",
-  "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Key Highlights UN and humanitarian partners appeal for US$4.6 billion to assist 3 million people across the Occupied Palestinian Territory in…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "Lebanon: Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
-  "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate",
-  "time": "2026-12-31T12:36:22+00:00",
-  "brief": "Country: Lebanon Source: Office of the UN Special Coordinator for Lebanon 31 December 2026 | Security Council Resolution 1701 Today, the United Nations Interim Force in Lebanon (UNIFIL) concludes its mandate. The Mission will now begin an orderly and safe drawdown and…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Lebanon",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -1887,20 +1732,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "Middle East respiratory syndrome (MERS) - China",
-  "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
-  "time": "2026-12-31T12:03:06+00:00",
-  "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
-  "ai_summary": "The World Health Organization published a Disease Outbreak News report on Middle East respiratory syndrome (M",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "China",
-  "region": "Asia"
- },
- {
   "feed": "cisa",
   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -1915,20 +1746,6 @@
   "region": "North America"
  },
  {
-  "feed": "reliefweb",
-  "title": "Ukraine Needs Assessment - Final Report (September-November 2026)",
-  "url": "https://reliefweb.int/report/ukraine/ukraine-needs-assessment-final-report-september-november-2026",
-  "time": "2026-12-31T11:56:41+00:00",
-  "brief": "Country: Ukraine Source: Finn Church Aid Please refer to the attached file. EXECUTIVE SUMMARY Between September and November 2026, FCA conducted a multi-sectoral Needs Assessment (NA 2026) in Chernihiv, Kharkiv, Dnipro, Sumy, Poltava and Odesa to understand the education,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
   "feed": "thn",
   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
@@ -1940,20 +1757,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "reliefweb",
-  "title": "WFP Togo Country Brief December 2026",
-  "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
-  "time": "2026-12-31T11:14:33+00:00",
-  "brief": "Country: Togo Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Togo has experienced relatively strong economic and agricultural performance in recent years, with real GDP growth of over six percent since 2023, supported by public investments…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Togo",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
@@ -1983,20 +1786,6 @@
   "region": "Africa"
  },
  {
-  "feed": "reliefweb",
-  "title": "WFP Senegal Country Brief November 2026",
-  "url": "https://reliefweb.int/report/senegal/wfp-senegal-country-brief-november-2026",
-  "time": "2026-12-31T10:34:08+00:00",
-  "brief": "Country: Senegal Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Household resilience is deteriorating as climatic shocks, declining agricultural production and weakening purchasing power intensify food insecurity. During the 2027 lean…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Senegal",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
@@ -2021,76 +1810,6 @@
   ],
   "country": "United Kingdom",
   "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR Ukraine Operational Update - 11 December 2026",
-  "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
-  "time": "2026-12-31T10:03:31+00:00",
-  "brief": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT & HIGHLIGHTS: • Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy,…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:27+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "The Emergency",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
-  "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-126-arrest-and-detentionflow-monitoring-15-september-2023-26-december-2026",
-  "time": "2026-12-31T10:03:22+00:00",
-  "brief": "Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached Infographic. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN…",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:15+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:07+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached Map.",
-  "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
  },
  {
   "feed": "thn",
@@ -2406,7 +2125,7 @@
   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-30T16:27:31+00:00",
   "brief": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-  "ai_summary": "",
+  "ai_summary": "The boss of Kering, the owner of Gucci, has apologised after saying the company \"milks\" big spenders \"like c",
   "tags": [
    "SURGE"
   ],
@@ -3238,7 +2957,7 @@
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS…",
-  "ai_summary": "",
+  "ai_summary": "C",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3364,7 +3083,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
-  "ai_summary": "",
+  "ai_summary": "Siemens has disclosed that its debsbom product contains an improper checksum verification vulnerability in its download functionality. The flaw could allow an attacker to introduce modified source files without detection, potentially compromising the integrity of downloaded source files.",
   "tags": [
    "SURGE",
    "CYBER"
