@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+  "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T15:39:51+00:00",
+  "brief": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "bbc-world",
   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
   "time": "2027-01-01T15:21:46+00:00",
@@ -614,20 +628,6 @@
   ],
   "country": "Sudan",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-  "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-01T11:03:29+00:00",
-  "brief": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
