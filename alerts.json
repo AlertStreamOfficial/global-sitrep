@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+  "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T04:10:27+00:00",
+  "brief": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+  "ai_summary": "Trump has raised US auto tariffs on Canada as part of an escalating trade war. Experts say the levies could disrupt North America's automotive sector, which is the second-largest in the world behind China.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "At least 18 soldiers killed in attack in Pakistan | The Canberra Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.canberratimes.com.au/story/9415925/at-least-18-soldiers-killed-in-attack-in-pakistan/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3x_eZyYiYz1LAcSGyBV2l_",
@@ -413,20 +427,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-  "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-31T23:49:15+00:00",
-  "brief": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-  "ai_summary": "Trump has raised US auto tariffs on Canada as part of an escalating trade war. Experts say the levies could disrupt North America's automotive sector, which is the second-largest in the world behind China.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -1356,7 +1356,7 @@
   "url": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
   "time": "2026-12-31T17:58:22+00:00",
   "brief": "Country: Mozambique Source: International Organization for Migration Please refer to the attached file. Between 21 and 23 December 2026, the International Organization for Migration (IOM), through its Camp Coordination and Camp Management (CCCM) programme, in coordination with…",
-  "ai_summary": "",
+  "ai_summary": "The International Organization for Migration (IOM), through its Camp Coordination and Cam",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2124,7 +2124,7 @@
   "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
   "time": "2026-12-31T10:03:07+00:00",
   "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached Map.",
-  "ai_summary": "",
+  "ai_summary": "The Emergency Telecommunications",
   "tags": [
    "CONFLICT",
    "REGIONAL"
