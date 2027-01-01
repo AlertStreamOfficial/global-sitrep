@@ -1,18 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Several injured after truck explodes in New York",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-  "time": "2027-01-01T21:49:52+00:00",
-  "brief": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-  "ai_summary": "A box truck exploded in Manhattan on New Year's Day, injuring at least eight people, two of them seriously. The headline reports that several people were injured in the incident in New York.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "bbc-world",
   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
@@ -38,20 +25,6 @@
   ],
   "country": "Colombia",
   "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "New year storm hits California",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-  "time": "2027-01-01T21:46:06+00:00",
-  "brief": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-  "ai_summary": "A winter storm that has lasted several days has prompted flood alerts to remain in place across southern California. The headline identifies it as a New Year storm hitting California.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1405,6 +1378,19 @@
   "region": "Europe"
  },
  {
+  "feed": "aj-all",
+  "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+  "time": "2027-01-01T14:35:31+00:00",
+  "brief": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
+  "ai_summary": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin after floods swept away a funeral vehicle. The headline reports that the flooding carried off the funeral vehicle, and the excerpt describes the family's effort to recover the coffin.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Peru",
+  "region": "South America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Pakistan says 45 'militants', 23 soldiers killed in two separate clashes - bdnews24.com",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://bdnews24.com/world/south-asia/csis9jrs8a&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1eI1Nnx1PNPxduueSn6yiT",
@@ -1442,6 +1428,20 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+  "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+  "time": "2027-01-01T14:16:47+00:00",
+  "brief": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+  "ai_summary": "Trump has raised tariffs on Canadian car imports, and parts that were previously exempt under a trade deal will now be taxed. This adds pressure to Canada's already struggling auto plants.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Canada",
+  "region": "North America"
  },
  {
   "feed": "bleeping",
@@ -2147,7 +2147,7 @@
   "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
   "time": "2026-12-31T13:03:06+00:00",
   "brief": "Country: Ukraine Source: International Atomic Energy Agency The Zaporizhzhya Nuclear Power Plant (ZNPP) this week lost off-site power twice in one day, highlighting the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security during the…",
-  "ai_summary": "",
+  "ai_summary": "In Update 382, the International Atomic Energ",
   "tags": [
    "CONFLICT",
    "REGIONAL"
