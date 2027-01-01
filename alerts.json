@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Tens of thousands rally in Istanbul in support of Palestine",
-  "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-  "time": "2027-01-01T15:14:24+00:00",
-  "brief": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Turkey",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "DG ISPR on Afghanistan: Military Action, Diplomacy and Cross-Border Terrorism - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DGB2YZWwdrn8&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2p0VSvr0coMq6i1de8hL2y",
@@ -774,6 +760,21 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+  "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+  "time": "2027-01-01T08:43:39+00:00",
+  "brief": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+  "ai_summary": "Families are mourning relatives killed in a deadly avalanche in Kashmir, where rescue efforts are still ongoing. Residents accuse the government of responding slowly and of abandoning people in remote areas.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
