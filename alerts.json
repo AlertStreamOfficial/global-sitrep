@@ -14,6 +14,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "Chinese astronauts ring in 2027 from orbit",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+  "time": "2027-01-01T16:30:47+00:00",
+  "brief": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "China",
+  "region": "Asia"
+ },
+ {
   "feed": "bbc-world",
   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
@@ -881,20 +894,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Ukraine reports six civilians killed during new year truce with Russia",
-  "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-  "time": "2027-01-01T10:43:59+00:00",
-  "brief": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Ukraine",
-  "region": "Europe"
  },
  {
   "feed": "bbc-world",
@@ -2137,7 +2136,7 @@
   "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
   "time": "2026-12-31T12:03:06+00:00",
   "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
-  "ai_summary": "",
+  "ai_summary": "This WHO Disease Outbreak News item concerns Middle East respiratory sy",
   "tags": [
    "CONFLICT",
    "REGIONAL"
