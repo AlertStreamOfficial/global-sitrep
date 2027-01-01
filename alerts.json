@@ -1,5 +1,45 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "US working to get stranded Americans out of Cuba, Trump says",
+  "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T10:08:20+00:00",
+  "brief": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+  "ai_summary": "President Trump said the US is working to get stranded Americans out of Cuba",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+  "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T10:06:43+00:00",
+  "brief": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+  "ai_summary": "At least 60 people have died after an avalanche buried a village in Kashmir. A minister said recovery efforts are proving difficult due to extreme weather conditions.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+  "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+  "time": "2027-01-01T09:41:06+00:00",
+  "brief": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+  "ai_summary": "A new law creating a \"smoke-free\" generation in the",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
   "feed": "reliefweb",
   "title": "Afghanistan: El-Niño outlook for 2027 (1 January 2027)",
   "url": "https://reliefweb.int/report/afghanistan/afghanistan-el-nino-outlook-2027-1-january-2027",
@@ -138,19 +178,6 @@
   "region": "Oceania"
  },
  {
-  "feed": "bbc-world",
-  "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-  "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-01T07:50:49+00:00",
-  "brief": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-  "ai_summary": "At least 60 people have died after an avalanche buried a village in Kashmir. A minister said recovery efforts are proving difficult due to extreme weather conditions.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
   "feed": "ga-terror",
   "title": "Two Men Arrested After 'Allahu Akbar' Shouts Prompt Strasbourg Cathedral Evacuation - MK",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mk.co.kr/en/world/12247731&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3rg9ftPgIgiBkW70FLomPG",
@@ -162,20 +189,6 @@
   ],
   "country": "France",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Trump says US working to get stranded Americans out of Cuba",
-  "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-01T07:43:07+00:00",
-  "brief": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-  "ai_summary": "President Trump said the US is working to get stranded Americans out of Cuba",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -966,19 +979,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "aj-all",
-  "title": "Betting on the Cuba strike: What we know",
-  "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-  "time": "2027-01-01T00:58:06+00:00",
-  "brief": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-  "ai_summary": "The US has enacted a new law banning bets on wars. According to the excerpt, Polymarket traders again made profits minutes after a Cuba att",
-  "tags": [
-   "SURGE"
   ],
   "country": "Cuba",
   "region": "Central America & Caribbean"
@@ -2066,7 +2066,7 @@
   "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
   "time": "2026-12-31T11:14:33+00:00",
   "brief": "Country: Togo Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Togo has experienced relatively strong economic and agricultural performance in recent years, with real GDP growth of over six percent since 2023, supported by public investments…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme's Togo",
   "tags": [
    "CONFLICT",
    "REGIONAL"
