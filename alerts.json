@@ -1,5 +1,33 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+  "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T15:21:46+00:00",
+  "brief": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Tens of thousands rally in Istanbul in support of Palestine",
+  "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+  "time": "2027-01-01T15:14:24+00:00",
+  "brief": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+  "ai_summary": "Tens of thousands of people rallied in",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Turkey",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "DG ISPR on Afghanistan: Military Action, Diplomacy and Cross-Border Terrorism - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DGB2YZWwdrn8&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2p0VSvr0coMq6i1de8hL2y",
@@ -11,6 +39,33 @@
   ],
   "country": "Afghanistan",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+  "time": "2027-01-01T14:57:25+00:00",
+  "brief": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
+  "ai_summary": "Dozens of people were arrested in Rotterdam on New Year's Eve as they attacked police with fireworks. The incident took place during the Netherlands' first New Year's Eve under a fireworks ban, which the headline describes as chaotic.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Netherlands",
+  "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+  "time": "2027-01-01T14:51:36+00:00",
+  "brief": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
+  "ai_summary": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board. The headline frames this as Doctors Without Borders calling out the appointment, but the excerpt provides no further details about the reasons for the criticism or the specifics of the appointment.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -735,34 +790,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
-  "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
-  "time": "2027-01-01T08:43:39+00:00",
-  "brief": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
-  "ai_summary": "Families are mourning relatives killed in a deadly avalanche in Kashmir, where rescue efforts are still ongoing. Residents accuse the government of responding slowly and of abandoning people in remote areas.",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza",
-  "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-  "time": "2027-01-01T08:36:29+00:00",
-  "brief": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
-  "ai_summary": "Israeli attacks killed 17 Palestinians in Gaza at the start of the new year, according to the headline. The dead include seven members of the same family, all cousins of a Gaza-based Al Jazeera correspondent.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Israel",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Mansour Abbas Tells Italian Newspaper Hamas Is 'Absolutely a Terrorist Organization' - Haaretz",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.haaretz.com/israel-news/israel-politics/2026-12-31/ty-article/.premium/mansour-abbas-tells-italian-paper-hamas-is-absolutely-a-terrorist-organization/000001a2-cc98-de77-a7e7-feb928050000&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2jVEBkeO4wSMzDnM2owg0Q",
@@ -813,19 +840,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "From Havana: Cuba on edge amid fears of another US attack",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-  "time": "2027-01-01T08:12:45+00:00",
-  "brief": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "ga-terror",
@@ -1495,19 +1509,6 @@
   ],
   "country": "Pakistan",
   "region": "Asia"
- },
- {
-  "feed": "bbc-world",
-  "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-  "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-31T22:01:34+00:00",
-  "brief": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
-  "ai_summary": "Asia, the Middle East, Africa and large parts of Europe have welcomed 2027. Celebr",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
