@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Cuba relying on China to develop drones, US intel assessment claims: Report",
-  "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-  "time": "2027-01-01T17:42:13+00:00",
-  "brief": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "bbc-world",
   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
@@ -25,19 +11,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-  "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-  "time": "2027-01-01T17:33:51+00:00",
-  "brief": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "India",
-  "region": "Asia"
  },
  {
   "feed": "aj-all",
@@ -618,7 +591,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.trtworld.com/article/8567fe873263&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1uF3J7AL8aNur_fqdk-5v2",
   "time": "2027-01-01T14:00:22+00:00",
   "brief": "Attacks by terrorists inside Pakistan have killed thousands in recent years, according to the government. Pakistan has seen a surge in terrorist ...",
-  "ai_summary": "",
+  "ai_summary": "Pakistan's forces neutralised dozens of terrorists in two separate clashes, according to the headline. The accompanying excerpt states that terrorist attacks inside Pakistan have killed thousands in recent years, per the government, and that the country has seen a surge in terrorist activity.",
   "tags": [
    "TERRORISM"
   ],
@@ -959,6 +932,20 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Ethiopia’s elusive quest for regional hegemony",
+  "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+  "time": "2027-01-01T11:59:41+00:00",
+  "brief": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Operation Meridian: The Fleet Air Arm's Palembang Raids, January 1945",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://migflug.com/afterburner/operation-meridian-palembang-raids-1945-british-pacific-fleet/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0OYj-XUjdBhvgxSydr77aP",
@@ -969,6 +956,21 @@
    "TERRORISM"
   ],
   "country": "Japan",
+  "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+  "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+  "time": "2027-01-01T11:50:58+00:00",
+  "brief": "Search and rescue teams continue looking for 13 missing residents, official says.",
+  "ai_summary": "At least four people have been killed in flash flooding on Indonesia's Sulawesi island, according to the headline. Search and rescue teams are continuing to look for 13 missing residents, an official said.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Indonesia",
   "region": "Asia"
  },
  {
@@ -2036,7 +2038,7 @@
   "url": "https://reliefweb.int/report/pakistan/multi-sector-rapid-needs-assessment-msrna-drought-tharparkar-and-umer-kot-sindh",
   "time": "2026-12-31T13:39:15+00:00",
   "brief": "Country: Pakistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. The 2026 monsoon largely failed across Tharparkar and Umer Kot. Mirpur Khas Division (Tharparkar, Umer Kot and Mirpur Khas districts) received 144 mm of rain…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of Human",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2284,7 +2286,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
   "time": "2026-12-31T10:03:27+00:00",
   "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Emergency Telecommunications Cluster (ETC) published a factsheet titled \"oPt: LTC Pal",
   "tags": [
    "CONFLICT",
    "REGIONAL"
