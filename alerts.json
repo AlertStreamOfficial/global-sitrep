@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+  "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T11:03:29+00:00",
+  "brief": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "aj-all",
   "title": "Ukraine reports six civilians killed during new year truce with Russia",
   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
@@ -2761,19 +2775,6 @@
   ],
   "country": "Germany",
   "region": "Europe"
- },
- {
-  "feed": "bbc-world",
-  "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-  "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T10:28:38+00:00",
-  "brief": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-  "ai_summary": "A co-pilot who had survived a plane crash in Nigeria died in hospital. All five crew members are now dead, and investigators are working to determine what caused the crash.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "bleeping",
