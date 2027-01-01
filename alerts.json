@@ -1,7 +1,36 @@
 [
  {
+  "feed": "reliefweb",
+  "title": "Afghanistan: El-Niño outlook for 2027 (1 January 2027)",
+  "url": "https://reliefweb.int/report/afghanistan/afghanistan-el-nino-outlook-2027-1-january-2027",
+  "time": "2027-01-01T09:10:21+00:00",
+  "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. What is an El Niño event? El Niño is a climate phenomenon characterized by the periodic warming of sea surface temperatures in the central and eastern…",
+  "ai_summary": "",
+  "tags": [
+   "CONFLICT",
+   "REGIONAL"
+  ],
+  "country": "Afghanistan",
+  "region": "Asia"
+ },
+ {
   "feed": "aj-all",
-  "title": "Israeli attacks in Gaza kill 13, including two children",
+  "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+  "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+  "time": "2027-01-01T08:43:39+00:00",
+  "brief": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Israeli attacks in Gaza kill 14, including two children",
   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
   "time": "2027-01-01T08:36:29+00:00",
   "brief": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
@@ -955,19 +984,6 @@
   "region": "Europe"
  },
  {
-  "feed": "aj-all",
-  "title": "Kenya aid cuts deepen refugee hunger",
-  "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-  "time": "2027-01-01T00:32:37+00:00",
-  "brief": "More than 625,000 refugees risk losing food assistance as funding runs short.",
-  "ai_summary": "Funding shortfalls have left more than 625,000 refugees in Kenya at risk of losing food assistance. The headline indicates that aid cuts are deepening hunger among these refugees.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Kenya",
-  "region": "Africa"
- },
- {
   "feed": "ga-terror",
   "title": "DA condemns deadly ISIS-linked attack in Mozambique and calls for urgent SADC intervention",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.da.org.za/2026/12/da-condemns-deadly-isis-linked-attack-in-mozambique-and-calls-for-urgent-sadc-intervention&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw22nVYkIwXQ7Sk1eQOmsIRV",
@@ -1549,7 +1565,7 @@
   "url": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
   "time": "2026-12-31T17:58:22+00:00",
   "brief": "Country: Mozambique Source: International Organization for Migration Please refer to the attached file. Between 21 and 23 December 2026, the International Organization for Migration (IOM), through its Camp Coordination and Camp Management (CCCM) programme, in coordination with…",
-  "ai_summary": "",
+  "ai_summary": "The International Organ",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2145,7 +2161,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
   "time": "2026-12-31T10:03:27+00:00",
   "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Emergency Telecommunications Cluster (ETC) has published a December 2026 factsheet on the telecoms area",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2174,20 +2190,6 @@
   "time": "2026-12-31T10:03:15+00:00",
   "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
   "ai_summary": "",
-  "tags": [
-   "CONFLICT",
-   "REGIONAL"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
-  "feed": "reliefweb",
-  "title": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
-  "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
-  "time": "2026-12-31T10:03:07+00:00",
-  "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached Map.",
-  "ai_summary": "The document is the Emergency Telecommunications Cluster (ETC) dashboard for the LTC Palestine (Telecoms Area",
   "tags": [
    "CONFLICT",
    "REGIONAL"
