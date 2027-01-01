@@ -1,13 +1,26 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
-  "time": "2027-01-01T06:48:22+00:00",
-  "brief": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
-  "ai_summary": "Hezbollah supporters protested against disarmament on New Year's Eve in Beirut. The demonstrators blocked major roads across Beirut and its southern suburbs.",
+  "feed": "thn",
+  "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+  "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "time": "2027-01-01T07:02:29+00:00",
+  "brief": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in…",
+  "ai_summary": "",
   "tags": [
-   "SURGE"
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "thn",
+  "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+  "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+  "time": "2027-01-01T06:54:38+00:00",
+  "brief": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing…",
+  "ai_summary": "Zapier disclosed a security incident in which an unauthorized third party used a team member's account to access its Looker analytics tool and abused existing access to obtain customer records and configuration data. The headline states that the breach may have compromised API keys and access tokens.",
+  "tags": [
+   "CYBER"
   ],
   "country": null,
   "region": "Global"
@@ -1163,6 +1176,20 @@
   ],
   "country": "Brazil",
   "region": "South America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+  "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+  "time": "2026-12-31T20:46:16+00:00",
+  "brief": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Pakistan",
+  "region": "Asia"
  },
  {
   "feed": "ga-terror",
@@ -3046,32 +3073,6 @@
   "time": "2026-12-29T03:36:54+00:00",
   "brief": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven…",
   "ai_summary": "PaperCut released security updates (versions 26.0.8 and 25.0.15) for its NG and MF print management software after attackers chained up to four vulnerabilities to execute code remotely on internet-facing servers. The patches address seven flaws in total, according to the company.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-  "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-  "time": "2026-12-29T03:18:00+00:00",
-  "brief": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard.…",
-  "ai_summary": "The article",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-  "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-  "time": "2026-12-29T03:17:05+00:00",
-  "brief": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's…",
-  "ai_summary": "Attackers compromised Ansible Galaxy, the public registry for shared Ansible automation code, and uploaded malicious collections designed to run on its servers and steal credentials, according to StepSecurity. The latest upload reportedly queries Galaxy's servers, and the campaign targets users' GitHub OAuth tokens.",
   "tags": [
    "CYBER"
   ],
