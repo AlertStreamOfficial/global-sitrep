@@ -42,33 +42,6 @@
   "region": "Africa"
  },
  {
-  "feed": "aj-all",
-  "title": "Indian-administered Kashmir mourns avalanche victims",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-  "time": "2027-01-01T12:01:22+00:00",
-  "brief": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Ethiopia’s elusive quest for regional hegemony",
-  "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
-  "time": "2027-01-01T11:59:41+00:00",
-  "brief": "In aligning itself with the UAE against Sudan, Ethiopia is betraying a proud history of resistance to imperialism.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Ethiopia",
-  "region": "Africa"
- },
- {
   "feed": "bbc-world",
   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
@@ -710,6 +683,21 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+  "time": "2027-01-01T05:54:42+00:00",
+  "brief": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+  "ai_summary": "Ukrainian President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion. The headline frames his message as a call for the country to stand strong against Russia.",
+  "tags": [
+   "SURGE",
+   "CONFLICT",
+   "POLITICS"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "thn",
   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
@@ -760,6 +748,19 @@
   ],
   "country": "Russia",
   "region": "Europe"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+  "time": "2027-01-01T05:17:12+00:00",
+  "brief": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1792,7 +1793,7 @@
   "title": "Green forest fire notification in Nigeria",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812",
   "time": "2026-12-31T17:02:33+00:00",
-  "brief": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
+  "brief": "On 30/12/2026, a forest fire started in Nigeria, until 01/01/2027.",
   "ai_summary": "A forest fire in Nigeria started on 30/12/2026 and continued until 31/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
@@ -2390,7 +2391,7 @@
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804",
   "time": "2026-12-31T04:03:04+00:00",
-  "brief": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.",
+  "brief": "On 29/12/2026, a forest fire started in Australia, until 01/01/2027.",
   "ai_summary": "A forest fire started in Australia on 29/12/2026, according to the excerpt. The excerpt indicates the fire was active until 31/12/2026, and the headline describes it as a green forest fire notification, though the excerpt itself does not explain what \"green\" refers to.",
   "tags": [
    "SURGE",
