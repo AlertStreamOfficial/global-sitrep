@@ -15,6 +15,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Burkina Faso, Côte d'Ivoire",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034840",
+  "time": "2027-01-01T20:05:48+00:00",
+  "brief": "On 28/12/2026, a forest fire started in Burkina Faso, Côte d'Ivoire, until 01/01/2027.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Burkina Faso",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034829",
   "time": "2027-01-01T20:04:40+00:00",
@@ -150,6 +164,19 @@
   ],
   "country": "Ethiopia",
   "region": "Africa"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+  "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T19:52:32+00:00",
+  "brief": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+  "ai_summary": "Celebratory gunfire during Texas New Year's celebrations left one person dead and eight others hurt. The series of shootings across Texas also injured several children from gunfire that fell from the sky.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -835,34 +862,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Nigeria",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034823",
-  "time": "2027-01-01T16:04:55+00:00",
-  "brief": "On 27/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
-  "ai_summary": "A forest fire began in Nigeria on 27/12/2026 and continued until 31/12/2026. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in South Sudan, Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034830",
-  "time": "2027-01-01T16:04:51+00:00",
-  "brief": "On 27/12/2026, a forest fire started in South Sudan, Central African Republic, until 01/01/2027.",
-  "ai_summary": "A forest fire reportedly began on 27 December 2026 in South Sudan and Central African Republic, according to the notification. The excerpt indicates the fire was active until 1 January 2027.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "South Sudan",
-  "region": "Africa"
  },
  {
   "feed": "aj-all",
@@ -1981,6 +1980,20 @@
  },
  {
   "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034818",
+  "time": "2026-12-31T17:03:25+00:00",
+  "brief": "On 27/12/2026, a forest fire started in Central African Republic, until 01/01/2027.",
+  "ai_summary": "A forest fire began in the Central African Republic on 27/12/2026 and was reported as lasting until 01/01/2027. The headline identifies it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034815",
   "time": "2026-12-31T17:03:15+00:00",
@@ -2700,19 +2713,6 @@
   ],
   "country": "Central African Republic",
   "region": "Africa"
- },
- {
-  "feed": "bbc-world",
-  "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-  "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-30T15:32:19+00:00",
-  "brief": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-  "ai_summary": "Alexandr Wang, Meta's AI boss, apologised for his language in leaked audio in which he used a slur and called humans \"stupid.\" He said his comments had been taken \"out of context.\"",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "bleeping",
