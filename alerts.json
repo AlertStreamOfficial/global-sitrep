@@ -125,6 +125,33 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Thousands take part in Dutch new year dive into sea",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+  "time": "2027-01-01T20:00:43+00:00",
+  "brief": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+  "ai_summary": "More than 10,000 people welcomed the new year by diving into the North Sea as part of an annual tradition in the Netherlands. The headline describes this as a Dutch new year dive into the sea involving thousands of participants.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+  "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+  "time": "2027-01-01T19:59:05+00:00",
+  "brief": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+  "ai_summary": "Ethiopia's prime minister has accused unnamed \"external parties\" of exploiting the war in Sudan. Khartoum has accused Ethiopia of attacking Sudan through the paramilitary Rapid Support Forces (RSF), an accusation that Addis Ababa rejects.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ethiopia",
+  "region": "Africa"
+ },
+ {
   "feed": "ga-terror",
   "title": "Hands Off Cuba: Coalition slams U S over alleged Havana bombing - YouTube",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DgIy4G3AL55c&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1SYmnRBBwcbFf6qk1phgbj",
@@ -578,7 +605,7 @@
   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
   "time": "2027-01-01T17:12:38+00:00",
   "brief": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-  "ai_summary": "",
+  "ai_summary": "A BBC correspondent, Will Grant, visited a Cuban military facility and naval shipy",
   "tags": [
    "SURGE",
    "CONFLICT"
@@ -1274,32 +1301,6 @@
   ],
   "country": "Yemen",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-  "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-  "time": "2027-01-01T13:22:14+00:00",
-  "brief": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
-  "ai_summary": "Millions of Americans are set to receive higher wages and tax relief in the new year, according to the excerpt. Others will face new healthcare restrictions, while the headline also points to new tariffs affecting the US.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "2026: Al Jazeera’s year in numbers",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
-  "time": "2027-01-01T13:20:49+00:00",
-  "brief": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
-  "ai_summary": "Al Jazeera's \"year in numbers\" piece for",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2340,7 +2341,7 @@
   "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
   "time": "2026-12-31T10:03:31+00:00",
   "brief": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT & HIGHLIGHTS: • Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy,…",
-  "ai_summary": "",
+  "ai_summary": "The UNHCR Ukraine Operational Update, dated",
   "tags": [
    "CONFLICT",
    "REGIONAL"
