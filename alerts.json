@@ -1,6 +1,19 @@
 [
  {
   "feed": "aj-all",
+  "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+  "time": "2027-01-01T06:48:22+00:00",
+  "brief": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+  "ai_summary": "Hezbollah supporters protested against disarmament on New Year's Eve in Beirut. The demonstrators blocked major roads across Beirut and its southern suburbs.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
   "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
   "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
   "time": "2027-01-01T06:02:08+00:00",
@@ -32,7 +45,7 @@
   "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
   "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
   "time": "2027-01-01T05:59:38+00:00",
-  "brief": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks.",
+  "brief": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
   "ai_summary": "Photos show people around the world welcoming 2027 with fireworks, music and traditions. The excerpt names cities including Auckland, Sydney, Hong Kong, Istanbul, Berlin, London and New York as places where New Year's celebrations are taking place.",
   "tags": [
    "SURGE"
@@ -61,7 +74,7 @@
   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
   "time": "2027-01-01T05:47:13+00:00",
   "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its…",
-  "ai_summary": "",
+  "ai_summary": "CISA has confirmed active exploitation of CVE-2026-160777",
   "tags": [
    "CYBER"
   ],
@@ -654,10 +667,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+  "title": "Iran war live: Tehran to host talks as Trump says no attack ‘imminent’",
   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
   "time": "2027-01-01T00:00:00+00:00",
-  "brief": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
+  "brief": "Tehran is set to host six-nation regional talks as Trump says no attack on Iran is imminent.",
   "ai_summary": "Iran has warned of an \"immediate and unlimited response\" to any aggression and rejected the idea of a limited war. The headline reports that Tehran's warning comes as U.S. President Trump is considering strikes against Iran.",
   "tags": [
    "SURGE",
@@ -1150,20 +1163,6 @@
   ],
   "country": "Brazil",
   "region": "South America"
- },
- {
-  "feed": "aj-all",
-  "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-  "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-  "time": "2026-12-31T20:46:16+00:00",
-  "brief": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-  "ai_summary": "Pakistan's military says",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
  },
  {
   "feed": "ga-terror",
