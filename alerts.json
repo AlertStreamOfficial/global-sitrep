@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+  "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-01T17:37:50+00:00",
+  "brief": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+  "ai_summary": "Villagers told the BBC that news of an avalanche in Kashmir did not reach the outside world for days. They said they were left to search for survivors on their own because mobile networks were down and roads were blocked.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "aj-all",
   "title": "Israeli tanks advance in southern Syria on first day of 2027",
   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
@@ -663,19 +676,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-  "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-01T13:10:09+00:00",
-  "brief": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-  "ai_summary": "Villagers told the BBC that news of an avalanche in Kashmir did not reach the outside world for days. They said they were left to search for survivors on their own because mobile networks were down and roads were blocked.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -2135,7 +2135,7 @@
   "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
   "time": "2026-12-31T12:03:06+00:00",
   "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization published a Disease Outbreak News item on Middle East respiratory syndrome (MERS) in China.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2271,7 +2271,7 @@
   "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
   "time": "2026-12-31T10:03:31+00:00",
   "brief": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT & HIGHLIGHTS: • Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy,…",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
