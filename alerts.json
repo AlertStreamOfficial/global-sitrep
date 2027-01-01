@@ -14,6 +14,20 @@
   "region": "Africa"
  },
  {
+  "feed": "aj-all",
+  "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+  "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+  "time": "2027-01-01T00:00:00+00:00",
+  "brief": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+  "ai_summary": "Iran has warned of an \"immediate and unlimited response\" to any aggression and rejected the idea of a limited war. The headline reports that Tehran's warning comes as U.S. President Trump is considering strikes against Iran.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -66,6 +80,19 @@
   ],
   "country": "France",
   "region": "Europe"
+ },
+ {
+  "feed": "ga-terror",
+  "title": "Former Howard minister Nick Minchin has doubts about 9/11 Pentagon plane attack - SMH",
+  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.smh.com.au/politics/federal/former-howard-minister-nick-minchin-has-doubts-about-9-11-pentagon-plane-attack-20270101-p61nzd.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2lnQg3LAREtunwccYFf-Z9",
+  "time": "2026-12-31T23:35:47+00:00",
+  "brief": "That relationship had been built on the September 11 terror attacks as Howard was visiting Washington. Advertisement. Minchin said a plane had “ ...",
+  "ai_summary": "",
+  "tags": [
+   "TERRORISM"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -229,7 +256,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.kob.com/new-mexico/albuquerque-metro/rio-rancho-market-street-reopens-after-bomb-threat-evacuation/&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2w8knV5CbV9cIK9r8cZzGv",
   "time": "2026-12-31T21:51:08+00:00",
   "brief": "Rio Rancho police said the Market Street near Unser and Westside has reopened following a bomb threat Wednesday afternoon.",
-  "ai_summary": "",
+  "ai_summary": "Rio Rancho police said Market Street near Unser and Westside has reopened after a bomb threat led to an evacuation on Wednesday afternoon. The excerpt does not provide further details about the threat or the evacuation.",
   "tags": [
    "TERRORISM"
   ],
@@ -696,7 +723,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wtsp.com/article/news/crime/largo-police-investigate-bomb-threat-at-wells-fargo-bank-person-in-custody/67-55dea658-70a5-497a-ac47-51886f2bdd38&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1mHcLHDDX2weJMJyYy0nPC",
   "time": "2026-12-31T19:44:32+00:00",
   "brief": "Largo police block Walsingham Road at Hamlin Road during bomb threat investigation Thursday, Dec. 31. They've called in the Tampa Police Department's ...",
-  "ai_summary": "",
+  "ai_summary": "Largo police investigated a bomb threat at a Wells Fargo bank on Thursday, December 31, closing Walsingham Road at Hamlin Road and calling in the Tampa Police Department's assistance. The headline states that a person was taken into custody in connection with the incident.",
   "tags": [
    "TERRORISM"
   ],
@@ -867,7 +894,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.actionnewsnow.com/news/top-stories/homemade-bomb-blast-shatters-car-window-in-willows-neighborhood/article_92a13a9d-27c9-4f34-b455-c6a88acd32f1.html&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw24n6eiTf2SdAS7qYV0MMQ5",
   "time": "2026-12-31T19:18:28+00:00",
   "brief": "A Willows homeowner is offering a $1000 reward after a homemade bomb detonated on a residential street early Thursday morning.",
-  "ai_summary": "",
+  "ai_summary": "A homemade bomb detonated on a residential street in Willows early Thursday morning, shattering a car window. A local homeowner is offering a $1,000 reward following the incident.",
   "tags": [
    "TERRORISM"
   ],
@@ -1169,7 +1196,7 @@
   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T17:53:40+00:00",
   "brief": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-  "ai_summary": "",
+  "ai_summary": "At least 31 people are dead and dozens more are missing after an avalanche buried a village in Kashmir. Search and rescue operations are ongoing in the remote valley where the avalanche struck.",
   "tags": [
    "SURGE"
   ],
@@ -1244,19 +1271,6 @@
  },
  {
   "feed": "ga-terror",
-  "title": "Iran war live: Araghchi warns any US attack threatens the entire region",
-  "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2g2oET1kfwURTdPeBA6n9d",
-  "time": "2026-12-31T17:40:29+00:00",
-  "brief": "“The deployment of naval mines by the Terrorist Houthi Militia is an act of maritime terrorism ,” it said. “These actions are attempts to undermine ...",
-  "ai_summary": "",
-  "tags": [
-   "TERRORISM"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
-  "feed": "ga-terror",
   "title": "Former Howard minister Nick Minchin has doubts about 9/11 Pentagon plane attack - SMH",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.smh.com.au/politics/federal/former-howard-minister-nick-minchin-has-doubts-about-9-11-pentagon-plane-attack-20270101-p61nzd.html&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw2lnQg3LAREtunwccYFf-Z9",
   "time": "2026-12-31T17:35:47+00:00",
@@ -1274,7 +1288,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.afr.com/politics/federal/howard-cabinet-planned-to-shoot-down-planes-threatening-mcg-20270101-p61oc7&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw0TVr_-7d2wQ6R8ZidmuOV0",
   "time": "2026-12-31T17:31:49+00:00",
   "brief": "Cabinet papers reveal contingency plans to destroy any aircraft considered to be carrying out a suicide attack on the 2006 Commonwealth Games ...",
-  "ai_summary": "",
+  "ai_summary": "Cabinet papers reveal that the Howard government made contingency plans to shoot down any aircraft suspected of carrying out a suicide attack on the 2006 Commonwealth Games. The headline, published by the Australian Financial Review, reports that the plans were drawn up by the Howard cabinet.",
   "tags": [
    "TERRORISM"
   ],
@@ -1590,20 +1604,6 @@
   "region": "Global"
  },
  {
-  "feed": "aj-all",
-  "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-  "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-  "time": "2026-12-31T16:05:31+00:00",
-  "brief": "Ukraine's military says three people killed while Russia reports a reduction in fighting along the front line.",
-  "ai_summary": "Russia and Ukraine have accused each other of breaching a truce, even as they swapped 700 prisoners. Ukraine's military reported three people killed, while Russia said fighting along the front line had decreased.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Russia",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "Trump Signs Federal Terrorism Insurance Backstop Bill Into Law",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.insurancejournal.com/news/national/2026/12/31/897627.htm&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2kFbr2dBN672YQMgB83V54",
@@ -1648,7 +1648,7 @@
   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
   "time": "2026-12-31T15:49:47+00:00",
   "brief": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
-  "ai_summary": "",
+  "ai_summary": "Vail Resorts suffered a data breach that exposed personal information of 8.9 million guests. According to the excerpt, the Inception extortion gang published the stolen data, leaking nearly 9 million email addresses.",
   "tags": [
    "CYBER"
   ],
@@ -1753,7 +1753,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.vietnam.vn/en/mang-luoi-ai-tren-tau-nga-vo-hieu-hoa-cuoc-tan-cong-cua-xuong-khong-nguoi-lai-cam-tu&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw1KfqelMJNYD2NwIrAbCSIX",
   "time": "2026-12-31T14:24:19+00:00",
   "brief": "Russia used new technology to thwart a Ukrainian suicide drone attack . \"The use of neural networks to classify surface and underwater acoustic signal ...",
-  "ai_summary": "",
+  "ai_summary": "According to a Vietnam.vn report, Russia used new technology, reportedly",
   "tags": [
    "TERRORISM"
   ],
@@ -2313,7 +2313,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034805",
   "time": "2026-12-31T00:06:13+00:00",
   "brief": "On 26/12/2026, a forest fire started in Central African Republic, until 31/12/2026.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in the Central African Republic on 26/12/2026 and was recorded as lasting until 31/12/2026. The notification is labeled \"Green,\" but the headline and excerpt provide no further details on its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2649,7 +2649,7 @@
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
   "time": "2026-12-30T12:00:00+00:00",
   "brief": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability…",
-  "ai_summary": "",
+  "ai_summary": "CISA has added eight vulnerabilities to its Known Exploited Vulnerabilities (KEV)",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3168,7 +3168,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833)…",
-  "ai_summary": "",
+  "ai_summary": "A vuln",
   "tags": [
    "SURGE",
    "CYBER"
