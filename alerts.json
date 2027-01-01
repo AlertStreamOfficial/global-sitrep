@@ -1,5 +1,33 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+  "time": "2027-01-01T13:54:17+00:00",
+  "brief": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+  "ai_summary": "Hundreds of thousands of people gathered in Istanbul on New Year's Day to demand an end to Israel's war on Gaza. The march was held in solidarity with Gaza.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Turkey",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
+  "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
+  "time": "2027-01-01T13:46:44+00:00",
+  "brief": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
+  "ai_summary": "The UK's Labour government is continuing to implement broad employment law reforms. However, its flagship reform of zero-hours contracts has stalled, and those contracts remain in place.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United Kingdom",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "The Decisive Year.. Violent Bombing of Tehran, Trump Sends US Aircraft to Israel, and Iran Threat...",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DZG4LZo4FK5I&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw3b991nYk08uQVbcYnR3X7E",
@@ -420,7 +448,7 @@
   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
   "time": "2027-01-01T10:41:37+00:00",
-  "brief": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+  "brief": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
   "ai_summary": "President Trump said the US is working to get stranded Americans out of Cuba",
   "tags": [
    "SURGE",
@@ -552,7 +580,7 @@
  },
  {
   "feed": "aj-all",
-  "title": "Israeli attacks kill 16 Palestinians in deadly start to new year in Gaza",
+  "title": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza",
   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
   "time": "2027-01-01T08:36:29+00:00",
   "brief": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
@@ -759,33 +787,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-  "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-  "time": "2027-01-01T07:10:27+00:00",
-  "brief": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-  "ai_summary": "Sudan says it has evidence that the Rapid Support Forces (RSF) launched drone attacks from Ethiopia, and the war's shift toward the Ethiopian border has raised fears of a wider conflict.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Sudan",
-  "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-  "time": "2027-01-01T07:08:24+00:00",
-  "brief": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "ga-terror",
@@ -2105,7 +2106,7 @@
   "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
   "time": "2026-12-31T12:03:06+00:00",
   "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization's Disease Outbreak News reports on",
   "tags": [
    "CONFLICT",
    "REGIONAL"
