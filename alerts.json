@@ -1,10 +1,23 @@
 [
  {
   "feed": "aj-all",
+  "title": "Kenya aid cuts deepen refugee hunger",
+  "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+  "time": "2027-01-01T00:32:37+00:00",
+  "brief": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+  "ai_summary": "Kenya's aid cuts are deepening hunger among refugees, according to the headline. The accompanying excerpt states that more than 625,000 refugees risk losing food assistance as funding runs short.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Kenya",
+  "region": "Africa"
+ },
+ {
+  "feed": "aj-all",
   "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
   "time": "2027-01-01T00:17:15+00:00",
-  "brief": "Trump says Canada has been 'ripping us off for years' as he ratchets up trade tensions with neighbouring trade partner.",
+  "brief": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
   "ai_summary": "Based on the headline and excerpt, the US has raised tariffs on Canadian autos from 25 to 35 percent. President Trump said Canada has been \"ripping us off for years,\" as he escalates trade tensions with its neighbor.",
   "tags": [
    "SURGE"
@@ -868,7 +881,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aviationbusinessme.com/airlines/flydubai-co-pilot-accused-of-attempted-hijacking-to-stand-trial-on-terrorism-charges&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3-oYlUBfvsK3-T9DwJWA3j",
   "time": "2026-12-31T19:36:21+00:00",
   "brief": "Investigators concluded that the alleged incident was premeditated and terrorism -related. The accused faces several criminal charges, including ...",
-  "ai_summary": "",
+  "ai_summary": "A Flydubai co",
   "tags": [
    "TERRORISM"
   ],
@@ -1497,19 +1510,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "aj-all",
-  "title": "What’s next for the global economy in 2027?",
-  "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-  "time": "2026-12-31T17:00:00+00:00",
-  "brief": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-  "ai_summary": "A historic oil shock and an AI boom shaped 2026, according to the excerpt. It adds that rising living costs and mounting debt cloud the outlook for 2027.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -3293,7 +3293,7 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
   "time": "2026-12-17T12:00:00+00:00",
   "brief": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360…",
-  "ai_summary": "",
+  "ai_summary": "A vulnerability in the Netis Systems MW5360 device is described in a CSAF advisory, and the excerpt states that successful exploitation could let an attacker take full control of",
   "tags": [
    "SURGE",
    "CYBER"
@@ -3433,7 +3433,7 @@
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
   "time": "2026-12-15T12:00:00+00:00",
   "brief": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
-  "ai_summary": "",
+  "ai_summary": "CISA added two vul",
   "tags": [
    "SURGE",
    "CYBER"
