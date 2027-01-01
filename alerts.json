@@ -27,6 +27,19 @@
  },
  {
   "feed": "aj-all",
+  "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+  "time": "2027-01-01T06:48:22+00:00",
+  "brief": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+  "ai_summary": "Hezbollah supporters protested against the group's disarmament on New Year's Eve in Beirut. According to the report, they blocked major roads across Beirut and its southern suburbs.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "aj-all",
   "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
   "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
   "time": "2027-01-01T06:02:08+00:00",
@@ -1178,20 +1191,6 @@
   "region": "South America"
  },
  {
-  "feed": "aj-all",
-  "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-  "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-  "time": "2026-12-31T20:46:16+00:00",
-  "brief": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Pakistan",
-  "region": "Asia"
- },
- {
   "feed": "ga-terror",
   "title": "Military neutralises 2357 terrorists , rescues 4486 abductees in 2026 – DHQ - ICIR Nigeria",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.icirnigeria.org/military-neutralises-2357-terrorists-rescues-4486-abductees-in-2026-dhq/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw24HMWky1kkooey6KMntA0p",
@@ -1831,7 +1830,7 @@
   "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
   "time": "2026-12-31T14:34:24+00:00",
   "brief": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "A Protection Cluster flash alert concerning Gedaref, Sudan, has been issued. The excerpt identifies the country as Sud",
   "tags": [
    "CONFLICT",
    "REGIONAL"
