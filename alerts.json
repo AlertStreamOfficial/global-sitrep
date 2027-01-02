@@ -1,6 +1,32 @@
 [
  {
   "feed": "aj-all",
+  "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+  "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+  "time": "2027-01-02T08:42:48+00:00",
+  "brief": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+  "ai_summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it has targeted US bases and a radar site in four Gulf countries. The headline reports that alerts have been issued as Iran attacks Gulf nations in response to US-Israel strikes.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+  "time": "2027-01-02T08:37:02+00:00",
+  "brief": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
   "time": "2027-01-02T08:32:40+00:00",
@@ -1015,19 +1041,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-  "time": "2027-01-02T01:29:08+00:00",
-  "brief": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-  "ai_summary": "Iran has fired missiles toward Israel in retaliation for US-Israeli strikes on Iran. The attacks come as those strikes resume, according to the report.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Israel's enemies within and abroad: How extremists serve Hamas' interests - Ynetnews",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/opinions-analysis/article/r1tvivbmxx&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw1uFqXV8wz7qwYHRx9fggot",
@@ -1039,20 +1052,6 @@
   ],
   "country": "Israel",
   "region": "Middle East"
- },
- {
-  "feed": "aj-all",
-  "title": "California hit by flash floods on New Year’s Day",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-  "time": "2027-01-02T01:07:09+00:00",
-  "brief": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-  "ai_summary": "A powerful winter storm is causing havoc across California, flooding streets in Los Angeles and triggering mudslides. The flash floods occurred on New Year's Day.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -1859,7 +1858,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034814",
   "time": "2027-01-01T00:05:34+00:00",
   "brief": "On 27/12/2026, a forest fire started in Australia, until 01/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 27/12/2026, and the excerpt indicates it lasted until 01/01/2027. The headline describes it as a green forest fire notification, but the provided text does not explain what \"green\" refers to.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2216,7 +2215,7 @@
   "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
   "time": "2026-12-31T12:03:06+00:00",
   "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization published a Disease Outbreak News report on",
   "tags": [
    "CONFLICT",
    "REGIONAL"
