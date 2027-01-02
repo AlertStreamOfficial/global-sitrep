@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "What we know about US and Israel's latest strikes on Iran",
+  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-02T16:21:30+00:00",
+  "brief": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+  "ai_summary": "The US says it dropped the \"Mother of All Bombs\" on Iran, which is reported to be its most powerful non-nuclear munition. The head",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Why has Trump reignited the war on Iran now?",
   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
@@ -51,6 +64,19 @@
   ],
   "country": "Iraq",
   "region": "Middle East"
+ },
+ {
+  "feed": "thn",
+  "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+  "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+  "time": "2027-01-02T15:34:53+00:00",
+  "brief": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -272,7 +298,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/liveblog_entry/trump-iran-strikes-aimed-at-dismantling-and-demolishing-threat-posed-by-this-fanatical-terrorist-regime/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw2mTnmeQ58f2lcABfk-b6-a",
   "time": "2027-01-02T14:39:28+00:00",
   "brief": "Trump: Iran strikes aimed at 'dismantling and demolishing threat posed by this fanatical terrorist regime' ... terrorist regime.” He claims “last ...",
-  "ai_summary": "",
+  "ai_summary": "President Trump said that strikes on Iran are",
   "tags": [
    "TERRORISM"
   ],
@@ -358,19 +384,6 @@
   ],
   "country": "Iran",
   "region": "Middle East"
- },
- {
-  "feed": "bbc-world",
-  "title": "What we know about US and Israel's latest strikes on Iran",
-  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-02T14:05:09+00:00",
-  "brief": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-  "ai_summary": "The US says it dropped the \"Mother of All Bombs\" on Iran, which is reported to be its most powerful non-nuclear munition. The head",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "aj-all",
@@ -827,7 +840,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://abcnews.com/US/wireStory/mother-bombs-us-military-iran-139309150&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw2ApAAoMtrp-mDvUqZtlvOv",
   "time": "2027-01-02T10:55:04+00:00",
   "brief": "... and extremely powerful weapon for the first time in the Iran war — what has been dubbed the “mother of all bombs .”",
-  "ai_summary": "",
+  "ai_summary": "ABC News reports on the \"mother of",
   "tags": [
    "TERRORISM"
   ],
@@ -1563,7 +1576,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034842",
   "time": "2027-01-02T00:03:22+00:00",
   "brief": "On 01/01/2027, a forest fire started in Australia, until 02/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 01/01/2027 and continued until 02/01/2027. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2060,7 +2073,7 @@
   "url": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
   "time": "2026-12-31T17:58:22+00:00",
   "brief": "Country: Mozambique Source: International Organization for Migration Please refer to the attached file. Between 21 and 23 December 2026, the International Organization for Migration (IOM), through its Camp Coordination and Camp Management (CCCM) programme, in coordination with…",
-  "ai_summary": "",
+  "ai_summary": "The International Organization for Migration (IOM) has published a Camp",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3047,19 +3060,6 @@
   "time": "2026-12-29T12:46:39+00:00",
   "brief": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs…",
   "ai_summary": "Researchers at Ikotas Labs demonstrated a Linux kernel flaw, called BunkerBuster and tracked as CVE-2026-157642, that can let traffic from the public IPv6 internet reach an SSH service that the server's own firew",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-  "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-  "time": "2026-12-29T12:31:15+00:00",
-  "brief": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA)…",
-  "ai_summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical vulnerability that could lead to remote code execution if successfully exploited. The flaw has no CVE identifier and is tracked through GitHub Security Advisories (GHSA) instead.",
   "tags": [
    "CYBER"
   ],
