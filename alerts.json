@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green notification for tropical cyclone NINE-27. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001358",
+  "time": "2027-01-02T13:50:56+00:00",
+  "brief": "From 02/01/2027 to 02/01/2027, a Tropical Storm (maximum wind speed of 167 km/h) NINE-27 was active in SWPacific. The cyclone affects these countries: New Caledonia (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0 (0 in…",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "bbc-world",
   "title": "What we know about US and Israel's latest strikes on Iran",
   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
@@ -8,6 +22,20 @@
   "ai_summary": "The US says it dropped the \"Mother of All Bombs\" on Iran, which is reported to be its most powerful non-nuclear munition. The head",
   "tags": [
    "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
+  "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+  "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-02T13:33:15+00:00",
+  "brief": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
   ],
   "country": "United States",
   "region": "North America"
@@ -1118,21 +1146,6 @@
   "region": "South America"
  },
  {
-  "feed": "bbc-world",
-  "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-  "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-02T03:28:53+00:00",
-  "brief": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-  "ai_summary": "According to an analysis by",
-  "tags": [
-   "SURGE",
-   "CONFLICT",
-   "POLITICS"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "Timeline of how hostilities led to Trump and Israel's decision to strike Iran | Rock Hill Herald",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.heraldonline.com/news/nation-world/world/article318833654.html&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3a8ejebDX5nKPiPYrItV3t",
@@ -1756,20 +1769,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Nigeria",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034823",
-  "time": "2027-01-01T16:04:55+00:00",
-  "brief": "On 27/12/2026, a forest fire started in Nigeria, until 01/01/2027.",
-  "ai_summary": "A forest fire in Nigeria started on 27/12/2026 and continued until 01/01/2027, according to the excerpt. The headline describes it as a green forest fire notification, but the provided text gives no further details about its cause, size, location within Nigeria, or impact.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Nigeria",
-  "region": "Africa"
  },
  {
   "feed": "bbc-world",
