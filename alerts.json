@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "What we know about US and Israel's latest strikes on Iran",
+  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-02T12:31:31+00:00",
+  "brief": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+  "ai_summary": "The US says it dropped the \"Mother of All Bombs\" on Iran, which is reported to be its most powerful non-nuclear munition. The head",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "What to know about the \"Mother of All Bombs \" the U.S. dropped on Iran - Axios",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.axios.com/2027/01/02/us-iran-island-moab-c130&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0sFkmLCSzlohlpwzL3W2J2",
@@ -8,19 +21,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Photos: Aftermath of US-Israeli strikes on Iran",
-  "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
-  "time": "2027-01-02T12:08:01+00:00",
-  "brief": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
-  "ai_summary": "Explosions were reported in Tehran, Mashhad, and Isfahan following US-Israeli strikes on Iran, prompting fears of escalation. Iran has vowed retaliation for the new attacks.",
-  "tags": [
-   "SURGE"
   ],
   "country": "United States",
   "region": "North America"
@@ -141,19 +141,6 @@
   "ai_summary": "",
   "tags": [
    "TERRORISM"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "bbc-world",
-  "title": "What we know about US and Israel's latest strikes on Iran",
-  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-02T11:13:58+00:00",
-  "brief": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-  "ai_summary": "The US says it dropped the \"Mother of All Bombs\" on Iran, which is reported to be its most powerful non-nuclear munition. The head",
-  "tags": [
-   "SURGE"
   ],
   "country": "United States",
   "region": "North America"
@@ -934,6 +921,19 @@
   ],
   "country": "Iran",
   "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+  "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+  "time": "2027-01-02T07:00:06+00:00",
+  "brief": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "bbc-world",
@@ -1996,7 +1996,7 @@
   "url": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
   "time": "2026-12-31T17:58:22+00:00",
   "brief": "Country: Mozambique Source: International Organization for Migration Please refer to the attached file. Between 21 and 23 December 2026, the International Organization for Migration (IOM), through its Camp Coordination and Camp Management (CCCM) programme, in coordination with…",
-  "ai_summary": "",
+  "ai_summary": "The International Organization for Migration (IOM) published a community consultation report for Balama,",
   "tags": [
    "CONFLICT",
    "REGIONAL"
