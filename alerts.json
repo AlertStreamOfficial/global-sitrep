@@ -1,6 +1,19 @@
 [
  {
   "feed": "aj-all",
+  "title": "How Trump calculated it was time to launch strikes against Iran again",
+  "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+  "time": "2027-01-02T13:10:36+00:00",
+  "brief": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
   "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
   "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
   "time": "2027-01-02T12:39:03+00:00",
@@ -919,20 +932,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
-  "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
-  "time": "2027-01-02T07:40:24+00:00",
-  "brief": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
-  "ai_summary": "Iranian President Masoud Pezeshkian condemned renewed US-Israeli attacks across Iran as \"brutal aggression\" that he said would not force Iran into surrender. He vowed a \"crushing\" response to the strikes.",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2183,7 +2182,7 @@
   "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
   "time": "2026-12-31T14:34:24+00:00",
   "brief": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "A Protection Cluster flash alert",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2239,7 +2238,7 @@
   "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
   "time": "2026-12-31T13:03:06+00:00",
   "brief": "Country: Ukraine Source: International Atomic Energy Agency The Zaporizhzhya Nuclear Power Plant (ZNPP) this week lost off-site power twice in one day, highlighting the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security during the…",
-  "ai_summary": "",
+  "ai_summary": "The IAEA Director General issued a statement on Ukraine, reporting that the Zaporizhzhya Nuclear Power Plant lost off-site power twice in one day that week. The excerpt notes this highlights the growing vulnerability of the electricity grid the plant relies on for nuclear safety and security.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
