@@ -5,7 +5,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034844",
   "time": "2027-01-02T12:03:49+00:00",
   "brief": "On 31/12/2026, a forest fire started in Australia, until 02/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on 31/12/2026 and was set to continue until 02/01/2027, according to a notification with the headline \"Green forest fire notification in Australia.\" The provided text does not include further details about the fire's cause, location, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -29,24 +29,11 @@
  },
  {
   "feed": "aj-all",
-  "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
-  "time": "2027-01-02T11:54:55+00:00",
-  "brief": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
-  "ai_summary": "A national emergency alert sounded on phones inside the Al Jazeera newsroom in Doha, Qatar. The headline reports that the alert interrupted an Al Jazeera broadcast, but the excerpt does not specify the alert's cause or any further details.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Qatar",
-  "region": "Middle East"
- },
- {
-  "feed": "aj-all",
   "title": "Iran’s top security official vows retaliation",
   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
   "time": "2027-01-02T11:38:43+00:00",
   "brief": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
-  "ai_summary": "",
+  "ai_summary": "Iran's top security official has vowed retaliation against US-Israeli strikes, saying \"We will strike them so hard.\" He described the response as unprecedented, though the excerpt provides no further details about the strikes or the planned response.",
   "tags": [
    "SURGE"
   ],
@@ -806,6 +793,20 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Trump wants all of Latin America to do as he says",
+  "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+  "time": "2027-01-02T06:55:13+00:00",
+  "brief": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "TERRORISM"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
+ },
+ {
   "feed": "bbc-world",
   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
@@ -1539,7 +1540,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://dailytimes.com.pk/1604861/jirgo-khowar-renamed-shaheedano-khowar-in-memory-of-bara-blast-victims/&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw34KMLfKuirYomTTXJNzFHE",
   "time": "2027-01-01T21:57:35+00:00",
   "brief": "Addressing a press conference, local tribal elders said that 27 people were martyred and 50 others injured in the suicide bombing at a funeral ...",
-  "ai_summary": "",
+  "ai_summary": "J",
   "tags": [
    "TERRORISM"
   ],
@@ -2187,7 +2188,7 @@
   "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
   "time": "2026-12-31T13:03:06+00:00",
   "brief": "Country: Ukraine Source: International Atomic Energy Agency The Zaporizhzhya Nuclear Power Plant (ZNPP) this week lost off-site power twice in one day, highlighting the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security during the…",
-  "ai_summary": "",
+  "ai_summary": "The IAEA Director General issued a statement on the situation in Ukraine, reporting that the Zaporizhzhya Nuclear Power Plant lost off-site power twice in one day. The excerpt notes this highlights the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security.",
   "tags": [
    "CONFLICT",
    "REGIONAL"
