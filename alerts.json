@@ -1,31 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
-  "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
-  "time": "2027-01-02T12:39:03+00:00",
-  "brief": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
-  "ai_summary": "Rafael Benitez has been appointed as the new manager of Ipswich Town, which is threatened with relegation from the Premier League. The former Real Madrid boss will be tasked with guiding the club out of the relegation zone.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Spain",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
-  "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
-  "time": "2027-01-02T12:36:43+00:00",
-  "brief": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "What we know about US and Israel's latest strikes on Iran",
   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
@@ -37,6 +11,32 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "thn",
+  "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+  "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+  "time": "2027-01-02T12:30:52+00:00",
+  "brief": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
+  "feed": "thn",
+  "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+  "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+  "time": "2027-01-02T12:25:16+00:00",
+  "brief": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a…",
+  "ai_summary": "",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "ga-terror",
@@ -91,6 +91,19 @@
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "thn",
+  "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+  "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+  "time": "2027-01-02T12:00:38+00:00",
+  "brief": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those…",
+  "ai_summary": "AlmaLinux reset the passwords of every account that has ever signed in to its public bug tracker after attackers compromised the site by exploiting a suspected zero-day flaw in MantisBT, the software the tracker runs on. The community-run enterprise Linux distribution announced the breach, which it said occurred the previous day.",
+  "tags": [
+   "CYBER"
+  ],
+  "country": null,
+  "region": "Global"
  },
  {
   "feed": "aj-all",
@@ -896,6 +909,19 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+  "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+  "time": "2027-01-02T07:13:47+00:00",
+  "brief": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
+  "ai_summary": "Victor Wembanyama scored 24 points as the Spurs beat the Wizards to extend their winning streak to eight games. In a separate result, LeBron James broke his own league record in the 76ers' win over the Bucks.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Khyber jirga opposes formation of tribal lashkars - Pakistan - DAWN.COM",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2055295&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3dME9xl3M0tHcp3JMjWzdT",
@@ -933,6 +959,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+  "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+  "time": "2027-01-02T07:00:26+00:00",
+  "brief": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2158,7 +2198,7 @@
   "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026",
   "time": "2026-12-31T13:44:57+00:00",
   "brief": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Plus de 39 000 personnes déplacées (10 855 ménages) au 23 décembre selon l'Organisation International des Migrations (OIM). L’accès humanitaire à Carrefour demeure…",
-  "ai_summary": "",
+  "ai_summary": "The UN Office for the Coordination of",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2214,7 +2254,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
   "time": "2026-12-31T12:42:47+00:00",
   "brief": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Disclaimer: Figures that are yet-to-be verified by the UN are attributed to their source. Casualty numbers have been provided by the…",
-  "ai_summary": "",
+  "ai_summary": "This is",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2420,7 +2460,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
   "time": "2026-12-31T10:03:27+00:00",
   "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -3028,32 +3068,6 @@
   "region": "Global"
  },
  {
-  "feed": "thn",
-  "title": "A Defensive Framework to Mitigate Agentic Attacks",
-  "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-  "time": "2026-12-29T12:15:11+00:00",
-  "brief": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning…",
-  "ai_summary": "The article",
-  "tags": [
-   "CYBER"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-  "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-  "time": "2026-12-29T12:03:05+00:00",
-  "brief": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited…",
-  "ai_summary": "CISA added three security flaws affecting Six Apart Movable Type, SonicWall SMA 1000 series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities catalog on a Monday, according to the excerpt. The headline states that these flaws are being actively exploited in attacks.",
-  "tags": [
-   "CYBER"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "cisa",
   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -3077,19 +3091,6 @@
   "tags": [
    "SURGE",
    "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "thn",
-  "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-  "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-  "time": "2026-12-29T07:50:25+00:00",
-  "brief": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical…",
-  "ai_summary": "A maximum-severity vulnerability (CVE-2026-81735, CVSS 10.0) in ByteDance's open-source UI-TARS AI agent is reportedly being actively exploited in the wild. The excerpt describes it as a missing authentication issue for a critical function, and the headline indicates the flaw remains unpatched in three npm packages.",
-  "tags": [
-   "CYBER"
   ],
   "country": null,
   "region": "Global"
