@@ -14,6 +14,47 @@
   "region": "North America"
  },
  {
+  "feed": "aj-all",
+  "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+  "time": "2027-01-02T14:29:26+00:00",
+  "brief": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+  "time": "2027-01-02T14:25:09+00:00",
+  "brief": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
+  "ai_summary": "A reported US-Israeli strike struck a religious site in the Iraqi city of Karbala, killing 11 people. The excerpt describes the strike as reported, and the headline attributes it to US and Israeli forces, so the attribution has not been independently confirmed from these sources alone.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+  "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+  "time": "2027-01-02T14:25:03+00:00",
+  "brief": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "bbc-world",
   "title": "What we know about US and Israel's latest strikes on Iran",
   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
@@ -870,46 +911,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "US-Israeli strikes hit cities across Iran as casualties mount",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
-  "time": "2027-01-02T08:13:06+00:00",
-  "brief": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
-  "ai_summary": "US-Israeli strikes hit Iranian cities, including residential areas, causing explosions and triggering air defence activity. The headline also reports that casualties are mounting, though the excerpt does not specify the numbers or details.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "January transfer window 2027: Targets, clubs, dates and more",
-  "url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
-  "time": "2027-01-02T08:10:13+00:00",
-  "brief": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
-  "ai_summary": "Al Jazeera Sport is publishing an overview of the January 2027 transfer window, covering the winter transfer period of the 2026–27 football season. The article is described as breaking down the key details of the window, including targets, clubs, and dates.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
-  "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
-  "time": "2027-01-02T08:09:05+00:00",
-  "brief": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
-  "ai_summary": "Iraq and Lebanon are both trying to bring weapons under state control, which raises the question of how much Iran can still demand from its armed allies in those countries. The piece asks whether Iran's regional influence has reached a turning point.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iraq",
-  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2363,7 +2364,7 @@
   "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
   "time": "2026-12-31T11:14:33+00:00",
   "brief": "Country: Togo Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Togo has experienced relatively strong economic and agricultural performance in recent years, with real GDP growth of over six percent since 2023, supported by public investments…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme (WFP) published a country brief on Togo, dated December 2026",
   "tags": [
    "CONFLICT",
    "REGIONAL"
