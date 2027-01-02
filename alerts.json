@@ -13,6 +13,19 @@
   "region": "Global"
  },
  {
+  "feed": "aj-all",
+  "title": "World reacts to renewed US-Israeli attacks on Iran",
+  "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+  "time": "2027-01-02T11:19:59+00:00",
+  "brief": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+  "ai_summary": "Countries around the world are calling for restraint after new US-Israeli attacks on Iran prompted an Iranian response. The headline and excerpt do not provide further details about the attacks, the response, or the specific countries involved.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "bbc-world",
   "title": "How fresh attacks on Iran by US and Israel have unfolded",
   "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
@@ -913,19 +926,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-  "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-  "time": "2027-01-02T05:59:33+00:00",
-  "brief": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Qatar",
-  "region": "Middle East"
- },
- {
   "feed": "ga-terror",
   "title": "US and Israel launch wave of strikes on Iran as Tehran retaliates with attacks around region",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/live/cm9wwgg2vnk9t&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0qUtvf-OWmkfETXrBf14vw",
@@ -1809,7 +1809,7 @@
   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
   "time": "2027-01-01T07:02:29+00:00",
-  "brief": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in…",
+  "brief": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit…",
   "ai_summary": "Foxit has confirmed that it was",
   "tags": [
    "CYBER"
@@ -2287,7 +2287,7 @@
   "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
   "time": "2026-12-31T11:14:33+00:00",
   "brief": "Country: Togo Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Togo has experienced relatively strong economic and agricultural performance in recent years, with real GDP growth of over six percent since 2023, supported by public investments…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme's December 2026 country brief on Togo states that the country has had rel",
   "tags": [
    "CONFLICT",
    "REGIONAL"
