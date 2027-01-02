@@ -1,6 +1,19 @@
 [
  {
   "feed": "aj-all",
+  "title": "As US, Israel resume strikes on Iran, what happens next?",
+  "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+  "time": "2027-01-02T10:00:45+00:00",
+  "brief": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+  "ai_summary": "Trump has said the US and Israeli attacks on Iran are \"not over by a long shot,\" while Tehran has warned that Washington and Israel will face unprecedented strikes. The headline frames the resumed strikes as raising the question of what happens next.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "aj-all",
   "title": "Colombia’s president says strike on drug trafficking group kills 31",
   "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
   "time": "2027-01-02T09:48:13+00:00",
@@ -33,7 +46,7 @@
   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
   "time": "2027-01-02T09:33:32+00:00",
   "brief": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-  "ai_summary": "",
+  "ai_summary": "The US says it dropped the \"Mother of All Bombs\" on Iran, which is reported to be its most powerful non-nuclear munition. The head",
   "tags": [
    "SURGE"
   ],
@@ -779,19 +792,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "US and Israel attack Iran again: What we know so far",
-  "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-  "time": "2027-01-02T04:35:53+00:00",
-  "brief": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
-  "ai_summary": "Israel reportedly attempted to kill Iran's supreme leader, and Tehran has responded by firing missiles while Gulf states brace for possible attacks. The headline indicates that the US and Israel have attacked Iran again.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -2409,7 +2409,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
   "time": "2026-12-31T10:03:15+00:00",
   "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Emergency Telecommunications Cluster (ETC) has published a December 2026 situation report on the telecommunications area for the occupied Palestinian territory. The excerpt identif",
   "tags": [
    "CONFLICT",
    "REGIONAL"
