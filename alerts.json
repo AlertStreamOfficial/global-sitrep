@@ -1,31 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
-  "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
-  "time": "2027-01-02T12:39:03+00:00",
-  "brief": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
-  "ai_summary": "Rafael Benitez has been appointed as the new manager of Ipswich Town, which is threatened with relegation from the Premier League. The former Real Madrid boss will be tasked with guiding the club out of the relegation zone.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Spain",
-  "region": "Europe"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
-  "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
-  "time": "2027-01-02T12:36:43+00:00",
-  "brief": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Iran",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "What we know about US and Israel's latest strikes on Iran",
   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
@@ -70,7 +44,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.axios.com/2027/01/02/us-iran-island-moab-c130&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0sFkmLCSzlohlpwzL3W2J2",
   "time": "2027-01-02T12:25:08+00:00",
   "brief": "Aerial footage of a bomb detonation on an island. Black and grey in color. A GBU-43 Massive Ordnance Air Blast detonation over an Iranian island.",
-  "ai_summary": "",
+  "ai_summary": "An Axios article headlined \"What to know about the 'M",
   "tags": [
    "TERRORISM"
   ],
@@ -347,7 +321,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/video/us-drops-mother-of-all-bombs-on-iranian-island-13629271&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw0p29se64NhiPlwEzHiSbpj",
   "time": "2027-01-02T10:30:43+00:00",
   "brief": "The US had dropped a so-called 'mother of all bombs ' on an island used by the Islamic Revolutionary Guards Corps.",
-  "ai_summary": "",
+  "ai_summary": "The US reportedly dropped a so-called \"mother of all bombs\" on an Iranian island used by the Islamic Revolutionary Guards Corps, according to a Sky News report. The excerpt does not provide further details about the target, timing, or impact of the strike.",
   "tags": [
    "TERRORISM"
   ],
@@ -948,6 +922,19 @@
   "region": "Asia"
  },
  {
+  "feed": "aj-all",
+  "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+  "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+  "time": "2027-01-02T07:13:47+00:00",
+  "brief": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": null,
+  "region": "Global"
+ },
+ {
   "feed": "ga-terror",
   "title": "Khyber jirga opposes formation of tribal lashkars - Pakistan - DAWN.COM",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.dawn.com/news/2055295&ct=ga&cd=CAIyGjIxZTBmNTc4ODRiZGRlZGY6Y29tOmVuOlVT&usg=AOvVaw3dME9xl3M0tHcp3JMjWzdT",
@@ -972,6 +959,20 @@
   ],
   "country": "India",
   "region": "Asia"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+  "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+  "time": "2027-01-02T07:00:26+00:00",
+  "brief": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
