@@ -1,5 +1,19 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+  "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-02T06:53:12+00:00",
+  "brief": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+  "ai_summary": "The United States and Israel launched missile and drone strikes against Iran on Friday night, according to the excerpt. The headline shows video of the strikes, with smoke rising into the sky.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Live: The US and Israel strike Iran with 'mother of all bombs ', Tehran responds - France 24",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1HPcJ4Tqjc2h4_RIPZlcKD",
@@ -1230,14 +1244,13 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran fires missiles after new joint US-Israeli attack",
+  "title": "Iran fires missiles in response to new joint US-Israeli attack",
   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
   "time": "2027-01-01T23:14:56+00:00",
-  "brief": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+  "brief": "Tehran has vowed 'crushing' response as it attacks Israel as well as US defence sites in the Gulf countries.",
   "ai_summary": "Blasts were reported in Tehran, Mashhad, and other Iranian cities. Al Jaze",
   "tags": [
-   "SURGE",
-   "POLITICS"
+   "SURGE"
   ],
   "country": "Iran",
   "region": "Middle East"
@@ -1843,19 +1856,6 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-  "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-  "time": "2026-12-31T22:01:34+00:00",
-  "brief": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
-  "ai_summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027. The celebrations included fireworks, drones and bell tolling.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": null,
-  "region": "Global"
- },
- {
-  "feed": "bbc-world",
   "title": "'The toughest year for Cubans' - BBC reports from Havana",
   "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
   "time": "2026-12-31T21:09:02+00:00",
@@ -2077,7 +2077,7 @@
   "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
   "time": "2026-12-31T14:34:24+00:00",
   "brief": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Sudan",
   "tags": [
    "CONFLICT",
    "REGIONAL"
