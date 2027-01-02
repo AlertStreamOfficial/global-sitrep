@@ -1,6 +1,20 @@
 [
  {
   "feed": "bbc-world",
+  "title": "Why have the US and Israel launched fresh strikes on Iran?",
+  "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-02T11:15:04+00:00",
+  "brief": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to missile threats",
+  "ai_summary": "New US-Israeli strikes on Iran have triggered a fresh wave of hostilities across",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
+  "feed": "bbc-world",
   "title": "What we know about US and Israel's latest strikes on Iran",
   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
   "time": "2027-01-02T11:13:58+00:00",
@@ -13,40 +27,12 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "America’s military supremacy is exposing the limits of its power",
-  "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
-  "time": "2027-01-02T11:02:26+00:00",
-  "brief": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
-  "ai_summary": "The article argues that American military supremacy is revealing the limits of its power.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
-  "feed": "bbc-world",
-  "title": "Why have the US and Israel launched fresh strikes on Iran?",
-  "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-02T10:52:36+00:00",
-  "brief": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to missile threats",
-  "ai_summary": "New US-Israeli strikes on Iran have triggered a fresh wave of hostilities across",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "Mozambique villagers flee massacre: 'My grandfather was decapitated' - France 24",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.france24.com/en/live-news/20270102-mozambique-villagers-flee-massacre-my-grandfather-was-decapitated&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1-HSIN3_cvXhXZ5DscJ3SH",
   "time": "2027-01-02T10:45:01+00:00",
   "brief": "... terrorist attacks on religious communities\". But reports of a massacre there and a separate Christmas Day attack on a Cabo Delgado market that ...",
-  "ai_summary": "",
+  "ai_summary": "Vill",
   "tags": [
    "TERRORISM"
   ],
@@ -918,12 +904,25 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.fox8live.com/video/2027/01/01/new-orleans-terror-attack-victims-remembered-2-years-later/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1Do9QuXTPeIc70PPZIfLci",
   "time": "2027-01-02T05:48:36+00:00",
   "brief": "New Orleans terror attack victims remembered 2 years later. Updated: 2 ... Bourbon Street attack victim's family faces another new year without him.",
-  "ai_summary": "",
+  "ai_summary": "Two years after the New Orleans",
   "tags": [
    "TERRORISM"
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Why did Trump attack Iran now?",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+  "time": "2027-01-02T05:47:36+00:00",
+  "brief": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
