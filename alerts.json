@@ -1,19 +1,5 @@
 [
  {
-  "feed": "aj-all",
-  "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-  "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-  "time": "2027-01-02T02:06:00+00:00",
-  "brief": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
-  "ai_summary": "Storm Eric, described as \"unprecedented,\" has left about 550,000 people in France without power. Three people were injured, two of them seriously, as strong winds, heavy rain and snow hit the country.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "France",
-  "region": "Europe"
- },
- {
   "feed": "ga-terror",
   "title": "US and Israel launch strikes on Iran with explosions heard across country - BBC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/live/cm9wwgg2vnk9t&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0qUtvf-OWmkfETXrBf14vw",
@@ -1481,6 +1467,19 @@
   ],
   "country": null,
   "region": "Global"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+  "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+  "time": "2027-01-01T17:33:51+00:00",
+  "brief": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "India",
+  "region": "Asia"
  },
  {
   "feed": "bbc-world",
