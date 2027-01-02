@@ -19,13 +19,26 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034843",
   "time": "2027-01-02T12:03:25+00:00",
   "brief": "On 01/01/2027, a forest fire started in Australia, until 02/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in Australia on January 1, 2027, and continued until January 2, 2027. The headline describes it as a \"green\" forest fire notification, but the excerpt provides no further details about the fire's cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
   ],
   "country": "Australia",
   "region": "Oceania"
+ },
+ {
+  "feed": "aj-all",
+  "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+  "time": "2027-01-02T11:54:55+00:00",
+  "brief": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+  "ai_summary": "A national emergency alert sounded on phones inside the Al Jazeera newsroom in Doha, Qatar, and interrupted a broadcast. The excerpt does not say what the alert was about or what caused it.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Qatar",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -791,20 +804,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "aj-all",
-  "title": "Trump wants all of Latin America to do as he says",
-  "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
-  "time": "2027-01-02T06:55:13+00:00",
-  "brief": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "TERRORISM"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
