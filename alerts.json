@@ -1,5 +1,47 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034839",
+  "time": "2027-01-02T00:04:50+00:00",
+  "brief": "On 29/12/2026, a forest fire started in Central African Republic, until 01/01/2027.",
+  "ai_summary": "A forest fire began in the Central African Republic on 29/12/2026 and was expected to continue until 01/01/2027. The source is labeled as a \"green\" forest fire notification, but the excerpt does not explain what that label signifies.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Central African Republic, Sudan",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034836",
+  "time": "2027-01-02T00:04:07+00:00",
+  "brief": "On 30/12/2026, a forest fire started in Central African Republic, Sudan, until 01/01/2027.",
+  "ai_summary": "A forest fire notification was issued",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Central African Republic",
+  "region": "Africa"
+ },
+ {
+  "feed": "gdacs",
+  "title": "Green forest fire notification in Australia",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034828",
+  "time": "2027-01-02T00:04:00+00:00",
+  "brief": "On 31/12/2026, a forest fire started in Australia, until 01/01/2027.",
+  "ai_summary": "A forest fire began in Australia on 31/12/2026 and continued until 01/01/2027. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire.",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Australia",
+  "region": "Oceania"
+ },
+ {
   "feed": "ga-terror",
   "title": "U.S. and Israel renew widespread bombing across Iran and target senior leaders | Fortune",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://fortune.com/2027/01/01/us-israel-iran-war-senior-leaders-mojtaba-khamenei-democratic-congress/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2Nvo3kZ5wVC-36kWySavvG",
@@ -725,20 +767,6 @@
  },
  {
   "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034839",
-  "time": "2027-01-01T20:04:08+00:00",
-  "brief": "On 29/12/2026, a forest fire started in Central African Republic, until 01/01/2027.",
-  "ai_summary": "A forest fire began in the Central African Republic on 29/12/2026 and was expected to continue until 01/01/2027. The source is labeled as a \"green\" forest fire notification, but the excerpt does not explain what that label signifies.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
   "title": "Green forest fire notification in Australia",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034838",
   "time": "2027-01-01T20:04:04+00:00",
@@ -764,34 +792,6 @@
   ],
   "country": "South Sudan",
   "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Central African Republic, Sudan",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034836",
-  "time": "2027-01-01T20:03:44+00:00",
-  "brief": "On 30/12/2026, a forest fire started in Central African Republic, Sudan, until 01/01/2027.",
-  "ai_summary": "A forest fire notification was issued",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Central African Republic",
-  "region": "Africa"
- },
- {
-  "feed": "gdacs",
-  "title": "Green forest fire notification in Australia",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034828",
-  "time": "2027-01-01T20:03:22+00:00",
-  "brief": "On 31/12/2026, a forest fire started in Australia, until 01/01/2027.",
-  "ai_summary": "A forest fire began in Australia on 31/12/2026 and continued until 01/01/2027. The headline describes it as a green forest fire notification, but the provided text gives no further details about the fire.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": "Australia",
-  "region": "Oceania"
  },
  {
   "feed": "ga-terror",
@@ -2243,7 +2243,7 @@
   "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
   "time": "2026-12-31T11:14:33+00:00",
   "brief": "Country: Togo Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Togo has experienced relatively strong economic and agricultural performance in recent years, with real GDP growth of over six percent since 2023, supported by public investments…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme's December 2026 country brief on Togo reports that the country",
   "tags": [
    "CONFLICT",
    "REGIONAL"
