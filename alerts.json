@@ -84,6 +84,20 @@
   "region": "Oceania"
  },
  {
+  "feed": "aj-all",
+  "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+  "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+  "time": "2027-01-02T00:00:00+00:00",
+  "brief": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+  "ai_summary": "The US and Israel have launched fresh air strikes on Iran, with explosions reported across the country, including in Tehran. The report is presented as a live update on the ongoing conflict.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "U.S. and Israel renew widespread bombing across Iran and target senior leaders | Fortune",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://fortune.com/2027/01/01/us-israel-iran-war-senior-leaders-mojtaba-khamenei-democratic-congress/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2Nvo3kZ5wVC-36kWySavvG",
@@ -179,16 +193,16 @@
  },
  {
   "feed": "aj-all",
-  "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+  "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
   "time": "2027-01-01T23:14:56+00:00",
-  "brief": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+  "brief": "Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
   "ai_summary": "Blasts were reported in Tehran, Mashhad, and other Iranian cities. Al Jaze",
   "tags": [
    "SURGE"
   ],
-  "country": "Iran",
-  "region": "Middle East"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1427,20 +1441,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-  "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-  "time": "2027-01-01T15:48:31+00:00",
-  "brief": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
@@ -1672,7 +1672,7 @@
   "url": "https://reliefweb.int/report/afghanistan/afghanistan-el-nino-outlook-2027-1-january-2027",
   "time": "2027-01-01T09:10:21+00:00",
   "brief": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. What is an El Niño event? El Niño is a climate phenomenon characterized by the periodic warming of sea surface temperatures in the central and eastern…",
-  "ai_summary": "",
+  "ai_summary": "This",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2160,7 +2160,7 @@
   "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate",
   "time": "2026-12-31T12:36:22+00:00",
   "brief": "Country: Lebanon Source: Office of the UN Special Coordinator for Lebanon 31 December 2026 | Security Council Resolution 1701 Today, the United Nations Interim Force in Lebanon (UNIFIL) concludes its mandate. The Mission will now begin an orderly and safe drawdown and…",
-  "ai_summary": "",
+  "ai_summary": "A statement attributed to the UN Spokesper",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2188,7 +2188,7 @@
   "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
   "time": "2026-12-31T12:03:06+00:00",
   "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
-  "ai_summary": "",
+  "ai_summary": "The World Health Organization's Dis",
   "tags": [
    "CONFLICT",
    "REGIONAL"
