@@ -1,6 +1,33 @@
 [
  {
   "feed": "aj-all",
+  "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+  "time": "2027-01-02T13:24:32+00:00",
+  "brief": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
+  "ai_summary": "Iran has retaliated against US-Israeli strikes, and missiles are reportedly flying over the occupied West Bank. Palestinians there face threats from missiles and debris, with few shelters available.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Palestine",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
+  "title": "How Trump calculated it was time to launch strikes against Iran again",
+  "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+  "time": "2027-01-02T13:10:36+00:00",
+  "brief": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
+ },
+ {
+  "feed": "aj-all",
   "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
   "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
   "time": "2027-01-02T12:39:03+00:00",
@@ -842,20 +869,6 @@
   "region": "Middle East"
  },
  {
-  "feed": "aj-all",
-  "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
-  "time": "2027-01-02T07:57:35+00:00",
-  "brief": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
-  "ai_summary": "At least three children have been killed in US-Israeli strikes on Iran, according to the reported excerpt, including a 1-year-old boy in Bandar Abbas. The headline states that the strikes hit Iranian homes, but the excerpt does not provide further details about the scope or the number of total casualties.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "ga-terror",
   "title": "US drops 'mother of all bombs ' on Iranian island - The Times",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.thetimes.com/world/middle-east/article/us-moab-farsi-island-mother-of-all-bombs-59dsc2l6q&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw1yAytySqlwzwem0DJ4LaSw",
@@ -919,20 +932,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
-  "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
-  "time": "2027-01-02T07:40:24+00:00",
-  "brief": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
-  "ai_summary": "Iranian President Masoud Pezeshkian has condemned renewed US-Israeli attac",
-  "tags": [
-   "SURGE",
-   "POLITICS"
-  ],
-  "country": "United States",
-  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1719,7 +1718,7 @@
  },
  {
   "feed": "bbc-world",
-  "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+  "title": "Cuba says drones targeted in US strikes were for defensive use",
   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
   "time": "2027-01-01T18:18:02+00:00",
   "brief": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
