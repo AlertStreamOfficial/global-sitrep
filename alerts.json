@@ -14,20 +14,6 @@
  },
  {
   "feed": "aj-all",
-  "title": "US-Israeli strikes hit cities across Iran as casualties mount",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
-  "time": "2027-01-02T08:13:06+00:00",
-  "brief": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
-  "ai_summary": "US-Israeli strikes hit Iranian cities, including residential areas, causing explosions and triggering air defence activity. The headline also reports that casualties are mounting, though the excerpt does not provide further details on the number or nature of casualties.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
-  "feed": "aj-all",
   "title": "January transfer window 2027: Targets, clubs, dates and more",
   "url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
   "time": "2027-01-02T08:10:13+00:00",
@@ -1119,6 +1105,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Explosions reported in Tel Aviv and Jerusalem",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+  "time": "2027-01-02T00:24:43+00:00",
+  "brief": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+  "ai_summary": "Loud explosions were reported in Tel Aviv and Jerusalem. According to the excerpt, they followed renewed strikes on Iran by the United States and Israel.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
  },
  {
   "feed": "ga-terror",
@@ -2258,7 +2257,7 @@
   "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
   "time": "2026-12-31T11:14:33+00:00",
   "brief": "Country: Togo Source: World Food Programme Please refer to the attached file. SITUATION OVERVIEW • Togo has experienced relatively strong economic and agricultural performance in recent years, with real GDP growth of over six percent since 2023, supported by public investments…",
-  "ai_summary": "",
+  "ai_summary": "The World Food Programme (",
   "tags": [
    "CONFLICT",
    "REGIONAL"
