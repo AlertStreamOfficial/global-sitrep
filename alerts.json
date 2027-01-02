@@ -1,5 +1,18 @@
 [
  {
+  "feed": "bbc-world",
+  "title": "What we know about US and Israel's latest strikes on Iran",
+  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "time": "2027-01-02T08:23:17+00:00",
+  "brief": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "aj-all",
   "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
   "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
@@ -27,25 +40,12 @@
   "region": "North America"
  },
  {
-  "feed": "bbc-world",
-  "title": "What we know about US and Israel's latest strikes on Iran",
-  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-02T07:48:16+00:00",
-  "brief": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "United States",
-  "region": "North America"
- },
- {
   "feed": "aj-all",
   "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
   "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
   "time": "2027-01-02T07:40:24+00:00",
   "brief": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
-  "ai_summary": "",
+  "ai_summary": "Iranian President Masoud Pezeshkian condemned renewed US-Israeli attacks across Iran as \"brutal aggression\" that he said would not force Iran into surrender. He vowed a \"crushing\" response to the strikes.",
   "tags": [
    "SURGE",
    "POLITICS"
@@ -1150,7 +1150,7 @@
   "title": "Green forest fire notification in Burkina Faso, Côte d'Ivoire",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034840",
   "time": "2027-01-02T00:06:39+00:00",
-  "brief": "On 28/12/2026, a forest fire started in Burkina Faso, Côte d'Ivoire, until 01/01/2027.",
+  "brief": "On 28/12/2026, a forest fire started in Burkina Faso, Côte d'Ivoire, until 02/01/2027.",
   "ai_summary": "",
   "tags": [
    "SURGE",
@@ -1177,7 +1177,7 @@
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034829",
   "time": "2027-01-02T00:05:58+00:00",
-  "brief": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic, until 01/01/2027.",
+  "brief": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic, until 02/01/2027.",
   "ai_summary": "A forest fire in South Sudan, Central African Republic, started on 29/12/2026 and continued until 01/01/2027. The notification is labeled \"Green,\" but the excerpt provides no further details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
@@ -1191,7 +1191,7 @@
   "title": "Green forest fire notification in South Sudan, Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034837",
   "time": "2027-01-02T00:05:50+00:00",
-  "brief": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic, until 01/01/2027.",
+  "brief": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic, until 02/01/2027.",
   "ai_summary": "A forest fire started in South Sudan, Central African Republic, on 29/12/2026 and continued until 01/01/2027. The notification is labeled \"Green,\" but the excerpt provides no further details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
@@ -1205,7 +1205,7 @@
   "title": "Green forest fire notification in Central African Republic",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034839",
   "time": "2027-01-02T00:04:50+00:00",
-  "brief": "On 29/12/2026, a forest fire started in Central African Republic, until 01/01/2027.",
+  "brief": "On 29/12/2026, a forest fire started in Central African Republic, until 02/01/2027.",
   "ai_summary": "A forest fire began in the Central African Republic on 29 December 2026 and was expected to continue until 1 January 2027. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
@@ -2489,7 +2489,7 @@
   "title": "Green forest fire notification in South Sudan",
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034811",
   "time": "2026-12-31T04:04:07+00:00",
-  "brief": "On 28/12/2026, a forest fire started in South Sudan, until 01/01/2027.",
+  "brief": "On 28/12/2026, a forest fire started in South Sudan, until 02/01/2027.",
   "ai_summary": "A forest fire in South Sudan was reported as starting on 28/12/2026 and lasting until 01/01/2027. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
