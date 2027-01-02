@@ -1,5 +1,18 @@
 [
  {
+  "feed": "aj-all",
+  "title": "Explosions reported in Tel Aviv and Jerusalem",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+  "time": "2027-01-02T00:24:43+00:00",
+  "brief": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+  "ai_summary": "Loud explosions were reported in Tel Aviv and Jerusalem. According to the excerpt, they followed the resumption of strikes on Iran by the United States and Israel.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Israel",
+  "region": "Middle East"
+ },
+ {
   "feed": "ga-terror",
   "title": "Travel Advisory: United Arab Emirates",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://ae.usembassy.gov/travel-advisory-united-arab-emirates-2/&ct=ga&cd=CAIyGjg4NGM4NTc4OWU0NWNlNWE6Y29tOmVuOlVT&usg=AOvVaw3Qy3_YPcay5O7i1l4vJmlm",
@@ -59,7 +72,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034837",
   "time": "2027-01-02T00:05:50+00:00",
   "brief": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic, until 01/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire started in South Sudan, Central African Republic, on 29/12/2026 and continued until 01/01/2027. The notification is labeled \"Green,\" but the excerpt provides no further details about the fire's size, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -73,7 +86,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034839",
   "time": "2027-01-02T00:04:50+00:00",
   "brief": "On 29/12/2026, a forest fire started in Central African Republic, until 01/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in the Central African Republic on 29 December 2026 and was expected to continue until 1 January 2027. The headline describes it as a green forest fire notification, but the excerpt provides no further details about its cause, size, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -219,16 +232,16 @@
  },
  {
   "feed": "aj-all",
-  "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+  "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
   "time": "2027-01-01T23:14:56+00:00",
-  "brief": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+  "brief": "Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
   "ai_summary": "Blasts were reported in Tehran, Mashhad, and other Iranian cities. Al Jaze",
   "tags": [
    "SURGE"
   ],
-  "country": "Iran",
-  "region": "Middle East"
+  "country": "United States",
+  "region": "North America"
  },
  {
   "feed": "ga-terror",
@@ -1428,19 +1441,6 @@
   "region": "Asia"
  },
  {
-  "feed": "aj-all",
-  "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-  "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-  "time": "2027-01-01T16:00:13+00:00",
-  "brief": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-  "ai_summary": "Canada has paused dives on the wrecks of the lost Franklin expedition ships in the Arctic. The pause",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Canada",
-  "region": "North America"
- },
- {
   "feed": "bbc-world",
   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
@@ -2608,7 +2608,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034797",
   "time": "2026-12-30T21:04:15+00:00",
   "brief": "On 27/12/2026, a forest fire started in Australia, until 01/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire in Australia was reported to have started on 27/12/2026, and the notification covers the period until 01/01/2027. The headline describes it as a green forest fire notification, but the material provides no further details about the fire's cause, size, location, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
