@@ -1,5 +1,19 @@
 [
  {
+  "feed": "gdacs",
+  "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Tonga 02/01/2027 14:50 UTC, 1 thousand in 100km.",
+  "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585663",
+  "time": "2027-01-02T16:34:03+00:00",
+  "brief": "On 1/2/2027 2:50:22 PM, an earthquake occurred in Tonga potentially affecting 1 thousand in 100km. The earthquake had Magnitude 5.7M, Depth:10km.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE",
+   "REGIONAL"
+  ],
+  "country": "Tonga",
+  "region": "Oceania"
+ },
+ {
   "feed": "bbc-world",
   "title": "What we know about US and Israel's latest strikes on Iran",
   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
@@ -123,7 +137,7 @@
   "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
   "time": "2027-01-02T15:34:53+00:00",
   "brief": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin…",
-  "ai_summary": "",
+  "ai_summary": "Foxit is recommending that users change their Foxit",
   "tags": [
    "CYBER"
   ],
@@ -733,7 +747,7 @@
   "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
   "time": "2027-01-02T12:30:52+00:00",
   "brief": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on…",
-  "ai_summary": "",
+  "ai_summary": "Alby conf",
   "tags": [
    "CYBER"
   ],
@@ -3079,20 +3093,6 @@
   ],
   "country": "United States",
   "region": "North America"
- },
- {
-  "feed": "gdacs",
-  "title": "Green flood alert in Türkiye",
-  "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340",
-  "time": "2026-12-29T08:26:48+00:00",
-  "brief": "On 27/12/2026, a flood started in Türkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-  "ai_summary": "A flood in Türkiye, rated as a green alert, began on 27/12/2026 and lasted until 29/12/2026, according to the last update. The flood caused no deaths and no displacements.",
-  "tags": [
-   "SURGE",
-   "REGIONAL"
-  ],
-  "country": null,
-  "region": "Global"
  },
  {
   "feed": "gdacs",
