@@ -26,6 +26,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Trump says US and Israel have resumed strikes on Iran",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+  "time": "2027-01-01T23:42:40+00:00",
+  "brief": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+  "ai_summary": "President Donald Trump has said that the United States and Israel have resumed strikes on Iran. The statement is the only development reported in the available text, and no further details about the strikes are provided.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Trump Outlines Reasons for Renewed Attacks on Iran - WSJ",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-outlines-reasons-for-renewed-attacks-on-iran-voNybkzhgPIj4pNTE4ob&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw0w0LuqCRTNOoZ1gMZH1iiA",
@@ -39,6 +53,20 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+  "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+  "time": "2027-01-01T23:37:25+00:00",
+  "brief": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+  "ai_summary": "Missile alerts were issued across Ukraine after a New Year ceasefire ended. Both Russia and Ukraine have accused each other of thous",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Ukraine",
+  "region": "Europe"
+ },
+ {
   "feed": "ga-terror",
   "title": "Live: Trump confirms US strikes on Iran, threatens energy infrastructure - 1News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.1news.co.nz/2027/01/02/live-blasts-reported-across-iran-after-weeks-of-hormuz-tensions/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw2D_d9r5P1W6tqR9ZuWWkPb",
@@ -50,6 +78,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+  "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+  "time": "2027-01-01T23:32:57+00:00",
+  "brief": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+  "ai_summary": "Cubans are marking the anniversary of the 1959 revolution while dealing with economic hardship, US sanctions, and fears of further attacks. The headline frames the occasion as one where celebration and fear coincide.",
+  "tags": [
+   "SURGE",
+   "POLITICS"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "aj-all",
@@ -1399,33 +1441,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "Kashmiri man mourns 28 family members killed in avalanche",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-  "time": "2027-01-01T15:42:13+00:00",
-  "brief": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-  "ai_summary": "A Kashmiri man is mourning 28 family members killed in an avalanche, according",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "India",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Cuba’s Castro makes first address since US attack",
-  "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-  "time": "2027-01-01T15:30:23+00:00",
-  "brief": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "bbc-world",
   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
@@ -1438,20 +1453,6 @@
   ],
   "country": null,
   "region": "Global"
- },
- {
-  "feed": "aj-all",
-  "title": "Tens of thousands rally in Istanbul in support of Palestine",
-  "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-  "time": "2027-01-01T15:14:24+00:00",
-  "brief": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Turkey",
-  "region": "Middle East"
  },
  {
   "feed": "bbc-world",
@@ -2061,7 +2062,7 @@
   "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
   "time": "2026-12-31T14:34:24+00:00",
   "brief": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Protection Cluster, a humanitarian coordination group, issued a flash alert concerning G",
   "tags": [
    "CONFLICT",
    "REGIONAL"
