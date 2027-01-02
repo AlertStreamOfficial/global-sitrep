@@ -1,23 +1,9 @@
 [
  {
-  "feed": "aj-all",
-  "title": "America’s military supremacy is exposing the limits of its power",
-  "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
-  "time": "2027-01-02T11:02:26+00:00",
-  "brief": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
-  "ai_summary": "",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Cuba",
-  "region": "Central America & Caribbean"
- },
- {
   "feed": "bbc-world",
   "title": "What we know about US and Israel's latest strikes on Iran",
   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-  "time": "2027-01-02T10:58:36+00:00",
+  "time": "2027-01-02T11:13:58+00:00",
   "brief": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
   "ai_summary": "The US says it dropped the \"Mother of All Bombs\" on Iran, which is reported to be its most powerful non-nuclear munition. The head",
   "tags": [
@@ -25,6 +11,20 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "America’s military supremacy is exposing the limits of its power",
+  "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+  "time": "2027-01-02T11:02:26+00:00",
+  "brief": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+  "ai_summary": "The article argues that American military supremacy is revealing the limits of its power.",
+  "tags": [
+   "SURGE",
+   "CONFLICT"
+  ],
+  "country": "Cuba",
+  "region": "Central America & Caribbean"
  },
  {
   "feed": "bbc-world",
@@ -1325,7 +1325,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034829",
   "time": "2027-01-02T00:05:58+00:00",
   "brief": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic, until 02/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire began in South Sudan, Central African Republic, on 29 December 2026, according to the excerpt. The excerpt indicates the fire was active until 2 January 2027.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -1943,7 +1943,7 @@
   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034821",
   "time": "2026-12-31T20:03:44+00:00",
   "brief": "On 28/12/2026, a forest fire started in Australia, until 01/01/2027.",
-  "ai_summary": "",
+  "ai_summary": "A forest fire reportedly started in Australia on 28/12/2026 and continued until 01/01/2027. The headline describes it as a green forest fire notification, but the excerpt provides no further details about the fire's size, location, cause, or impact.",
   "tags": [
    "SURGE",
    "REGIONAL"
@@ -2106,7 +2106,7 @@
   "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
   "time": "2026-12-31T14:34:24+00:00",
   "brief": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "A Protection Cluster flash alert concerning Gedaref, Sudan, has been issued. The excerpt identifies the country as Sud",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2232,7 +2232,7 @@
   "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
   "time": "2026-12-31T12:03:06+00:00",
   "brief": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and…",
-  "ai_summary": "",
+  "ai_summary": "The World Health",
   "tags": [
    "CONFLICT",
    "REGIONAL"
@@ -2382,7 +2382,7 @@
   "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
   "time": "2026-12-31T10:03:27+00:00",
   "brief": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Emergency Telecommunications Cluster (ETC) has published a December",
   "tags": [
    "CONFLICT",
    "REGIONAL"
