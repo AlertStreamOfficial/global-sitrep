@@ -26,6 +26,19 @@
   "region": "Middle East"
  },
  {
+  "feed": "aj-all",
+  "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+  "time": "2027-01-02T01:30:16+00:00",
+  "brief": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+  "ai_summary": "",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "United States",
+  "region": "North America"
+ },
+ {
   "feed": "ga-terror",
   "title": "Live updates: U.S. and Israel launch major new attack on Iran - NBC News",
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw3AI_OYsQFuiVeR1JNBJ0J4",
@@ -37,6 +50,19 @@
   ],
   "country": "United States",
   "region": "North America"
+ },
+ {
+  "feed": "aj-all",
+  "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+  "time": "2027-01-02T01:29:08+00:00",
+  "brief": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+  "ai_summary": "Iran has fired missiles toward Israel in retaliation for US-Israeli strikes on Iran. The attacks follow the resumption of those strikes, according to the report.",
+  "tags": [
+   "SURGE"
+  ],
+  "country": "Iran",
+  "region": "Middle East"
  },
  {
   "feed": "aj-all",
@@ -71,7 +97,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://jo.usembassy.gov/travel-advisory-jordan-january-2-2027/&ct=ga&cd=CAIyGmYyMmJmODA3NTVhZWUzOWQ6Y29tOmVuOlVT&usg=AOvVaw1b59nH-KFMVQTuucdON2I3",
   "time": "2027-01-02T00:58:10+00:00",
   "brief": "There is a risk of terrorist violence, including terrorist attacks and other activity in Jordan. ... Terrorists may attack without warning, including ...",
-  "ai_summary": "",
+  "ai_summary": "The U.S. Embassy in Jordan issued a travel advis",
   "tags": [
    "TERRORISM"
   ],
@@ -99,7 +125,7 @@
   "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D5EF4IIkvUsM&ct=ga&cd=CAIyGjZjNTY1YmFmYzIyMzkzMzg6Y29tOmVuOlVT&usg=AOvVaw326f7UQl6jVmXmgEkC0l1n",
   "time": "2027-01-02T00:50:15+00:00",
   "brief": "Cuba has invited international journalists to a drone facility struck by US bombs in Havana. The Granma military industrial complex's Lazaro ...",
-  "ai_summary": "",
+  "ai_summary": "Cuba has invited international journalists to",
   "tags": [
    "TERRORISM"
   ],
@@ -387,10 +413,10 @@
  },
  {
   "feed": "aj-all",
-  "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+  "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
   "time": "2027-01-02T00:00:00+00:00",
-  "brief": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+  "brief": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
   "ai_summary": "The US and Israel have launched fresh air strikes on Iran, with explosions reported across the country, including in Tehran. The report is presented as a live update on the ongoing conflict.",
   "tags": [
    "SURGE",
@@ -1470,33 +1496,6 @@
   "region": "North America"
  },
  {
-  "feed": "aj-all",
-  "title": "New Year floods and landslides hit Indonesia",
-  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-  "time": "2027-01-01T17:11:11+00:00",
-  "brief": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-  "ai_summary": "Floods and landslides have hit at least six provinces in Indonesia, killing at least five people. The disasters occurred around the New Year period, according to the headline.",
-  "tags": [
-   "SURGE",
-   "CONFLICT"
-  ],
-  "country": "Indonesia",
-  "region": "Asia"
- },
- {
-  "feed": "aj-all",
-  "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-  "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-  "time": "2027-01-01T17:06:40+00:00",
-  "brief": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-  "ai_summary": "Two Palestinian children were injured during an Israeli settler attack in the West Bank, according to the Palestine Red Crescent Society. The society reported that the children were pepper-sprayed by Israeli settlers.",
-  "tags": [
-   "SURGE"
-  ],
-  "country": "Palestine",
-  "region": "Middle East"
- },
- {
   "feed": "bbc-world",
   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
@@ -2066,7 +2065,7 @@
   "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
   "time": "2026-12-31T14:34:24+00:00",
   "brief": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
-  "ai_summary": "",
+  "ai_summary": "The Protection Cluster has issued a Flash Alert concerning G",
   "tags": [
    "CONFLICT",
    "REGIONAL"
